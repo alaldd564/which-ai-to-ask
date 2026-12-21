@@ -1,0 +1,23 @@
+{
+  "version": 1,
+  "skills": {
+    "agent-browser": {
+      "source": "vercel-labs/agent-browser",
+      "sourceType": "github",
+      "skillPath": "skills/agent-browser/SKILL.md",
+      "computedHash": "8791c9ed69a16ab3eabd78f076107cfdfa10e685ac33d4d8e3539c7f60771abf"
+    },
+    "design-taste-frontend": {
+      "source": "Leonxlnx/taste-skill",
+      "sourceType": "github",
+      "skillPath": "skills/taste-skill/SKILL.md",
+      "computedHash": "6777c203f57965ae2fb1ce06262e3fe16c948ce0be9cd82f14f92c3b6f2c7895"
+    },
+    "find-skills": {
+      "source": "vercel-labs/skills",
+      "sourceType": "github",
+      "skillPath": "skills/find-skills/SKILL.md",
+      "computedHash": "77e21e469fd375eea9f4b57ba14fc8820c5eb7f908ca3e08805be7cec375e139"
+    }
+  }
+}
