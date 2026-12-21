@@ -4,12 +4,16 @@ import status from '@/data/status.json';
 import SourceNote from '@/components/SourceNote';
 import { dataNotice, reasonText } from '@/lib/freshness';
 import { formatWeek } from '@/lib/site';
+import osm from '@/data/osm-spots.json';
+import { OVERPASS_ENDPOINTS } from '@/lib/near';
 
 export const metadata = {
   title: '데이터 상태',
   description: 'GenRank.com API에서 받은 데이터가 언제 갱신됐는지, 갱신이 실패하거나 결과가 비었을 때 화면에서 어떻게 알리는지 보여 드려요.',
   alternates: { canonical: '/status/' },
 };
+
+const osmDate = new Date(osm.fetchedAt).toLocaleDateString('ko-KR', { month: 'long', day: 'numeric', timeZone: 'Asia/Seoul' });
 
 const kTime = (iso) => {
   const d = new Date(iso);
@@ -78,10 +82,25 @@ export default function StatusPage() {
       <section aria-labelledby="slow-title">
         <h2 id="slow-title" className="display section-title">느린 응답</h2>
         <p>
-          브라우저는 GenRank.com API를 직접 부르지 않아요. 매주 받아 둔 데이터로 미리 만든 페이지라, 화면이 API 응답을 기다리는 일이 없어요.
+          GenRank.com 데이터는 브라우저가 API를 직접 부르지 않아요. 매주 받아 둔 데이터로 미리 만든 페이지라 화면이 API 응답을 기다리지 않고,
           수집할 때 API가 느리거나 막히면(429·503) 기다렸다 다시 시도하고, 그래도 안 되면 위 안내를 띄워요.
-          화면에서 시간이 걸리는 일은 카드 이미지 저장 하나이고, 12초가 지나면 멈추고 &ldquo;이미지를 만드는 데 너무 오래 걸려서 멈췄어요12초가 지나면 멈추고 &ldquo;이미지를 만들지 못했어요&rdquo;라고 알려요rdquo;라고 알려요.
         </p>
+        <p>
+          화면에서 바깥 서버를 기다리는 곳은 <Link href="/near/">내 주변</Link>의 &ldquo;지금 있는 곳으로 보기&rdquo;예요. 공개 지도 서버(OpenStreetMap Overpass)에 반경 500m 카페·은행을 묻는데,
+          이 서버는 자주 붐벼요. 그래서 이렇게 알려요.
+        </p>
+        <p className="small muted">불러오는 동안</p>
+        <p className="notice-inline">OpenStreetMap(overpass.openstreetmap.fr)에서 반경 500m 카페·은행을 불러오는 중이에요.</p>
+        <p className="small muted">6초가 지나도 답이 없을 때</p>
+        <p className="notice-inline">OpenStreetMap에서 반경 500m 카페·은행을 불러오는 중이에요.<br /><strong>지도 서버가 붐벼서 평소보다 오래 걸려요.</strong> 서버마다 20초까지 기다린 뒤 다른 서버로 바꿔 시도해요.</p>
+        <p className="small muted">지도 서버 {OVERPASS_ENDPOINTS.length}곳이 모두 실패했을 때 (다시 시도 버튼과 함께)</p>
+        <p className="notice-inline near-error"><strong>지도 데이터를 불러오지 못했어요.</strong> 지도 서버가 붐벼요 (502). 공개 지도 서버(OpenStreetMap Overpass) {OVERPASS_ENDPOINTS.length}곳을 모두 시도했어요.</p>
+        <ul className="st-list">
+          <li><strong>반경 안에 카페·은행이 없음</strong> → &ldquo;반경 500m 안에 지도에 등록된 카페·은행이 없어요&rdquo;와 반경 1000m로 넓히기 버튼</li>
+          <li><strong>위치 권한을 거부함</strong> → &ldquo;위치 권한이 꺼져 있어요&rdquo;와 허용 방법, 미리 받아 둔 13개 동네 링크</li>
+          <li><strong>카드 이미지 저장이 12초를 넘김</strong> → 멈추고 &ldquo;이미지를 만드는 데 너무 오래 걸려서 멈췄어요&rdquo;</li>
+        </ul>
+        <p className="small muted">미리 받아 둔 동네 지도는 <a href="https://github.com/alaldd564/which-ai-to-ask/blob/main/data/osm-spots.json" target="_blank" rel="noopener">data/osm-spots.json</a>({osmDate} 수집)에 있어 지도 서버가 멈춰도 동네 페이지는 그대로 열려요.</p>
       </section>
       <SourceNote />
     </main>
