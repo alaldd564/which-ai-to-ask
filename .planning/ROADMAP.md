@@ -1,4 +1,4 @@
-# Roadmap: GenRank AI 성향 테스트
+# Roadmap: AI 추천 길잡이 (GenRank AI 성향 테스트)
 
 ## Overview
 
@@ -15,6 +15,8 @@ GenRank API 응답을 실제로 받아 구조를 확인하는 것에서 시작�
 - [x] **Phase 3: 데이터 파이프라인** - fetch 스크립트와 `data/genrank.json` 생성
 - [x] **Phase 4: 점수 로직** - `lib/score.js`와 단위 테스트
 - [x] **Phase 5: 화면** - 랜딩·테스트·결과·유형 페이지와 디자인
+- [ ] **Phase 5.1: 데이터 확장** (INSERTED) - 카테고리 20~30개, 그룹, 선택지 자동+수동
+- [ ] **Phase 5.2: 서비스 화면** (INSERTED) - 홈 탐색, 카테고리 페이지, 내 길잡이, 빠른 시작, AI 프로필
 - [ ] **Phase 6: SEO·자동화·배포** - 메타·sitemap·OG, GitHub Actions, Vercel
 - [ ] **Phase 7: 예선 점검·QA** - README, 브라우저 QA, 제출 체크리스트
 
@@ -76,9 +78,34 @@ GenRank API 응답을 실제로 받아 구조를 확인하는 것에서 시작�
 **UI hint**: yes
 **Skills**: frontend-design 주도(톤·타이포·색·결과 카드), 랜딩·유형 페이지는 design-taste-frontend로 다듬기
 
+### Phase 5.1: 데이터 확장 (INSERTED)
+**Goal**: 서비스로 쓸 만큼 카테고리를 늘리고, 카테고리 페이지에 필요한 비교 데이터를 매주 받는다
+**Depends on**: Phase 5
+**Requirements**: SVC-01
+**Success Criteria** (what must be TRUE):
+  1. `config/categories.json`에 카테고리 20~30개가 그룹과 함께 있다 (기존 10개 포함)
+  2. 카테고리마다 선택지 4~5개(수동 고정 또는 상위 브랜드 자동 + 제외 목록)와 비교용 상위 브랜드 10개 내외가 `data/genrank.json`에 있다
+  3. 주간 호출 수가 한도 안(약 30회)이고 기존 실패 보존·무변경 규칙이 그대로 지켜진다
+  4. 점수·가공 테스트가 통과한다
+**Plans**: 1 plan
+
+### Phase 5.2: 서비스 화면 (INSERTED)
+**Goal**: 사용자가 카테고리를 둘러보고, 취향을 고르고, 카테고리마다 어느 AI에게 물을지 답을 얻어 저장·공유한다
+**Depends on**: Phase 5.1
+**Requirements**: SVC-02, SVC-03, SVC-04, SVC-05, SVC-06, SVC-07
+**Success Criteria** (what must be TRUE):
+  1. 홈에서 그룹별 카테고리를 찾아 카테고리 페이지로 들어간다
+  2. 카테고리 페이지에서 AI별 자주 꺼내는 브랜드 비교를 보고, 브랜드를 고르면 "○○에게 물어보세요"가 바로 나온다
+  3. 새로고침·재방문해도 고른 취향이 남아 있고, 내 길잡이에서 카테고리별 추천 AI와 종합 결과를 본다
+  4. 빠른 시작 10문항이 취향을 저장하고 내 길잡이로 이어진다
+  5. 공유 링크로 같은 결과가 열리고, 카드 이미지 저장이 된다
+**Plans**: 2 plans
+**UI hint**: yes
+**Skills**: frontend-design(제품 UI), 홈·AI 프로필은 design-taste-frontend로 다듬기
+
 ### Phase 6: SEO·자동화·배포
 **Goal**: 검색·공유 미리보기를 갖추고, 주간 자동 갱신과 공개 배포를 연결한다
-**Depends on**: Phase 5
+**Depends on**: Phase 5.2
 **Requirements**: TYPE-02, SEO-01, SEO-02, OPS-01, OPS-02
 **Success Criteria** (what must be TRUE):
   1. 정적 빌드 결과에 `sitemap.xml`, `robots.txt`, 페이지별 메타·OG 이미지가 있다
@@ -100,7 +127,7 @@ GenRank API 응답을 실제로 받아 구조를 확인하는 것에서 시작�
 
 ## Progress
 
-**Execution Order:** 1 → 2 → 3 → 4 → 5 → 6 → 7
+**Execution Order:** 1 → 2 → 3 → 4 → 5 → 5.1 → 5.2 → 6 → 7
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
@@ -109,5 +136,7 @@ GenRank API 응답을 실제로 받아 구조를 확인하는 것에서 시작�
 | 3. 데이터 파이프라인 | 1/1 | Complete | 2026-12-21 |
 | 4. 점수 로직 | 1/1 | Complete | 2026-12-21 |
 | 5. 화면 | 1/1 | Complete | 2026-12-21 |
+| 5.1. 데이터 확장 | 0/1 | Not started | - |
+| 5.2. 서비스 화면 | 0/2 | Not started | - |
 | 6. SEO·자동화·배포 | 0/2 | Not started | - |
 | 7. 예선 점검·QA | 0/2 | Not started | - |
