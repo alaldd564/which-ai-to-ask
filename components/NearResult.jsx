@@ -32,11 +32,60 @@ export function NearMap({ k, center, surface, label }) {
       {some.map((b, j) => { const [x, y] = xy(b.place); return <circle key={`s${j}`} cx={x} cy={y} r={4.5} className="near-dot-some" style={{ stroke: color }} />; })}
       {reg.map((b, j) => { const [x, y] = xy(b.place); return <circle key={`r${j}`} cx={x} cy={y} r={7.5} fill={color} className="near-dot" />; })}
       {sf.favorite && (() => { const [x, y] = xy(sf.favorite.place); return <circle cx={x} cy={y} r={14} className="near-fav" />; })()}
+      {(k.regional?.bySurface.find((x) => x.surface === surface)?.shops ?? []).filter((s) => s.place).map((s2, j) => {
+        const [x, y] = xy(s2.place);
+        return <rect key={`q${j}`} x={x - 6.5} y={y - 6.5} width={13} height={13} transform={`rotate(45 ${x} ${y})`} fill={color} className="near-named" />;
+      })}
       <path d={`M${S - 7} ${S}h14M${S} ${S - 7}v14`} className="near-me" />
       <text x={S + 9} y={S - 8} className="near-label">{label}</text>
       <path d={`M14 300h${R * (100 / NEAR_RADIUS)}`} className="near-scale" />
       <text x={14} y={292} className="near-label">100m</text>
     </svg>
+  );
+}
+
+/** 동네 질문("종로 카페 추천해 줘")에서 AI마다 부른 가게 */
+function RegionalBlock({ r, surface, setSurface }) {
+  const s = r.bySurface.find((x) => x.surface === surface);
+  const pctShared = Math.round((r.shared / r.total) * 100);
+  const sorted = [...r.bySurface].sort((a, b) => b.named - a.named);
+  const max = Math.max(1, sorted[0].named);
+  return (
+    <section className="near-q" aria-label="동네 질문에서 AI가 부른 가게">
+      <h3 className="ck-h">&ldquo;{r.question.text}&rdquo;라고 물으면</h3>
+      <p>
+        최근 4주 AI 6곳이 이 질문에 이름을 부른 카페는 <strong>{r.total}곳</strong>. 그중 두 AI 이상이 함께 부른 곳은 <strong>{r.shared}곳({pctShared}%)</strong>뿐이고,
+        나머지는 한 AI만 불렀어요. 어느 AI에게 묻느냐에 따라 듣는 가게가 거의 달라요.
+      </p>
+      <ol className="bars" aria-label="AI별로 이름을 부른 카페 수">
+        {sorted.map((x) => (
+          <li key={x.surface} className="bar" data-top={String(x.surface === surface)}>
+            <button type="button" className="bar-name bar-btn" onClick={() => setSurface(x.surface)} aria-pressed={x.surface === surface}>{TYPES[x.surface].name}</button>
+            <span className="bar-track" aria-hidden="true"><span className="bar-fill" style={{ width: `${(x.named / max) * 100}%`, '--hl': TYPES[x.surface].color }} /></span>
+            <span className="bar-rate">{x.named}곳</span>
+          </li>
+        ))}
+      </ol>
+      <p className="near-pick-h">
+        <span className="mark" data-ai={surface}>{TYPES[surface].name}</span>가 부른 카페 {s.named}곳 · 혼자만 부른 곳 {s.solo}곳 · 이 반경 지도에 있는 곳 {s.near}곳
+      </p>
+      <ul className="near-qlist">
+        {s.shops.slice(0, 8).map((x) => (
+          <li key={x.id}>
+            <a href={x.url} target="_blank" rel="noopener" className="near-qname">{x.name}</a>
+            <span className="small muted">
+              {r.trials[surface] ? `${r.trials[surface]}번 중 ${x.m[surface]}번` : `${x.m[surface]}번`}
+              {' · '}{x.ais.length === 1 ? `${TYPES[surface].name}만` : `AI ${x.ais.length}곳`}
+              {x.place && <> · <a href={kakaoMapLink(x.place)} target="_blank" rel="noopener">여기서 {m(x.dist)}</a></>}
+            </span>
+          </li>
+        ))}
+      </ul>
+      <p className="small muted">
+        데이터: <a href={r.question.url} target="_blank" rel="noopener">GenRank.com 질문 &ldquo;{r.question.text}&rdquo;</a>
+        {r.question.window ? ` · ${formatWindow(r.question.window)} 답변` : ''}. 가게 이름을 누르면 GenRank.com 가게 페이지가 열려요.
+      </p>
+    </section>
   );
 }
 
@@ -74,6 +123,7 @@ function KindBlock({ k, center, spotLabel, week }) {
         <span className="lg lg-on" style={{ '--hl': TYPES[surface].color }} /> {TYPES[surface].name} 단골 브랜드(3위까지) 매장
         {' '}<span className="lg lg-some" style={{ '--hl': TYPES[surface].color }} /> 꺼낸 적 있는 브랜드
         {' '}<span className="lg lg-off" /> 꺼낸 적 없는 브랜드 <span className="lg lg-local" /> 자주 나오는 10개 브랜드 밖의 가게
+        {k.regional && <>{' '}<span className="lg lg-named" style={{ '--hl': TYPES[surface].color }} /> 동네 질문에서 {TYPES[surface].name}가 이름을 부른 가게</>}
       </p>
 
       <div className="near-pick" aria-live="polite">
@@ -91,6 +141,8 @@ function KindBlock({ k, center, spotLabel, week }) {
         <AskAI prompt={nearPrompt(k.kind, spotLabel)} primary={surface} />
         <p className="small muted">답을 받으면 <Link href="/check/">받은 답 점검</Link>에 붙여 넣어 빠진 이름을 확인해 보세요.</p>
       </div>
+
+      {k.regional && <RegionalBlock r={k.regional} surface={surface} setSurface={setSurface} />}
 
       <h3 className="ck-h">AI별 단골 브랜드 매장 수</h3>
       <ol className="bars" aria-label={`AI별 단골 3개 브랜드의 ${k.kind.label} 매장 수`}>

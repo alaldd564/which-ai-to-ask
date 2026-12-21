@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { parseOverpass, buildNear, distance, overpassQuery, project, kakaoMapLink, nearSummary } from '../lib/near.js';
+import { parseOverpass, buildNear, distance, overpassQuery, project, kakaoMapLink, nearSummary, regionalNear, regionalSummary, nearestRegional } from '../lib/near.js';
+import { buildRegional } from '../lib/genrank-transform.mjs';
 
 const surfaces = ['chatgpt', 'claude'];
 const index = {
@@ -80,4 +81,53 @@ test('nearSummary: 받아 둔 동네를 합친다', () => {
   assert.equal(sum.branded, 6);
   assert.equal(sum.bySurface.claude, 6);
   assert.equal(sum.order[0], 'claude');
+});
+
+const regionalResp = {
+  question: { slug: 'places-cafes--seoul-gangnam', text: '강남 카페 추천해 줘' }, week_start: '2026-12-20',
+  entities: [{ id: 'a', slug: 'alley-cafe', name: '골목다방' }, { id: 'b', slug: 'sb-gn', name: '스타벅스 강남대로점' }, { id: 'c', slug: 'far', name: '먼카페' }],
+  cells_4w: { from_week: '2026-11-29', to_week: '2026-12-20', cells: [
+    { entity_id: 'a', model_id: 'openai/gpt-6-luna', trials: 4, mentions: 2 },
+    { entity_id: 'a', model_id: 'anthropic/claude-haiku-5.5', trials: 4, mentions: 1 },
+    { entity_id: 'b', model_id: 'anthropic/claude-haiku-5.5', trials: 4, mentions: 3 },
+    { entity_id: 'c', model_id: 'serpapi/bing-copilot', trials: 4, mentions: 4 }, // 6개 밖 표면은 버림
+    { entity_id: 'c', model_id: 'openai/gpt-6-luna', trials: 4, mentions: 0 },
+  ] },
+};
+
+test('buildRegional: 6개 표면만, 언급 있는 가게만, 여러 AI가 부른 곳 먼저', () => {
+  const r = buildRegional(regionalResp);
+  assert.equal(r.url, 'https://www.genrank.com/ko-kr/q/places-cafes--seoul-gangnam');
+  assert.deepEqual(r.shops.map((x) => x.name), ['골목다방', '스타벅스 강남대로점']);
+  assert.deepEqual(r.shops[0].m, { chatgpt: 2, claude: 1 });
+  assert.equal(r.trials.chatgpt, 4);
+  assert.equal(buildRegional({}), null);
+});
+
+test('regionalNear: 지도 매장과 맞추되 브랜드 이름만 있는 매장은 맞추지 않음', () => {
+  const r = buildRegional(regionalResp);
+  const places = parseOverpass(overpass); // 골목다방 있음, 지도엔 '스타벅스 강남점'(가게 이름과 다름)
+  const n = regionalNear(r, places, center, surfaces, index.categories[0]);
+  assert.equal(n.total, 2);
+  assert.equal(n.shared, 1);
+  const alley = n.shops.find((x) => x.name === '골목다방');
+  assert.equal(alley.place.n, '골목다방');
+  assert.ok(alley.dist < 50);
+  assert.equal(n.shops.find((x) => x.name.startsWith('스타벅스')).place, null);
+  const gpt = n.bySurface.find((x) => x.surface === 'chatgpt');
+  assert.deepEqual([gpt.named, gpt.solo, gpt.near], [1, 0, 1]);
+  const cl = n.bySurface.find((x) => x.surface === 'claude');
+  assert.deepEqual([cl.named, cl.solo], [2, 1]);
+  // 지도에 브랜드 이름만 있는 매장
+  const n2 = regionalNear(r, [{ n: '스타벅스', k: 'cafe', la: 37.5, lo: 127 }], center, surfaces, index.categories[0]);
+  assert.equal(n2.shops.every((x) => x.place === null), true);
+  assert.equal(regionalNear(null, places, center, surfaces), null);
+});
+
+test('regionalSummary / nearestRegional', () => {
+  const r = buildRegional(regionalResp);
+  const sum = regionalSummary({ gangnam: r }, surfaces);
+  assert.deepEqual([sum.questions, sum.total, sum.shared, sum.solo], [1, 2, 1, 1]);
+  assert.equal(nearestRegional({ gangnam: r }, { lat: 37.50, lon: 127.03 }), r);
+  assert.equal(nearestRegional({ gangnam: r }, { lat: 35.1, lon: 129.0 }), null);
 });

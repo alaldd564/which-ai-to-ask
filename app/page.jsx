@@ -13,7 +13,7 @@ import { askPrompt } from '@/lib/ask';
 import AskAI from '@/components/AskAI';
 import { NearMap } from '@/components/NearResult';
 import osm from '@/data/osm-spots.json';
-import { buildNear, nearSummary, spotByKey, NEAR_KINDS, NEAR_RADIUS } from '@/lib/near';
+import { buildNear, nearSummary, regionalSummary, spotByKey, NEAR_KINDS, NEAR_RADIUS } from '@/lib/near';
 import { SITE, TYPES, TYPE_KEYS, formatWindow, formatWeek, josa } from '@/lib/site';
 
 const slim = slimData(data);
@@ -28,6 +28,7 @@ const nearIndex = { ...checkIndex, categories: checkIndex.categories.filter((c) 
 const nearSpot = spotByKey('gwanghwamun');
 const nearCafe = osm.spots[nearSpot.key] ? buildNear(nearIndex, osm.spots[nearSpot.key], nearSpot).kinds.find((k) => k.kind.key === 'cafe') : null;
 const nearSum = nearSummary(nearIndex, osm.spots);
+const rsum = regionalSummary(data.regional ?? {}, slim.surfaces);
 const quizFirst = quiz[0]?.type === 'who' ? `${josa(quiz[0].brand.label, '을를')} 가장 자주 꺼낸 AI는?` : null;
 
 // 히어로 예시: 카페에서 AI마다 "다른 AI보다 유독 자주" 꺼낸 보기 브랜드
@@ -68,12 +69,11 @@ export default function Home() {
             <Link href="/near/">지금 있는 곳의 실제 카페·은행 지도</Link>에서 AI마다 어느 매장이 보이는지,
             답을 받은 뒤엔 <Link href="/check/">붙여 넣기만 하면</Link> 다른 AI라면 뭐라고 했을지 알려 드려요.
           </p>
-          {nearSum.total > 0 && (
+          {rsum.total > 0 && (
             <p className="home-headline">
-              <span className="small muted">이번 주 발견 · {nearSum.spots}개 동네 지도 × {formatWeek(slim.week)} 측정</span>
+              <span className="small muted">이번 주 발견 · {rsum.questions}개 동네 질문 · {formatWeek(slim.week)} 측정</span>
               <Link href="/near/">
-                카페 {nearSum.total}곳 중 {TYPES[nearSum.order[0]].name} 단골 브랜드 매장은 {nearSum.bySurface[nearSum.order[0]]}곳,{' '}
-                {TYPES[nearSum.order[nearSum.order.length - 1]].name} 단골은 {nearSum.bySurface[nearSum.order[nearSum.order.length - 1]]}곳
+                &ldquo;○○ 카페 추천해 줘&rdquo;에 AI 6곳이 부른 카페 {rsum.total.toLocaleString()}곳 중 {Math.round((rsum.solo / rsum.total) * 100)}%는 한 AI만 불렀어요
               </Link>
             </p>
           )}

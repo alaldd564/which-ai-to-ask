@@ -4,15 +4,18 @@ import SourceNote from '@/components/SourceNote';
 import { buildCheckIndex } from '@/lib/check';
 import { slimData } from '@/lib/guide';
 import { listBrands, brandPathMap } from '@/lib/brands';
-import { buildNear, NEAR_KINDS, spotByKey } from '@/lib/near';
+import { buildNear, NEAR_KINDS, spotByKey, regionalSummary } from '@/lib/near';
 import NearClient from './NearClient';
+import WeeklyReminder from '@/components/WeeklyReminder';
 
 const paths = brandPathMap(listBrands(slimData(data)));
 const full = buildCheckIndex(data, paths);
 const keys = Object.values(NEAR_KINDS).map((k) => k.category);
 const index = { ...full, categories: full.categories.filter((c) => keys.includes(c.key)) };
-const spot = spotByKey('gwanghwamun');
-const example = osm.spots[spot.key] ? buildNear(index, osm.spots[spot.key], spot) : null;
+const regionals = data.regional ?? {};
+const spot = spotByKey('sinchon');
+const example = osm.spots[spot.key] ? buildNear(index, osm.spots[spot.key], spot, { regional: regionals[spot.key] }) : null;
+const rsum = regionalSummary(regionals, full.surfaces);
 const snap = new Date(osm.fetchedAt).toLocaleDateString('ko-KR', { month: 'long', day: 'numeric', timeZone: 'Asia/Seoul' });
 
 export const metadata = {
@@ -32,7 +35,14 @@ export default function NearPage() {
         지금 있는 곳 반경 500m의 실제 카페·은행 지도에 GenRank.com이 매주 센 <strong>AI 6곳의 브랜드 언급</strong>을 겹쳐 보면,
         <strong> 같은 골목도 AI마다 다르게 보여요.</strong>
       </p>
-      <NearClient index={index} initial={example} initialLabel={spot.name} week={full.week} initialNote={`${snap} 받아 둔 지도`} />
+      {rsum.total > 0 && (
+        <p className="near-lead-fact">
+          {rsum.questions}개 동네에서 &ldquo;○○ 카페 추천해 줘&rdquo;라고 물었을 때 AI 6곳이 이름을 부른 카페 {rsum.total.toLocaleString()}곳 가운데
+          <strong> {rsum.solo.toLocaleString()}곳({Math.round((rsum.solo / rsum.total) * 100)}%)은 한 AI만 불렀어요.</strong>
+        </p>
+      )}
+      <NearClient index={index} regionals={regionals} initial={example} initialLabel={spot.name} week={full.week} initialNote={`${snap} 받아 둔 지도`} />
+      <WeeklyReminder title="AI 눈으로 본 우리 동네: 새 측정" path="/near/" />
       <SourceNote />
     </main>
   );

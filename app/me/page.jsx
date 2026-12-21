@@ -2,6 +2,7 @@ import { Suspense } from 'react';
 import data from '@/data/genrank.json';
 import { slimData } from '@/lib/guide';
 import MeClient from './MeClient';
+import WeeklyReminder from '@/components/WeeklyReminder';
 
 export const metadata = {
   title: '내 길잡이',
@@ -16,6 +17,7 @@ export default function MePage() {
   return (
     <Suspense fallback={<main id="main" className="wrap"><p className="muted">길잡이를 불러오고 있어요.</p></main>}>
       <MeClient slim={slim} />
+      <div className="wrap"><WeeklyReminder title="내 길잡이: 물어볼 AI가 바뀌었는지 확인" path="/me/" /></div>
     </Suspense>
   );
 }
