@@ -12,6 +12,8 @@ export default function sitemap() {
   return [
     { url: u('/'), lastModified, changeFrequency: 'weekly', priority: 1 },
     { url: u('/start/'), lastModified, changeFrequency: 'monthly', priority: 0.6 },
+    { url: u('/status/'), lastModified, changeFrequency: 'weekly', priority: 0.3 },
+    { url: u('/check/'), lastModified, changeFrequency: 'weekly', priority: 0.95 },
     { url: u('/play/'), lastModified, changeFrequency: 'weekly', priority: 0.9 },
     { url: u('/findings/'), lastModified, changeFrequency: 'weekly', priority: 0.9 },
     ...data.categories.map((c) => ({ url: u(`/c/${c.key}/`), lastModified, changeFrequency: 'weekly', priority: 0.8 })),

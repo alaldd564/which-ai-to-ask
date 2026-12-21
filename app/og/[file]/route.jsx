@@ -6,6 +6,7 @@ import { slimData, surfaceFavorites, topBrandBySurface } from '@/lib/guide';
 import { TYPES, TYPE_KEYS, josa } from '@/lib/site';
 import { ogImage } from '@/lib/og';
 import { listBrands } from '@/lib/brands';
+import { buildCheckIndex, checkAnswer, CHECK_EXAMPLE } from '@/lib/check';
 import { soloBrands, biggestGaps } from '@/lib/findings';
 
 export const dynamic = 'force-static';
@@ -17,6 +18,7 @@ const brands = listBrands(slim);
 export function generateStaticParams() {
   return [
     { file: 'home.png' },
+    { file: 'check.png' },
     { file: 'play.png' },
     { file: 'findings.png' },
     ...slim.categories.map((c) => ({ file: `c-${c.key}.png` })),
@@ -33,6 +35,15 @@ function spec(file) {
       title: '같은 질문에도 AI마다 답이 달라요',
       rows: slim.surfaces.map((s) => ({ ai: s, left: TYPES[s].name, right: surfaceFavorites(cafe, s, { choicesOnly: true })[0]?.brand.label ?? '' })),
       note: '“카페 어디가 좋아?”',
+    };
+  }
+  if (name === 'check') {
+    const r = checkAnswer(buildCheckIndex(data), CHECK_EXAMPLE);
+    if (r.status !== 'ok') return null;
+    return {
+      title: '받은 AI 답, 다른 AI라면?',
+      rows: r.like.order.map((s) => ({ ai: s, left: TYPES[s].name, right: `${Math.round(r.like.shares[s] * 100)}%` })),
+      note: '이 답과 닮은 정도 · 빠진 이름 · 두 번째 의견',
     };
   }
   if (name === 'play') {

@@ -1,15 +1,50 @@
 # 어느 AI에게 물어볼까
 
-**카테고리별 AI 추천 길잡이.** 같은 질문을 해도 ChatGPT, Claude, Gemini, 구글 AI 개요, 네이버 AI 브리핑, 네이버 AI탭은 서로 다른 브랜드를 자주 꺼냅니다.
-좋아하는 브랜드를 고르면, 카테고리마다 **어느 AI에게 물어봐야 내 취향에 맞는 추천이 나올지** 알려 드립니다.
+**AI에게 추천을 묻기 전엔 물어볼 AI를 고르고, 답을 받은 뒤엔 "다른 AI라면 뭐라고 했을지" 점검하는 길잡이.**
+ChatGPT, Claude, Gemini, 구글 AI 개요, 네이버 AI 브리핑, 네이버 AI탭은 같은 질문에도 서로 다른 브랜드를 꺼냅니다.
+GenRank.com이 매주 측정한 6개 AI의 실제 답변 데이터로, 내 취향에 맞는 AI와 내가 받은 답에서 빠진 이름을 알려 드립니다.
+
+![휴대폰 화면: 홈, 받은 답 점검 결과, 브랜드 페이지, 이번 주 발견](docs/screenshots/00-phones.png)
 
 - 배포 주소: **https://which-ai-to-ask.vercel.app**
-- 시연 영상: **https://www.youtube.com/watch?v=BeH6dDFEoNA** (8분 11초, 실제 배포 사이트 녹화: 홈 질문 카드, 이럴 때 열어 보세요, 브랜드 페이지, 빠른 시작, 공유, 발견, 주간 퀴즈, AI 답의 출처)
-- 데이터: [GenRank.com](https://www.genrank.com/ko-kr) API v2
+- 시연 영상: **https://www.youtube.com/watch?v=BeH6dDFEoNA** (8분 11초, 실제 배포 사이트 녹화)
+- 데이터: [GenRank.com](https://www.genrank.com/ko-kr) API v2 (`/runs`, `/models`, `/categories/{key}/matrix`, `/categories/{key}/graph`), 매주 월요일 자동 갱신
 - GenRank.com 개발·영상 공모전 2027 개발 트랙 출품작 (1인)
 
 > AI 답변에 자주 등장하는 정도를 비교한 것이며, 품질이나 판매 순위가 아닙니다.
 > 언급 비중과 "맞는 정도"는 GenRank.com의 공개 데이터로 이 서비스가 직접 계산한 값으로, GenRank.com의 공식 지표가 아닙니다.
+
+## 무엇이 다른가: 내가 받은 AI 답을 넣는다
+
+순위표나 AI 비교표를 보여 주는 대신, **사람이 실제로 AI에게 받은 답**을 입력으로 받습니다.
+
+| 순간 | 할 일 | 이 서비스가 하는 일 |
+|---|---|---|
+| 묻기 전 | 좋아하는 브랜드 하나 누르기 | 그 취향을 가장 자주 꺼내는 AI를 알려 주고, 그 AI로 질문을 넘김 (복사 + 새 탭) |
+| **물은 뒤** | **받은 답 붙여 넣기** ([/check](https://which-ai-to-ask.vercel.app/check/)) | 답에서 브랜드를 찾아 **어느 AI의 평소 답과 닮았는지**, 다른 AI들이 자주 꺼내는데 **빠진 이름**, 빠진 이름까지 보려면 **두 번째로 물어볼 AI**를 알려 주고 그 AI로 질문을 넘김 |
+| 다음 주 | 다시 열기 | 새 측정이 나오면 "물어볼 AI가 바뀐 곳"을 알림 |
+
+예: ChatGPT에게 "카페 추천해 줘"라고 물어 스타벅스, 투썸플레이스, 이디야를 받았다면 → 평소 **네이버 AI탭** 답과 닮은 조합이고, 다른 AI들이 자주 꺼내는 **컴포즈커피(57번), 빽다방, 메가커피**가 빠졌으니 두 번째 의견은 **네이버 AI 브리핑**에게. (이 예시 문장은 서비스가 쓴 것이고, 결과는 [/check](https://which-ai-to-ask.vercel.app/check/) 첫 화면에 정적으로 들어 있습니다.)
+붙여 넣은 글은 브라우저 안에서만 읽고 어디에도 보내지 않습니다.
+
+## 디자인 결정
+
+"형광펜으로 AI마다 다른 답에 줄을 긋는다"는 한 가지 콘셉트로 정했습니다. 흔한 AI 서비스 모양(보라·파랑 그라데이션, 이모지 아이콘, 한쪽에 색 띠를 두른 카드, 유리 효과, 숫자 상자 격자)은 쓰지 않았습니다. 위 휴대폰 화면 4장이 실제 배포 화면(390px)입니다.
+
+- **색**: 차가운 흰 종이 `#f7f8fa` 위에 남색 잉크 `#1b2030`. AI 6곳은 형광펜 6색으로 구분해 막대·강조·버튼 점에 같은 색을 씁니다 — ChatGPT `#6fe3b4`, Claude `#ffb472`, Gemini `#aebbff`, 구글 AI 개요 `#ffe14d`, 네이버 AI 브리핑 `#bdf26b`, 네이버 AI탭 `#ffa3d1` ([`app/globals.css`](app/globals.css))
+- **글꼴**: 제목은 Black Han Sans(굵은 한글 간판체), 본문은 IBM Plex Sans KR. 한국어 줄바꿈은 `word-break: keep-all`
+- **휴대폰 우선**: 본문 폭 30rem 한 단, 선택지는 손가락으로 누르기 쉬운 큰 줄(높이 3.5rem), 비교표는 가로로 밀어 보기. 960px 이상에서만 홈이 두 단으로 바뀝니다
+- **정보 순서**: 모든 결과 화면이 같은 순서 — 답(○○에게 물어보세요 / 평소 ○○ 답과 닮았어요) → 근거(AI별 비중 막대와 횟수) → 할 일(그 AI에서 묻기 / 두 번째 의견) → 출처(GenRank.com 링크·측정 주)
+- **확인**: 홈·카테고리·브랜드·점검·발견·상태 페이지를 390px에서 열어 가로 넘침 0, 콘솔 오류 0을 확인 (agent-browser)
+- **접근성**: 키보드 포커스 표시, `prefers-reduced-motion` 존중, 막대마다 숫자를 함께 표시해 색에만 의존하지 않음
+
+## 이번 주 발견: GenRank.com 순위표만 봐서는 모르는 것
+
+- **ChatGPT는 카페 추천 답 32번에서 스타벅스를 한 번도 꺼내지 않았습니다.** 같은 질문에 다른 AI 5곳은 5~10번씩 꺼냈습니다. ([근거](https://which-ai-to-ask.vercel.app/findings/#blind), [GenRank.com 카페](https://www.genrank.com/ko-kr/c/places-cafes))
+- 이렇게 **다른 AI들은 꺼내는데 혼자만 빠뜨리는 이름**이 네이버 AI탭 9개, ChatGPT 6개, 네이버 AI 브리핑 4개 있습니다 (26개 카테고리 보기 브랜드 기준). AI 한 곳에만 물으면 놓치는 이름이 생기는 이유이고, [받은 답 점검](https://which-ai-to-ask.vercel.app/check/)이 필요한 이유입니다.
+- 26개 카테고리 중 24곳에서 AI마다 1위 브랜드가 다르고, 모바일 게임은 6곳이 1위를 6가지로 꼽았습니다. 지니뮤직은 Claude가 24번 중 19번 꺼냈지만 ChatGPT는 0번. ([이번 주 발견 전체](https://which-ai-to-ask.vercel.app/findings/))
+
+모든 문장은 매주 새 데이터로 다시 계산됩니다 ([`lib/findings.js` 64행 `blindSpots`](lib/findings.js#L64)).
 
 ## 누가, 언제 여나
 
@@ -27,7 +62,7 @@ AI에게 일상 추천을 물어보기 **직전**, 어느 AI 앱을 열지 정�
 
 ```bash
 npm install && npm run dev   # http://localhost:3000 — 저장된 data/ 사용, API 키 필요 없음
-npm test                     # 단위 테스트 69개
+npm test                     # 단위 테스트 78개
 npm run build                # 정적 사이트 → out/
 ```
 
@@ -66,10 +101,11 @@ on:
 | [/c/places-cafes/](https://which-ai-to-ask.vercel.app/c/places-cafes/) | 카페 추천, 어느 AI에게 물어볼까 | [c-places-cafes.png](https://which-ai-to-ask.vercel.app/og/c-places-cafes.png) |
 | [/b/0dcec988/](https://which-ai-to-ask.vercel.app/b/0dcec988/) (브랜드 261개) | 스타벅스를 좋아한다면 어느 AI에게 물어볼까 | [b-0dcec988.png](https://which-ai-to-ask.vercel.app/og/b-0dcec988.png) |
 | [/ai/claude/](https://which-ai-to-ask.vercel.app/ai/claude/) | Claude에게 물으면 자주 나오는 브랜드 | [ai-claude.png](https://which-ai-to-ask.vercel.app/og/ai-claude.png) |
+| [/check/](https://which-ai-to-ask.vercel.app/check/) | 받은 AI 답 점검: 다른 AI라면 뭐라고 했을까 | [check.png](https://which-ai-to-ask.vercel.app/og/check.png) |
 | [/play/](https://which-ai-to-ask.vercel.app/play/) | 이 답은 어느 AI가 했을까? 이번 주 5문제 (2026년 12월 20일 주) | [play.png](https://which-ai-to-ask.vercel.app/og/play.png) |
 | [/findings/](https://which-ai-to-ask.vercel.app/findings/) | 이번 주 발견: AI마다 이렇게 달라요 (2026년 12월 20일 주) | [findings.png](https://which-ai-to-ask.vercel.app/og/findings.png) |
 
-설명(meta description)도 페이지마다 그 페이지의 실제 결과로 씁니다. 예: 스타벅스 "스타벅스를 좋아한다면 네이버 AI탭에게 물어보세요. 카페 질문에 대한 AI 6곳의 최근 4주 답변에서…". 색인 대상 297개 주소는 [sitemap.xml](https://which-ai-to-ask.vercel.app/sitemap.xml), `robots.txt`는 차단 없음.
+설명(meta description)도 페이지마다 그 페이지의 실제 결과로 씁니다. 예: 스타벅스 "스타벅스를 좋아한다면 네이버 AI탭에게 물어보세요. 카페 질문에 대한 AI 6곳의 최근 4주 답변에서…". 색인 대상 299개 주소는 [sitemap.xml](https://which-ai-to-ask.vercel.app/sitemap.xml), `robots.txt`는 차단 없음.
 
 ## 심사 조건별 확인 위치
 
@@ -80,13 +116,14 @@ on:
 | 결과를 보고 바로 할 일을 화면에서 잇는다 (AI에게 질문 넘기기) | 답 아래 **"○○에서 묻기"** 버튼: 질문 복사 + 그 AI를 새 탭으로 열기, 나머지 5개 AI 버튼 ([스크린샷](docs/screenshots/07-ask.png)) | 링크 생성 [`lib/ask.js` 34행 `askLink`](lib/ask.js#L34) (`chatgpt.com/?q=`, `claude.ai/new?q=`, `google.com/search?q=`, `search.naver.com/search.naver?query=`), 버튼 [`components/AskAI.jsx`](components/AskAI.jsx), 테스트 [`test/ask.test.mjs`](test/ask.test.mjs) |
 | 쓰는 사람과 여는 순간 | 홈 "이럴 때 열어 보세요": 밤 11시 편의점 가기 전 자취생(신라면 → 네이버 AI탭), 올리브영 가기 전날 밤(구달 어성초 → Gemini), 연차 휴가지를 찾는 직장인(제주 → ChatGPT) | [`lib/moments.js`](lib/moments.js), 테스트 [`test/moments.test.mjs`](test/moments.test.mjs) |
 | 다시 찾아올 이유 | 새 측정 주가 반영되면 [/me](https://which-ai-to-ask.vercel.app/me/)에서 "물어볼 AI가 바뀐 곳 N개" | [`lib/changes.js`](lib/changes.js), 테스트 [`test/changes.test.mjs`](test/changes.test.mjs) |
-| 데이터에서 찾은 사실과 근거 | [/findings](https://which-ai-to-ask.vercel.app/findings/) (예: 지니뮤직을 Claude 19번, ChatGPT 0번) | [`lib/findings.js` 138행 `buildFindings`](lib/findings.js#L138), 테스트 [`test/findings.test.mjs`](test/findings.test.mjs) |
+| 데이터에서 찾은 사실과 근거 | [/findings](https://which-ai-to-ask.vercel.app/findings/) 맨 앞: **"ChatGPT는 카페 추천 답 32번에서 스타벅스를 한 번도 꺼내지 않았어요"** (다른 AI 5곳은 5~10번), 혼자만 빠뜨리는 이름 AI별 개수. 홈 첫 화면에도 같은 문장 | [`lib/findings.js` 64행 `blindSpots`](lib/findings.js#L64), [163행 `buildFindings`](lib/findings.js#L163), 테스트 [`test/blind.test.mjs`](test/blind.test.mjs), [`test/findings.test.mjs`](test/findings.test.mjs) |
+| **새 형식: 받은 AI 답 점검 + 업무 흐름** | [/check](https://which-ai-to-ask.vercel.app/check/): AI에게 받은 답을 붙여 넣으면(클립보드 붙여넣기 버튼) 닮은 AI, 빠진 이름, 두 번째로 물어볼 AI → 그 AI로 질문 넘기기. 첫 HTML에 예시 결과가 정적으로 들어 있음 | 계산 [`lib/check.js` 76행 `checkAnswer`](lib/check.js#L76), 브랜드 찾기 [39행](lib/check.js#L39), 화면 [`app/check/CheckClient.jsx`](app/check/CheckClient.jsx), [`components/CheckResult.jsx`](components/CheckResult.jsx), 테스트 [`test/check.test.mjs`](test/check.test.mjs) |
 | GenRank.com 데이터 + 게임 | [/play](https://which-ai-to-ask.vercel.app/play/) 주간 퀴즈 "이 답은 어느 AI가 했을까?": 측정 주차를 씨앗으로 매주 새 5문제, 정답마다 언급 횟수 근거와 GenRank.com 링크, 결과를 🟩🟥 칸으로 공유 ([스크린샷](docs/screenshots/09-play.png)) | 문제 생성 [`lib/quiz.js`](lib/quiz.js) (동점·근소한 차이·표본 적은 문제는 내지 않음), 화면 [`app/play/PlayClient.jsx`](app/play/PlayClient.jsx), 테스트 [`test/quiz.test.mjs`](test/quiz.test.mjs) |
 | GenRank.com 데이터의 새 쓰임: 출처와 함께 나온 이름 | 카테고리마다 **"AI 답변이 근거로 든 사이트"** (예: [선크림](https://which-ai-to-ask.vercel.app/c/products-beauty-suncare/)은 glowpick.com 185번, oliveyoung.co.kr 91번), 브랜드를 고르면 **"AI 답변에서 함께 자주 나온 이름"** (스타벅스 → 투썸플레이스 30번, 컴포즈커피 22번), [/findings](https://which-ai-to-ask.vercel.app/findings/#sources) "AI 답의 출처도 카테고리마다 달라요" (26곳 중 16곳은 네이버 블로그, 선크림·영양제·스킨케어는 리뷰 앱) | `/graph` 수집 [`scripts/fetch-genrank.mjs`](scripts/fetch-genrank.mjs) → 가공 [`lib/genrank-transform.mjs` `buildGraph`](lib/genrank-transform.mjs) → 요약 [`lib/sources.js`](lib/sources.js), 테스트 [`test/sources.test.mjs`](test/sources.test.mjs), [`test/genrank-transform.test.mjs`](test/genrank-transform.test.mjs) |
-| **빈 결과·API 오류를 화면에 알린다** | 갱신 실패 시 모든 페이지 맨 위 빨간 안내 ([스크린샷](docs/screenshots/08-update-failed.png)), 언급 없는 브랜드는 "어느 AI도 언급하지 않았어요" | 실패 기록 [`scripts/fetch-genrank.mjs` 149행 `writeStatus`](scripts/fetch-genrank.mjs#L149) → [`data/status.json`](data/status.json) → 판단 [`lib/freshness.js` 48행](lib/freshness.js#L48) → 표시 [`components/DataNotice.jsx`](components/DataNotice.jsx) ([`app/layout.jsx` 30행](app/layout.jsx#L30)에서 모든 페이지에), 빈 결과 [`app/c/%5Bkey%5D/CategoryPicker.jsx` 51행](app/c/%5Bkey%5D/CategoryPicker.jsx#L51), 렌더링 오류 [`app/error.jsx`](app/error.jsx). 전체 목록: [오류와 빈 상태](#화면에서-알려-주는-오류와-빈-상태) |
-| **느린 응답을 화면에 알린다** | 카드 이미지 저장이 12초를 넘으면 중단 안내 | [`app/me/MeClient.jsx` 84행](app/me/MeClient.jsx#L84) |
+| **빈 결과·API 오류를 화면에 알린다** | [/status](https://which-ai-to-ask.vercel.app/status/) **데이터 상태 페이지**: 마지막 수집 결과와, 갱신 실패(503·한도 초과)·지연 때 모든 페이지 위에 뜨는 **실제 안내 문구**를 같은 코드로 만든 미리보기(첫 HTML에 있음). 빈 결과는 바로 열어 볼 수 있는 링크: [아는 브랜드가 없는 답](https://which-ai-to-ask.vercel.app/check/?q=그냥%20집%20근처%20아무%20데나), [빈 답](https://which-ai-to-ask.vercel.app/check/?q=), [잘린 공유 링크](https://which-ai-to-ask.vercel.app/me/?s=broken-link), [없는 주소](https://which-ai-to-ask.vercel.app/b/zzzzzzzz/). 모든 페이지 아래 "데이터 상태: 정상 · 마지막 수집 성공" 줄 | 상태 페이지 [`app/status/page.jsx`](app/status/page.jsx), 판단 [`lib/freshness.js`](lib/freshness.js#L48), 표시 [`components/DataNotice.jsx`](components/DataNotice.jsx), 하단 줄 [`components/SourceNote.jsx`](components/SourceNote.jsx), 빈 답 처리 [`app/check/CheckClient.jsx`](app/check/CheckClient.jsx), 실패 기록 [`scripts/fetch-genrank.mjs`](scripts/fetch-genrank.mjs#L149) |
+| **느린 응답을 화면에 알린다** | 브라우저는 API를 부르지 않아(정적 페이지) 화면이 API를 기다리지 않음. 수집 때 429·503은 기다렸다 재시도, 실패하면 위 안내. 화면에서 오래 걸릴 수 있는 카드 이미지 저장은 12초가 넘으면 멈추고 "너무 오래 걸려서 멈췄어요" 안내. [/status](https://which-ai-to-ask.vercel.app/status/) "느린 응답"에 설명 | [`app/me/MeClient.jsx` 84행](app/me/MeClient.jsx#L84), [`scripts/fetch-genrank.mjs`](scripts/fetch-genrank.mjs#L73) |
 | 브랜드·카테고리마다 따로 열리는 주소 | 브랜드 261개마다 [/b/…](https://which-ai-to-ask.vercel.app/b/0dcec988/) (예: 스타벅스 → "네이버 AI탭에게 물어보세요", AI별 비중·언급 횟수, 묻기 버튼, 함께 나온 이름, 같은 카테고리의 다른 브랜드, GenRank.com 브랜드·카테고리 링크). 카테고리 26개는 /c/…. 카테고리의 브랜드 목록, AI 프로필, 브랜드를 고른 뒤 답에서 연결 | [`app/b/%5Bkey%5D/page.jsx`](app/b/%5Bkey%5D/page.jsx), [`lib/brands.js`](lib/brands.js), 테스트 [`test/brands.test.mjs`](test/brands.test.mjs) |
-| 페이지마다 제목·설명·공유 그림 | 브랜드 261 + 카테고리 26 + AI 6 + 홈·빠른 시작·퀴즈·발견·내 길잡이가 각각 다름 (예: 브랜드 "스타벅스를 좋아한다면 어느 AI에게 물어볼까", 카테고리 "카페 추천, 어느 AI에게 물어볼까") | [`app/b/%5Bkey%5D/page.jsx` 28행 `generateMetadata`](app/b/%5Bkey%5D/page.jsx#L28), [`app/c/%5Bkey%5D/page.jsx` 17행](app/c/%5Bkey%5D/page.jsx#L17), [`app/ai/%5Bkey%5D/page.jsx` 30행](app/ai/%5Bkey%5D/page.jsx#L30), 공유 그림 296장 [`app/og/[file]/route.jsx`](app/og/%5Bfile%5D/route.jsx), [`app/sitemap.js`](app/sitemap.js) (주소 297개) |
+| 페이지마다 제목·설명·공유 그림 | 브랜드 261 + 카테고리 26 + AI 6 + 홈·받은 답 점검·빠른 시작·퀴즈·발견·데이터 상태·내 길잡이가 각각 다름 (예: 브랜드 "스타벅스를 좋아한다면 어느 AI에게 물어볼까", 카테고리 "카페 추천, 어느 AI에게 물어볼까") | [`app/b/%5Bkey%5D/page.jsx` 28행 `generateMetadata`](app/b/%5Bkey%5D/page.jsx#L28), [`app/c/%5Bkey%5D/page.jsx` 17행](app/c/%5Bkey%5D/page.jsx#L17), [`app/ai/%5Bkey%5D/page.jsx` 30행](app/ai/%5Bkey%5D/page.jsx#L30), 공유 그림 297장 [`app/og/[file]/route.jsx`](app/og/%5Bfile%5D/route.jsx), [`app/sitemap.js`](app/sitemap.js) (주소 299개) |
 | GenRank.com 링크·측정 주 | **배포 HTML 301쪽에 GenRank.com 링크 1,975개**(서로 다른 주소 424개: 카테고리 26개, 브랜드 397개 페이지 등). 첫 HTML에 바로 들어 있음: 홈 52개(질문 카드 머리 "카페 · GenRank.com 순위", 카페 예시의 브랜드 6개, 퀴즈 1번 문제 데이터, 발견 미리보기마다 "근거:", 카테고리 목록 줄마다 "GenRank", AI별 대표 브랜드), [카테고리](https://which-ai-to-ask.vercel.app/c/places-cafes/) 30개(제목 바로 아래 "데이터: GenRank.com 카페 및 베이커리 순위", 브랜드 줄마다, 출처 사이트, 비교표), 빠른 시작·퀴즈 질문마다 카테고리 링크. 측정 주는 모든 페이지에 "2026년 12월 20일 주 측정" | [`app/page.jsx`](app/page.jsx), [`app/c/%5Bkey%5D/page.jsx`](app/c/%5Bkey%5D/page.jsx), [`components/HomeQuick.jsx`](components/HomeQuick.jsx), [`components/SourceNote.jsx`](components/SourceNote.jsx) |
 | 매주 갱신 | 매주 월요일 12:00 KST | [`.github/workflows/update-data.yml`](.github/workflows/update-data.yml), 실패해도 기존 데이터 유지 |
 | README에 쓴 API 경로 | 위 [호출하는 GenRank.com API](#호출하는-genrankcom-api) 표: 실제 경로·파라미터·저장 파일 | [`scripts/fetch-genrank.mjs`](scripts/fetch-genrank.mjs) |
@@ -118,16 +155,6 @@ on:
 <td></td><td></td>
 </tr>
 </table>
-
-## 디자인 결정
-
-"형광펜으로 AI마다 다른 답에 줄을 긋는다"는 한 가지 콘셉트로 정했습니다. 흔한 AI 서비스 모양(보라·파랑 그라데이션, 이모지 아이콘, 유리 효과, 숫자 상자 격자)은 쓰지 않았습니다.
-
-- **색**: 차가운 흰 종이 `#f7f8fa` 위에 남색 잉크 `#1b2030`. AI 6곳은 형광펜 6색으로 구분해 막대·강조·버튼 점에 같은 색을 씁니다 — ChatGPT `#6fe3b4`, Claude `#ffb472`, Gemini `#aebbff`, 구글 AI 개요 `#ffe14d`, 네이버 AI 브리핑 `#bdf26b`, 네이버 AI탭 `#ffa3d1` ([`app/globals.css`](app/globals.css))
-- **글꼴**: 제목은 Black Han Sans(굵은 한글 간판체), 본문은 IBM Plex Sans KR. 한국어 줄바꿈은 `word-break: keep-all`
-- **휴대폰 우선**: 본문 폭 30rem 한 단, 선택지는 손가락으로 누르기 쉬운 큰 줄(높이 3.5rem), 비교표는 가로로 밀어 보기. 960px 이상에서만 홈이 두 단으로 바뀝니다
-- **정보 순서**: 답(○○에게 물어보세요) → 근거(AI별 비중 막대) → 할 일(그 AI에서 묻기) → 출처(GenRank.com 링크·측정 주)
-- **접근성**: 키보드 포커스 표시, `prefers-reduced-motion` 존중, 막대마다 숫자를 함께 표시해 색에만 의존하지 않음
 
 ## 왜 만들었나
 

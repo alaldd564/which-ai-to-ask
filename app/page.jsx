@@ -7,6 +7,7 @@ import { slimData, surfaceFavorites, leaderSpread } from '@/lib/guide';
 import { buildFindings, rankOneMap } from '@/lib/findings';
 import { buildQuiz } from '@/lib/quiz';
 import { buildMoments } from '@/lib/moments';
+import { buildCheckIndex, checkAnswer, CHECK_EXAMPLE } from '@/lib/check';
 import { listBrands, brandPathMap } from '@/lib/brands';
 import { askPrompt } from '@/lib/ask';
 import AskAI from '@/components/AskAI';
@@ -17,6 +18,7 @@ const findings = buildFindings(slim, rankOneMap(data));
 const quiz = buildQuiz(slim, data.week);
 const moments = buildMoments(slim);
 const brandPaths = brandPathMap(listBrands(slim));
+const checkEx = checkAnswer(buildCheckIndex(data, brandPaths), CHECK_EXAMPLE, { from: 'chatgpt' });
 const quizFirst = quiz[0]?.type === 'who' ? `${josa(quiz[0].brand.label, '을를')} 가장 자주 꺼낸 AI는?` : null;
 
 // 히어로 예시: 카페에서 AI마다 "다른 AI보다 유독 자주" 꺼낸 보기 브랜드
@@ -53,8 +55,15 @@ export default function Home() {
           <h1 id="hero-title" className="display landing-title">같은 질문에도<br />AI마다 답이 달라요</h1>
           <p className="landing-intro">
             야식 라면, 새 선크림, 휴가지를 AI에게 물어보기 직전에 여세요.
-            평소 좋아하는 브랜드 하나만 누르면 그 취향을 가장 자주 꺼내는 AI를 알려 드리고, 그 AI로 질문까지 넘겨 드려요.
+            좋아하는 브랜드 하나만 누르면 그 취향을 가장 자주 꺼내는 AI로 질문을 넘겨 드리고,
+            답을 받은 뒤엔 <Link href="/check/">붙여 넣기만 하면</Link> 다른 AI라면 뭐라고 했을지 알려 드려요.
           </p>
+          {findings[0]?.id === 'blind' && (
+            <p className="home-headline">
+              <span className="small muted">이번 주 발견 · {formatWeek(slim.week)} 측정</span>
+              <Link href="/findings/#blind">{findings[0].title}</Link>
+            </p>
+          )}
           <HomeStatus slim={slim} />
         </div>
 
@@ -70,6 +79,24 @@ export default function Home() {
           </p>
         </div>
       </section>
+
+      {checkEx.status === 'ok' && (
+        <section className="landing-block home-check" aria-labelledby="home-check-title">
+          <h2 id="home-check-title" className="display section-title">받은 답, 다른 AI라면?</h2>
+          <p>AI에게 받은 추천 답을 붙여 넣으면, 6개 AI의 실제 답변 데이터와 견줘 빠진 이름과 두 번째로 물어볼 AI를 알려 드려요.</p>
+          <div className="home-check-card">
+            <p className="small muted">예시: ChatGPT에게 받은 카페 답 (이 서비스가 쓴 문장)</p>
+            <p className="home-check-q">&ldquo;{josa(checkEx.found.map((b) => b.label).join(', '), '을를')} 추천드릴게요.&rdquo;</p>
+            <ul className="home-check-out">
+              <li>평소 <span className="mark" data-ai={checkEx.like.surface}>{TYPES[checkEx.like.surface].name}</span> 답과 가장 닮은 조합</li>
+              {checkEx.missing.length > 0 && <li>다른 AI들이 자주 꺼내는데 빠진 이름: {checkEx.missing.map((x, i) => <span key={x.brand.id}>{i ? ', ' : ''}<Link href={x.brand.path}>{x.brand.label}</Link></span>)}</li>}
+              {checkEx.second && <li>두 번째 의견은 <span className="mark" data-ai={checkEx.second}>{TYPES[checkEx.second].name}</span>에게</li>}
+            </ul>
+            <p className="small muted">비교 데이터: <a href={checkEx.category.url} target="_blank" rel="noopener">GenRank.com {checkEx.category.name}</a> · {formatWeek(slim.week)} 측정</p>
+          </div>
+          <Link href="/check/" className="btn">내가 받은 답 점검하기</Link>
+        </section>
+      )}
 
       {moments.length > 0 && (
         <section className="landing-block" aria-labelledby="moments-title">
