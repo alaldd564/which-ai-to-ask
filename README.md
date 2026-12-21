@@ -1,0 +1,111 @@
+# 어느 AI에게 물어볼까
+
+**카테고리별 AI 추천 길잡이.** 같은 질문을 해도 ChatGPT, Claude, Gemini, 구글 AI 개요, 네이버 AI 브리핑, 네이버 AI탭은 서로 다른 브랜드를 자주 꺼냅니다.
+좋아하는 브랜드를 고르면, 카테고리마다 **어느 AI에게 물어봐야 내 취향에 맞는 추천이 나올지** 알려 드립니다.
+
+- 배포 주소: **https://which-ai-to-ask.vercel.app**
+- 시연 영상: (촬영 후 추가)
+- 데이터: [GenRank.com](https://www.genrank.com/ko-kr) API v2
+- GenRank.com 개발·영상 공모전 2027 개발 트랙 출품작 (1인)
+
+> AI 답변에 자주 등장하는 정도를 비교한 것이며, 품질이나 판매 순위가 아닙니다.
+> 언급 비중과 "맞는 정도"는 GenRank.com의 공개 데이터로 이 서비스가 직접 계산한 값으로, GenRank.com의 공식 지표가 아닙니다.
+
+## 왜 만들었나
+
+AI에게 "카페 추천해 줘", "선크림 뭐가 좋아?"라고 묻는 사람이 늘었지만, 어느 AI에 묻느냐에 따라 먼저 나오는 이름이 다르다는 건 잘 알려져 있지 않습니다.
+GenRank.com은 매주 6개 AI 서비스에 같은 질문을 하고 답변에 나온 브랜드를 셉니다. 이 서비스는 그 데이터를 **브랜드 순위가 아니라 "AI 고르기"** 에 씁니다.
+내가 이미 좋아하는 브랜드를 가장 큰 비중으로 언급하는 AI라면, 그 카테고리에서 내 취향과 가까운 추천을 해 줄 가능성이 큽니다.
+
+## 할 수 있는 것
+
+| 화면 | 내용 |
+|---|---|
+| 홈 `/` | 26개 카테고리를 5개 그룹(먹고 마시기, 앱·서비스, 여행·나들이, 전자기기·탈것, 뷰티·건강)으로 둘러보기. 카테고리마다 6개 AI의 1위 브랜드가 몇 가지로 갈리는지 표시 |
+| 카테고리 `/c/[key]` | 브랜드를 고르면 즉시 **"○○에게 물어보세요"** 와 AI별 언급 비중 막대. 차이가 작으면 "어느 AI든 비슷"이라고 안내. AI마다 가장 자주 꺼낸 이름, 브랜드×AI 언급 비교표, GenRank.com 카테고리·브랜드 링크 |
+| 내 길잡이 `/me` | 고른 취향을 모아 카테고리별 "물어볼 AI" 목록과 나에게 가장 잘 맞는 AI 카드. 링크 공유(같은 결과), 카드 이미지 저장, 친구 링크의 취향 담기 |
+| 빠른 시작 `/start` | 10문항으로 취향을 한 번에 설정 |
+| AI 프로필 `/ai/[key]` | AI마다 다른 AI보다 유독 자주 꺼내는 이름(비중, 6개 AI 평균, 배수) |
+
+로그인과 서버가 없습니다. 고른 취향은 브라우저(localStorage)와 공유 링크에만 남습니다.
+
+## 데이터 출처와 GenRank.com 연결
+
+- 출처: **GenRank.com API v2** (`https://www.genrank.com/api/v2`, `language=ko`)
+- 현재 데이터: **2026년 12월 20일 주** 측정, 방법론 7.2, 언급 집계 기간 2026-11-29 ~ 2026-12-20 (최근 4주)
+- 사용 엔드포인트: `/runs`(최신 측정 주차), `/models`(측정 AI 6개), `/categories/{key}/matrix`(AI별 브랜드 언급·시도 횟수)
+- 데이터가 보이는 모든 곳에 GenRank.com 카테고리·브랜드 페이지 링크와 측정 주차, "출처: GenRank.com"을 표시합니다
+- 원본 응답은 [`data/raw/`](data/raw), 가공본은 [`data/genrank.json`](data/genrank.json)에 저장합니다
+- **매주 월요일 12:00(KST) GitHub Actions가 새 주차 데이터로 갱신**합니다 ([`update-data.yml`](.github/workflows/update-data.yml)). 바뀐 게 있으면 `chore/BE/Batch/weekly-data-update-<주차>` 브랜치 → PR → 병합 → Vercel 자동 재배포. 커밋 이력이 갱신 기록입니다
+- 측정 AI(표면): ChatGPT(GPT-6 Luna), Claude(Claude Haiku 5.5), Gemini(Gemini 3.5 Flash-Lite), 구글 AI 개요, 네이버 AI 브리핑, 네이버 AI탭
+
+카테고리 26개와 선택지는 후보 40개의 실제 데이터를 비교해 골랐습니다(AI 간 차이가 있고, 누구나 하나쯤 고를 수 있는 것). 근거는 [Phase 2](.planning/phases/02-category-selection/02-SELECTION.md), [Phase 5.1](.planning/phases/05.1-data-expansion/05.1-SELECTION.md) 문서에 있습니다.
+
+## 동작 원리
+
+```
+GenRank.com API v2 ──(GitHub Actions, 매주)──▶ scripts/fetch-genrank.mjs ──▶ data/raw/*.json + data/genrank.json
+                                                                                     │ (커밋 → Vercel 재배포)
+                                                                                     ▼
+                                              Next.js 정적 사이트 (output: 'export'), 브라우저에서 lib/guide.js 계산
+```
+
+- 브라우저는 API를 직접 부르지 않습니다(키 노출 없음). API 키는 GitHub Secrets에만 있습니다
+- 수집 스크립트: 호출 간 2.5초, 429/503은 대기 후 재시도, 쿼터 소진 시 즉시 중단. **하나라도 실패하면 기존 데이터를 그대로 둡니다.** 내용이 같으면 파일을 바꾸지 않습니다(빈 갱신 커밋 없음). 주간 호출 28회
+
+**계산** ([`lib/guide.js`](lib/guide.js), 테스트 [`test/guide.test.mjs`](test/guide.test.mjs))
+
+카테고리의 브랜드 풀(선택지 + GenRank 상위 10개)에서, AI *s* 가 브랜드 *b* 를 언급한 비중
+
+```
+share(s, b) = (언급 수(s, b) + 1) / (풀 전체 언급 수(s) + 풀 크기)
+```
+
+- **물어볼 AI** = share가 가장 큰 AI. 그 값이 6개 AI 평균의 1.15배보다 작으면 "어느 AI든 비슷"
+- **나에게 맞는 정도** = 고른 카테고리마다 (각 AI의 share ÷ 그 카테고리 최대 share)를 평균해 0~100
+- +1 평활은 언급이 0인 AI도 0%가 되지 않게 하고, 표본이 적을 때 극단값을 줄입니다
+
+## 로컬 실행
+
+Node.js 22 이상.
+
+```bash
+npm install
+npm run dev          # http://localhost:3000 (저장된 data/ 사용, API 키 불필요)
+npm test             # 단위 테스트
+npm run build        # 정적 사이트 → out/
+```
+
+데이터를 직접 받으려면 GenRank.com API 키를 `.env.local`에 넣고 실행합니다(`.env.local`은 gitignore).
+
+```bash
+cp .env.example .env.local   # GENRANK_API_KEY=grk_... 입력
+npm run fetch
+```
+
+## 폴더 구조
+
+| 경로 | 내용 |
+|---|---|
+| `app/` | 화면 (Next.js App Router): 홈, `c/[key]`, `me`, `start`, `ai/[key]`, `og/[file]`(공유 이미지), sitemap, robots |
+| `lib/guide.js` | 길잡이 계산·공유 링크 인코딩 |
+| `lib/genrank-transform.mjs` | API 응답 → `data/genrank.json` 가공 |
+| `scripts/fetch-genrank.mjs` | 주간 수집 |
+| `config/categories.json` | 카테고리·그룹·선택지 |
+| `data/` | 저장된 API 응답과 가공본 |
+| `.planning/` | 단계별 계획·검증 기록 |
+
+## 사용한 AI 도구와 범위
+
+이 프로젝트는 **Claude Code**(Anthropic, 모델 Claude Opus 5.5)와 함께 만들었습니다.
+
+- 만든 사람(참가자)이 정한 것: 서비스 방향(1회성 테스트 → 추천 길잡이로 전환), 저장소 이름과 브랜치 규칙, 단계별 승인, API 키 관리·GitHub·Vercel 설정, 결과 검토
+- Claude Code가 한 것: 계획 문서, 데이터 탐색과 카테고리 후보 평가, 수집·가공 스크립트, 계산 로직과 테스트, 화면 구현과 디자인, SEO·공유 이미지, GitHub Actions, 브라우저 QA, 이 README 초안
+- 사용한 Claude Code 스킬: get-shit-done(단계 계획·검증), frontend-design(디자인 방향·화면), design-taste-frontend(홈·AI 프로필 점검), agent-browser(배포 사이트 QA)
+- 규칙: GenRank.com 데이터는 API로만 받았고 화면 스크래핑은 하지 않았습니다. API 키는 저장소·채팅·로그 어디에도 넣지 않았습니다
+
+## 라이선스
+
+- 코드: [MIT](LICENSE)
+- 데이터(`data/`)의 출처는 GenRank.com이며 GenRank.com API 이용 약관을 따릅니다. 이 저장소의 MIT 라이선스는 데이터에 적용되지 않습니다
+- 글꼴: Black Han Sans, IBM Plex Sans KR (SIL Open Font License, Google Fonts)

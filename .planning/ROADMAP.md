@@ -18,7 +18,7 @@ GenRank API 응답을 실제로 받아 구조를 확인하는 것에서 시작�
 - [x] **Phase 5.1: 데이터 확장** (INSERTED) - 카테고리 20~30개, 그룹, 선택지 자동+수동
 - [x] **Phase 5.2: 서비스 화면** (INSERTED) - 홈 탐색, 카테고리 페이지, 내 길잡이, 빠른 시작, AI 프로필
 - [x] **Phase 6: SEO·자동화·배포** - 메타·sitemap·OG, GitHub Actions, Vercel
-- [ ] **Phase 7: 예선 점검·QA** - README, 브라우저 QA, 제출 체크리스트
+- [x] **Phase 7: 예선 점검·QA** - README, 브라우저 QA, 제출 체크리스트
 
 ## Phase Details
 
@@ -139,4 +139,4 @@ GenRank API 응답을 실제로 받아 구조를 확인하는 것에서 시작�
 | 5.1. 데이터 확장 | 1/1 | Complete | 2026-12-21 |
 | 5.2. 서비스 화면 | 2/2 | Complete | 2026-12-21 |
 | 6. SEO·자동화·배포 | 1/1 | Complete | 2026-12-21 |
-| 7. 예선 점검·QA | 0/2 | Not started | - |
+| 7. 예선 점검·QA | 1/1 | Complete | 2026-12-21 |

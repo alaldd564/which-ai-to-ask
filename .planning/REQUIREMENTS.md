@@ -75,9 +75,9 @@
 
 ### 제출 (SUBM)
 
-- [ ] **SUBM-01**: README에 작품 소개, 배포·영상 주소, 데이터 출처(GenRank.com·측정 주차·링크), 동작 원리, 로컬 실행법, 사용 AI 도구와 범위, 라이선스가 있다
-- [ ] **SUBM-02**: agent-browser로 로컬·배포 사이트를 처음부터 끝까지 클릭하고, 모바일 크기 스크린샷과 콘솔 오류를 확인한다
-- [ ] **SUBM-03**: 예선 체크리스트(공개 저장소, 배포 주소, 출처 표기, 키 미커밋, 링크·주차 표시)가 모두 통과된다
+- [x] **SUBM-01**: README에 작품 소개, 배포·영상 주소, 데이터 출처(GenRank.com·측정 주차·링크), 동작 원리, 로컬 실행법, 사용 AI 도구와 범위, 라이선스가 있다
+- [x] **SUBM-02**: agent-browser로 로컬·배포 사이트를 처음부터 끝까지 클릭하고, 모바일 크기 스크린샷과 콘솔 오류를 확인한다
+- [x] **SUBM-03**: 예선 체크리스트(공개 저장소, 배포 주소, 출처 표기, 키 미커밋, 링크·주차 표시)가 모두 통과된다
 
 ## v2 Requirements
 
@@ -135,9 +135,9 @@
 | SEO-02 | Phase 6 | Complete |
 | OPS-01 | Phase 6 | Complete |
 | OPS-02 | Phase 6 | Complete |
-| SUBM-01 | Phase 7 | Pending |
-| SUBM-02 | Phase 7 | Pending |
-| SUBM-03 | Phase 7 | Pending |
+| SUBM-01 | Phase 7 | Complete |
+| SUBM-02 | Phase 7 | Complete |
+| SUBM-03 | Phase 7 | Complete |
 
 **Coverage:**
 - v1 requirements: 38 total
