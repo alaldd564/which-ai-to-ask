@@ -14,9 +14,9 @@ pending: [OPS-02]
 - `app/sitemap.js`: 홈, 빠른 시작, 카테고리 26, AI 프로필 6 = 34개 URL. `/me`는 제외
 - `app/robots.js`: 전체 허용, `/me/` 제외, sitemap 위치
 - 페이지별 title·description·canonical·OG·twitter (카테고리·AI 페이지는 실제 데이터로 설명 생성)
-- OG·twitter 이미지 34개 + 홈: `lib/og.jsx` + `next/og`로 빌드 때 정적 생성(1200×630). 한글 글꼴은 빌드 때 Google Fonts에서 쓰인 글자만 받음(실패해도 빌드 계속)
+- OG·twitter 이미지 33개: `app/og/[file]/route.jsx` + `lib/og.jsx` + `next/og`로 빌드 때 `/og/*.png` 정적 생성(1200×630), 페이지 메타에 직접 지정. 한글 글꼴은 빌드 때 Google Fonts에서 쓰인 글자만 받음(실패해도 빌드 계속)
 - 홈 JSON-LD(WebSite + 카테고리 ItemList), 404 페이지
-- `vercel.json`: 확장자 없는 OG 이미지에 `Content-Type: image/png`
+- (배포 후 수정) 처음엔 파일 규칙 `opengraph-image`를 썼으나, 확장자가 없어 Vercel에서 trailingSlash 308 리다이렉트 + `application/octet-stream`으로 나가 `.png` 라우트로 교체 (`fix/FE/og-image-extension`)
 
 ## 자동화 (chore/Infra/weekly-data-workflow)
 - `.github/workflows/update-data.yml`: 매주 월 03:00 UTC + 수동. npm ci → 테스트 → fetch(Secrets 키) → 변경 시 테스트·빌드 → `chore/BE/Batch/weekly-data-update-<주차>-<실행번호>` 브랜치 커밋 → PR → 병합(merge commit) → Vercel 자동 재배포
