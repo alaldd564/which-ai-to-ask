@@ -12,7 +12,7 @@ See: .planning/PROJECT.md (updated 2026-12-21)
 Phase: 6 of 7 (SEO·자동화·배포)
 Plan: 0 of 2 in current phase
 Status: Ready to plan
-Last activity: 2026-12-21 — Phase 5.2 complete (홈·카테고리 26·내 길잡이·빠른 시작·AI 프로필)
+Last activity: 2026-12-21 — Phase 6 코드 완료(SEO·OG·워크플로), 배포는 사용자 설정 대기
 
 Progress: [████████░░] 80%
 
@@ -61,5 +61,5 @@ None yet.
 ## Session Continuity
 
 Last session: 2026-12-21
-Stopped at: Phase 5.2 complete, ready for Phase 6
+Stopped at: Phase 6 — main 병합·Secrets·Vercel 연결 대기 (OPS-02)
 Resume file: None
