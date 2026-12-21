@@ -1,18 +1,125 @@
 # 어느 AI에게 물어볼까
 
-**같은 질문, 같은 동네도 AI마다 다르게 봅니다.** 지금 있는 곳의 실제 카페·은행 지도(OpenStreetMap)에 GenRank.com이 매주 측정한 6개 AI의 답을 겹쳐, **"○○ 카페 추천해 줘"라고 물으면 AI마다 이 동네 어느 가게를 부르는지** 보여 주고, 물어볼 AI를 고르고, 받은 답을 점검하는 길잡이입니다.
+**AI 추천을 블라인드 테스트하는 동네 카페 투어.** "종로 카페 추천해 줘"에 AI 6곳이 각자 한 곳씩 고른 카페를 **어느 AI가 골랐는지 가린 채** 다녀오고 점수를 매기면, 그 동네에서 **내 입맛에 맞는 AI**가 드러납니다. 묻기 전에는 좋아하는 브랜드로 물어볼 AI를 고르고, 받은 답은 붙여 넣어 빠진 이름을 점검합니다. 데이터는 [GenRank.com](https://www.genrank.com/ko-kr) API.
 
-> **이번 주 발견:** 13개 동네에서 "○○ 카페 추천해 줘"라고 물었을 때 AI 6곳이 최근 4주 이름을 부른 카페 **1,176곳 가운데 966곳(82%)은 한 AI만 불렀습니다.** 두 AI 이상이 함께 부른 곳은 210곳뿐. 어느 AI에게 묻느냐에 따라 듣는 가게가 거의 다르다는 뜻이고, 이 서비스가 "어느 AI에게 물어볼까"를 알려 주는 이유입니다. ([신촌역 예시](https://which-ai-to-ask.vercel.app/near/sinchon/), 근거 [GenRank.com 질문 "신촌 카페 추천해 줘"](https://www.genrank.com/ko-kr/q/places-cafes--seoul-seodaemun))
+- 배포 주소: **https://which-ai-to-ask.vercel.app** · 투어: **[https://which-ai-to-ask.vercel.app/tour/](https://which-ai-to-ask.vercel.app/tour/)** (13개 동네)
+- 시연 영상: **https://www.youtube.com/watch?v=chtj5S40clY**
+- GenRank.com 개발·영상 공모전 2027 개발 트랙 출품작 (1인) · MIT 라이선스
 
-![휴대폰 화면: 홈, AI 눈으로 본 우리 동네(광화문역 지도), 지금 있는 곳 결과, 받은 답 점검](docs/screenshots/00-phones.png)
+![휴대폰 화면: 홈, 투어(이름표 가린 카페 6곳에 점수 매기기), 어느 AI였는지 열어 보기, 이 동네에서 물어볼 AI](docs/screenshots/01-tour-phones.png)
 
-- 배포 주소: **https://which-ai-to-ask.vercel.app**
-- 시연 영상: **https://www.youtube.com/watch?v=chtj5S40clY** (7분 50초, 실제 배포 사이트 녹화: 내 주변 지도·동네 질문·답 점검 포함)
-- 데이터: [GenRank.com](https://www.genrank.com/ko-kr) API v2 (`/runs`, `/models`, `/categories/{key}/matrix`, `/categories/{key}/graph`, 동네 질문 `/questions/places-cafes--{지역}/results`, 매주 월요일 자동 갱신) + 지도 [OpenStreetMap](https://www.openstreetmap.org/copyright) Overpass API + 휴대폰 위치
-- GenRank.com 개발·영상 공모전 2027 개발 트랙 출품작 (1인)
+> **이번 주 발견:** 13개 동네에서 "○○ 카페 추천해 줘"라고 물었을 때 AI 6곳이 최근 4주 이름을 부른 카페 **1,176곳 가운데 966곳(82%)은 한 AI만 불렀습니다.** 어느 AI에게 묻느냐가 듣게 될 가게를 거의 정하니, 직접 다녀와서 내게 맞는 AI를 가려 보자는 게 투어입니다. (근거: [GenRank.com 질문 "종로 카페 추천해 줘"](https://www.genrank.com/ko-kr/q/places-cafes--seoul-jongno), 2026년 12월 20일 주 측정)
 
-> AI 답변에 자주 등장하는 정도를 비교한 것이며, 품질이나 판매 순위가 아닙니다.
-> 언급 비중과 "맞는 정도"는 GenRank.com의 공개 데이터로 이 서비스가 직접 계산한 값으로, GenRank.com의 공식 지표가 아닙니다.
+> AI 답변에 자주 등장하는 정도를 비교한 것이며, 품질이나 판매 순위가 아닙니다. 비중·점수는 GenRank.com 공개 데이터로 이 서비스가 직접 계산한 값으로, GenRank.com의 공식 지표가 아닙니다.
+
+## 실행 방법
+
+Node.js 22 이상. API 키 없이 저장된 `data/`로 바로 돌아갑니다.
+
+```bash
+git clone https://github.com/alaldd564/which-ai-to-ask && cd which-ai-to-ask
+npm install
+npm run dev          # http://localhost:3000  (투어: /tour/, 내 주변: /near/, 답 점검: /check/)
+npm test             # 단위 테스트 90개
+npm run build        # 정적 사이트 → out/
+```
+
+GenRank.com 데이터를 새로 받을 때만 키가 필요합니다 (`.env.local`은 gitignore, 저장소에 키 없음):
+
+```bash
+cp .env.example .env.local   # GENRANK_API_KEY 입력
+npm run fetch                # GenRank.com API 67회 호출(2.5초 간격) → data/raw/*.json 원본 + data/genrank.json
+```
+
+## 무엇이 새로운가: AI 블라인드 카페 투어 ([/tour](https://which-ai-to-ask.vercel.app/tour/))
+
+1. **동네 고르기**: "가까운 동네 투어 열기"를 누르면 휴대폰 위치로 가장 가까운 동네를 엽니다 ([`components/TourFinder.jsx` 14행](components/TourFinder.jsx#L14))
+2. **이름표 가린 카페 6곳**: GenRank.com 지역 질문(예: "종로 카페 추천해 줘")에서 AI마다 **그 AI만 부른 가게 중 가장 자주 부른 곳**을 한 곳씩, 겹치지 않게 고르고 순서를 섞어 가·나·다…로만 보여 줍니다 ([`lib/tour.js` 39행](lib/tour.js#L39) `buildTour`). 각 카페는 카카오맵 검색으로 연결
+3. **다녀와서 점수**: "또 갈래요 / 괜찮았어요 / 아쉬웠어요". 점수는 이 기기와 공유 주소(`?r=301203`)에만 남습니다
+4. **어느 AI였는지 열기**: 두 곳 이상 다녀오면 AI별 평균 점수로 **이 동네에서 내 입맛에 맞는 AI**를 알려 주고 ([`lib/tour.js` 70행](lib/tour.js#L70) `tourResult`), 각 카페를 고른 AI와 "4번 중 4번 부름", GenRank.com 가게 페이지를 공개합니다
+5. **다음 행동**: 그 AI에게 "종로 카페 추천해 줘"를 바로 묻기(질문 복사 + 새 탭), 결과 공유, 매주 월요일 새 측정 캘린더 알림(.ics)
+
+| | 흔한 형식 (AI 추천 점검·순위 대시보드·AI끼리 비교·취향 궁합) | 이 서비스의 투어 |
+|---|---|---|
+| 결과를 정하는 것 | 브랜드·가게 이름이나 취향 문답 | **내가 실제로 다녀온 가게에 매긴 점수** (블라인드) |
+| 쓰는 사람과 순간 | 브랜드 담당자가 순위를 볼 때 | 낯선 동네에서 카페를 찾는 손님이, 다녀온 뒤 |
+| 데이터 | GenRank.com 순위를 다시 보여 줌 | GenRank.com 지역 질문 × 휴대폰 위치 × 카카오맵 × 내 방문 기록 |
+| 같은 사람이 받는 결과 | 같은 취향이면 같은 결과 | 동네마다, 다녀온 곳마다 다른 결과 (같은 사람도 종로와 성수에서 다름) |
+
+## 빈 결과·느린 응답·오류를 화면에서 알림
+
+![빈 결과, 느린 응답, 지도 서버 오류, 위치 거부, 답 점검 빈 입력·인식 실패, 투어 잘못된 공유 주소·한 곳만 다녀옴 화면](docs/screenshots/states.png)
+
+| 상황 | 화면 문구 | 코드 |
+|---|---|---|
+| 느린 응답 (지도 API 6초 초과) | "지도 서버가 붐벼서 평소보다 오래 걸려요. 서버마다 20초까지 기다린 뒤 다른 서버로" | [`app/near/NearClient.jsx` 89행](app/near/NearClient.jsx#L89) (기준 9행) |
+| API 오류 (지도 서버 4곳 모두 실패) | "지도 데이터를 불러오지 못했어요" + 다시 시도 버튼 | [`app/near/NearClient.jsx` 92행](app/near/NearClient.jsx#L92) |
+| 빈 결과 (반경 안 매장 0곳) | "반경 500m 안에 … 없어요" + 반경 1000m로 넓혀 보기 | [`app/near/NearClient.jsx` 101행](app/near/NearClient.jsx#L101) |
+| 위치 권한 거부·실패 | "위치 권한이 꺼져 있어요…" / 투어 "위치 권한을 허용하지 않아서…" | [`app/near/NearClient.jsx` 85행](app/near/NearClient.jsx#L85), [`components/TourFinder.jsx` 30행](components/TourFinder.jsx#L30) |
+| 답 점검 빈 입력 / 아는 브랜드 0개 | "점검할 답이 비어 있어요" / "아는 브랜드 이름을 찾지 못했어요" | [`app/check/CheckClient.jsx` 77행](app/check/CheckClient.jsx#L77), 78행 |
+| 투어 잘못된 공유 주소 / 한 곳만 다녀옴 | "공유 주소의 점수를 읽지 못해서 처음부터" / "1곳 더 다녀오면 비교할 수 있어요" | [`components/TourClient.jsx` 27행](components/TourClient.jsx#L27), 99행 |
+| GenRank.com 주간 갱신 실패·지연 | 모든 페이지 위 안내 "주간 갱신에 실패했어요 (503). 지난 측정을 보여 드려요", 지연 시 "○일째 갱신되지 않았어요" | [`lib/freshness.js`](lib/freshness.js), 실제 문구 [/status](https://which-ai-to-ask.vercel.app/status/) |
+| 카테고리 데이터 없음, 아무 AI도 언급 안 한 브랜드, 잘린 공유 링크, 이미지 저장 실패, 화면 오류 | 각 화면에 안내 (근거 없는 추천은 내지 않음) | [`app/error.jsx`](app/error.jsx), [`test/freshness.test.mjs`](test/freshness.test.mjs) |
+
+## 휴대폰 화면과 스타일 코드
+
+![휴대폰 화면: 홈, 우리 동네 지도, 지금 있는 곳 결과, 받은 답 점검](docs/screenshots/00-phones.png)
+
+모바일 우선으로 짰고, 360·390px에서 가로 넘침 0을 확인했습니다. 차가운 흰 종이(#f7f8fa)에 남색 잉크(#1b2030), AI마다 형광펜 색 하나, 제목은 Black Han Sans, 본문은 IBM Plex Sans KR. 실제 [`app/globals.css`](app/globals.css)에서 그대로 발췌:
+
+```css
+body { word-break: keep-all; overflow-wrap: anywhere; }                         /* 한국어 낱말 단위 줄바꿈 */
+.choice { min-height: 3.5rem; }  .site-nav a, .btn-small { min-height: 2.75rem; }   /* 손가락 크기 44px 이상 */
+@media (max-width: 26rem) { .site-nav .nav-cat { display: none; } }          /* 416px 이하 메뉴 줄이기 (211행) */
+@media (min-width: 60rem) { .landing-hero { grid-template-columns: 1fr 1fr; } } /* 960px 이상만 두 단 (114행) */
+.near-map { width: 100%; max-width: 380px; aspect-ratio: 1; }                 /* 지도는 화면 폭 정사각 SVG (536행) */
+.tour-rate { display: grid; grid-template-columns: repeat(3, 1fr); }          /* 점수 버튼 3개를 한 줄에 (577행~) */
+.tour-cta { position: sticky; bottom: 0; }                                      /* 엄지 닿는 곳에 "열어 보기" 고정 */
+@media (min-width: 48rem) { .tour-stops { grid-template-columns: 1fr 1fr; } }  /* 태블릿부터 카페 두 줄 */
+@media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; animation: none !important; } }
+```
+
+## 페이지마다 다른 제목·설명·공유 그림
+
+동적 페이지는 모두 `generateMetadata`로 그 페이지의 실제 데이터를 넣어 제목·설명·og:image를 만듭니다: 투어 [`app/tour/[spot]/page.jsx` 25행](app/tour/%5Bspot%5D/page.jsx#L25), 동네 [`app/near/[spot]/page.jsx` 31행](app/near/%5Bspot%5D/page.jsx#L31), 브랜드 [`app/b/[key]/page.jsx` 28행](app/b/%5Bkey%5D/page.jsx#L28), 카테고리 [`app/c/[key]/page.jsx` 22행](app/c/%5Bkey%5D/page.jsx#L22), AI [`app/ai/[key]/page.jsx` 30행](app/ai/%5Bkey%5D/page.jsx#L30). 공유 그림 325장은 [`app/og/[file]/route.jsx` 42행](app/og/%5Bfile%5D/route.jsx#L42)에서 빌드 때 페이지마다 그립니다. sitemap 327개 주소.
+
+| 주소 | `<title>` | 공유 그림 |
+|---|---|---|
+| [/tour/gwanghwamun/](https://which-ai-to-ask.vercel.app/tour/gwanghwamun/) (동네 13곳) | 종로 카페 블라인드 투어: AI 6곳이 한 곳씩 고른 카페 | [tour-gwanghwamun.png](https://which-ai-to-ask.vercel.app/og/tour-gwanghwamun.png) |
+| [/near/gwanghwamun/](https://which-ai-to-ask.vercel.app/near/gwanghwamun/) | 광화문역 카페, AI에게 물으면 몇 곳이 나올까 | [near-gwanghwamun.png](https://which-ai-to-ask.vercel.app/og/near-gwanghwamun.png) |
+| [/b/0dcec988/](https://which-ai-to-ask.vercel.app/b/0dcec988/) (브랜드 261개) | 스타벅스를 좋아한다면 어느 AI에게 물어볼까 | [b-0dcec988.png](https://which-ai-to-ask.vercel.app/og/b-0dcec988.png) |
+| [/c/places-cafes/](https://which-ai-to-ask.vercel.app/c/places-cafes/) (카테고리 26개) | 카페 추천, 어느 AI에게 물어볼까 | [c-places-cafes.png](https://which-ai-to-ask.vercel.app/og/c-places-cafes.png) |
+| [/check/](https://which-ai-to-ask.vercel.app/check/) | 받은 AI 답 점검: 다른 AI라면 뭐라고 했을까 | [check.png](https://which-ai-to-ask.vercel.app/og/check.png) |
+
+## GenRank.com 링크와 측정 주
+
+데이터가 보이는 자리마다 바로 옆에 그 데이터의 GenRank.com 페이지가 붙습니다: 투어 결과의 카페마다 **가게 페이지**(`/ko-kr/e/…`), 투어·동네 화면 아래 **질문 페이지**(`/ko-kr/q/places-cafes--seoul-jongno`), 브랜드 줄마다 **브랜드 페이지**, 카테고리 제목 옆 **카테고리 페이지**(`/ko-kr/c/…`). 배포된 HTML 331쪽 전체에 GenRank.com 링크 2,166개. 모든 화면에 "2026년 12월 20일 주 측정"과 답변 기간(11월 29일~12월 20일)을 적고, 응답 원본은 [`data/raw/`](data/raw/)에 저장해 매주 월요일 [GitHub Actions](.github/workflows/update-data.yml)가 새 주로 다시 받습니다.
+
+## 호출하는 GenRank.com API
+
+모두 `GET https://www.genrank.com/api/v2…`, 헤더 `Authorization: Bearer $GENRANK_API_KEY`, 쿼리에 항상 `language=ko`. 호출 코드는 [`scripts/fetch-genrank.mjs` 40행 `get`](scripts/fetch-genrank.mjs#L40)입니다.
+
+| 호출 (실제 경로와 파라미터) | 무엇에 쓰나 | 저장 위치 |
+|---|---|---|
+| `GET /api/v2/runs?language=ko` | 최신 측정 주차 확인 (화면의 "2026년 12월 20일 주 측정") | [`data/raw/runs.json`](data/raw/runs.json) |
+| `GET /api/v2/models?language=ko` | 측정 AI 6곳의 키와 이름 | [`data/raw/models.json`](data/raw/models.json) |
+| `GET /api/v2/categories/{key}/matrix?language=ko&limit=10&pin={brandId}…` | **핵심.** AI별 브랜드 언급·시도 횟수 → 물어볼 AI, 퀴즈, 발견 | `data/raw/matrix-<key>.json` 26개 (예: [카페](data/raw/matrix-places-cafes.json)) |
+| `GET /api/v2/categories/{key}/graph?language=ko&nodes=50&domains=15` | 한 답변에 함께 나온 브랜드, AI 답변이 출처로 든 사이트 | `data/raw/graph-<key>.json` 26개 (예: [카페](data/raw/graph-places-cafes.json)) |
+| `GET /api/v2/questions/places-cafes--{지역}/results?language=ko` (13곳: seoul-jongno, seoul-seodaemun, busan-seomyeon, jeju …) | **동네 질문 "○○ 카페 추천해 줘"**: AI별 최근 4주 가게 언급(`cells_4w`) → 내 주변 지도의 "AI가 부른 가게", 82% 발견 | `data/raw/question-cafes-<동네>.json` 13개 (예: [신촌](data/raw/question-cafes-sinchon.json)), 가공본 `data/genrank.json`의 `regional` |
+| `GET /api/v2/categories?language=ko` | 카테고리 고르기용 (`config/categories.json`이 비었을 때만) | `data/raw/_explore/` (전체 목록 재배포 금지 규정 때문에 저장소에 올리지 않음) |
+
+한 번 갱신에 67회(runs 1 + models 1 + 26 × matrix·graph + 동네 질문 13), 호출 사이 2.5초. 429·503은 `Retry-After`만큼 기다렸다 재시도하고, 하나라도 실패하면 기존 데이터를 덮어쓰지 않습니다. 가공 결과는 [`data/genrank.json`](data/genrank.json), 실행 결과는 [`data/status.json`](data/status.json).
+
+**새 주차 자동 갱신** ([`.github/workflows/update-data.yml`](.github/workflows/update-data.yml))
+
+```yaml
+on:
+  schedule:
+    - cron: '0 3 * * 1'   # 매주 월요일 03:00 UTC = 12:00 KST (GenRank 일요일 측정 이후)
+  workflow_dispatch:
+```
+
+받은 데이터가 바뀌었으면 `chore/BE/Batch/weekly-data-update-<주차>` 브랜치 → 테스트·빌드 → PR 병합 → Vercel 재배포. 최근 실행: [2026-12-21 수동 실행, 54/54 성공](https://github.com/alaldd564/which-ai-to-ask/actions/runs/50761391897).
 
 ## AI 눈으로 본 우리 동네 ([/near](https://which-ai-to-ask.vercel.app/near/))
 
@@ -41,15 +148,6 @@
 
 위치는 소수 넷째 자리(약 10m)로 줄여 지도 서버에 반경 질의를 보낼 때만 쓰고, 이 서비스는 저장하지 않습니다.
 
-### 흔한 형식과 다른 점
-
-| | 흔한 AI 추천 비교 | 어느 AI에게 물어볼까 |
-|---|---|---|
-| 넣는 것 | 브랜드나 가게 이름 | **지금 있는 곳**(휴대폰 위치), 좋아하는 브랜드, **내가 받은 AI 답** |
-| 내는 것 | 언급률·순위·AI별 비교표 | 이 동네 지도에서 AI마다 부르는 가게와 단골 매장, 그래서 **누구에게 물을지**와 가장 가까운 매장 |
-| 쓰는 사람 | 브랜드·가게 담당자 | AI에게 추천을 묻기 직전·직후의 손님 |
-| 다음 할 일 | 순위 확인 | 그 AI로 질문 넘기기, 카카오맵으로 매장 열기, 받은 답 점검, 매주 알림 |
-
 ## 받은 AI 답 점검 ([/check](https://which-ai-to-ask.vercel.app/check/))
 
 순위표나 AI 비교표를 보여 주는 대신, **사람이 실제로 AI에게 받은 답**을 입력으로 받습니다.
@@ -77,18 +175,6 @@
 - **접근성**: 키보드 포커스 표시, `prefers-reduced-motion` 존중([286행](app/globals.css#L286)), 막대마다 숫자를 함께 표시해 색에만 의존하지 않음
 
 
-휴대폰 화면의 핵심 규칙 ([`app/globals.css`](app/globals.css)에서 그대로 발췌, 360·390px에서 가로 넘침 0으로 확인):
-
-```css
-:root { --paper:#f7f8fa; --ink:#1b2030; --ink-2:#5b6275; --line:#dde1ea; }   /* 차가운 흰 종이 + 남색 잉크 */
-body { word-break: keep-all; }                                    /* 한국어 낱말 단위 줄바꿈 */
-.choice { min-height: 3.5rem; }  .site-nav a, .btn-small { min-height: 2.75rem; }   /* 손가락 크기 (44px 이상) */
-@media (max-width: 26rem) { .site-nav .nav-cat { display: none; } }          /* 416px 이하 메뉴 줄이기 */
-@media (min-width: 60rem) { .landing-hero { grid-template-columns: 1fr 1fr; } } /* 960px 이상만 두 단 */
-.near-map { width: 100%; max-width: 380px; aspect-ratio: 1; }      /* 지도는 화면 폭에 맞춘 정사각 SVG */
-.near-ai[aria-pressed='true'] { background: var(--hl); }            /* 고른 AI = 그 AI 형광펜 색 */
-@media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; animation: none !important; } }
-```
 
 ## 이번 주 발견: GenRank.com 순위표만 봐서는 모르는 것
 
@@ -110,58 +196,6 @@ AI에게 일상 추천을 물어보기 **직전**, 어느 AI 앱을 열지 정�
 
 답 옆 **묻기** 버튼을 누르면 그 질문을 복사하고 그 AI를 새 탭으로 엽니다. 매주 월요일 측정이 바뀌면 [내 길잡이](https://which-ai-to-ask.vercel.app/me/)가 "물어볼 AI가 바뀐 곳"을 알려 주므로, 다음 질문 전에 다시 엽니다.
 
-## 바로 실행
-
-```bash
-npm install && npm run dev   # http://localhost:3000 — 저장된 data/ 사용, API 키 필요 없음
-npm test                     # 단위 테스트 87개
-npm run build                # 정적 사이트 → out/
-```
-
-Node.js 22 이상. 데이터를 새로 받을 때만 `.env.local`에 `GENRANK_API_KEY`를 넣고 `npm run fetch` ([자세히](#로컬-실행)).
-
-## 호출하는 GenRank.com API
-
-모두 `GET https://www.genrank.com/api/v2…`, 헤더 `Authorization: Bearer $GENRANK_API_KEY`, 쿼리에 항상 `language=ko`. 호출 코드는 [`scripts/fetch-genrank.mjs` 40행 `get`](scripts/fetch-genrank.mjs#L40)입니다.
-
-| 호출 (실제 경로와 파라미터) | 무엇에 쓰나 | 저장 위치 |
-|---|---|---|
-| `GET /api/v2/runs?language=ko` | 최신 측정 주차 확인 (화면의 "2026년 12월 20일 주 측정") | [`data/raw/runs.json`](data/raw/runs.json) |
-| `GET /api/v2/models?language=ko` | 측정 AI 6곳의 키와 이름 | [`data/raw/models.json`](data/raw/models.json) |
-| `GET /api/v2/categories/{key}/matrix?language=ko&limit=10&pin={brandId}…` | **핵심.** AI별 브랜드 언급·시도 횟수 → 물어볼 AI, 퀴즈, 발견 | `data/raw/matrix-<key>.json` 26개 (예: [카페](data/raw/matrix-places-cafes.json)) |
-| `GET /api/v2/categories/{key}/graph?language=ko&nodes=50&domains=15` | 한 답변에 함께 나온 브랜드, AI 답변이 출처로 든 사이트 | `data/raw/graph-<key>.json` 26개 (예: [카페](data/raw/graph-places-cafes.json)) |
-| `GET /api/v2/questions/places-cafes--{지역}/results?language=ko` (13곳: seoul-jongno, seoul-seodaemun, busan-seomyeon, jeju …) | **동네 질문 "○○ 카페 추천해 줘"**: AI별 최근 4주 가게 언급(`cells_4w`) → 내 주변 지도의 "AI가 부른 가게", 82% 발견 | `data/raw/question-cafes-<동네>.json` 13개 (예: [신촌](data/raw/question-cafes-sinchon.json)), 가공본 `data/genrank.json`의 `regional` |
-| `GET /api/v2/categories?language=ko` | 카테고리 고르기용 (`config/categories.json`이 비었을 때만) | `data/raw/_explore/` (전체 목록 재배포 금지 규정 때문에 저장소에 올리지 않음) |
-
-한 번 갱신에 67회(runs 1 + models 1 + 26 × matrix·graph + 동네 질문 13), 호출 사이 2.5초. 429·503은 `Retry-After`만큼 기다렸다 재시도하고, 하나라도 실패하면 기존 데이터를 덮어쓰지 않습니다. 가공 결과는 [`data/genrank.json`](data/genrank.json), 실행 결과는 [`data/status.json`](data/status.json).
-
-**새 주차 자동 갱신** ([`.github/workflows/update-data.yml`](.github/workflows/update-data.yml))
-
-```yaml
-on:
-  schedule:
-    - cron: '0 3 * * 1'   # 매주 월요일 03:00 UTC = 12:00 KST (GenRank 일요일 측정 이후)
-  workflow_dispatch:
-```
-
-받은 데이터가 바뀌었으면 `chore/BE/Batch/weekly-data-update-<주차>` 브랜치 → 테스트·빌드 → PR 병합 → Vercel 재배포. 최근 실행: [2026-12-21 수동 실행, 54/54 성공](https://github.com/alaldd564/which-ai-to-ask/actions/runs/50761391897).
-
-## 페이지마다 다른 제목과 공유 그림 (실제 배포 값)
-
-| 주소 | `<title>` | 공유 그림 |
-|---|---|---|
-| [/](https://which-ai-to-ask.vercel.app/) | 어느 AI에게 물어볼까: 카테고리별 AI 추천 길잡이 | [home.png](https://which-ai-to-ask.vercel.app/og/home.png) |
-| [/c/places-cafes/](https://which-ai-to-ask.vercel.app/c/places-cafes/) | 카페 추천, 어느 AI에게 물어볼까 | [c-places-cafes.png](https://which-ai-to-ask.vercel.app/og/c-places-cafes.png) |
-| [/b/0dcec988/](https://which-ai-to-ask.vercel.app/b/0dcec988/) (브랜드 261개) | 스타벅스를 좋아한다면 어느 AI에게 물어볼까 | [b-0dcec988.png](https://which-ai-to-ask.vercel.app/og/b-0dcec988.png) |
-| [/ai/claude/](https://which-ai-to-ask.vercel.app/ai/claude/) | Claude에게 물으면 자주 나오는 브랜드 | [ai-claude.png](https://which-ai-to-ask.vercel.app/og/ai-claude.png) |
-| [/near/](https://which-ai-to-ask.vercel.app/near/) | AI 눈으로 본 우리 동네: 내 주변 카페·은행, 어느 AI가 이름을 꺼낼까 | [near.png](https://which-ai-to-ask.vercel.app/og/near.png) |
-| [/near/gwanghwamun/](https://which-ai-to-ask.vercel.app/near/gwanghwamun/) (동네 13곳) | 광화문역 카페, AI에게 물으면 몇 곳이 나올까 | [near-gwanghwamun.png](https://which-ai-to-ask.vercel.app/og/near-gwanghwamun.png) |
-| [/check/](https://which-ai-to-ask.vercel.app/check/) | 받은 AI 답 점검: 다른 AI라면 뭐라고 했을까 | [check.png](https://which-ai-to-ask.vercel.app/og/check.png) |
-| [/play/](https://which-ai-to-ask.vercel.app/play/) | 이 답은 어느 AI가 했을까? 이번 주 5문제 (2026년 12월 20일 주) | [play.png](https://which-ai-to-ask.vercel.app/og/play.png) |
-| [/findings/](https://which-ai-to-ask.vercel.app/findings/) | 이번 주 발견: AI마다 이렇게 달라요 (2026년 12월 20일 주) | [findings.png](https://which-ai-to-ask.vercel.app/og/findings.png) |
-
-설명(meta description)도 페이지마다 그 페이지의 실제 결과로 씁니다. 예: 스타벅스 "스타벅스를 좋아한다면 네이버 AI탭에게 물어보세요. 카페 질문에 대한 AI 6곳의 최근 4주 답변에서…". 색인 대상 299개 주소는 [sitemap.xml](https://which-ai-to-ask.vercel.app/sitemap.xml), `robots.txt`는 차단 없음.
-
 ## 심사 조건별 확인 위치
 
 | 조건 | 배포 화면에서 | 코드에서 |
@@ -180,14 +214,14 @@ on:
 | **빈 결과·API 오류를 화면에 알린다** | [/status](https://which-ai-to-ask.vercel.app/status/) **데이터 상태 페이지**: 마지막 수집 결과와, 갱신 실패(503·한도 초과)·지연 때 모든 페이지 위에 뜨는 **실제 안내 문구**를 같은 코드로 만든 미리보기(첫 HTML에 있음). 빈 결과는 바로 열어 볼 수 있는 링크: [아는 브랜드가 없는 답](https://which-ai-to-ask.vercel.app/check/?q=그냥%20집%20근처%20아무%20데나), [빈 답](https://which-ai-to-ask.vercel.app/check/?q=), [잘린 공유 링크](https://which-ai-to-ask.vercel.app/me/?s=broken-link), [없는 주소](https://which-ai-to-ask.vercel.app/b/zzzzzzzz/). 모든 페이지 아래 "데이터 상태: 정상 · 마지막 수집 성공" 줄 | 상태 페이지 [`app/status/page.jsx`](app/status/page.jsx), 판단 [`lib/freshness.js`](lib/freshness.js#L48), 표시 [`components/DataNotice.jsx`](components/DataNotice.jsx), 하단 줄 [`components/SourceNote.jsx`](components/SourceNote.jsx), 빈 답 처리 [`app/check/CheckClient.jsx`](app/check/CheckClient.jsx), 실패 기록 [`scripts/fetch-genrank.mjs`](scripts/fetch-genrank.mjs#L149) |
 | **느린 응답을 화면에 알린다** | [/near](https://which-ai-to-ask.vercel.app/near/)는 화면에서 바깥 지도 서버를 기다립니다: 불러오는 중 안내 → 6초가 넘으면 **"지도 서버가 붐벼서 평소보다 오래 걸려요"** → 서버마다 20초 제한, 4곳 돌아가며 시도 → 모두 실패하면 **"지도 데이터를 불러오지 못했어요"**와 다시 시도 버튼. 같은 문구를 [/status](https://which-ai-to-ask.vercel.app/status/#slow-title)에 그려 둠. GenRank.com 데이터는 미리 받아 둔 정적 페이지라 기다리지 않음. 카드 이미지 저장은 12초 제한 | 느림 [`app/near/NearClient.jsx` 89행](app/near/NearClient.jsx#L89), 실패 [94행](app/near/NearClient.jsx#L94), 빈 반경 [103행](app/near/NearClient.jsx#L103), [`app/me/MeClient.jsx` 84행](app/me/MeClient.jsx#L84) |
 | 브랜드·카테고리마다 따로 열리는 주소 | 브랜드 261개마다 [/b/…](https://which-ai-to-ask.vercel.app/b/0dcec988/) (예: 스타벅스 → "네이버 AI탭에게 물어보세요", AI별 비중·언급 횟수, 묻기 버튼, 함께 나온 이름, 같은 카테고리의 다른 브랜드, GenRank.com 브랜드·카테고리 링크). 카테고리 26개는 /c/…. 카테고리의 브랜드 목록, AI 프로필, 브랜드를 고른 뒤 답에서 연결 | [`app/b/%5Bkey%5D/page.jsx`](app/b/%5Bkey%5D/page.jsx), [`lib/brands.js`](lib/brands.js), 테스트 [`test/brands.test.mjs`](test/brands.test.mjs) |
-| 페이지마다 제목·설명·공유 그림 | 브랜드 261 + 카테고리 26 + AI 6 + 동네 13 + 홈·내 주변·받은 답 점검·빠른 시작·퀴즈·발견·데이터 상태·내 길잡이가 각각 다름. 아래 [표](#페이지마다-다른-제목과-공유-그림-실제-배포-값)에 실제 값 | 페이지별 `generateMetadata`: 브랜드 [`app/b/[key]/page.jsx` 28행](app/b/%5Bkey%5D/page.jsx#L28), 카테고리 [`app/c/[key]/page.jsx` 22행](app/c/%5Bkey%5D/page.jsx#L22), AI [`app/ai/[key]/page.jsx` 30행](app/ai/%5Bkey%5D/page.jsx#L30), 동네 [`app/near/[spot]/page.jsx` 30행](app/near/%5Bspot%5D/page.jsx#L30). 공유 그림 [`app/og/[file]/route.jsx`](app/og/%5Bfile%5D/route.jsx) |
-| GenRank.com 링크·측정 주 | **배포 HTML 317쪽에 GenRank.com 링크 2,013개**(서로 다른 주소 424개: 카테고리 26개, 브랜드 397개 페이지 등). 첫 HTML에 바로 들어 있음: 홈 52개(질문 카드 머리 "카페 · GenRank.com 순위", 카페 예시의 브랜드 6개, 퀴즈 1번 문제 데이터, 발견 미리보기마다 "근거:", 카테고리 목록 줄마다 "GenRank", AI별 대표 브랜드), [카테고리](https://which-ai-to-ask.vercel.app/c/places-cafes/) 30개(제목 바로 아래 "데이터: GenRank.com 카페 및 베이커리 순위", 브랜드 줄마다, 출처 사이트, 비교표), 빠른 시작·퀴즈 질문마다 카테고리 링크. 측정 주는 모든 페이지에 "2026년 12월 20일 주 측정" | [`app/page.jsx`](app/page.jsx), [`app/c/%5Bkey%5D/page.jsx`](app/c/%5Bkey%5D/page.jsx), [`components/HomeQuick.jsx`](components/HomeQuick.jsx), [`components/SourceNote.jsx`](components/SourceNote.jsx) |
+| 페이지마다 제목·설명·공유 그림 | 브랜드 261 + 카테고리 26 + AI 6 + 동네 13 + 홈·내 주변·받은 답 점검·빠른 시작·퀴즈·발견·데이터 상태·내 길잡이가 각각 다름. 아래 [표](#페이지마다-다른-제목설명공유-그림)에 실제 값 | 페이지별 `generateMetadata`: 브랜드 [`app/b/[key]/page.jsx` 28행](app/b/%5Bkey%5D/page.jsx#L28), 카테고리 [`app/c/[key]/page.jsx` 22행](app/c/%5Bkey%5D/page.jsx#L22), AI [`app/ai/[key]/page.jsx` 30행](app/ai/%5Bkey%5D/page.jsx#L30), 동네 [`app/near/[spot]/page.jsx` 30행](app/near/%5Bspot%5D/page.jsx#L30). 공유 그림 [`app/og/[file]/route.jsx`](app/og/%5Bfile%5D/route.jsx) |
+| GenRank.com 링크·측정 주 | **배포 HTML 331쪽에 GenRank.com 링크 2,166개**(서로 다른 주소 541개: 카테고리 26개, 질문 13개, 브랜드·가게 501개 페이지 등). 첫 HTML에 바로 들어 있음: 홈 52개(질문 카드 머리 "카페 · GenRank.com 순위", 카페 예시의 브랜드 6개, 퀴즈 1번 문제 데이터, 발견 미리보기마다 "근거:", 카테고리 목록 줄마다 "GenRank", AI별 대표 브랜드), [카테고리](https://which-ai-to-ask.vercel.app/c/places-cafes/) 30개(제목 바로 아래 "데이터: GenRank.com 카페 및 베이커리 순위", 브랜드 줄마다, 출처 사이트, 비교표), 빠른 시작·퀴즈 질문마다 카테고리 링크. 측정 주는 모든 페이지에 "2026년 12월 20일 주 측정" | [`app/page.jsx`](app/page.jsx), [`app/c/%5Bkey%5D/page.jsx`](app/c/%5Bkey%5D/page.jsx), [`components/HomeQuick.jsx`](components/HomeQuick.jsx), [`components/SourceNote.jsx`](components/SourceNote.jsx) |
 | 매주 갱신 | 매주 월요일 12:00 KST | [`.github/workflows/update-data.yml`](.github/workflows/update-data.yml), 실패해도 기존 데이터 유지 |
 | README에 쓴 API 경로 | 위 [호출하는 GenRank.com API](#호출하는-genrankcom-api) 표: 실제 경로·파라미터·저장 파일 | [`scripts/fetch-genrank.mjs`](scripts/fetch-genrank.mjs) |
 | API 키 비공개 | 브라우저는 API를 부르지 않음 | 키는 `.env.local`(gitignore)과 GitHub Secrets에만, CI가 매번 빌드 결과물에서 `grk_` 패턴 검사 ([`.github/workflows/ci.yml`](.github/workflows/ci.yml)) |
 | 휴대폰 화면 | 맨 위 휴대폰 4장과 아래 [휴대폰 화면](#휴대폰-화면) 10장 (390×844, 실제 화면) | [디자인 결정](#디자인-결정), 휴대폰 CSS [`app/globals.css` 211행](app/globals.css#L211), [140행](app/globals.css#L140) |
 
-## 휴대폰 화면
+## 휴대폰 화면 더 보기
 
 390×844 휴대폰 크기로 찍은 실제 화면입니다 (2026년 12월 20일 주 측정 데이터). 01~06은 배포 사이트, 07~10은 같은 코드를 로컬에서 실행해 찍었습니다.
 
@@ -273,40 +307,6 @@ share(s, b) = (언급 수(s, b) + 1) / (풀 전체 언급 수(s) + 풀 크기)
 - **물어볼 AI** = share가 가장 큰 AI. 그 값이 6개 AI 평균의 1.15배보다 작으면 "어느 AI든 비슷"
 - **나에게 맞는 정도** = 고른 카테고리마다 (각 AI의 share ÷ 그 카테고리 최대 share)를 평균해 0~100
 - +1 평활은 언급이 0인 AI도 0%가 되지 않게 하고, 표본이 적을 때 극단값을 줄입니다
-
-## 화면에서 알려 주는 오류와 빈 상태
-
-| 상황 | 화면 |
-|---|---|
-| 주간 API 갱신 실패 (`data/status.json` ok=false) | 모든 페이지 머리글 아래 빨간 안내: "12월 28일 주간 갱신에 실패했어요. API 서버가 응답하지 않았어요 (503). 지난 측정(○○ 주) 데이터를 그대로 보여 드려요" |
-| 갱신 작업이 안 돌아 데이터가 늦음 (측정일 + 9일 초과) | 노란 안내: "데이터가 ○일째 갱신되지 않았어요" |
-| 측정 주차를 못 읽음 | "측정 주차 정보를 읽지 못했어요" |
-| 카테고리에 이번 기간 답변 데이터가 없음 | 카테고리 페이지 상단 안내 |
-| 고른 브랜드를 어느 AI도 언급하지 않음 | "이번 기간에는 어느 AI도 언급하지 않았어요" (근거 없는 추천을 내지 않음) |
-| 공유 링크가 잘렸거나 옛 형식 | "공유 링크를 읽을 수 없어요" + 빠른 시작 안내 |
-| 카드 이미지 저장이 느림(12초 초과)·실패 | "이미지 만드는 중…" → 중단 안내와 캡처 권유 |
-| 공유·복사 실패 | 링크를 직접 복사할 수 있는 입력칸 |
-| 화면 렌더링 오류 | "화면을 보여 드리지 못했어요" + 다시 시도 / 홈으로 ([`app/error.jsx`](app/error.jsx)) |
-
-판단 로직은 [`lib/freshness.js`](lib/freshness.js)(테스트 [`test/freshness.test.mjs`](test/freshness.test.mjs)).
-
-## 로컬 실행
-
-Node.js 22 이상.
-
-```bash
-npm install
-npm run dev          # http://localhost:3000 (저장된 data/ 사용, API 키 불필요)
-npm test             # 단위 테스트
-npm run build        # 정적 사이트 → out/
-```
-
-데이터를 직접 받으려면 GenRank.com API 키를 `.env.local`에 넣고 실행합니다(`.env.local`은 gitignore).
-
-```bash
-cp .env.example .env.local   # GENRANK_API_KEY=grk_... 입력
-npm run fetch
-```
 
 ## 폴더 구조
 
