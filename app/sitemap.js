@@ -3,13 +3,14 @@ import { SITE, TYPE_KEYS } from '@/lib/site';
 
 export const dynamic = 'force-static';
 
-// 색인 대상: 홈, 빠른 시작, 카테고리 26, AI 프로필 6. 내 길잡이(/me)는 사람마다 달라 제외
+// 색인 대상: 홈, 빠른 시작, 이번 주 발견, 카테고리 26, AI 프로필 6. 내 길잡이(/me)는 사람마다 달라 제외
 export default function sitemap() {
   const lastModified = data.fetchedAt ? new Date(data.fetchedAt) : new Date();
   const u = (p) => `${SITE.url}${p}`;
   return [
     { url: u('/'), lastModified, changeFrequency: 'weekly', priority: 1 },
     { url: u('/start/'), lastModified, changeFrequency: 'monthly', priority: 0.6 },
+    { url: u('/findings/'), lastModified, changeFrequency: 'weekly', priority: 0.9 },
     ...data.categories.map((c) => ({ url: u(`/c/${c.key}/`), lastModified, changeFrequency: 'weekly', priority: 0.8 })),
     ...TYPE_KEYS.map((k) => ({ url: u(`/ai/${k}/`), lastModified, changeFrequency: 'weekly', priority: 0.7 })),
   ];
