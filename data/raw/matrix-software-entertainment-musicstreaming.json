@@ -1,0 +1,278 @@
+{
+  "meta": {
+    "api_version": "v2",
+    "language": "ko",
+    "scope": "national",
+    "region_id": null,
+    "methodology_version": "7.2",
+    "week_start": "2026-12-20",
+    "measured_at": null,
+    "generated_at": "2026-12-21T07:13:30.271Z"
+  },
+  "category": {
+    "key": "software-entertainment-musicstreaming",
+    "name_ko": "음악 스트리밍 앱",
+    "name_en": "Music Streaming Apps",
+    "level": 3,
+    "geo_mode": null
+  },
+  "window": {
+    "from_week": "2026-11-29",
+    "to_week": "2026-12-20"
+  },
+  "surfaces": [
+    {
+      "model_id": "openai/gpt-6-luna",
+      "name": "GPT-6 Luna",
+      "role": "scored",
+      "weight": 25
+    },
+    {
+      "model_id": "serpapi/naver-ai-overview",
+      "name": "Naver AI Briefing",
+      "role": "scored",
+      "weight": 23
+    },
+    {
+      "model_id": "anthropic/claude-haiku-5.5",
+      "name": "Claude Haiku 5.5",
+      "role": "scored",
+      "weight": 19
+    },
+    {
+      "model_id": "google/gemini-3.5-flash-lite",
+      "name": "Gemini 3.5 Flash-Lite",
+      "role": "scored",
+      "weight": 16
+    },
+    {
+      "model_id": "serpapi/google-ai-overview",
+      "name": "Google AI Overviews",
+      "role": "scored",
+      "weight": 9
+    },
+    {
+      "model_id": "serpapi/naver-ai-mode",
+      "name": "Naver AI Tab",
+      "role": "scored",
+      "weight": 8
+    }
+  ],
+  "rows": [
+    {
+      "id": "f18dceea-43f1-48df-aff2-41f1554c3a9c",
+      "slug": "youtube-music-2",
+      "name": "YouTube Music",
+      "rank": 1,
+      "pinned": true,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 24,
+          "mentions": 17
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 24,
+          "mentions": 23
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 24,
+          "mentions": 24
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 24,
+          "mentions": 20
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 24,
+          "mentions": 22
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 24,
+          "mentions": 17
+        }
+      ],
+      "total": {
+        "trials": 144,
+        "mentions": 123
+      }
+    },
+    {
+      "id": "395e1508-d680-405f-aa3f-be52e5bef04c",
+      "slug": "spotify-2",
+      "name": "Spotify",
+      "rank": 2,
+      "pinned": true,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 24,
+          "mentions": 16
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 24,
+          "mentions": 22
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 24,
+          "mentions": 20
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 24,
+          "mentions": 17
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 24,
+          "mentions": 20
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 24,
+          "mentions": 18
+        }
+      ],
+      "total": {
+        "trials": 144,
+        "mentions": 113
+      }
+    },
+    {
+      "id": "bc91afb6-1d5f-4bbb-b1d6-2e3391d8ce8f",
+      "slug": "melon",
+      "name": "Melon",
+      "rank": 3,
+      "pinned": true,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 24,
+          "mentions": 13
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 24,
+          "mentions": 20
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 24,
+          "mentions": 17
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 24,
+          "mentions": 18
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 24,
+          "mentions": 16
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 24,
+          "mentions": 16
+        }
+      ],
+      "total": {
+        "trials": 144,
+        "mentions": 100
+      }
+    },
+    {
+      "id": "7d175677-76e6-4a08-87cf-0a12aac9ecfe",
+      "slug": "애플뮤직",
+      "name": "애플뮤직",
+      "rank": 4,
+      "pinned": true,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 24,
+          "mentions": 8
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 24,
+          "mentions": 16
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 24,
+          "mentions": 14
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 24,
+          "mentions": 17
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 24,
+          "mentions": 15
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 24,
+          "mentions": 10
+        }
+      ],
+      "total": {
+        "trials": 144,
+        "mentions": 80
+      }
+    },
+    {
+      "id": "fd47bf91-02e7-400f-a6bc-c3c496a93910",
+      "slug": "지니뮤직",
+      "name": "지니뮤직",
+      "rank": 5,
+      "pinned": true,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 24,
+          "mentions": 0
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 24,
+          "mentions": 10
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 24,
+          "mentions": 19
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 24,
+          "mentions": 11
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 24,
+          "mentions": 8
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 24,
+          "mentions": 3
+        }
+      ],
+      "total": {
+        "trials": 144,
+        "mentions": 51
+      }
+    }
+  ]
+}

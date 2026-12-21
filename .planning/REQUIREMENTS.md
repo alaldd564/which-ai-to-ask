@@ -18,10 +18,10 @@
 
 ### 데이터 파이프라인 (PIPE)
 
-- [ ] **PIPE-01**: `scripts/fetch-genrank.mjs` 실행 시 설정된 카테고리의 원본은 `data/raw/`, 가공본은 CLAUDE.md 형태의 `data/genrank.json`에 저장된다
-- [ ] **PIPE-02**: `config/categories.json`이 비어 있으면 `/categories` 전체를 저장하고 종료한다
-- [ ] **PIPE-03**: 호출 간 2.5초 간격, 429면 대기 후 재시도, 실패 시 기존 `data/genrank.json`을 덮어쓰지 않는다
-- [ ] **PIPE-04**: `genrank.json`에 측정 주차, 수집 시각, 카테고리·브랜드 GenRank URL(slug URL 인코딩)이 포함된다
+- [x] **PIPE-01**: `scripts/fetch-genrank.mjs` 실행 시 설정된 카테고리의 원본은 `data/raw/`, 가공본은 CLAUDE.md 형태의 `data/genrank.json`에 저장된다
+- [x] **PIPE-02**: `config/categories.json`이 비어 있으면 `/categories` 전체를 저장하고 종료한다
+- [x] **PIPE-03**: 호출 간 2.5초 간격, 429면 대기 후 재시도, 실패 시 기존 `data/genrank.json`을 덮어쓰지 않는다
+- [x] **PIPE-04**: `genrank.json`에 측정 주차, 수집 시각, 카테고리·브랜드 GenRank URL(slug URL 인코딩)이 포함된다
 
 ### 점수 계산 (SCORE)
 
@@ -95,10 +95,10 @@
 | DATA-03 | Phase 1 | Complete |
 | CAT-01 | Phase 2 | Complete |
 | CAT-02 | Phase 2 | Complete |
-| PIPE-01 | Phase 3 | Pending |
-| PIPE-02 | Phase 3 | Pending |
-| PIPE-03 | Phase 3 | Pending |
-| PIPE-04 | Phase 3 | Pending |
+| PIPE-01 | Phase 3 | Complete |
+| PIPE-02 | Phase 3 | Complete |
+| PIPE-03 | Phase 3 | Complete |
+| PIPE-04 | Phase 3 | Complete |
 | SCORE-01 | Phase 4 | Pending |
 | SCORE-02 | Phase 4 | Pending |
 | SCORE-03 | Phase 4 | Pending |

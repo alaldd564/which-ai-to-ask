@@ -1,0 +1,278 @@
+{
+  "meta": {
+    "api_version": "v2",
+    "language": "ko",
+    "scope": "national",
+    "region_id": null,
+    "methodology_version": "7.2",
+    "week_start": "2026-12-20",
+    "measured_at": null,
+    "generated_at": "2026-12-21T07:13:37.768Z"
+  },
+  "category": {
+    "key": "products-electronics-audio",
+    "name_ko": "오디오 및 헤드폰",
+    "name_en": "Audio & Headphones",
+    "level": 3,
+    "geo_mode": null
+  },
+  "window": {
+    "from_week": "2026-11-29",
+    "to_week": "2026-12-20"
+  },
+  "surfaces": [
+    {
+      "model_id": "openai/gpt-6-luna",
+      "name": "GPT-6 Luna",
+      "role": "scored",
+      "weight": 25
+    },
+    {
+      "model_id": "serpapi/naver-ai-overview",
+      "name": "Naver AI Briefing",
+      "role": "scored",
+      "weight": 23
+    },
+    {
+      "model_id": "anthropic/claude-haiku-5.5",
+      "name": "Claude Haiku 5.5",
+      "role": "scored",
+      "weight": 19
+    },
+    {
+      "model_id": "google/gemini-3.5-flash-lite",
+      "name": "Gemini 3.5 Flash-Lite",
+      "role": "scored",
+      "weight": 16
+    },
+    {
+      "model_id": "serpapi/google-ai-overview",
+      "name": "Google AI Overviews",
+      "role": "scored",
+      "weight": 9
+    },
+    {
+      "model_id": "serpapi/naver-ai-mode",
+      "name": "Naver AI Tab",
+      "role": "scored",
+      "weight": 8
+    }
+  ],
+  "rows": [
+    {
+      "id": "34f2c3df-b23c-4e5e-887f-d5d8c45401ba",
+      "slug": "apple-airpods-pro-3-2",
+      "name": "Apple AirPods Pro 3",
+      "rank": 1,
+      "pinned": true,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 24,
+          "mentions": 8
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 24,
+          "mentions": 9
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 24,
+          "mentions": 11
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 24,
+          "mentions": 4
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 24,
+          "mentions": 8
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 24,
+          "mentions": 2
+        }
+      ],
+      "total": {
+        "trials": 144,
+        "mentions": 42
+      }
+    },
+    {
+      "id": "704ad0eb-e443-42f2-8102-b62ccc6e1527",
+      "slug": "samsung-galaxy-buds-4-pro-2",
+      "name": "Samsung Galaxy Buds 4 Pro",
+      "rank": 2,
+      "pinned": true,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 24,
+          "mentions": 10
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 24,
+          "mentions": 8
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 24,
+          "mentions": 8
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 24,
+          "mentions": 4
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 24,
+          "mentions": 7
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 24,
+          "mentions": 5
+        }
+      ],
+      "total": {
+        "trials": 144,
+        "mentions": 42
+      }
+    },
+    {
+      "id": "28be2d3c-fa21-4db2-9608-7d94ad90fc5d",
+      "slug": "sony-wf-1000xm6-2",
+      "name": "Sony WF-1000XM6",
+      "rank": 4,
+      "pinned": true,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 24,
+          "mentions": 8
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 24,
+          "mentions": 7
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 24,
+          "mentions": 8
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 24,
+          "mentions": 5
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 24,
+          "mentions": 5
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 24,
+          "mentions": 0
+        }
+      ],
+      "total": {
+        "trials": 144,
+        "mentions": 33
+      }
+    },
+    {
+      "id": "7ab4a3f3-bfc8-4dd5-9cfc-a694e519b582",
+      "slug": "샥즈-오픈런-프로-2",
+      "name": "샥즈 오픈런 프로 2",
+      "rank": 6,
+      "pinned": true,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 24,
+          "mentions": 3
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 24,
+          "mentions": 4
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 24,
+          "mentions": 3
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 24,
+          "mentions": 4
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 24,
+          "mentions": 4
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 24,
+          "mentions": 0
+        }
+      ],
+      "total": {
+        "trials": 144,
+        "mentions": 18
+      }
+    },
+    {
+      "id": "a54e0b90-c72b-4aca-aa23-1977dffb9233",
+      "slug": "bose-quietcomfort-ultra-earbuds-2nd-gen-2",
+      "name": "Bose QuietComfort Ultra Earbuds (2nd Gen)",
+      "rank": 7,
+      "pinned": true,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 24,
+          "mentions": 5
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 24,
+          "mentions": 4
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 24,
+          "mentions": 4
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 24,
+          "mentions": 2
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 24,
+          "mentions": 4
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 24,
+          "mentions": 0
+        }
+      ],
+      "total": {
+        "trials": 144,
+        "mentions": 19
+      }
+    }
+  ]
+}
