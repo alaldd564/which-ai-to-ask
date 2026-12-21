@@ -108,3 +108,18 @@ test('sameContent: fetchedAt 만 다르면 같음', () => {
   assert.equal(sameContent({ a: 1, fetchedAt: 'x' }, { a: 2, fetchedAt: 'x' }), false);
   assert.equal(sameContent(null, { a: 1 }), false);
 });
+
+test('buildCategory: 비교용 top 은 순위순 상위 N개, 표면별 언급 수와 GenRank 링크', () => {
+  const { category } = buildCategory({ ...CFG, group: 'food', quick: false }, MATRIX, { topN: 2 });
+  assert.equal(category.group, 'food');
+  assert.equal(category.quick, false);
+  assert.equal(category.top.length, Math.min(2, MATRIX.rows.filter((r) => r.rank != null).length));
+  const ranks = category.top.map((t) => t.rank);
+  assert.deepEqual(ranks, [...ranks].sort((a, b) => a - b));
+  for (const t of category.top) {
+    assert.match(t.url, /^https:\/\/www\.genrank\.com\/ko-kr\/e\//);
+    assert.ok(Object.keys(t.mentions).every((k) => ['chatgpt', 'claude', 'gemini', 'google-aio', 'naver-briefing', 'naver-aitab'].includes(k)));
+  }
+  // quick 기본값은 true (기존 config 호환)
+  assert.equal(buildCategory(CFG, MATRIX).category.quick, true);
+});

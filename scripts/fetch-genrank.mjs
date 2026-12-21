@@ -21,6 +21,7 @@ const EXPLORE_DIR = path.join(RAW_DIR, '_explore'); // gitignore: 전체 목록�
 const GAP_MS = Number(process.env.GENRANK_GAP_MS ?? 2500);
 const MAX_RETRY = 4;
 const PIN_MAX = 5;
+const TOP_N = 10; // 카테고리 페이지 비교용 상위 브랜드 수
 
 if (!process.env.GENRANK_API_KEY && existsSync('.env.local')) process.loadEnvFile('.env.local');
 const KEY = process.env.GENRANK_API_KEY;
@@ -106,11 +107,11 @@ async function main() {
   for (const c of cats) {
     const pins = c.brands.slice(0, PIN_MAX).map((b) => ['pin', b.id]);
     if (c.brands.length > PIN_MAX) console.warn(`  ${c.key}: 선택지 ${c.brands.length}개 중 앞 ${PIN_MAX}개만 pin`);
-    matrices[c.key] = await get(`/categories/${encodeURIComponent(c.key)}/matrix`, [['limit', 1], ...pins]);
+    matrices[c.key] = await get(`/categories/${encodeURIComponent(c.key)}/matrix`, [['limit', TOP_N], ...pins]);
   }
 
   // 2) 가공·검증 — 실패하면 throw (기존 파일 유지)
-  const { data, warnings } = buildGenrankData({ config, runs, models, matrices, fetchedAt: new Date().toISOString() });
+  const { data, warnings } = buildGenrankData({ config, runs, models, matrices, fetchedAt: new Date().toISOString(), topN: TOP_N });
   for (const w of warnings) console.warn(`  경고: ${w}`);
 
   // 3) 변경 없으면 그대로 둔다

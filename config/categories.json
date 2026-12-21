@@ -1,10 +1,12 @@
 {
-  "$comment": "테스트 카테고리와 선택지 브랜드. id 고정, fetch 시 matrix pin 으로 사용 (카테고리당 최대 5). 선정 근거: .planning/phases/02-category-selection/02-SELECTION.md",
+  "$comment": "카테고리와 선택지 브랜드. group=홈 묶음, quick=true 는 빠른 시작 10문항. 선택지 id 고정, fetch 시 matrix pin (최대 5). 근거: .planning/phases/02-category-selection/02-SELECTION.md, .planning/phases/05.1-data-expansion/05.1-SELECTION.md",
   "categories": [
     {
       "key": "places-cafes",
       "label": "카페",
       "question": "카페 갈 때 제일 먼저 떠오르는 곳은?",
+      "group": "food",
+      "quick": true,
       "brands": [
         {
           "id": "0dcec988-af33-4d25-aca3-f1f2023c14c5",
@@ -39,83 +41,11 @@
       ]
     },
     {
-      "key": "software-entertainment-videostreaming",
-      "label": "OTT",
-      "question": "오늘 밤 정주행은 어디서?",
-      "brands": [
-        {
-          "id": "fb3ee194-cfd7-4ee9-8d6a-b197198f992b",
-          "slug": "넷플릭스",
-          "name": "넷플릭스",
-          "label": "넷플릭스"
-        },
-        {
-          "id": "0fa0035e-fed2-4857-91a9-d897e7a8c03e",
-          "slug": "tving",
-          "name": "TVING",
-          "label": "티빙"
-        },
-        {
-          "id": "d94ac39e-b1c1-47ed-8f6c-61e274665ae0",
-          "slug": "쿠팡플레이",
-          "name": "쿠팡플레이",
-          "label": "쿠팡플레이"
-        },
-        {
-          "id": "09e94ade-d4dd-403d-b14f-9a73150765f4",
-          "slug": "디즈니",
-          "name": "디즈니+",
-          "label": "디즈니+"
-        },
-        {
-          "id": "a642e42d-42a2-41d0-b4fa-03b6c6458e8a",
-          "slug": "wavve",
-          "name": "Wavve",
-          "label": "웨이브"
-        }
-      ]
-    },
-    {
-      "key": "software-ecommerce-shopping",
-      "label": "쇼핑 앱",
-      "question": "장바구니가 가장 꽉 찬 앱은?",
-      "brands": [
-        {
-          "id": "a312e8a9-4880-4b92-a68d-1a26cd068ac4",
-          "slug": "쿠팡",
-          "name": "쿠팡",
-          "label": "쿠팡"
-        },
-        {
-          "id": "6f12f975-a464-4a94-b039-18c464664e76",
-          "slug": "무신사",
-          "name": "무신사",
-          "label": "무신사"
-        },
-        {
-          "id": "56f43fa5-ebc4-4499-99c2-15cd70b98839",
-          "slug": "알리익스프레스",
-          "name": "알리익스프레스",
-          "label": "알리익스프레스"
-        },
-        {
-          "id": "7d207fbb-e9c1-4157-8288-421ef582e1bf",
-          "slug": "네이버-쇼핑",
-          "name": "네이버 쇼핑",
-          "label": "네이버 쇼핑"
-        },
-        {
-          "id": "171a69c2-fe6d-450d-9535-0f499c81ea4a",
-          "slug": "테무",
-          "name": "테무",
-          "label": "테무"
-        }
-      ]
-    },
-    {
       "key": "products-food-instant",
       "label": "라면",
       "question": "야식 라면 하나만 고른다면?",
+      "group": "food",
+      "quick": true,
       "brands": [
         {
           "id": "2513eb23-c109-4abb-b959-1a336b721d1c",
@@ -147,6 +77,8 @@
       "key": "products-food-snacks",
       "label": "과자",
       "question": "편의점 과자 코너에서 손이 가는 건?",
+      "group": "food",
+      "quick": true,
       "brands": [
         {
           "id": "b2544c49-4515-498d-b358-749a41aed5ff",
@@ -184,6 +116,8 @@
       "key": "products-food-softdrinks",
       "label": "탄산음료",
       "question": "목마를 때 집어 드는 제로 음료는?",
+      "group": "food",
+      "quick": true,
       "brands": [
         {
           "id": "30619b62-6205-45a1-864a-7289fa75837b",
@@ -218,9 +152,206 @@
       ]
     },
     {
+      "key": "products-food-energy-drinks",
+      "label": "에너지 음료",
+      "question": "밤샘 각, 손이 가는 음료는?",
+      "group": "food",
+      "quick": false,
+      "brands": [
+        {
+          "id": "87391043-3e75-4e87-86ad-609879a369aa",
+          "slug": "몬스터-에너지-울트라",
+          "name": "몬스터 에너지 울트라",
+          "label": "몬스터 에너지"
+        },
+        {
+          "id": "9690b002-15bf-4b87-b699-b450effac82e",
+          "slug": "레드불",
+          "name": "레드불",
+          "label": "레드불"
+        },
+        {
+          "id": "d7fb50b9-23bb-4895-8bd1-fd18f5d19b8b",
+          "slug": "핫식스-더킹-제로",
+          "name": "핫식스 더킹 제로",
+          "label": "핫식스"
+        },
+        {
+          "id": "49ae10cc-8046-4838-ab11-24c2d8dce0b3",
+          "slug": "박카스-박카스f",
+          "name": "박카스 (박카스F)",
+          "label": "박카스"
+        },
+        {
+          "id": "71ecc664-971f-41f9-8ace-0e641bb7b5f7",
+          "slug": "포카리스웨트",
+          "name": "포카리스웨트",
+          "label": "포카리스웨트"
+        }
+      ]
+    },
+    {
+      "key": "products-food-frozen",
+      "label": "아이스크림",
+      "question": "편의점 냉동고 앞, 집는 건?",
+      "group": "food",
+      "quick": false,
+      "brands": [
+        {
+          "id": "db33eee3-b43e-4ae1-917d-bd5891e079d8",
+          "slug": "häagen-dazs",
+          "name": "Häagen-Dazs",
+          "label": "하겐다즈"
+        },
+        {
+          "id": "b3037f99-a497-44c5-8889-ed30afb25789",
+          "slug": "라라스윗",
+          "name": "라라스윗",
+          "label": "라라스윗"
+        },
+        {
+          "id": "b36c9bda-53d8-474e-8e24-cf2f15450fca",
+          "slug": "벤앤제리스",
+          "name": "벤앤제리스",
+          "label": "벤앤제리스"
+        },
+        {
+          "id": "c5346b10-d595-4f60-b39c-f7a0151577b3",
+          "slug": "메로나",
+          "name": "메로나",
+          "label": "메로나"
+        },
+        {
+          "id": "18fae6d6-a201-4ce1-8b8d-3148cd82a2b4",
+          "slug": "나뚜루",
+          "name": "나뚜루",
+          "label": "나뚜루"
+        }
+      ]
+    },
+    {
+      "key": "products-food-water",
+      "label": "생수",
+      "question": "생수 고를 때 손이 가는 건?",
+      "group": "food",
+      "quick": false,
+      "brands": [
+        {
+          "id": "89a6190e-81f0-41aa-af47-8cfd08e148d2",
+          "slug": "삼다수",
+          "name": "삼다수",
+          "label": "삼다수"
+        },
+        {
+          "id": "017225a8-7b1b-4c4c-a9ab-5bf154af65be",
+          "slug": "evian-2",
+          "name": "Evian",
+          "label": "에비앙"
+        },
+        {
+          "id": "d1dce68b-172f-4076-ac1c-b563b4dc45b5",
+          "slug": "농심-백산수",
+          "name": "농심 백산수",
+          "label": "백산수"
+        },
+        {
+          "id": "de4544c6-9c7c-4598-92b1-fd8fef347864",
+          "slug": "아이시스-8-0",
+          "name": "아이시스 8.0",
+          "label": "아이시스"
+        },
+        {
+          "id": "cb612857-1ab6-4b8e-b39d-c0ea16b04e8c",
+          "slug": "평창수",
+          "name": "평창수",
+          "label": "평창수"
+        }
+      ]
+    },
+    {
+      "key": "software-entertainment-videostreaming",
+      "label": "OTT",
+      "question": "오늘 밤 정주행은 어디서?",
+      "group": "app",
+      "quick": true,
+      "brands": [
+        {
+          "id": "fb3ee194-cfd7-4ee9-8d6a-b197198f992b",
+          "slug": "넷플릭스",
+          "name": "넷플릭스",
+          "label": "넷플릭스"
+        },
+        {
+          "id": "0fa0035e-fed2-4857-91a9-d897e7a8c03e",
+          "slug": "tving",
+          "name": "TVING",
+          "label": "티빙"
+        },
+        {
+          "id": "d94ac39e-b1c1-47ed-8f6c-61e274665ae0",
+          "slug": "쿠팡플레이",
+          "name": "쿠팡플레이",
+          "label": "쿠팡플레이"
+        },
+        {
+          "id": "09e94ade-d4dd-403d-b14f-9a73150765f4",
+          "slug": "디즈니",
+          "name": "디즈니+",
+          "label": "디즈니+"
+        },
+        {
+          "id": "a642e42d-42a2-41d0-b4fa-03b6c6458e8a",
+          "slug": "wavve",
+          "name": "Wavve",
+          "label": "웨이브"
+        }
+      ]
+    },
+    {
+      "key": "software-ecommerce-shopping",
+      "label": "쇼핑 앱",
+      "question": "장바구니가 가장 꽉 찬 앱은?",
+      "group": "app",
+      "quick": true,
+      "brands": [
+        {
+          "id": "a312e8a9-4880-4b92-a68d-1a26cd068ac4",
+          "slug": "쿠팡",
+          "name": "쿠팡",
+          "label": "쿠팡"
+        },
+        {
+          "id": "6f12f975-a464-4a94-b039-18c464664e76",
+          "slug": "무신사",
+          "name": "무신사",
+          "label": "무신사"
+        },
+        {
+          "id": "56f43fa5-ebc4-4499-99c2-15cd70b98839",
+          "slug": "알리익스프레스",
+          "name": "알리익스프레스",
+          "label": "알리익스프레스"
+        },
+        {
+          "id": "7d207fbb-e9c1-4157-8288-421ef582e1bf",
+          "slug": "네이버-쇼핑",
+          "name": "네이버 쇼핑",
+          "label": "네이버 쇼핑"
+        },
+        {
+          "id": "171a69c2-fe6d-450d-9535-0f499c81ea4a",
+          "slug": "테무",
+          "name": "테무",
+          "label": "테무"
+        }
+      ]
+    },
+    {
       "key": "software-entertainment-musicstreaming",
       "label": "음악 앱",
       "question": "출근길 플레이리스트는 어디서?",
+      "group": "app",
+      "quick": true,
       "brands": [
         {
           "id": "f18dceea-43f1-48df-aff2-41f1554c3a9c",
@@ -255,9 +386,227 @@
       ]
     },
     {
+      "key": "software-ecommerce-secondhand",
+      "label": "중고거래",
+      "question": "안 쓰는 물건 팔 때 여는 앱은?",
+      "group": "app",
+      "quick": false,
+      "brands": [
+        {
+          "id": "f4919cdc-a413-4d0d-a265-81649d514d3b",
+          "slug": "당근",
+          "name": "당근",
+          "label": "당근"
+        },
+        {
+          "id": "28dbc76a-2dd5-4167-9b78-701d99a7e000",
+          "slug": "번개장터",
+          "name": "번개장터",
+          "label": "번개장터"
+        },
+        {
+          "id": "0573168e-9b8c-435a-a23d-83f9fa15fd5d",
+          "slug": "중고나라",
+          "name": "중고나라",
+          "label": "중고나라"
+        },
+        {
+          "id": "0929f5fb-d878-4ca4-8a55-fef2dfb13e59",
+          "slug": "kream",
+          "name": "KREAM",
+          "label": "KREAM"
+        }
+      ]
+    },
+    {
+      "key": "software-entertainment-webtoon",
+      "label": "웹툰·웹소설",
+      "question": "자기 전 정주행은 어디서?",
+      "group": "app",
+      "quick": false,
+      "brands": [
+        {
+          "id": "767149ea-68ba-4a57-be9e-e520d8ffb4e6",
+          "slug": "네이버웹툰",
+          "name": "네이버웹툰",
+          "label": "네이버웹툰"
+        },
+        {
+          "id": "8c51f06b-c05d-46fc-a1e3-e82a25f45565",
+          "slug": "카카오페이지",
+          "name": "카카오페이지",
+          "label": "카카오페이지"
+        },
+        {
+          "id": "1a701857-f146-461d-a387-0e25345dbde4",
+          "slug": "카카오웹툰",
+          "name": "카카오웹툰",
+          "label": "카카오웹툰"
+        },
+        {
+          "id": "1e73b543-a9ea-46f4-8760-64f6a2a82b98",
+          "slug": "리디",
+          "name": "리디",
+          "label": "리디"
+        },
+        {
+          "id": "378748b4-512a-45c0-895e-ee7ed9c0c5af",
+          "slug": "네이버시리즈",
+          "name": "네이버시리즈",
+          "label": "네이버시리즈"
+        }
+      ]
+    },
+    {
+      "key": "content-gaming-mobile",
+      "label": "모바일 게임",
+      "question": "요즘 붙잡고 있는 게임은?",
+      "group": "app",
+      "quick": false,
+      "brands": [
+        {
+          "id": "58f43573-e862-43fe-849b-6a7a2313e237",
+          "slug": "genshin-impact-2",
+          "name": "Genshin Impact",
+          "label": "원신"
+        },
+        {
+          "id": "ad043001-b088-4652-8a69-c48f3bfa4a93",
+          "slug": "roblox-2",
+          "name": "Roblox",
+          "label": "로블록스"
+        },
+        {
+          "id": "8a6941bc-a07a-40e5-a01e-39dc14bb952c",
+          "slug": "honkai-star-rail-2",
+          "name": "Honkai: Star Rail",
+          "label": "붕괴: 스타레일"
+        },
+        {
+          "id": "f7b8adad-c62e-48e8-82a3-1db4fb767195",
+          "slug": "브롤스타즈",
+          "name": "브롤스타즈",
+          "label": "브롤스타즈"
+        },
+        {
+          "id": "3e4810e7-ae05-4cb8-92e5-91aeeb3a7f6a",
+          "slug": "리니지-m",
+          "name": "리니지 M",
+          "label": "리니지M"
+        }
+      ]
+    },
+    {
+      "key": "software-ai-assistants",
+      "label": "AI 챗봇",
+      "question": "궁금할 때 먼저 여는 AI는?",
+      "group": "app",
+      "quick": false,
+      "brands": [
+        {
+          "id": "82371df6-bbd8-4d4d-b0ee-3ccbd98bcd63",
+          "slug": "chatgpt-2",
+          "name": "ChatGPT",
+          "label": "ChatGPT"
+        },
+        {
+          "id": "fdd4b4a1-4403-46f3-a768-c38d9e896c4e",
+          "slug": "google-gemini",
+          "name": "Google Gemini",
+          "label": "Gemini"
+        },
+        {
+          "id": "fc7f71db-55e4-418d-b71e-6ee678888def",
+          "slug": "claude-2",
+          "name": "Claude",
+          "label": "Claude"
+        },
+        {
+          "id": "f2dd0048-d4e6-43c6-b834-0d4a2324e7b9",
+          "slug": "perplexity-ai",
+          "name": "Perplexity AI",
+          "label": "퍼플렉시티"
+        }
+      ]
+    },
+    {
+      "key": "services-financial-banks",
+      "label": "은행",
+      "question": "주거래 은행은?",
+      "group": "app",
+      "quick": false,
+      "brands": [
+        {
+          "id": "4c9cd6ee-3039-42c5-a3c4-dfe6f8085d94",
+          "slug": "카카오뱅크",
+          "name": "카카오뱅크",
+          "label": "카카오뱅크"
+        },
+        {
+          "id": "b5e3a152-67df-4016-9dc3-d815af9bab87",
+          "slug": "토스뱅크",
+          "name": "토스뱅크",
+          "label": "토스뱅크"
+        },
+        {
+          "id": "72d85d23-02cd-4294-b457-198c59011441",
+          "slug": "kb국민은행",
+          "name": "KB국민은행",
+          "label": "KB국민은행"
+        },
+        {
+          "id": "30019ac8-3e7f-46f1-a948-eca62be4d9c7",
+          "slug": "신한은행",
+          "name": "신한은행",
+          "label": "신한은행"
+        },
+        {
+          "id": "c95221c5-1ed7-4d20-bb0f-6b289081b368",
+          "slug": "하나은행",
+          "name": "하나은행",
+          "label": "하나은행"
+        }
+      ]
+    },
+    {
+      "key": "services-travel-rideshare",
+      "label": "택시 앱",
+      "question": "택시 부를 때 여는 앱은?",
+      "group": "app",
+      "quick": false,
+      "brands": [
+        {
+          "id": "eb7ee514-bc6d-4e36-8b58-4a7c5ff2b820",
+          "slug": "카카오t",
+          "name": "카카오T",
+          "label": "카카오T"
+        },
+        {
+          "id": "4382d9e6-575c-431b-bbdd-bfcc111468b2",
+          "slug": "타다-tada-넥스트",
+          "name": "타다 (TADA) 넥스트",
+          "label": "타다"
+        },
+        {
+          "id": "c98212fb-6519-4222-bf79-d8eeef476fdc",
+          "slug": "아이엠",
+          "name": "아이엠",
+          "label": "아이엠택시"
+        },
+        {
+          "id": "a1c3f087-5a75-4a2d-a40b-aa8121b5f29b",
+          "slug": "우버",
+          "name": "우버",
+          "label": "우버"
+        }
+      ]
+    },
+    {
       "key": "places-travel",
       "label": "여행지",
       "question": "이번 휴가, 떠나고 싶은 곳은?",
+      "group": "trip",
+      "quick": true,
       "brands": [
         {
           "id": "be239a1b-395a-43d6-b4bd-45a69209da7b",
@@ -292,9 +641,128 @@
       ]
     },
     {
+      "key": "places-travel-attractions",
+      "label": "서울 나들이",
+      "question": "주말 서울 나들이, 어디로?",
+      "group": "trip",
+      "quick": false,
+      "brands": [
+        {
+          "id": "aba69857-9d44-4e00-bfaf-ca7798e63a50",
+          "slug": "n서울타워",
+          "name": "N서울타워",
+          "label": "N서울타워"
+        },
+        {
+          "id": "eeed9687-8dec-4691-80a3-43decf81d1bc",
+          "slug": "국립중앙박물관",
+          "name": "국립중앙박물관",
+          "label": "국립중앙박물관"
+        },
+        {
+          "id": "a5e414a0-816d-4e39-b451-09bb9d773aca",
+          "slug": "서울숲",
+          "name": "서울숲",
+          "label": "서울숲"
+        },
+        {
+          "id": "d66ad6b6-6d41-439a-b7b1-51f777ca824f",
+          "slug": "경복궁",
+          "name": "경복궁",
+          "label": "경복궁"
+        },
+        {
+          "id": "2229939b-08aa-4e48-992e-ae7831694857",
+          "slug": "별마당-도서관-starfield-library",
+          "name": "별마당 도서관 (Starfield Library)",
+          "label": "별마당 도서관"
+        }
+      ]
+    },
+    {
+      "key": "services-travel-booking",
+      "label": "여행 예약",
+      "question": "숙소·항공권 찾을 때 여는 앱은?",
+      "group": "trip",
+      "quick": false,
+      "brands": [
+        {
+          "id": "e5263220-969a-43e2-a070-c6700ffa1052",
+          "slug": "여기어때",
+          "name": "여기어때",
+          "label": "여기어때"
+        },
+        {
+          "id": "b96a9528-6163-40d5-9a84-48c6e41b1b03",
+          "slug": "야놀자",
+          "name": "야놀자",
+          "label": "야놀자"
+        },
+        {
+          "id": "f989b41e-d48b-420a-b559-2ee96c82cb42",
+          "slug": "아고다",
+          "name": "아고다",
+          "label": "아고다"
+        },
+        {
+          "id": "320433ce-5705-4084-b0a1-30ab721dfefe",
+          "slug": "trip-com-2",
+          "name": "trip.com",
+          "label": "트립닷컴"
+        },
+        {
+          "id": "32341720-2c5e-42d2-8f42-703bc20f5746",
+          "slug": "부킹닷컴-booking-com",
+          "name": "부킹닷컴 (Booking.com)",
+          "label": "부킹닷컴"
+        }
+      ]
+    },
+    {
+      "key": "services-travel-airlines",
+      "label": "항공사",
+      "question": "해외여행, 타고 싶은 항공사는?",
+      "group": "trip",
+      "quick": false,
+      "brands": [
+        {
+          "id": "09757474-7234-44c5-af5a-a430a0039d46",
+          "slug": "korean-air-2",
+          "name": "Korean Air",
+          "label": "대한항공"
+        },
+        {
+          "id": "865b36a1-732a-41ff-b61d-7ddfde4e3801",
+          "slug": "아시아나항공",
+          "name": "아시아나항공",
+          "label": "아시아나항공"
+        },
+        {
+          "id": "e5e092e7-de4a-4c49-825a-a36f9d46fb15",
+          "slug": "제주항공",
+          "name": "제주항공",
+          "label": "제주항공"
+        },
+        {
+          "id": "5284a5cb-0a3a-482a-9a10-30b32e7715ef",
+          "slug": "singapore-airlines-2",
+          "name": "Singapore Airlines",
+          "label": "싱가포르항공"
+        },
+        {
+          "id": "6d41520d-f15b-4a98-8bb0-8c0ba008be3d",
+          "slug": "qatar-airways-2",
+          "name": "Qatar Airways",
+          "label": "카타르항공"
+        }
+      ]
+    },
+    {
       "key": "products-electronics-phones",
       "label": "스마트폰",
       "question": "다음 폰으로 찜해 둔 건?",
+      "group": "tech",
+      "quick": true,
       "brands": [
         {
           "id": "d211c2ab-a7e0-4e22-8234-240383b218a0",
@@ -326,6 +794,8 @@
       "key": "products-electronics-audio",
       "label": "이어폰",
       "question": "귀에 꽂고 다니고 싶은 건?",
+      "group": "tech",
+      "quick": true,
       "brands": [
         {
           "id": "34f2c3df-b23c-4e5e-887f-d5d8c45401ba",
@@ -358,6 +828,184 @@
           "label": "샥즈 오픈런 프로 2"
         }
       ]
+    },
+    {
+      "key": "products-vehicles-ev",
+      "label": "전기차",
+      "question": "전기차 한 대 고른다면?",
+      "group": "tech",
+      "quick": false,
+      "brands": [
+        {
+          "id": "0d8d4d71-65b7-4fd6-a1cd-751e59fafd36",
+          "slug": "현대-캐스퍼-일렉트릭",
+          "name": "현대 캐스퍼 일렉트릭",
+          "label": "캐스퍼 일렉트릭"
+        },
+        {
+          "id": "05c17fc9-ddcc-4118-9ac2-45784c845103",
+          "slug": "기아-ev3",
+          "name": "기아 EV3",
+          "label": "기아 EV3"
+        },
+        {
+          "id": "2885fe11-d137-41b6-b942-0c5f6a0fc343",
+          "slug": "현대-아이오닉-5",
+          "name": "현대 아이오닉 5",
+          "label": "아이오닉 5"
+        },
+        {
+          "id": "402ab5f0-7f02-465a-ab4c-cf85fc9d6c1c",
+          "slug": "테슬라-model-y",
+          "name": "테슬라 Model Y",
+          "label": "테슬라 모델 Y"
+        },
+        {
+          "id": "b9e74386-5a38-4e6c-ba3c-058b999f2320",
+          "slug": "byd-dolphin",
+          "name": "BYD Dolphin",
+          "label": "BYD 돌핀"
+        }
+      ]
+    },
+    {
+      "key": "products-beauty-skincare",
+      "label": "스킨케어",
+      "question": "세안 후 손이 가는 브랜드는?",
+      "group": "beauty",
+      "quick": false,
+      "brands": [
+        {
+          "id": "148a7750-abed-4420-bd32-954e25df5e2e",
+          "slug": "aestura-2",
+          "name": "Aestura",
+          "label": "에스트라"
+        },
+        {
+          "id": "f08974e4-ede2-4afa-aae5-dd077554c5d6",
+          "slug": "토리든",
+          "name": "토리든",
+          "label": "토리든"
+        },
+        {
+          "id": "3449edf0-552b-497a-9d43-655b228961d1",
+          "slug": "라운드랩",
+          "name": "라운드랩",
+          "label": "라운드랩"
+        },
+        {
+          "id": "13418e0c-347b-4a5e-8f34-f07ad8d9e95a",
+          "slug": "dr-g",
+          "name": "Dr.G",
+          "label": "닥터지"
+        },
+        {
+          "id": "db04674e-efeb-404d-b650-9932ddaf7da9",
+          "slug": "설화수",
+          "name": "설화수",
+          "label": "설화수"
+        }
+      ]
+    },
+    {
+      "key": "products-beauty-suncare",
+      "label": "선크림",
+      "question": "매일 바르는 선크림은?",
+      "group": "beauty",
+      "quick": false,
+      "brands": [
+        {
+          "id": "ce0e2059-e73c-408f-b4c7-47d6b9733425",
+          "slug": "라운드랩-자작나무-수분-선크림",
+          "name": "라운드랩 자작나무 수분 선크림",
+          "label": "라운드랩 자작나무"
+        },
+        {
+          "id": "50a882bc-d9af-4568-81d7-bed07b27ac87",
+          "slug": "구달-맑은-어성초-진정-수분-선크림",
+          "name": "구달 맑은 어성초 진정 수분 선크림",
+          "label": "구달 어성초"
+        },
+        {
+          "id": "a3ed2d5b-b218-4d45-850f-fb2c5d3df28f",
+          "slug": "닥터지-그린-마일드-업-선-플러스",
+          "name": "닥터지 그린 마일드 업 선 플러스",
+          "label": "닥터지 그린 마일드"
+        },
+        {
+          "id": "350dd9ce-d491-4570-9122-4895f557ea91",
+          "slug": "에스트라-더마-uv365-장벽수분-무기자차-선크림",
+          "name": "에스트라 더마 UV365 장벽수분 무기자차 선크림",
+          "label": "에스트라 UV365"
+        },
+        {
+          "id": "c4ec16d4-3d1a-4836-b33d-3d42c9c2634b",
+          "slug": "부쉬맨-워터프루프-프로-선크림",
+          "name": "부쉬맨 워터프루프 프로 선크림",
+          "label": "부쉬맨"
+        }
+      ]
+    },
+    {
+      "key": "products-health-vitamins",
+      "label": "영양제",
+      "question": "영양제 하나 산다면?",
+      "group": "beauty",
+      "quick": false,
+      "brands": [
+        {
+          "id": "9581197c-2097-4193-8c61-9d396c43d699",
+          "slug": "정관장-kgc인삼공사-브랜드",
+          "name": "정관장 (KGC인삼공사 브랜드)",
+          "label": "정관장"
+        },
+        {
+          "id": "2f9884df-ad71-487d-86b7-08e2633a6d78",
+          "slug": "센트룸",
+          "name": "센트룸",
+          "label": "센트룸"
+        },
+        {
+          "id": "ca6b128c-0d3e-4b84-b781-eb64859df1c4",
+          "slug": "고려은단",
+          "name": "고려은단",
+          "label": "고려은단"
+        },
+        {
+          "id": "5c275105-0cb5-41c2-8c95-875d71974b58",
+          "slug": "종근당건강",
+          "name": "종근당건강",
+          "label": "종근당건강"
+        },
+        {
+          "id": "4cddea4f-1d27-4c16-b4e4-27b7a3cf068a",
+          "slug": "한삼인",
+          "name": "한삼인",
+          "label": "한삼인"
+        }
+      ]
+    }
+  ],
+  "groups": [
+    {
+      "key": "food",
+      "label": "먹고 마시기"
+    },
+    {
+      "key": "app",
+      "label": "앱·서비스"
+    },
+    {
+      "key": "trip",
+      "label": "여행·나들이"
+    },
+    {
+      "key": "tech",
+      "label": "전자기기·탈것"
+    },
+    {
+      "key": "beauty",
+      "label": "뷰티·건강"
     }
   ]
 }

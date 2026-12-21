@@ -1,0 +1,493 @@
+{
+  "meta": {
+    "api_version": "v2",
+    "language": "ko",
+    "scope": "national",
+    "region_id": null,
+    "methodology_version": "7.2",
+    "week_start": "2026-12-20",
+    "measured_at": null,
+    "generated_at": "2026-12-21T07:47:54.968Z"
+  },
+  "category": {
+    "key": "products-beauty-skincare",
+    "name_ko": "스킨케어",
+    "name_en": "Skincare",
+    "level": 3,
+    "geo_mode": null
+  },
+  "window": {
+    "from_week": "2026-11-29",
+    "to_week": "2026-12-20"
+  },
+  "surfaces": [
+    {
+      "model_id": "openai/gpt-6-luna",
+      "name": "GPT-6 Luna",
+      "role": "scored",
+      "weight": 25
+    },
+    {
+      "model_id": "serpapi/naver-ai-overview",
+      "name": "Naver AI Briefing",
+      "role": "scored",
+      "weight": 23
+    },
+    {
+      "model_id": "anthropic/claude-haiku-5.5",
+      "name": "Claude Haiku 5.5",
+      "role": "scored",
+      "weight": 19
+    },
+    {
+      "model_id": "google/gemini-3.5-flash-lite",
+      "name": "Gemini 3.5 Flash-Lite",
+      "role": "scored",
+      "weight": 16
+    },
+    {
+      "model_id": "serpapi/google-ai-overview",
+      "name": "Google AI Overviews",
+      "role": "scored",
+      "weight": 9
+    },
+    {
+      "model_id": "serpapi/naver-ai-mode",
+      "name": "Naver AI Tab",
+      "role": "scored",
+      "weight": 8
+    }
+  ],
+  "rows": [
+    {
+      "id": "148a7750-abed-4420-bd32-954e25df5e2e",
+      "slug": "aestura-2",
+      "name": "Aestura",
+      "rank": 1,
+      "pinned": true,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 20,
+          "mentions": 10
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 20,
+          "mentions": 6
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 20,
+          "mentions": 5
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 20,
+          "mentions": 8
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 20,
+          "mentions": 7
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 20,
+          "mentions": 2
+        }
+      ],
+      "total": {
+        "trials": 120,
+        "mentions": 38
+      }
+    },
+    {
+      "id": "f08974e4-ede2-4afa-aae5-dd077554c5d6",
+      "slug": "토리든",
+      "name": "토리든",
+      "rank": 2,
+      "pinned": true,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 20,
+          "mentions": 6
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 20,
+          "mentions": 7
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 20,
+          "mentions": 4
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 20,
+          "mentions": 8
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 20,
+          "mentions": 7
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 20,
+          "mentions": 2
+        }
+      ],
+      "total": {
+        "trials": 120,
+        "mentions": 34
+      }
+    },
+    {
+      "id": "3449edf0-552b-497a-9d43-655b228961d1",
+      "slug": "라운드랩",
+      "name": "라운드랩",
+      "rank": 3,
+      "pinned": true,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 20,
+          "mentions": 8
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 20,
+          "mentions": 7
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 20,
+          "mentions": 4
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 20,
+          "mentions": 8
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 20,
+          "mentions": 6
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 20,
+          "mentions": 1
+        }
+      ],
+      "total": {
+        "trials": 120,
+        "mentions": 34
+      }
+    },
+    {
+      "id": "13418e0c-347b-4a5e-8f34-f07ad8d9e95a",
+      "slug": "dr-g",
+      "name": "Dr.G",
+      "rank": 4,
+      "pinned": true,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 20,
+          "mentions": 4
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 20,
+          "mentions": 4
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 20,
+          "mentions": 6
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 20,
+          "mentions": 6
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 20,
+          "mentions": 2
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 20,
+          "mentions": 6
+        }
+      ],
+      "total": {
+        "trials": 120,
+        "mentions": 28
+      }
+    },
+    {
+      "id": "db04674e-efeb-404d-b650-9932ddaf7da9",
+      "slug": "설화수",
+      "name": "설화수",
+      "rank": 5,
+      "pinned": true,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 20,
+          "mentions": 3
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 20,
+          "mentions": 3
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 20,
+          "mentions": 6
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 20,
+          "mentions": 5
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 20,
+          "mentions": 2
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 20,
+          "mentions": 6
+        }
+      ],
+      "total": {
+        "trials": 120,
+        "mentions": 25
+      }
+    },
+    {
+      "id": "ef1ea1a6-56a5-4cec-a29b-f321b8cb0494",
+      "slug": "iope",
+      "name": "IOPE",
+      "rank": 6,
+      "pinned": false,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 20,
+          "mentions": 4
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 20,
+          "mentions": 3
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 20,
+          "mentions": 1
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 20,
+          "mentions": 6
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 20,
+          "mentions": 2
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 20,
+          "mentions": 7
+        }
+      ],
+      "total": {
+        "trials": 120,
+        "mentions": 23
+      }
+    },
+    {
+      "id": "10729737-1992-40fe-b5b4-af973861e261",
+      "slug": "aestura-atobarrier-365-cream-2",
+      "name": "Aestura Atobarrier 365 Cream",
+      "rank": 7,
+      "pinned": false,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 20,
+          "mentions": 4
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 20,
+          "mentions": 0
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 20,
+          "mentions": 5
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 20,
+          "mentions": 7
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 20,
+          "mentions": 2
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 20,
+          "mentions": 1
+        }
+      ],
+      "total": {
+        "trials": 120,
+        "mentions": 19
+      }
+    },
+    {
+      "id": "848366a5-346c-448d-b526-9c8a3a6992e3",
+      "slug": "아누아",
+      "name": "아누아",
+      "rank": 8,
+      "pinned": false,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 20,
+          "mentions": 1
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 20,
+          "mentions": 5
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 20,
+          "mentions": 6
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 20,
+          "mentions": 5
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 20,
+          "mentions": 3
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 20,
+          "mentions": 4
+        }
+      ],
+      "total": {
+        "trials": 120,
+        "mentions": 24
+      }
+    },
+    {
+      "id": "ad0e54fb-0349-4edd-9d27-6c382394b2fb",
+      "slug": "la-roche-posay-2",
+      "name": "La Roche-Posay",
+      "rank": 9,
+      "pinned": false,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 20,
+          "mentions": 0
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 20,
+          "mentions": 3
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 20,
+          "mentions": 9
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 20,
+          "mentions": 0
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 20,
+          "mentions": 2
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 20,
+          "mentions": 5
+        }
+      ],
+      "total": {
+        "trials": 120,
+        "mentions": 19
+      }
+    },
+    {
+      "id": "d63961a1-5bf8-4b7f-bc7b-41ce02f967f8",
+      "slug": "일리윤-세라마이드-아토-로션",
+      "name": "일리윤 세라마이드 아토 로션",
+      "rank": 10,
+      "pinned": false,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 20,
+          "mentions": 0
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 20,
+          "mentions": 3
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 20,
+          "mentions": 5
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 20,
+          "mentions": 2
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 20,
+          "mentions": 1
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 20,
+          "mentions": 0
+        }
+      ],
+      "total": {
+        "trials": 120,
+        "mentions": 11
+      }
+    }
+  ]
+}

@@ -1,0 +1,493 @@
+{
+  "meta": {
+    "api_version": "v2",
+    "language": "ko",
+    "scope": "national",
+    "region_id": null,
+    "methodology_version": "7.2",
+    "week_start": "2026-12-20",
+    "measured_at": null,
+    "generated_at": "2026-12-21T07:47:34.891Z"
+  },
+  "category": {
+    "key": "services-travel-rideshare",
+    "name_ko": "택시 및 차량호출 서비스",
+    "name_en": "Ride-Hailing & Taxi Services",
+    "level": 3,
+    "geo_mode": null
+  },
+  "window": {
+    "from_week": "2026-11-29",
+    "to_week": "2026-12-20"
+  },
+  "surfaces": [
+    {
+      "model_id": "openai/gpt-6-luna",
+      "name": "GPT-6 Luna",
+      "role": "scored",
+      "weight": 25
+    },
+    {
+      "model_id": "serpapi/naver-ai-overview",
+      "name": "Naver AI Briefing",
+      "role": "scored",
+      "weight": 23
+    },
+    {
+      "model_id": "anthropic/claude-haiku-5.5",
+      "name": "Claude Haiku 5.5",
+      "role": "scored",
+      "weight": 19
+    },
+    {
+      "model_id": "google/gemini-3.5-flash-lite",
+      "name": "Gemini 3.5 Flash-Lite",
+      "role": "scored",
+      "weight": 16
+    },
+    {
+      "model_id": "serpapi/google-ai-overview",
+      "name": "Google AI Overviews",
+      "role": "scored",
+      "weight": 9
+    },
+    {
+      "model_id": "serpapi/naver-ai-mode",
+      "name": "Naver AI Tab",
+      "role": "scored",
+      "weight": 8
+    }
+  ],
+  "rows": [
+    {
+      "id": "eb7ee514-bc6d-4e36-8b58-4a7c5ff2b820",
+      "slug": "카카오t",
+      "name": "카카오T",
+      "rank": 1,
+      "pinned": true,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 16,
+          "mentions": 8
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 16,
+          "mentions": 11
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 16,
+          "mentions": 8
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 16,
+          "mentions": 9
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 16,
+          "mentions": 10
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 16,
+          "mentions": 8
+        }
+      ],
+      "total": {
+        "trials": 96,
+        "mentions": 54
+      }
+    },
+    {
+      "id": "4382d9e6-575c-431b-bbdd-bfcc111468b2",
+      "slug": "타다-tada-넥스트",
+      "name": "타다 (TADA) 넥스트",
+      "rank": 2,
+      "pinned": true,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 16,
+          "mentions": 1
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 16,
+          "mentions": 8
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 16,
+          "mentions": 8
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 16,
+          "mentions": 5
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 16,
+          "mentions": 11
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 16,
+          "mentions": 9
+        }
+      ],
+      "total": {
+        "trials": 96,
+        "mentions": 42
+      }
+    },
+    {
+      "id": "c98212fb-6519-4222-bf79-d8eeef476fdc",
+      "slug": "아이엠",
+      "name": "아이엠",
+      "rank": 3,
+      "pinned": true,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 16,
+          "mentions": 3
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 16,
+          "mentions": 4
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 16,
+          "mentions": 5
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 16,
+          "mentions": 12
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 16,
+          "mentions": 9
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 16,
+          "mentions": 6
+        }
+      ],
+      "total": {
+        "trials": 96,
+        "mentions": 39
+      }
+    },
+    {
+      "id": "217a5cb6-3144-4737-86df-f467f55d3ec5",
+      "slug": "카카오t대리",
+      "name": "카카오T대리",
+      "rank": 4,
+      "pinned": false,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 16,
+          "mentions": 4
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 16,
+          "mentions": 4
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 16,
+          "mentions": 4
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 16,
+          "mentions": 4
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 16,
+          "mentions": 4
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 16,
+          "mentions": 4
+        }
+      ],
+      "total": {
+        "trials": 96,
+        "mentions": 24
+      }
+    },
+    {
+      "id": "0e29aba2-0bea-40e7-90c2-d71332fecb2a",
+      "slug": "티맵-대리운전-서비스",
+      "name": "티맵 대리운전 서비스",
+      "rank": 5,
+      "pinned": false,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 16,
+          "mentions": 4
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 16,
+          "mentions": 4
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 16,
+          "mentions": 4
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 16,
+          "mentions": 4
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 16,
+          "mentions": 2
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 16,
+          "mentions": 4
+        }
+      ],
+      "total": {
+        "trials": 96,
+        "mentions": 22
+      }
+    },
+    {
+      "id": "a1c3f087-5a75-4a2d-a40b-aa8121b5f29b",
+      "slug": "우버",
+      "name": "우버",
+      "rank": 6,
+      "pinned": true,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 16,
+          "mentions": 0
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 16,
+          "mentions": 4
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 16,
+          "mentions": 10
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 16,
+          "mentions": 4
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 16,
+          "mentions": 4
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 16,
+          "mentions": 4
+        }
+      ],
+      "total": {
+        "trials": 96,
+        "mentions": 26
+      }
+    },
+    {
+      "id": "0c87f5c4-dec8-469d-a0b5-7e30eb0523d2",
+      "slug": "uber-uber-taxi",
+      "name": "Uber (Uber Taxi)",
+      "rank": 7,
+      "pinned": false,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 16,
+          "mentions": 4
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 16,
+          "mentions": 0
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 16,
+          "mentions": 0
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 16,
+          "mentions": 0
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 16,
+          "mentions": 3
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 16,
+          "mentions": 3
+        }
+      ],
+      "total": {
+        "trials": 96,
+        "mentions": 10
+      }
+    },
+    {
+      "id": "6ddaa7a1-5aa4-443d-9dd9-13397e9536ab",
+      "slug": "t-money-go",
+      "name": "T-money GO",
+      "rank": 8,
+      "pinned": false,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 16,
+          "mentions": 4
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 16,
+          "mentions": 0
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 16,
+          "mentions": 0
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 16,
+          "mentions": 1
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 16,
+          "mentions": 3
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 16,
+          "mentions": 3
+        }
+      ],
+      "total": {
+        "trials": 96,
+        "mentions": 11
+      }
+    },
+    {
+      "id": "831046d8-7e7d-4842-9854-cfc900b17c2e",
+      "slug": "콜마너",
+      "name": "콜마너",
+      "rank": 9,
+      "pinned": false,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 16,
+          "mentions": 0
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 16,
+          "mentions": 4
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 16,
+          "mentions": 3
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 16,
+          "mentions": 0
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 16,
+          "mentions": 0
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 16,
+          "mentions": 2
+        }
+      ],
+      "total": {
+        "trials": 96,
+        "mentions": 9
+      }
+    },
+    {
+      "id": "19912c57-9d2f-4d9a-85d0-5cbf196d6bee",
+      "slug": "allvan",
+      "name": "Allvan",
+      "rank": 10,
+      "pinned": false,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 16,
+          "mentions": 0
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 16,
+          "mentions": 1
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 16,
+          "mentions": 0
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 16,
+          "mentions": 4
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 16,
+          "mentions": 5
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 16,
+          "mentions": 0
+        }
+      ],
+      "total": {
+        "trials": 96,
+        "mentions": 10
+      }
+    }
+  ]
+}
