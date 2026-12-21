@@ -13,8 +13,8 @@
 
 ### 카테고리 (CAT)
 
-- [ ] **CAT-01**: 실제 데이터(브랜드 수, 표면별 언급 분포)를 근거로 친숙한 카테고리 8~10개가 `config/categories.json`에 확정된다
-- [ ] **CAT-02**: 각 카테고리에 사용자가 고를 상위 4~5개 브랜드가 있고, 6개 표면 중 언급이 전부 0인 카테고리는 제외된다
+- [x] **CAT-01**: 실제 데이터(브랜드 수, 표면별 언급 분포)를 근거로 친숙한 카테고리 8~10개가 `config/categories.json`에 확정된다
+- [x] **CAT-02**: 각 카테고리에 사용자가 고를 상위 4~5개 브랜드가 있고, 6개 표면 중 언급이 전부 0인 카테고리는 제외된다
 
 ### 데이터 파이프라인 (PIPE)
 
@@ -93,8 +93,8 @@
 | DATA-01 | Phase 1 | Complete |
 | DATA-02 | Phase 1 | Complete |
 | DATA-03 | Phase 1 | Complete |
-| CAT-01 | Phase 2 | Pending |
-| CAT-02 | Phase 2 | Pending |
+| CAT-01 | Phase 2 | Complete |
+| CAT-02 | Phase 2 | Complete |
 | PIPE-01 | Phase 3 | Pending |
 | PIPE-02 | Phase 3 | Pending |
 | PIPE-03 | Phase 3 | Pending |

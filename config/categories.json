@@ -1,0 +1,363 @@
+{
+  "$comment": "테스트 카테고리와 선택지 브랜드. id 고정, fetch 시 matrix pin 으로 사용 (카테고리당 최대 5). 선정 근거: .planning/phases/02-category-selection/02-SELECTION.md",
+  "categories": [
+    {
+      "key": "places-cafes",
+      "label": "카페",
+      "question": "카페 갈 때 제일 먼저 떠오르는 곳은?",
+      "brands": [
+        {
+          "id": "0dcec988-af33-4d25-aca3-f1f2023c14c5",
+          "slug": "스타벅스",
+          "name": "스타벅스",
+          "label": "스타벅스"
+        },
+        {
+          "id": "2c441e63-29f9-4098-ad0e-30a228c02e07",
+          "slug": "컴포즈커피",
+          "name": "컴포즈커피",
+          "label": "컴포즈커피"
+        },
+        {
+          "id": "b557293f-367b-434c-88a3-cf06f963bd3d",
+          "slug": "메가커피",
+          "name": "메가커피",
+          "label": "메가커피"
+        },
+        {
+          "id": "8c70ec1f-7452-4020-bce1-5a6d659dd5f2",
+          "slug": "투썸",
+          "name": "투썸",
+          "label": "투썸플레이스"
+        },
+        {
+          "id": "d27bd428-334c-4d40-87cb-c22df97a8647",
+          "slug": "빽다방",
+          "name": "빽다방",
+          "label": "빽다방"
+        }
+      ]
+    },
+    {
+      "key": "software-entertainment-videostreaming",
+      "label": "OTT",
+      "question": "오늘 밤 정주행은 어디서?",
+      "brands": [
+        {
+          "id": "fb3ee194-cfd7-4ee9-8d6a-b197198f992b",
+          "slug": "넷플릭스",
+          "name": "넷플릭스",
+          "label": "넷플릭스"
+        },
+        {
+          "id": "0fa0035e-fed2-4857-91a9-d897e7a8c03e",
+          "slug": "tving",
+          "name": "TVING",
+          "label": "티빙"
+        },
+        {
+          "id": "d94ac39e-b1c1-47ed-8f6c-61e274665ae0",
+          "slug": "쿠팡플레이",
+          "name": "쿠팡플레이",
+          "label": "쿠팡플레이"
+        },
+        {
+          "id": "09e94ade-d4dd-403d-b14f-9a73150765f4",
+          "slug": "디즈니",
+          "name": "디즈니+",
+          "label": "디즈니+"
+        },
+        {
+          "id": "a642e42d-42a2-41d0-b4fa-03b6c6458e8a",
+          "slug": "wavve",
+          "name": "Wavve",
+          "label": "웨이브"
+        }
+      ]
+    },
+    {
+      "key": "software-ecommerce-shopping",
+      "label": "쇼핑 앱",
+      "question": "장바구니가 가장 꽉 찬 앱은?",
+      "brands": [
+        {
+          "id": "a312e8a9-4880-4b92-a68d-1a26cd068ac4",
+          "slug": "쿠팡",
+          "name": "쿠팡",
+          "label": "쿠팡"
+        },
+        {
+          "id": "6f12f975-a464-4a94-b039-18c464664e76",
+          "slug": "무신사",
+          "name": "무신사",
+          "label": "무신사"
+        },
+        {
+          "id": "56f43fa5-ebc4-4499-99c2-15cd70b98839",
+          "slug": "알리익스프레스",
+          "name": "알리익스프레스",
+          "label": "알리익스프레스"
+        },
+        {
+          "id": "7d207fbb-e9c1-4157-8288-421ef582e1bf",
+          "slug": "네이버-쇼핑",
+          "name": "네이버 쇼핑",
+          "label": "네이버 쇼핑"
+        },
+        {
+          "id": "171a69c2-fe6d-450d-9535-0f499c81ea4a",
+          "slug": "테무",
+          "name": "테무",
+          "label": "테무"
+        }
+      ]
+    },
+    {
+      "key": "products-food-instant",
+      "label": "라면",
+      "question": "야식 라면 하나만 고른다면?",
+      "brands": [
+        {
+          "id": "2513eb23-c109-4abb-b959-1a336b721d1c",
+          "slug": "농심-신라면",
+          "name": "농심 신라면",
+          "label": "신라면"
+        },
+        {
+          "id": "fb23615b-0ffa-4c64-92f0-a4e2890b5804",
+          "slug": "불닭볶음면",
+          "name": "불닭볶음면",
+          "label": "불닭볶음면"
+        },
+        {
+          "id": "b6a01197-a567-4315-8679-bc81aec7f5c9",
+          "slug": "짜파게티",
+          "name": "짜파게티",
+          "label": "짜파게티"
+        },
+        {
+          "id": "5302a7cb-7f3e-491b-ab8d-3a890cbc2adf",
+          "slug": "팔도-틈새라면-빨계떡",
+          "name": "팔도 틈새라면 빨계떡",
+          "label": "틈새라면"
+        }
+      ]
+    },
+    {
+      "key": "products-food-snacks",
+      "label": "과자",
+      "question": "편의점 과자 코너에서 손이 가는 건?",
+      "brands": [
+        {
+          "id": "b2544c49-4515-498d-b358-749a41aed5ff",
+          "slug": "새우깡",
+          "name": "새우깡",
+          "label": "새우깡"
+        },
+        {
+          "id": "108f28ed-859f-49e7-a5e8-83dc79cb96db",
+          "slug": "포카칩",
+          "name": "포카칩",
+          "label": "포카칩"
+        },
+        {
+          "id": "2ebfa288-ea06-4640-95c1-22bd0b4cb837",
+          "slug": "허니버터칩",
+          "name": "허니버터칩",
+          "label": "허니버터칩"
+        },
+        {
+          "id": "2ac37776-be31-4919-aa2d-7e3e24fc78b2",
+          "slug": "빈츠",
+          "name": "빈츠",
+          "label": "빈츠"
+        },
+        {
+          "id": "21d62bc7-85f8-4f28-a685-a35fdbbc23be",
+          "slug": "오징어땅콩",
+          "name": "오징어땅콩",
+          "label": "오징어땅콩"
+        }
+      ]
+    },
+    {
+      "key": "products-food-softdrinks",
+      "label": "탄산음료",
+      "question": "목마를 때 집어 드는 제로 음료는?",
+      "brands": [
+        {
+          "id": "30619b62-6205-45a1-864a-7289fa75837b",
+          "slug": "코카콜라-제로슈거",
+          "name": "코카콜라 제로슈거",
+          "label": "코카콜라 제로"
+        },
+        {
+          "id": "19b94014-1e7b-4db9-8fe6-8018bde4cfbd",
+          "slug": "펩시-제로슈거-라임향",
+          "name": "펩시 제로슈거 라임향",
+          "label": "펩시 제로 라임"
+        },
+        {
+          "id": "fe370102-c261-4228-aee5-deb474f98648",
+          "slug": "칠성사이다-제로",
+          "name": "칠성사이다 제로",
+          "label": "칠성사이다 제로"
+        },
+        {
+          "id": "9db8922c-de31-485c-a9fb-f6f58c32d119",
+          "slug": "밀키스-제로",
+          "name": "밀키스 제로",
+          "label": "밀키스 제로"
+        },
+        {
+          "id": "91c6c9b9-b700-4ebf-926a-b5cd872d9379",
+          "slug": "나랑드-사이다-제로",
+          "name": "나랑드 사이다 제로",
+          "label": "나랑드사이다 제로"
+        }
+      ]
+    },
+    {
+      "key": "software-entertainment-musicstreaming",
+      "label": "음악 앱",
+      "question": "출근길 플레이리스트는 어디서?",
+      "brands": [
+        {
+          "id": "f18dceea-43f1-48df-aff2-41f1554c3a9c",
+          "slug": "youtube-music-2",
+          "name": "YouTube Music",
+          "label": "유튜브 뮤직"
+        },
+        {
+          "id": "395e1508-d680-405f-aa3f-be52e5bef04c",
+          "slug": "spotify-2",
+          "name": "Spotify",
+          "label": "스포티파이"
+        },
+        {
+          "id": "bc91afb6-1d5f-4bbb-b1d6-2e3391d8ce8f",
+          "slug": "melon",
+          "name": "Melon",
+          "label": "멜론"
+        },
+        {
+          "id": "7d175677-76e6-4a08-87cf-0a12aac9ecfe",
+          "slug": "애플뮤직",
+          "name": "애플뮤직",
+          "label": "애플뮤직"
+        },
+        {
+          "id": "fd47bf91-02e7-400f-a6bc-c3c496a93910",
+          "slug": "지니뮤직",
+          "name": "지니뮤직",
+          "label": "지니뮤직"
+        }
+      ]
+    },
+    {
+      "key": "places-travel",
+      "label": "여행지",
+      "question": "이번 휴가, 떠나고 싶은 곳은?",
+      "brands": [
+        {
+          "id": "be239a1b-395a-43d6-b4bd-45a69209da7b",
+          "slug": "일본",
+          "name": "일본",
+          "label": "일본"
+        },
+        {
+          "id": "73721fd0-5804-4b1a-a840-008ae82800cd",
+          "slug": "베트남",
+          "name": "베트남",
+          "label": "베트남"
+        },
+        {
+          "id": "7a2778f5-1d30-436a-b991-551b03d49503",
+          "slug": "태국",
+          "name": "태국",
+          "label": "태국"
+        },
+        {
+          "id": "3ac3ce7a-c3e8-4344-9567-30ee1b39bea9",
+          "slug": "제주",
+          "name": "제주",
+          "label": "제주"
+        },
+        {
+          "id": "23b10a4d-d961-478f-88af-7896235b27f8",
+          "slug": "대만",
+          "name": "대만",
+          "label": "대만"
+        }
+      ]
+    },
+    {
+      "key": "products-electronics-phones",
+      "label": "스마트폰",
+      "question": "다음 폰으로 찜해 둔 건?",
+      "brands": [
+        {
+          "id": "d211c2ab-a7e0-4e22-8234-240383b218a0",
+          "slug": "삼성-갤럭시-s26-울트라",
+          "name": "삼성 갤럭시 S26 울트라",
+          "label": "갤럭시 S26 울트라"
+        },
+        {
+          "id": "98cfb8cc-b804-4a85-9057-b45eba297461",
+          "slug": "애플-아이폰-18-프로-맥스",
+          "name": "애플 아이폰 18 프로 맥스",
+          "label": "아이폰 18 프로 맥스"
+        },
+        {
+          "id": "16b3704e-e29d-4e12-9783-cb62316dcc7b",
+          "slug": "갤럭시-z플립8",
+          "name": "갤럭시 Z플립8",
+          "label": "갤럭시 Z플립8"
+        },
+        {
+          "id": "5cd0333a-7b60-4bb3-9dd3-302ab262959d",
+          "slug": "google-pixel-10a-2",
+          "name": "Google Pixel 10a",
+          "label": "픽셀 10a"
+        }
+      ]
+    },
+    {
+      "key": "products-electronics-audio",
+      "label": "이어폰",
+      "question": "귀에 꽂고 다니고 싶은 건?",
+      "brands": [
+        {
+          "id": "34f2c3df-b23c-4e5e-887f-d5d8c45401ba",
+          "slug": "apple-airpods-pro-3-2",
+          "name": "Apple AirPods Pro 3",
+          "label": "에어팟 프로 3"
+        },
+        {
+          "id": "704ad0eb-e443-42f2-8102-b62ccc6e1527",
+          "slug": "samsung-galaxy-buds-4-pro-2",
+          "name": "Samsung Galaxy Buds 4 Pro",
+          "label": "갤럭시 버즈4 프로"
+        },
+        {
+          "id": "28be2d3c-fa21-4db2-9608-7d94ad90fc5d",
+          "slug": "sony-wf-1000xm6-2",
+          "name": "Sony WF-1000XM6",
+          "label": "소니 WF-1000XM6"
+        },
+        {
+          "id": "a54e0b90-c72b-4aca-aa23-1977dffb9233",
+          "slug": "bose-quietcomfort-ultra-earbuds-2nd-gen-2",
+          "name": "Bose QuietComfort Ultra Earbuds (2nd Gen)",
+          "label": "보스 QC 울트라 이어버드"
+        },
+        {
+          "id": "7ab4a3f3-bfc8-4dd5-9cfc-a694e519b582",
+          "slug": "샥즈-오픈런-프로-2",
+          "name": "샥즈 오픈런 프로 2",
+          "label": "샥즈 오픈런 프로 2"
+        }
+      ]
+    }
+  ]
+}

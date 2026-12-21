@@ -5,21 +5,21 @@
 See: .planning/PROJECT.md (updated 2026-12-21)
 
 **Core value:** 내 브랜드 취향이 어느 AI의 실제 언급 패턴과 가장 닮았는지, GenRank.com 데이터로 근거를 보여주며 공유하고 싶은 결과로 돌려준다.
-**Current focus:** Phase 2 — 카테고리 확정
+**Current focus:** Phase 3 — 데이터 파이프라인
 
 ## Current Position
 
-Phase: 2 of 7 (카테고리 확정)
-Plan: 0 of 1 in current phase
+Phase: 3 of 7 (데이터 파이프라인)
+Plan: 0 of 2 in current phase
 Status: Ready to plan
-Last activity: 2026-12-21 — Phase 1 complete (API 원본·필드 구조 확인)
+Last activity: 2026-12-21 — Phase 2 complete (카테고리 10개 확정)
 
-Progress: [█░░░░░░░░░] 14%
+Progress: [███░░░░░░░] 29%
 
 ## Performance Metrics
 
 **Velocity:**
-- Total plans completed: 1
+- Total plans completed: 2
 - Average duration: -
 - Total execution time: 0 hours
 
@@ -38,6 +38,7 @@ Progress: [█░░░░░░░░░] 14%
 Decisions are logged in PROJECT.md Key Decisions table.
 
 - [Phase 1]: 유형 키는 provider 기반 고정 키, 주차는 일요일 날짜(meta.week_start), 선택지 브랜드는 수동 고정 + pin, 탐색 원본은 미커밋
+- [Phase 2]: 10개 카테고리(카페·OTT·쇼핑앱·라면·과자·탄산·음악앱·여행지·스마트폰·이어폰), share 분모=선택지 합, 스무딩은 Phase 4 결정
 
 ### Pending Todos
 
@@ -56,5 +57,5 @@ None yet.
 ## Session Continuity
 
 Last session: 2026-12-21
-Stopped at: Phase 1 complete, ready for Phase 2
+Stopped at: Phase 2 complete, ready for Phase 3
 Resume file: None
