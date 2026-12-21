@@ -1,0 +1,58 @@
+// 공유 미리보기 이미지: /og/home.png, /og/c-<카테고리키>.png, /og/ai-<AI키>.png
+// .png 주소로 정적 생성해야 Vercel 이 리다이렉트 없이 image/png 로 내보낸다
+// (확장자 없는 opengraph-image 파일은 trailingSlash 리다이렉트 + application/octet-stream 이 됨)
+import data from '@/data/genrank.json';
+import { slimData, surfaceFavorites, topBrandBySurface } from '@/lib/guide';
+import { TYPES, TYPE_KEYS, josa } from '@/lib/site';
+import { ogImage } from '@/lib/og';
+
+export const dynamic = 'force-static';
+export const dynamicParams = false;
+
+const slim = slimData(data);
+
+export function generateStaticParams() {
+  return [
+    { file: 'home.png' },
+    ...slim.categories.map((c) => ({ file: `c-${c.key}.png` })),
+    ...TYPE_KEYS.map((k) => ({ file: `ai-${k}.png` })),
+  ];
+}
+
+function spec(file) {
+  const name = file.replace(/\.png$/, '');
+  if (name === 'home') {
+    const cafe = { ...slim, categories: slim.categories.filter((c) => c.key === 'places-cafes') };
+    return {
+      title: '같은 질문에도 AI마다 답이 달라요',
+      rows: slim.surfaces.map((s) => ({ ai: s, left: TYPES[s].name, right: surfaceFavorites(cafe, s, { choicesOnly: true })[0]?.brand.label ?? '' })),
+      note: '“카페 어디가 좋아?”',
+    };
+  }
+  if (name.startsWith('c-')) {
+    const c = slim.categories.find((x) => x.key === name.slice(2));
+    if (!c) return null;
+    return {
+      title: `${c.label} 추천, 어느 AI에게 물어볼까`,
+      rows: topBrandBySurface(slim, c).map((t) => ({ ai: t.surface, left: TYPES[t.surface].name, right: t.brand.label })),
+      note: 'AI마다 가장 자주 꺼낸 이름',
+    };
+  }
+  if (name.startsWith('ai-')) {
+    const key = name.slice(3);
+    if (!TYPES[key]) return null;
+    return {
+      title: `${josa(TYPES[key].name, '이가')} 유독 자주 꺼내는 이름`,
+      rows: surfaceFavorites(slim, key, { choicesOnly: true }).slice(0, 5).map((f) => ({ ai: key, left: f.category.label, right: `${f.brand.label} ${f.lift.toFixed(1)}배` })),
+      note: '6개 AI 평균 대비',
+    };
+  }
+  return null;
+}
+
+export async function GET(_req, { params }) {
+  const { file } = await params;
+  const s = spec(file);
+  if (!s) return new Response('Not found', { status: 404 });
+  return ogImage({ ...s, week: data.week });
+}
