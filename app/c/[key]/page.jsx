@@ -8,9 +8,11 @@ import AskAI from '@/components/AskAI';
 import { sourceSummary, typeName } from '@/lib/sources';
 import { TYPES, CALC_NOTE, formatWindow, josa } from '@/lib/site';
 import CategoryPicker from './CategoryPicker';
+import { listBrands, brandPathMap } from '@/lib/brands';
 
 const slim = slimData(data);
 const byKey = Object.fromEntries(slim.categories.map((c) => [c.key, c]));
+const brandPaths = brandPathMap(listBrands(slim));
 
 export const dynamicParams = false;
 export function generateStaticParams() {
@@ -48,7 +50,7 @@ export default async function CategoryPage({ params }) {
   const answers = c.pool.map((b) => ({ b, g: categoryGuide(slim, c, b.id) })).filter((x) => x.g);
   const answerRow = ({ b, g }) => (
     <li key={b.id} className="ans">
-      <a className="ans-brand" href={b.url} target="_blank" rel="noopener">{b.label}</a>
+      <span className="ans-brand"><Link href={brandPaths[b.id]}>{b.label}</Link> <a href={b.url} target="_blank" rel="noopener" className="ans-src">GenRank</a></span>
       <span className="ans-ai">
         {g.noData ? <span className="muted">이번 기간 언급 없음</span>
           : g.even ? <span className="muted">어느 AI든 비슷</span>
@@ -78,7 +80,7 @@ export default async function CategoryPage({ params }) {
           이번 기간({formatWindow(c.window) || '최근 4주'})에는 이 카테고리의 AI 답변 데이터가 없어요. 고를 수는 있지만 AI끼리 견줄 근거가 없어서, 다음 주 갱신 뒤 다시 확인해 주세요.
         </p>
       )}
-      <CategoryPicker category={c} surfaces={slim.surfaces} />
+      <CategoryPicker category={c} surfaces={slim.surfaces} brandPaths={Object.fromEntries(c.pool.map((b) => [b.id, brandPaths[b.id]]))} />
 
       {hasData(c) && (
         <section aria-labelledby="answers-title">

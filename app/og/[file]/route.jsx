@@ -5,12 +5,14 @@ import data from '@/data/genrank.json';
 import { slimData, surfaceFavorites, topBrandBySurface } from '@/lib/guide';
 import { TYPES, TYPE_KEYS, josa } from '@/lib/site';
 import { ogImage } from '@/lib/og';
+import { listBrands } from '@/lib/brands';
 import { soloBrands, biggestGaps } from '@/lib/findings';
 
 export const dynamic = 'force-static';
 export const dynamicParams = false;
 
 const slim = slimData(data);
+const brands = listBrands(slim);
 
 export function generateStaticParams() {
   return [
@@ -19,6 +21,7 @@ export function generateStaticParams() {
     { file: 'findings.png' },
     ...slim.categories.map((c) => ({ file: `c-${c.key}.png` })),
     ...TYPE_KEYS.map((k) => ({ file: `ai-${k}.png` })),
+    ...brands.map((b) => ({ file: `b-${b.key}.png` })),
   ];
 }
 
@@ -56,6 +59,16 @@ function spec(file) {
       title: `${c.label} 추천, 어느 AI에게 물어볼까`,
       rows: topBrandBySurface(slim, c).map((t) => ({ ai: t.surface, left: TYPES[t.surface].name, right: t.brand.label })),
       note: 'AI마다 가장 자주 꺼낸 이름',
+    };
+  }
+  if (name.startsWith('b-')) {
+    const b = brands.find((x) => x.key === name.slice(2));
+    if (!b) return null;
+    const { category: c, guide: g } = b.entries[0];
+    return {
+      title: `${josa(b.label, '을를')} 좋아한다면 어느 AI에게?`,
+      rows: g.order.map((s) => ({ ai: s, left: TYPES[s].name, right: `${Math.round(g.shares[s] * 100)}%` })),
+      note: `${c.label} 언급 가운데 ${b.label}의 비중`,
     };
   }
   if (name.startsWith('ai-')) {
