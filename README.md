@@ -11,11 +11,23 @@
 > AI 답변에 자주 등장하는 정도를 비교한 것이며, 품질이나 판매 순위가 아닙니다.
 > 언급 비중과 "맞는 정도"는 GenRank.com의 공개 데이터로 이 서비스가 직접 계산한 값으로, GenRank.com의 공식 지표가 아닙니다.
 
+## 누가, 언제 여나
+
+AI에게 일상 추천을 물어보기 **직전**, 어느 AI 앱을 열지 정하는 순간에 씁니다. 홈 첫 화면 "[이럴 때 열어 보세요](https://which-ai-to-ask.vercel.app/#moments-title)"에 그대로 있습니다 (결과는 매주 데이터로 다시 계산).
+
+| 사람과 순간 | AI에게 하려는 질문 | 이 서비스의 답 (2026년 12월 20일 주) |
+|---|---|---|
+| 밤 11시, 편의점 가기 전 자취생 | "야식 라면 뭐 먹지?" | 평소 신라면파라면 [**네이버 AI탭**](https://which-ai-to-ask.vercel.app/b/2513eb23/)에게: 네이버 AI탭 답변의 라면 언급 중 24%가 신라면, 6개 AI 평균의 1.7배 |
+| 올리브영 가기 전날 밤, 선크림이 떨어진 사람 | "순한 선크림 추천해 줘" | 구달 어성초를 써 왔다면 [**Gemini**](https://which-ai-to-ask.vercel.app/b/50a882bc/)에게: 23%, 평균의 1.7배 |
+| 연차 이틀 붙여 쓸 곳을 찾는 직장인 | "이번 휴가 어디 갈까?" | 제주가 늘 끌린다면 [**ChatGPT**](https://which-ai-to-ask.vercel.app/b/3ac3ce7a/)에게: 17%, 평균의 1.7배 |
+
+답 옆 **묻기** 버튼을 누르면 그 질문을 복사하고 그 AI를 새 탭으로 엽니다. 매주 월요일 측정이 바뀌면 [내 길잡이](https://which-ai-to-ask.vercel.app/me/)가 "물어볼 AI가 바뀐 곳"을 알려 주므로, 다음 질문 전에 다시 엽니다.
+
 ## 바로 실행
 
 ```bash
 npm install && npm run dev   # http://localhost:3000 — 저장된 data/ 사용, API 키 필요 없음
-npm test                     # 단위 테스트 66개
+npm test                     # 단위 테스트 69개
 npm run build                # 정적 사이트 → out/
 ```
 
@@ -66,6 +78,7 @@ on:
 | 핵심 결과를 GenRank.com API로 만든다 | 아무 카테고리, 예: [/c/products-food-instant](https://which-ai-to-ask.vercel.app/c/products-food-instant/) | 수집 [`scripts/fetch-genrank.mjs`](scripts/fetch-genrank.mjs) → 원본 [`data/raw/`](data/raw) → 가공 [`data/genrank.json`](data/genrank.json) → 계산 [`lib/guide.js` 62행 `categoryGuide`](lib/guide.js#L62) |
 | 고른 브랜드에 따라 결과가 달라진다 | 라면에서 신라면 → "네이버 AI탭", 불닭볶음면 → "ChatGPT", 짜파게티 → "Claude". 카테고리 페이지마다 **"브랜드별로 물어볼 AI"** 목록에 모든 브랜드의 결과와 묻기 링크가 미리 들어 있어, 누르지 않아도 첫 HTML에서 보입니다 (예: [/c/products-food-instant](https://which-ai-to-ask.vercel.app/c/products-food-instant/)) | 정적 생성 [`app/c/%5Bkey%5D/page.jsx`](app/c/%5Bkey%5D/page.jsx) (`categoryGuide`를 빌드 때 브랜드마다 실행), 계산 [`lib/guide.js` 62행](lib/guide.js#L62), 테스트 [`test/guide.test.mjs`](test/guide.test.mjs) |
 | 결과를 보고 바로 할 일을 화면에서 잇는다 (AI에게 질문 넘기기) | 답 아래 **"○○에서 묻기"** 버튼: 질문 복사 + 그 AI를 새 탭으로 열기, 나머지 5개 AI 버튼 ([스크린샷](docs/screenshots/07-ask.png)) | 링크 생성 [`lib/ask.js` 34행 `askLink`](lib/ask.js#L34) (`chatgpt.com/?q=`, `claude.ai/new?q=`, `google.com/search?q=`, `search.naver.com/search.naver?query=`), 버튼 [`components/AskAI.jsx`](components/AskAI.jsx), 테스트 [`test/ask.test.mjs`](test/ask.test.mjs) |
+| 쓰는 사람과 여는 순간 | 홈 "이럴 때 열어 보세요": 밤 11시 편의점 가기 전 자취생(신라면 → 네이버 AI탭), 올리브영 가기 전날 밤(구달 어성초 → Gemini), 연차 휴가지를 찾는 직장인(제주 → ChatGPT) | [`lib/moments.js`](lib/moments.js), 테스트 [`test/moments.test.mjs`](test/moments.test.mjs) |
 | 다시 찾아올 이유 | 새 측정 주가 반영되면 [/me](https://which-ai-to-ask.vercel.app/me/)에서 "물어볼 AI가 바뀐 곳 N개" | [`lib/changes.js`](lib/changes.js), 테스트 [`test/changes.test.mjs`](test/changes.test.mjs) |
 | 데이터에서 찾은 사실과 근거 | [/findings](https://which-ai-to-ask.vercel.app/findings/) (예: 지니뮤직을 Claude 19번, ChatGPT 0번) | [`lib/findings.js` 138행 `buildFindings`](lib/findings.js#L138), 테스트 [`test/findings.test.mjs`](test/findings.test.mjs) |
 | GenRank.com 데이터 + 게임 | [/play](https://which-ai-to-ask.vercel.app/play/) 주간 퀴즈 "이 답은 어느 AI가 했을까?": 측정 주차를 씨앗으로 매주 새 5문제, 정답마다 언급 횟수 근거와 GenRank.com 링크, 결과를 🟩🟥 칸으로 공유 ([스크린샷](docs/screenshots/09-play.png)) | 문제 생성 [`lib/quiz.js`](lib/quiz.js) (동점·근소한 차이·표본 적은 문제는 내지 않음), 화면 [`app/play/PlayClient.jsx`](app/play/PlayClient.jsx), 테스트 [`test/quiz.test.mjs`](test/quiz.test.mjs) |
@@ -136,7 +149,7 @@ GenRank.com은 매주 6개 AI 서비스에 같은 질문을 하고 답변에 나
 
 **바로 묻기** ([`lib/ask.js`](lib/ask.js), 테스트 [`test/ask.test.mjs`](test/ask.test.mjs)): 고른 브랜드로 "스타벅스를 좋아하는 사람에게 맞는 카페 추천해 줘." 같은 질문을 만들고, 누를 때마다 클립보드에 복사한 뒤 AI를 엽니다. ChatGPT·Claude는 질문을 채운 채로, 구글·네이버는 그 질문의 검색 결과(AI 개요·AI 브리핑)로 열고, 주소로 질문을 넘길 수 없는 Gemini·네이버 AI탭은 붙여 넣기·AI탭 누르기를 안내합니다.
 
-**누가, 언제 쓰나**: 카페·라면·선크림처럼 일상 추천을 AI에게 물어보려는 사람이, 어느 AI를 열지 고민되는 그 순간에 엽니다. 브랜드 하나를 누르면 그 취향을 가장 자주 꺼내는 AI를 알려 주고, 그 AI에 질문을 넘겨 줍니다.
+**누가, 언제 쓰나**: 위 [누가, 언제 여나](#누가-언제-여나) 참고. AI에게 일상 추천을 묻기 직전, 어느 AI를 열지 고민되는 순간에 엽니다.
 
 로그인과 서버가 없습니다. 고른 취향은 브라우저(localStorage)와 공유 링크에만 남습니다.
 

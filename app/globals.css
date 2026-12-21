@@ -467,3 +467,14 @@ button { font: inherit; color: inherit; }
 .brand .bar { grid-template-columns: 6.5rem 1fr 4.6rem; }
 .brand .bar-rate { white-space: nowrap; }
 .chips a .muted, .chips button .muted { margin-left: .3em; }
+
+/* ── 홈: 이 서비스를 여는 순간 ── */
+.moments { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
+.moment { display: grid; grid-template-columns: minmax(0, 1fr) auto; column-gap: .75rem; padding: .95rem 0; border-bottom: 1px solid var(--line); }
+.moment > p { grid-column: 1; margin: 0; }
+.moment .ask-mini { grid-column: 2; grid-row: 1 / span 4; align-self: center; }
+.moment-who { font-size: var(--step--1); color: var(--ink-2); }
+.moment-ask { font-weight: 700; margin: .15rem 0 .35rem; }
+.moment-answer { font-size: var(--step-1); font-weight: 700; line-height: 1.4; }
+.moment-answer .mark { text-decoration: none; }
+.moment-why { margin-top: .3rem !important; }
