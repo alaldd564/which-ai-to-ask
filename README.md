@@ -7,7 +7,7 @@
 ![휴대폰 화면: 홈, AI 눈으로 본 우리 동네(광화문역 지도), 지금 있는 곳 결과, 받은 답 점검](docs/screenshots/00-phones.png)
 
 - 배포 주소: **https://which-ai-to-ask.vercel.app**
-- 시연 영상: **https://www.youtube.com/watch?v=BeH6dDFEoNA** (8분 11초, 실제 배포 사이트 녹화)
+- 시연 영상: **https://www.youtube.com/watch?v=chtj5S40clY** (7분 50초, 실제 배포 사이트 녹화: 내 주변 지도·동네 질문·답 점검 포함)
 - 데이터: [GenRank.com](https://www.genrank.com/ko-kr) API v2 (`/runs`, `/models`, `/categories/{key}/matrix`, `/categories/{key}/graph`, 동네 질문 `/questions/places-cafes--{지역}/results`, 매주 월요일 자동 갱신) + 지도 [OpenStreetMap](https://www.openstreetmap.org/copyright) Overpass API + 휴대폰 위치
 - GenRank.com 개발·영상 공모전 2027 개발 트랙 출품작 (1인)
 
