@@ -7,6 +7,7 @@
 // - 모든 호출·검증이 성공했을 때만 파일 교체. 실패하면 기존 data/ 그대로 두고 exit 1
 // - 가공 결과가 이전과 같으면(fetchedAt 제외) 아무 파일도 바꾸지 않음 → 빈 갱신 커밋 방지
 // - 키는 출력·저장하지 않음
+// - 매 실행 결과(성공·변경 없음·실패와 오류 종류)를 data/status.json 에 남긴다 → 화면에서 갱신 실패를 알린다
 
 import { mkdir, readFile, writeFile, rename } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
@@ -17,6 +18,7 @@ const BASE = 'https://www.genrank.com/api/v2';
 const CONFIG_PATH = path.join('config', 'categories.json');
 const RAW_DIR = path.join('data', 'raw');
 const OUT_PATH = path.join('data', 'genrank.json');
+const STATUS_PATH = path.join('data', 'status.json');
 const EXPLORE_DIR = path.join(RAW_DIR, '_explore'); // gitignore: 전체 목록은 공개 저장소에 올리지 않음
 const GAP_MS = Number(process.env.GENRANK_GAP_MS ?? 2500);
 const MAX_RETRY = 4;
@@ -30,7 +32,10 @@ const sleep = (ms) => new Promise((r) => setTimeout(r, ms));
 let lastCall = 0;
 let calls = 0;
 
-class QuotaError extends Error {}
+class QuotaError extends Error { code = 'QUOTA_EXCEEDED'; }
+class ApiError extends Error {
+  constructor(message, code) { super(message); this.code = code; }
+}
 
 async function get(route, params = []) {
   const url = new URL(BASE + route);
@@ -38,6 +43,7 @@ async function get(route, params = []) {
   for (const [k, v] of params) url.searchParams.append(k, String(v));
   const label = url.pathname.replace('/api/v2', '');
 
+  let lastCode = 'NETWORK';
   for (let attempt = 1; attempt <= MAX_RETRY; attempt++) {
     const wait = lastCall + GAP_MS - Date.now();
     if (wait > 0) await sleep(wait);
@@ -49,6 +55,7 @@ async function get(route, params = []) {
       res = await fetch(url, { headers: { Authorization: `Bearer ${KEY}` } });
     } catch (err) {
       console.warn(`  네트워크 오류 ${label}: ${err.message} (${attempt}/${MAX_RETRY})`);
+      lastCode = 'NETWORK';
       await sleep(5000 * attempt);
       continue;
     }
@@ -59,19 +66,20 @@ async function get(route, params = []) {
     console.log(`${res.status} ${label}${stale ? ` (stale ${stale})` : ''} · 일 잔여 ${res.headers.get('x-quota-remaining') ?? '-'}`);
 
     if (res.ok) {
-      if (!body) throw new Error(`${label}: JSON 아님`);
+      if (!body) throw new ApiError(`${label}: JSON 아님`, 'BAD_RESPONSE');
       return body;
     }
     if (res.status === 429 && body?.code === 'QUOTA_EXCEEDED') throw new QuotaError(`쿼터 소진: ${body.error}`);
     if (res.status === 429 || res.status === 503 || res.status >= 500) {
       const secs = Number(res.headers.get('retry-after') ?? body?.retry_after_seconds ?? 20 * attempt);
       console.warn(`  ${res.status} ${body?.code ?? ''} → ${secs}초 대기 후 재시도 (${attempt}/${MAX_RETRY})`);
+      lastCode = body?.code || `HTTP_${res.status}`;
       await sleep(secs * 1000 + 500);
       continue;
     }
-    throw new Error(`${res.status} ${body?.code ?? ''} ${label}: ${body?.error ?? text.slice(0, 200)}`);
+    throw new ApiError(`${res.status} ${body?.code ?? ''} ${label}: ${body?.error ?? text.slice(0, 200)}`, body?.code || `HTTP_${res.status}`);
   }
-  throw new Error(`재시도 초과: ${label}`);
+  throw new ApiError(`재시도 초과: ${label}`, lastCode);
 }
 
 async function readJson(p) {
@@ -111,14 +119,20 @@ async function main() {
   }
 
   // 2) 가공·검증 — 실패하면 throw (기존 파일 유지)
-  const { data, warnings } = buildGenrankData({ config, runs, models, matrices, fetchedAt: new Date().toISOString(), topN: TOP_N });
+  let built;
+  try {
+    built = buildGenrankData({ config, runs, models, matrices, fetchedAt: new Date().toISOString(), topN: TOP_N });
+  } catch (err) {
+    throw new ApiError(`검증 실패: ${err.message}`, 'VALIDATION');
+  }
+  const { data, warnings } = built;
   for (const w of warnings) console.warn(`  경고: ${w}`);
 
   // 3) 변경 없으면 그대로 둔다
   const prev = await readJson(OUT_PATH);
   if (sameContent(prev, data)) {
     console.log(`변경 없음 (주차 ${data.week}) — 파일을 바꾸지 않았습니다. 호출 ${calls}회`);
-    return;
+    return { week: data.week, changed: false };
   }
 
   // 4) 저장
@@ -128,10 +142,25 @@ async function main() {
   for (const [key, m] of Object.entries(matrices)) await writeAtomic(path.join(RAW_DIR, `matrix-${key}.json`), m);
   await writeAtomic(OUT_PATH, data);
   console.log(`저장 완료: ${OUT_PATH} (주차 ${data.week}, 카테고리 ${data.categories.length}개, 호출 ${calls}회)${prev ? ` · 이전 주차 ${prev.week}` : ''}`);
+  return { week: data.week, changed: true };
 }
 
-main().catch((err) => {
+/** 실행 결과 기록. 키·원문 오류 메시지는 남기지 않고 오류 종류(code)만 남긴다 */
+async function writeStatus(result) {
+  const prev = await readJson(STATUS_PATH);
+  const shown = (await readJson(OUT_PATH))?.week ?? null;
+  const now = new Date().toISOString();
+  const status = result.ok
+    ? { checkedAt: now, ok: true, changed: result.changed, dataWeek: shown, lastSuccessAt: now, calls }
+    : { checkedAt: now, ok: false, code: result.code, dataWeek: shown, lastSuccessAt: prev?.lastSuccessAt ?? null, calls };
+  await writeAtomic(STATUS_PATH, status);
+}
+
+main().then(async (r) => {
+  if (r) await writeStatus({ ok: true, changed: r.changed });
+}).catch(async (err) => {
   console.error(`실패: ${err.message}`);
+  if (KEY) await writeStatus({ ok: false, code: /^[A-Z0-9_]{2,40}$/.test(err.code ?? '') ? err.code : 'UNKNOWN' }).catch(() => {});
   console.error(existsSync(OUT_PATH) ? `기존 ${OUT_PATH} 를 그대로 유지합니다.` : `${OUT_PATH} 가 아직 없습니다.`);
   process.exit(1);
 });

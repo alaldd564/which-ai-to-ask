@@ -48,18 +48,22 @@ export default function CategoryPicker({ category, surfaces }) {
           <>
             <p className="answer-line">
               {josa(guide.brand.label, '을를')} 좋아한다면{' '}
-              {guide.even ? (
+              {guide.noData ? (
+                <>이번 기간에는 <strong>어느 AI도 언급하지 않았어요</strong>.</>
+              ) : guide.even ? (
                 <>어느 AI에게 물어도 <strong>비슷하게</strong> 나와요.</>
               ) : (
                 <><span key={guide.ask} className="mark mark-sweep" data-ai={guide.ask}>{TYPES[guide.ask].name}</span>에게 물어보세요.</>
               )}
             </p>
             <p className="small muted answer-why">
-              {guide.even
+              {guide.noData
+                ? `최근 4주 답변에 ${josa(guide.brand.label, '이가')} 한 번도 나오지 않아 AI끼리 견줄 근거가 없어요. 다른 브랜드를 골라 보거나 다음 주 갱신 뒤 다시 확인해 주세요.`
+                : guide.even
                 ? `가장 많이 언급한 ${TYPES[guide.ask].name}도 6개 AI 평균과 큰 차이가 없어요.`
                 : `${TYPES[guide.ask].name} 답변에서 ${category.label} 언급의 ${pct(guide.shares[guide.ask])}가 ${wasIt(guide.brand.label)}. 6개 AI 평균보다 ${guide.lift.toFixed(1)}배 많아요.`}
             </p>
-            <ol className="bars" aria-label={`${josa(guide.brand.label, '을를')} 언급한 비중, AI별`}>
+            {!guide.noData && <ol className="bars" aria-label={`${josa(guide.brand.label, '을를')} 언급한 비중, AI별`}>
               {guide.order.map((s) => (
                 <li key={s} className="bar" data-top={String(s === guide.ask && !guide.even)}>
                   <span className="bar-name">{TYPES[s].name}</span>
@@ -69,7 +73,7 @@ export default function CategoryPicker({ category, surfaces }) {
                   <span className="bar-rate">{pct(guide.shares[s])}</span>
                 </li>
               ))}
-            </ol>
+            </ol>}
             <AskAI prompt={askPrompt(category.label, guide.brand.label)} primary={guide.even ? null : guide.ask} />
             <p className="answer-next small">
               내 길잡이에 저장했어요 ({total}개).{' '}

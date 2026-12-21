@@ -1,6 +1,7 @@
 # 매주 GenRank.com API 데이터를 새로 받아 저장하고, 바뀐 게 있으면 main 에 반영한다 (Vercel 이 자동 재배포).
 # - 키는 저장소 Secrets 의 GENRANK_API_KEY 에서만 읽는다 (코드·로그에 남기지 않음)
-# - 받기·검증이 하나라도 실패하면 기존 data/ 를 그대로 두고 실패로 끝난다
+# - 받기·검증이 하나라도 실패하면 기존 data/ 를 그대로 두고, 실패 기록(data/status.json)만 반영한 뒤 실패로 끝난다
+#   (사이트가 "이번 주 갱신에 실패해 지난 데이터를 보여 준다"고 화면에 알린다)
 # - 브랜치 규칙: chore/BE/Batch/weekly-data-update-<주차> 브랜치 → PR → 병합
 # 필요한 저장소 설정: Settings → Actions → General → "Allow GitHub Actions to create and approve pull requests"
 name: 주간 데이터 갱신
@@ -38,6 +39,8 @@ jobs:
         run: npm test
 
       - name: GenRank.com API 데이터 받기
+        id: fetch
+        continue-on-error: true
         env:
           GENRANK_API_KEY: ${{ secrets.GENRANK_API_KEY }}
         run: npm run fetch
@@ -66,14 +69,22 @@ jobs:
           GH_TOKEN: ${{ github.token }}
           WEEK: ${{ steps.diff.outputs.week }}
         run: |
-          BRANCH="chore/BE/Batch/weekly-data-update-${WEEK}-${GITHUB_RUN_NUMBER}"
+          if [ "${{ steps.fetch.outcome }}" = "success" ]; then KIND=update; else KIND=status; fi
+          BRANCH="chore/BE/Batch/weekly-data-${KIND}-${WEEK}-${GITHUB_RUN_NUMBER}"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
           git switch -c "$BRANCH"
           git add data/
-          git commit -m "chore: update GenRank.com data for week ${WEEK}"
+          if [ "$KIND" = "update" ]; then MSG="chore: update GenRank.com data for week ${WEEK}"; else MSG="chore: record failed GenRank.com update (showing week ${WEEK})"; fi
+          git commit -m "$MSG"
           git push -u origin "$BRANCH"
           gh pr create --base main --head "$BRANCH" \
-            --title "chore: GenRank.com 주간 데이터 갱신 (${WEEK} 주)" \
-            --body "GitHub Actions 주간 갱신. GenRank.com API v2 측정 주차 ${WEEK} 데이터로 \`data/\`를 갱신했습니다. 테스트와 정적 빌드를 통과했습니다."
+            --title "chore: GenRank.com 주간 데이터 확인 (${KIND}, ${WEEK} 주)" \
+            --body "GitHub Actions 주간 갱신. 결과는 \`data/status.json\`(성공/실패, 오류 종류)에 기록했습니다. 화면 데이터 주차: ${WEEK}. 테스트와 정적 빌드를 통과했습니다."
           gh pr merge "$BRANCH" --merge --delete-branch
+
+      - name: 받기 실패면 작업을 실패로 표시
+        if: steps.fetch.outcome != 'success'
+        run: |
+          echo "GenRank.com API 받기 실패: 기존 데이터를 유지하고 실패 기록만 반영했습니다"
+          exit 1

@@ -2,7 +2,7 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import data from '@/data/genrank.json';
 import SourceNote from '@/components/SourceNote';
-import { slimData, topBrandBySurface, poolShares } from '@/lib/guide';
+import { slimData, topBrandBySurface, poolShares, hasData } from '@/lib/guide';
 import { TYPES, CALC_NOTE, formatWindow, josa } from '@/lib/site';
 import CategoryPicker from './CategoryPicker';
 
@@ -53,6 +53,11 @@ export default async function CategoryPage({ params }) {
         내가 좋아하는 브랜드를 고르면, 그 브랜드를 가장 자주 언급하는 AI를 알려 드려요.
       </p>
 
+      {!hasData(c) && (
+        <p className="notice-inline" role="status">
+          이번 기간({formatWindow(c.window) || '최근 4주'})에는 이 카테고리의 AI 답변 데이터가 없어요. 고를 수는 있지만 AI끼리 견줄 근거가 없어서, 다음 주 갱신 뒤 다시 확인해 주세요.
+        </p>
+      )}
       <CategoryPicker category={c} surfaces={slim.surfaces} />
 
       <section aria-labelledby="leaders-title">

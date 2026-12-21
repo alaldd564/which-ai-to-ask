@@ -80,15 +80,21 @@ export default function MeClient({ slim }) {
     if (!cardRef.current) return;
     setSaving(true);
     try {
-      const { toPng } = await import('html-to-image');
-      const url = await toPng(cardRef.current, { pixelRatio: 2, backgroundColor: '#ffffff', cacheBust: true });
+      // 느린 기기에서 멈춘 것처럼 보이지 않게 12초가 넘으면 포기하고 안내한다
+      const timeout = new Promise((_, reject) => setTimeout(() => reject(new Error('timeout')), 12000));
+      const url = await Promise.race([
+        import('html-to-image').then(({ toPng }) => toPng(cardRef.current, { pixelRatio: 2, backgroundColor: '#ffffff', cacheBust: true })),
+        timeout,
+      ]);
       const a = document.createElement('a');
       a.href = url;
       a.download = `which-ai-${result.top}.png`;
       a.click();
       setToast('길잡이 카드 이미지를 저장했어요.');
-    } catch {
-      setToast('이미지를 만들지 못했어요. 화면을 캡처해서 저장해 주세요.');
+    } catch (err) {
+      setToast(err?.message === 'timeout'
+        ? '이미지를 만드는 데 너무 오래 걸려서 멈췄어요. 잠시 뒤 다시 누르거나 화면을 캡처해 주세요.'
+        : '이미지를 만들지 못했어요. 화면을 캡처해서 저장해 주세요.');
     } finally {
       setSaving(false);
     }
@@ -158,7 +164,7 @@ export default function MeClient({ slim }) {
       <div className="actions">
         <button type="button" className="btn" onClick={share}>길잡이 공유하기</button>
         <button type="button" className="btn btn-ghost" onClick={saveImage} disabled={saving}>
-          {saving ? '이미지 만드는 중' : '이미지로 저장'}
+          {saving ? '이미지 만드는 중…' : '이미지로 저장'}
         </button>
       </div>
       <p className="toast" role="status" aria-live="polite">{toast}</p>
@@ -189,10 +195,12 @@ export default function MeClient({ slim }) {
                   {item ? (
                     <span className="guide-ans">
                       <a href={item.guide.brand.url} target="_blank" rel="noopener" className="guide-brand">{item.guide.brand.label}</a>
-                      {item.guide.even
+                      {item.guide.noData
+                        ? <span className="muted"> · 이번 기간 언급 없음</span>
+                        : item.guide.even
                         ? <span className="muted"> · 어느 AI든 비슷</span>
                         : <> · <span className="mark" data-ai={item.guide.ask}>{name(item.guide.ask)}</span>에게</>}
-                      <AskAI compact prompt={askPrompt(c.label, item.guide.brand.label)} primary={item.guide.ask} />
+                      {!item.guide.noData && <AskAI compact prompt={askPrompt(c.label, item.guide.brand.label)} primary={item.guide.ask} />}
                     </span>
                   ) : (
                     <Link href={`/c/${c.key}/`} className="guide-todo">고르기</Link>
