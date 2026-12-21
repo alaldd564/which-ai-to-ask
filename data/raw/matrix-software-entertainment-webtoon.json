@@ -1,0 +1,493 @@
+{
+  "meta": {
+    "api_version": "v2",
+    "language": "ko",
+    "scope": "national",
+    "region_id": null,
+    "methodology_version": "7.2",
+    "week_start": "2026-12-20",
+    "measured_at": null,
+    "generated_at": "2026-12-21T07:47:24.918Z"
+  },
+  "category": {
+    "key": "software-entertainment-webtoon",
+    "name_ko": "웹툰 및 웹소설 플랫폼",
+    "name_en": "Webtoon & Web Novel Platforms",
+    "level": 3,
+    "geo_mode": null
+  },
+  "window": {
+    "from_week": "2026-11-29",
+    "to_week": "2026-12-20"
+  },
+  "surfaces": [
+    {
+      "model_id": "openai/gpt-6-luna",
+      "name": "GPT-6 Luna",
+      "role": "scored",
+      "weight": 25
+    },
+    {
+      "model_id": "serpapi/naver-ai-overview",
+      "name": "Naver AI Briefing",
+      "role": "scored",
+      "weight": 23
+    },
+    {
+      "model_id": "anthropic/claude-haiku-5.5",
+      "name": "Claude Haiku 5.5",
+      "role": "scored",
+      "weight": 19
+    },
+    {
+      "model_id": "google/gemini-3.5-flash-lite",
+      "name": "Gemini 3.5 Flash-Lite",
+      "role": "scored",
+      "weight": 16
+    },
+    {
+      "model_id": "serpapi/google-ai-overview",
+      "name": "Google AI Overviews",
+      "role": "scored",
+      "weight": 9
+    },
+    {
+      "model_id": "serpapi/naver-ai-mode",
+      "name": "Naver AI Tab",
+      "role": "scored",
+      "weight": 8
+    }
+  ],
+  "rows": [
+    {
+      "id": "8c51f06b-c05d-46fc-a1e3-e82a25f45565",
+      "slug": "카카오페이지",
+      "name": "카카오페이지",
+      "rank": 1,
+      "pinned": true,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 28,
+          "mentions": 19
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 28,
+          "mentions": 25
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 28,
+          "mentions": 24
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 28,
+          "mentions": 27
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 28,
+          "mentions": 24
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 28,
+          "mentions": 22
+        }
+      ],
+      "total": {
+        "trials": 168,
+        "mentions": 141
+      }
+    },
+    {
+      "id": "767149ea-68ba-4a57-be9e-e520d8ffb4e6",
+      "slug": "네이버웹툰",
+      "name": "네이버웹툰",
+      "rank": 2,
+      "pinned": true,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 28,
+          "mentions": 15
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 28,
+          "mentions": 16
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 28,
+          "mentions": 16
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 28,
+          "mentions": 16
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 28,
+          "mentions": 15
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 28,
+          "mentions": 16
+        }
+      ],
+      "total": {
+        "trials": 168,
+        "mentions": 94
+      }
+    },
+    {
+      "id": "1e73b543-a9ea-46f4-8760-64f6a2a82b98",
+      "slug": "리디",
+      "name": "리디",
+      "rank": 3,
+      "pinned": true,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 28,
+          "mentions": 16
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 28,
+          "mentions": 19
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 28,
+          "mentions": 21
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 28,
+          "mentions": 18
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 28,
+          "mentions": 20
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 28,
+          "mentions": 20
+        }
+      ],
+      "total": {
+        "trials": 168,
+        "mentions": 114
+      }
+    },
+    {
+      "id": "378748b4-512a-45c0-895e-ee7ed9c0c5af",
+      "slug": "네이버시리즈",
+      "name": "네이버시리즈",
+      "rank": 4,
+      "pinned": true,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 28,
+          "mentions": 12
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 28,
+          "mentions": 14
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 28,
+          "mentions": 12
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 28,
+          "mentions": 15
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 28,
+          "mentions": 16
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 28,
+          "mentions": 18
+        }
+      ],
+      "total": {
+        "trials": 168,
+        "mentions": 87
+      }
+    },
+    {
+      "id": "082b35cb-cedc-43fb-a28b-bc3a3b309263",
+      "slug": "문피아",
+      "name": "문피아",
+      "rank": 5,
+      "pinned": false,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 28,
+          "mentions": 12
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 28,
+          "mentions": 11
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 28,
+          "mentions": 12
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 28,
+          "mentions": 12
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 28,
+          "mentions": 11
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 28,
+          "mentions": 11
+        }
+      ],
+      "total": {
+        "trials": 168,
+        "mentions": 69
+      }
+    },
+    {
+      "id": "1a701857-f146-461d-a387-0e25345dbde4",
+      "slug": "카카오웹툰",
+      "name": "카카오웹툰",
+      "rank": 6,
+      "pinned": true,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 28,
+          "mentions": 10
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 28,
+          "mentions": 11
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 28,
+          "mentions": 16
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 28,
+          "mentions": 15
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 28,
+          "mentions": 14
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 28,
+          "mentions": 10
+        }
+      ],
+      "total": {
+        "trials": 168,
+        "mentions": 76
+      }
+    },
+    {
+      "id": "f38e9870-0e54-4a73-9a43-ac4598f2a4ff",
+      "slug": "레진코믹스",
+      "name": "레진코믹스",
+      "rank": 7,
+      "pinned": false,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 28,
+          "mentions": 11
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 28,
+          "mentions": 10
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 28,
+          "mentions": 16
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 28,
+          "mentions": 14
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 28,
+          "mentions": 14
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 28,
+          "mentions": 10
+        }
+      ],
+      "total": {
+        "trials": 168,
+        "mentions": 75
+      }
+    },
+    {
+      "id": "a50112a8-2b43-46ab-ae23-8addfa5c00ed",
+      "slug": "노벨피아",
+      "name": "노벨피아",
+      "rank": 8,
+      "pinned": false,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 28,
+          "mentions": 4
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 28,
+          "mentions": 7
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 28,
+          "mentions": 12
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 28,
+          "mentions": 11
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 28,
+          "mentions": 10
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 28,
+          "mentions": 8
+        }
+      ],
+      "total": {
+        "trials": 168,
+        "mentions": 52
+      }
+    },
+    {
+      "id": "8db4aa2d-fd7c-4c62-b7d5-32fc127578da",
+      "slug": "조아라-웹소설-플랫폼",
+      "name": "조아라 (웹소설 플랫폼)",
+      "rank": 9,
+      "pinned": false,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 28,
+          "mentions": 5
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 28,
+          "mentions": 8
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 28,
+          "mentions": 12
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 28,
+          "mentions": 7
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 28,
+          "mentions": 6
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 28,
+          "mentions": 7
+        }
+      ],
+      "total": {
+        "trials": 168,
+        "mentions": 45
+      }
+    },
+    {
+      "id": "47221ca7-7935-4aa8-a593-4c5d06331fec",
+      "slug": "탑툰",
+      "name": "탑툰",
+      "rank": 10,
+      "pinned": false,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 28,
+          "mentions": 4
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 28,
+          "mentions": 3
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 28,
+          "mentions": 14
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 28,
+          "mentions": 13
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 28,
+          "mentions": 8
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 28,
+          "mentions": 4
+        }
+      ],
+      "total": {
+        "trials": 168,
+        "mentions": 46
+      }
+    }
+  ]
+}

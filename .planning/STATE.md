@@ -5,14 +5,14 @@
 See: .planning/PROJECT.md (updated 2026-12-21)
 
 **Core value:** 내 브랜드 취향이 어느 AI의 실제 언급 패턴과 가장 닮았는지, GenRank.com 데이터로 근거를 보여주며 공유하고 싶은 결과로 돌려준다.
-**Current focus:** Phase 5.1 — 데이터 확장 (서비스 전환)
+**Current focus:** Phase 5.2 — 서비스 화면
 
 ## Current Position
 
-Phase: 5.1 of 7 (데이터 확장, INSERTED)
-Plan: 0 of 1 in current phase
+Phase: 5.2 of 7 (서비스 화면, INSERTED)
+Plan: 0 of 2 in current phase
 Status: Ready to plan
-Last activity: 2026-12-21 — 서비스 방향 전환(AI 추천 길잡이), Phase 5.1·5.2 삽입
+Last activity: 2026-12-21 — Phase 5.1 complete (카테고리 26개, 그룹 5개, 비교용 top 10)
 
 Progress: [███████░░░] 71%
 
@@ -61,5 +61,5 @@ None yet.
 ## Session Continuity
 
 Last session: 2026-12-21
-Stopped at: Service pivot planned, ready for Phase 5.1
+Stopped at: Phase 5.1 complete, ready for Phase 5.2
 Resume file: None

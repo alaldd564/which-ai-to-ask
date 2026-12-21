@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import data from '@/data/genrank.json';
 import SourceNote from '@/components/SourceNote';
-import { TYPES, formatWindow, formatWeek, josa } from '@/lib/site';
+import { TYPES, formatWindow, formatWeek, josa, quickCategories } from '@/lib/site';
 import { categoryShares } from '@/lib/score';
 
 // 히어로 예시: 실제 데이터에서 카페 보기마다 "다른 AI보다 유독 자주" 꺼낸 AI.
@@ -20,7 +20,8 @@ function heroLines() {
 
 export default function Home() {
   const { cafe, lines } = heroLines();
-  const labels = data.categories.map((c) => c.label);
+  const quick = quickCategories(data);
+  const labels = quick.map((c) => c.label);
 
   return (
     <main id="main" className="wrap landing">
@@ -29,7 +30,7 @@ export default function Home() {
           <h1 id="hero-title" className="display landing-title">내 취향은<br />어느 AI를 닮았을까</h1>
           <p className="landing-intro">
             같은 질문에도 AI마다 자주 꺼내는 브랜드가 달라요. {labels.slice(0, 3).join(', ')}부터 {labels.at(-1)}까지
-            {' '}{data.categories.length}가지를 고르면, 내 선택을 가장 자주 언급하는 AI를 찾아 드려요.
+            {' '}{quick.length}가지를 고르면, 내 선택을 가장 자주 언급하는 AI를 찾아 드려요.
           </p>
           <Link href="/test/" className="btn landing-cta">테스트 시작하기</Link>
           <p className="small muted landing-cta-note">10문항, 1분이면 끝나요. 로그인 없이 바로 결과가 나와요.</p>

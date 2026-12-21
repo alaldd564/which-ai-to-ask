@@ -1,0 +1,493 @@
+{
+  "meta": {
+    "api_version": "v2",
+    "language": "ko",
+    "scope": "national",
+    "region_id": null,
+    "methodology_version": "7.2",
+    "week_start": "2026-12-20",
+    "measured_at": null,
+    "generated_at": "2026-12-21T07:47:22.273Z"
+  },
+  "category": {
+    "key": "software-ecommerce-secondhand",
+    "name_ko": "중고거래 앱",
+    "name_en": "Secondhand Marketplaces",
+    "level": 3,
+    "geo_mode": null
+  },
+  "window": {
+    "from_week": "2026-11-29",
+    "to_week": "2026-12-20"
+  },
+  "surfaces": [
+    {
+      "model_id": "openai/gpt-6-luna",
+      "name": "GPT-6 Luna",
+      "role": "scored",
+      "weight": 25
+    },
+    {
+      "model_id": "serpapi/naver-ai-overview",
+      "name": "Naver AI Briefing",
+      "role": "scored",
+      "weight": 23
+    },
+    {
+      "model_id": "anthropic/claude-haiku-5.5",
+      "name": "Claude Haiku 5.5",
+      "role": "scored",
+      "weight": 19
+    },
+    {
+      "model_id": "google/gemini-3.5-flash-lite",
+      "name": "Gemini 3.5 Flash-Lite",
+      "role": "scored",
+      "weight": 16
+    },
+    {
+      "model_id": "serpapi/google-ai-overview",
+      "name": "Google AI Overviews",
+      "role": "scored",
+      "weight": 9
+    },
+    {
+      "model_id": "serpapi/naver-ai-mode",
+      "name": "Naver AI Tab",
+      "role": "scored",
+      "weight": 8
+    }
+  ],
+  "rows": [
+    {
+      "id": "28dbc76a-2dd5-4167-9b78-701d99a7e000",
+      "slug": "번개장터",
+      "name": "번개장터",
+      "rank": 1,
+      "pinned": true,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 16,
+          "mentions": 11
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 16,
+          "mentions": 10
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 16,
+          "mentions": 13
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 16,
+          "mentions": 9
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 16,
+          "mentions": 13
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 16,
+          "mentions": 12
+        }
+      ],
+      "total": {
+        "trials": 96,
+        "mentions": 68
+      }
+    },
+    {
+      "id": "f4919cdc-a413-4d0d-a265-81649d514d3b",
+      "slug": "당근",
+      "name": "당근",
+      "rank": 2,
+      "pinned": true,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 16,
+          "mentions": 8
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 16,
+          "mentions": 6
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 16,
+          "mentions": 11
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 16,
+          "mentions": 8
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 16,
+          "mentions": 9
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 16,
+          "mentions": 7
+        }
+      ],
+      "total": {
+        "trials": 96,
+        "mentions": 49
+      }
+    },
+    {
+      "id": "0929f5fb-d878-4ca4-8a55-fef2dfb13e59",
+      "slug": "kream",
+      "name": "KREAM",
+      "rank": 3,
+      "pinned": true,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 16,
+          "mentions": 4
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 16,
+          "mentions": 5
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 16,
+          "mentions": 11
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 16,
+          "mentions": 5
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 16,
+          "mentions": 4
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 16,
+          "mentions": 6
+        }
+      ],
+      "total": {
+        "trials": 96,
+        "mentions": 35
+      }
+    },
+    {
+      "id": "0573168e-9b8c-435a-a23d-83f9fa15fd5d",
+      "slug": "중고나라",
+      "name": "중고나라",
+      "rank": 4,
+      "pinned": true,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 16,
+          "mentions": 5
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 16,
+          "mentions": 7
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 16,
+          "mentions": 10
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 16,
+          "mentions": 7
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 16,
+          "mentions": 6
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 16,
+          "mentions": 5
+        }
+      ],
+      "total": {
+        "trials": 96,
+        "mentions": 40
+      }
+    },
+    {
+      "id": "1f943468-8d54-4e67-b6f0-049aebc8a224",
+      "slug": "민팃",
+      "name": "민팃",
+      "rank": 5,
+      "pinned": false,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 16,
+          "mentions": 4
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 16,
+          "mentions": 3
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 16,
+          "mentions": 4
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 16,
+          "mentions": 3
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 16,
+          "mentions": 3
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 16,
+          "mentions": 2
+        }
+      ],
+      "total": {
+        "trials": 96,
+        "mentions": 19
+      }
+    },
+    {
+      "id": "c6caf872-1956-4213-86b2-b32979e40b23",
+      "slug": "chic",
+      "name": "CHIC",
+      "rank": 6,
+      "pinned": false,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 16,
+          "mentions": 4
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 16,
+          "mentions": 0
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 16,
+          "mentions": 4
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 16,
+          "mentions": 4
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 16,
+          "mentions": 2
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 16,
+          "mentions": 1
+        }
+      ],
+      "total": {
+        "trials": 96,
+        "mentions": 15
+      }
+    },
+    {
+      "id": "aa79953b-72f0-47fb-915a-c9a2c984a09e",
+      "slug": "솔드아웃",
+      "name": "솔드아웃",
+      "rank": 7,
+      "pinned": false,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 16,
+          "mentions": 2
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 16,
+          "mentions": 1
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 16,
+          "mentions": 9
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 16,
+          "mentions": 3
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 16,
+          "mentions": 0
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 16,
+          "mentions": 2
+        }
+      ],
+      "total": {
+        "trials": 96,
+        "mentions": 17
+      }
+    },
+    {
+      "id": "fd421645-f7b7-4c79-af45-1242199aaed7",
+      "slug": "stockx",
+      "name": "StockX",
+      "rank": 8,
+      "pinned": false,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 16,
+          "mentions": 2
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 16,
+          "mentions": 4
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 16,
+          "mentions": 3
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 16,
+          "mentions": 3
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 16,
+          "mentions": 3
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 16,
+          "mentions": 1
+        }
+      ],
+      "total": {
+        "trials": 96,
+        "mentions": 16
+      }
+    },
+    {
+      "id": "0f1edc94-b60e-41b5-8449-a1619e6991f7",
+      "slug": "폰가비",
+      "name": "폰가비",
+      "rank": 9,
+      "pinned": false,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 16,
+          "mentions": 1
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 16,
+          "mentions": 0
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 16,
+          "mentions": 4
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 16,
+          "mentions": 4
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 16,
+          "mentions": 2
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 16,
+          "mentions": 0
+        }
+      ],
+      "total": {
+        "trials": 96,
+        "mentions": 11
+      }
+    },
+    {
+      "id": "154782bc-e39d-486c-b87c-1129c97a42e1",
+      "slug": "셀로-중고폰-판매-앱",
+      "name": "셀로 (중고폰 판매 앱)",
+      "rank": 10,
+      "pinned": false,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 16,
+          "mentions": 1
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 16,
+          "mentions": 3
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 16,
+          "mentions": 3
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 16,
+          "mentions": 0
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 16,
+          "mentions": 0
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 16,
+          "mentions": 3
+        }
+      ],
+      "total": {
+        "trials": 96,
+        "mentions": 10
+      }
+    }
+  ]
+}

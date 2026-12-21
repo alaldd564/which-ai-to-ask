@@ -1,0 +1,493 @@
+{
+  "meta": {
+    "api_version": "v2",
+    "language": "ko",
+    "scope": "national",
+    "region_id": null,
+    "methodology_version": "7.2",
+    "week_start": "2026-12-20",
+    "measured_at": null,
+    "generated_at": "2026-12-21T07:47:42.402Z"
+  },
+  "category": {
+    "key": "services-travel-booking",
+    "name_ko": "여행사 및 예약 플랫폼",
+    "name_en": "Travel Agencies & Booking Platforms",
+    "level": 3,
+    "geo_mode": null
+  },
+  "window": {
+    "from_week": "2026-11-29",
+    "to_week": "2026-12-20"
+  },
+  "surfaces": [
+    {
+      "model_id": "openai/gpt-6-luna",
+      "name": "GPT-6 Luna",
+      "role": "scored",
+      "weight": 25
+    },
+    {
+      "model_id": "serpapi/naver-ai-overview",
+      "name": "Naver AI Briefing",
+      "role": "scored",
+      "weight": 23
+    },
+    {
+      "model_id": "anthropic/claude-haiku-5.5",
+      "name": "Claude Haiku 5.5",
+      "role": "scored",
+      "weight": 19
+    },
+    {
+      "model_id": "google/gemini-3.5-flash-lite",
+      "name": "Gemini 3.5 Flash-Lite",
+      "role": "scored",
+      "weight": 16
+    },
+    {
+      "model_id": "serpapi/google-ai-overview",
+      "name": "Google AI Overviews",
+      "role": "scored",
+      "weight": 9
+    },
+    {
+      "model_id": "serpapi/naver-ai-mode",
+      "name": "Naver AI Tab",
+      "role": "scored",
+      "weight": 8
+    }
+  ],
+  "rows": [
+    {
+      "id": "e5263220-969a-43e2-a070-c6700ffa1052",
+      "slug": "여기어때",
+      "name": "여기어때",
+      "rank": 1,
+      "pinned": true,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 28,
+          "mentions": 11
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 28,
+          "mentions": 11
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 28,
+          "mentions": 7
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 28,
+          "mentions": 13
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 28,
+          "mentions": 10
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 28,
+          "mentions": 8
+        }
+      ],
+      "total": {
+        "trials": 168,
+        "mentions": 60
+      }
+    },
+    {
+      "id": "8d72ae08-0190-40c3-b6b8-6bb883aee215",
+      "slug": "스카이스캐너",
+      "name": "스카이스캐너",
+      "rank": 2,
+      "pinned": false,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 28,
+          "mentions": 8
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 28,
+          "mentions": 5
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 28,
+          "mentions": 10
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 28,
+          "mentions": 13
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 28,
+          "mentions": 11
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 28,
+          "mentions": 10
+        }
+      ],
+      "total": {
+        "trials": 168,
+        "mentions": 57
+      }
+    },
+    {
+      "id": "f989b41e-d48b-420a-b559-2ee96c82cb42",
+      "slug": "아고다",
+      "name": "아고다",
+      "rank": 3,
+      "pinned": true,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 28,
+          "mentions": 9
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 28,
+          "mentions": 12
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 28,
+          "mentions": 10
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 28,
+          "mentions": 12
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 28,
+          "mentions": 11
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 28,
+          "mentions": 12
+        }
+      ],
+      "total": {
+        "trials": 168,
+        "mentions": 66
+      }
+    },
+    {
+      "id": "320433ce-5705-4084-b0a1-30ab721dfefe",
+      "slug": "trip-com-2",
+      "name": "trip.com",
+      "rank": 4,
+      "pinned": true,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 28,
+          "mentions": 5
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 28,
+          "mentions": 11
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 28,
+          "mentions": 11
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 28,
+          "mentions": 16
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 28,
+          "mentions": 16
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 28,
+          "mentions": 11
+        }
+      ],
+      "total": {
+        "trials": 168,
+        "mentions": 70
+      }
+    },
+    {
+      "id": "c810c169-6044-4590-a666-bdcd39cd9435",
+      "slug": "하나투어",
+      "name": "하나투어",
+      "rank": 5,
+      "pinned": false,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 28,
+          "mentions": 5
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 28,
+          "mentions": 4
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 28,
+          "mentions": 7
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 28,
+          "mentions": 9
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 28,
+          "mentions": 10
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 28,
+          "mentions": 8
+        }
+      ],
+      "total": {
+        "trials": 168,
+        "mentions": 43
+      }
+    },
+    {
+      "id": "32341720-2c5e-42d2-8f42-703bc20f5746",
+      "slug": "부킹닷컴-booking-com",
+      "name": "부킹닷컴 (Booking.com)",
+      "rank": 6,
+      "pinned": true,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 28,
+          "mentions": 5
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 28,
+          "mentions": 7
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 28,
+          "mentions": 12
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 28,
+          "mentions": 11
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 28,
+          "mentions": 6
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 28,
+          "mentions": 7
+        }
+      ],
+      "total": {
+        "trials": 168,
+        "mentions": 48
+      }
+    },
+    {
+      "id": "b96a9528-6163-40d5-9a84-48c6e41b1b03",
+      "slug": "야놀자",
+      "name": "야놀자",
+      "rank": 7,
+      "pinned": true,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 28,
+          "mentions": 7
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 28,
+          "mentions": 8
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 28,
+          "mentions": 7
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 28,
+          "mentions": 9
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 28,
+          "mentions": 5
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 28,
+          "mentions": 4
+        }
+      ],
+      "total": {
+        "trials": 168,
+        "mentions": 40
+      }
+    },
+    {
+      "id": "ee86ab47-f3d7-413d-a907-4e3571a0ce90",
+      "slug": "마이리얼트립",
+      "name": "마이리얼트립",
+      "rank": 8,
+      "pinned": false,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 28,
+          "mentions": 4
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 28,
+          "mentions": 4
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 28,
+          "mentions": 5
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 28,
+          "mentions": 10
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 28,
+          "mentions": 12
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 28,
+          "mentions": 5
+        }
+      ],
+      "total": {
+        "trials": 168,
+        "mentions": 40
+      }
+    },
+    {
+      "id": "b5ba6ec3-1e78-457e-a123-b8ae71ee0fdd",
+      "slug": "google-flights-2",
+      "name": "Google Flights",
+      "rank": 9,
+      "pinned": false,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 28,
+          "mentions": 4
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 28,
+          "mentions": 5
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 28,
+          "mentions": 9
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 28,
+          "mentions": 8
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 28,
+          "mentions": 3
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 28,
+          "mentions": 5
+        }
+      ],
+      "total": {
+        "trials": 168,
+        "mentions": 34
+      }
+    },
+    {
+      "id": "348c7450-1916-4f49-8bba-3e26159f8fbb",
+      "slug": "클룩",
+      "name": "클룩",
+      "rank": 10,
+      "pinned": false,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 28,
+          "mentions": 4
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 28,
+          "mentions": 4
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 28,
+          "mentions": 6
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 28,
+          "mentions": 7
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 28,
+          "mentions": 9
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 28,
+          "mentions": 6
+        }
+      ],
+      "total": {
+        "trials": 168,
+        "mentions": 36
+      }
+    }
+  ]
+}

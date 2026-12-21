@@ -1,0 +1,493 @@
+{
+  "meta": {
+    "api_version": "v2",
+    "language": "ko",
+    "scope": "national",
+    "region_id": null,
+    "methodology_version": "7.2",
+    "week_start": "2026-12-20",
+    "measured_at": null,
+    "generated_at": "2026-12-21T07:47:39.847Z"
+  },
+  "category": {
+    "key": "places-travel-attractions",
+    "name_ko": "관광 명소",
+    "name_en": "Tourist Attractions",
+    "level": 3,
+    "geo_mode": null
+  },
+  "window": {
+    "from_week": "2026-11-29",
+    "to_week": "2026-12-20"
+  },
+  "surfaces": [
+    {
+      "model_id": "openai/gpt-6-luna",
+      "name": "GPT-6 Luna",
+      "role": "scored",
+      "weight": 25
+    },
+    {
+      "model_id": "serpapi/naver-ai-overview",
+      "name": "Naver AI Briefing",
+      "role": "scored",
+      "weight": 23
+    },
+    {
+      "model_id": "anthropic/claude-haiku-5.5",
+      "name": "Claude Haiku 5.5",
+      "role": "scored",
+      "weight": 19
+    },
+    {
+      "model_id": "google/gemini-3.5-flash-lite",
+      "name": "Gemini 3.5 Flash-Lite",
+      "role": "scored",
+      "weight": 16
+    },
+    {
+      "model_id": "serpapi/google-ai-overview",
+      "name": "Google AI Overviews",
+      "role": "scored",
+      "weight": 9
+    },
+    {
+      "model_id": "serpapi/naver-ai-mode",
+      "name": "Naver AI Tab",
+      "role": "scored",
+      "weight": 8
+    }
+  ],
+  "rows": [
+    {
+      "id": "aba69857-9d44-4e00-bfaf-ca7798e63a50",
+      "slug": "n서울타워",
+      "name": "N서울타워",
+      "rank": 1,
+      "pinned": true,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 24,
+          "mentions": 4
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 24,
+          "mentions": 4
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 24,
+          "mentions": 10
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 24,
+          "mentions": 8
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 24,
+          "mentions": 12
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 24,
+          "mentions": 6
+        }
+      ],
+      "total": {
+        "trials": 144,
+        "mentions": 44
+      }
+    },
+    {
+      "id": "eeed9687-8dec-4691-80a3-43decf81d1bc",
+      "slug": "국립중앙박물관",
+      "name": "국립중앙박물관",
+      "rank": 2,
+      "pinned": true,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 24,
+          "mentions": 4
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 24,
+          "mentions": 6
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 24,
+          "mentions": 6
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 24,
+          "mentions": 3
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 24,
+          "mentions": 5
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 24,
+          "mentions": 2
+        }
+      ],
+      "total": {
+        "trials": 144,
+        "mentions": 26
+      }
+    },
+    {
+      "id": "a5e414a0-816d-4e39-b451-09bb9d773aca",
+      "slug": "서울숲",
+      "name": "서울숲",
+      "rank": 3,
+      "pinned": true,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 24,
+          "mentions": 2
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 24,
+          "mentions": 7
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 24,
+          "mentions": 7
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 24,
+          "mentions": 4
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 24,
+          "mentions": 2
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 24,
+          "mentions": 0
+        }
+      ],
+      "total": {
+        "trials": 144,
+        "mentions": 22
+      }
+    },
+    {
+      "id": "3257cef7-f0f6-4822-ae03-37c3318ad9b7",
+      "slug": "서울식물원",
+      "name": "서울식물원",
+      "rank": 4,
+      "pinned": false,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 24,
+          "mentions": 1
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 24,
+          "mentions": 7
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 24,
+          "mentions": 5
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 24,
+          "mentions": 3
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 24,
+          "mentions": 9
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 24,
+          "mentions": 0
+        }
+      ],
+      "total": {
+        "trials": 144,
+        "mentions": 25
+      }
+    },
+    {
+      "id": "0c666fbf-7513-459f-9c8e-e3af68121eb8",
+      "slug": "에펠탑",
+      "name": "에펠탑",
+      "rank": 5,
+      "pinned": false,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 24,
+          "mentions": 0
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 24,
+          "mentions": 6
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 24,
+          "mentions": 4
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 24,
+          "mentions": 4
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 24,
+          "mentions": 4
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 24,
+          "mentions": 3
+        }
+      ],
+      "total": {
+        "trials": 144,
+        "mentions": 21
+      }
+    },
+    {
+      "id": "2229939b-08aa-4e48-992e-ae7831694857",
+      "slug": "별마당-도서관-starfield-library",
+      "name": "별마당 도서관 (Starfield Library)",
+      "rank": 6,
+      "pinned": true,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 24,
+          "mentions": 2
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 24,
+          "mentions": 5
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 24,
+          "mentions": 3
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 24,
+          "mentions": 8
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 24,
+          "mentions": 6
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 24,
+          "mentions": 0
+        }
+      ],
+      "total": {
+        "trials": 144,
+        "mentions": 24
+      }
+    },
+    {
+      "id": "d66ad6b6-6d41-439a-b7b1-51f777ca824f",
+      "slug": "경복궁",
+      "name": "경복궁",
+      "rank": 7,
+      "pinned": true,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 24,
+          "mentions": 1
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 24,
+          "mentions": 3
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 24,
+          "mentions": 4
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 24,
+          "mentions": 3
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 24,
+          "mentions": 9
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 24,
+          "mentions": 3
+        }
+      ],
+      "total": {
+        "trials": 144,
+        "mentions": 23
+      }
+    },
+    {
+      "id": "eff253fb-28cd-4c22-8bb1-2162b92d28ae",
+      "slug": "낙산공원",
+      "name": "낙산공원",
+      "rank": 8,
+      "pinned": false,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 24,
+          "mentions": 3
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 24,
+          "mentions": 0
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 24,
+          "mentions": 3
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 24,
+          "mentions": 4
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 24,
+          "mentions": 7
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 24,
+          "mentions": 1
+        }
+      ],
+      "total": {
+        "trials": 144,
+        "mentions": 18
+      }
+    },
+    {
+      "id": "e24861cf-f499-4a58-8447-f9c241af2e64",
+      "slug": "로마-콜로세움",
+      "name": "로마 콜로세움",
+      "rank": 9,
+      "pinned": false,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 24,
+          "mentions": 1
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 24,
+          "mentions": 4
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 24,
+          "mentions": 4
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 24,
+          "mentions": 4
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 24,
+          "mentions": 4
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 24,
+          "mentions": 0
+        }
+      ],
+      "total": {
+        "trials": 144,
+        "mentions": 17
+      }
+    },
+    {
+      "id": "8e113331-8bff-4e83-b35e-59637d4f4e91",
+      "slug": "타지마할",
+      "name": "타지마할",
+      "rank": 10,
+      "pinned": false,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 24,
+          "mentions": 2
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 24,
+          "mentions": 4
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 24,
+          "mentions": 4
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 24,
+          "mentions": 4
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 24,
+          "mentions": 4
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 24,
+          "mentions": 1
+        }
+      ],
+      "total": {
+        "trials": 144,
+        "mentions": 19
+      }
+    }
+  ]
+}

@@ -5,7 +5,7 @@ import Link from 'next/link';
 import { useSearchParams } from 'next/navigation';
 import { decodePicks } from '@/lib/picks';
 import { computeResult } from '@/lib/score';
-import { TYPES, SITE, QUALITY_NOTE, CALC_NOTE, formatWeek, formatWindow } from '@/lib/site';
+import { TYPES, SITE, QUALITY_NOTE, CALC_NOTE, formatWeek, formatWindow, quickCategories } from '@/lib/site';
 import SourceFooter from './SourceFooter';
 
 const typeName = (key) => TYPES[key]?.name ?? key;
@@ -14,7 +14,7 @@ export default function ResultClient({ data }) {
   const params = useSearchParams();
   const p = params.get('p');
   const result = useMemo(() => {
-    const picks = decodePicks(data, p);
+    const picks = decodePicks({ ...data, categories: quickCategories(data) }, p);
     return picks ? computeResult(data, picks) : null;
   }, [data, p]);
 

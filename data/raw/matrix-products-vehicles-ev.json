@@ -1,0 +1,493 @@
+{
+  "meta": {
+    "api_version": "v2",
+    "language": "ko",
+    "scope": "national",
+    "region_id": null,
+    "methodology_version": "7.2",
+    "week_start": "2026-12-20",
+    "measured_at": null,
+    "generated_at": "2026-12-21T07:47:52.597Z"
+  },
+  "category": {
+    "key": "products-vehicles-ev",
+    "name_ko": "전기차",
+    "name_en": "Electric Vehicles",
+    "level": 3,
+    "geo_mode": null
+  },
+  "window": {
+    "from_week": "2026-11-29",
+    "to_week": "2026-12-20"
+  },
+  "surfaces": [
+    {
+      "model_id": "openai/gpt-6-luna",
+      "name": "GPT-6 Luna",
+      "role": "scored",
+      "weight": 25
+    },
+    {
+      "model_id": "serpapi/naver-ai-overview",
+      "name": "Naver AI Briefing",
+      "role": "scored",
+      "weight": 23
+    },
+    {
+      "model_id": "anthropic/claude-haiku-5.5",
+      "name": "Claude Haiku 5.5",
+      "role": "scored",
+      "weight": 19
+    },
+    {
+      "model_id": "google/gemini-3.5-flash-lite",
+      "name": "Gemini 3.5 Flash-Lite",
+      "role": "scored",
+      "weight": 16
+    },
+    {
+      "model_id": "serpapi/google-ai-overview",
+      "name": "Google AI Overviews",
+      "role": "scored",
+      "weight": 9
+    },
+    {
+      "model_id": "serpapi/naver-ai-mode",
+      "name": "Naver AI Tab",
+      "role": "scored",
+      "weight": 8
+    }
+  ],
+  "rows": [
+    {
+      "id": "0d8d4d71-65b7-4fd6-a1cd-751e59fafd36",
+      "slug": "현대-캐스퍼-일렉트릭",
+      "name": "현대 캐스퍼 일렉트릭",
+      "rank": 1,
+      "pinned": true,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 24,
+          "mentions": 8
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 24,
+          "mentions": 13
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 24,
+          "mentions": 14
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 24,
+          "mentions": 13
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 24,
+          "mentions": 12
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 24,
+          "mentions": 7
+        }
+      ],
+      "total": {
+        "trials": 144,
+        "mentions": 67
+      }
+    },
+    {
+      "id": "05c17fc9-ddcc-4118-9ac2-45784c845103",
+      "slug": "기아-ev3",
+      "name": "기아 EV3",
+      "rank": 2,
+      "pinned": true,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 24,
+          "mentions": 11
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 24,
+          "mentions": 13
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 24,
+          "mentions": 12
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 24,
+          "mentions": 15
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 24,
+          "mentions": 12
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 24,
+          "mentions": 9
+        }
+      ],
+      "total": {
+        "trials": 144,
+        "mentions": 72
+      }
+    },
+    {
+      "id": "85458760-6f5b-4201-b979-76d3b6e7df5e",
+      "slug": "기아-레이-ev",
+      "name": "기아 레이 EV",
+      "rank": 3,
+      "pinned": false,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 24,
+          "mentions": 8
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 24,
+          "mentions": 6
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 24,
+          "mentions": 9
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 24,
+          "mentions": 9
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 24,
+          "mentions": 8
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 24,
+          "mentions": 4
+        }
+      ],
+      "total": {
+        "trials": 144,
+        "mentions": 44
+      }
+    },
+    {
+      "id": "b9e74386-5a38-4e6c-ba3c-058b999f2320",
+      "slug": "byd-dolphin",
+      "name": "BYD Dolphin",
+      "rank": 4,
+      "pinned": true,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 24,
+          "mentions": 7
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 24,
+          "mentions": 9
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 24,
+          "mentions": 13
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 24,
+          "mentions": 6
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 24,
+          "mentions": 11
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 24,
+          "mentions": 4
+        }
+      ],
+      "total": {
+        "trials": 144,
+        "mentions": 50
+      }
+    },
+    {
+      "id": "402ab5f0-7f02-465a-ab4c-cf85fc9d6c1c",
+      "slug": "테슬라-model-y",
+      "name": "테슬라 Model Y",
+      "rank": 5,
+      "pinned": true,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 24,
+          "mentions": 7
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 24,
+          "mentions": 6
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 24,
+          "mentions": 8
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 24,
+          "mentions": 10
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 24,
+          "mentions": 6
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 24,
+          "mentions": 11
+        }
+      ],
+      "total": {
+        "trials": 144,
+        "mentions": 48
+      }
+    },
+    {
+      "id": "2885fe11-d137-41b6-b942-0c5f6a0fc343",
+      "slug": "현대-아이오닉-5",
+      "name": "현대 아이오닉 5",
+      "rank": 6,
+      "pinned": true,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 24,
+          "mentions": 8
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 24,
+          "mentions": 7
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 24,
+          "mentions": 8
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 24,
+          "mentions": 10
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 24,
+          "mentions": 3
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 24,
+          "mentions": 6
+        }
+      ],
+      "total": {
+        "trials": 144,
+        "mentions": 42
+      }
+    },
+    {
+      "id": "514ca868-3b4c-44a1-a3fc-782b612f79ad",
+      "slug": "볼보-ex30",
+      "name": "볼보 EX30",
+      "rank": 7,
+      "pinned": false,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 24,
+          "mentions": 1
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 24,
+          "mentions": 9
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 24,
+          "mentions": 12
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 24,
+          "mentions": 9
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 24,
+          "mentions": 8
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 24,
+          "mentions": 0
+        }
+      ],
+      "total": {
+        "trials": 144,
+        "mentions": 39
+      }
+    },
+    {
+      "id": "baf80e29-e912-4c40-9b33-09c202440b16",
+      "slug": "기아-ev6",
+      "name": "기아 EV6",
+      "rank": 8,
+      "pinned": false,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 24,
+          "mentions": 1
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 24,
+          "mentions": 6
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 24,
+          "mentions": 10
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 24,
+          "mentions": 11
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 24,
+          "mentions": 4
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 24,
+          "mentions": 3
+        }
+      ],
+      "total": {
+        "trials": 144,
+        "mentions": 35
+      }
+    },
+    {
+      "id": "6dd249c6-33e8-472b-875e-58545c48fcab",
+      "slug": "기아-ev5",
+      "name": "기아 EV5",
+      "rank": 9,
+      "pinned": false,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 24,
+          "mentions": 4
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 24,
+          "mentions": 7
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 24,
+          "mentions": 6
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 24,
+          "mentions": 4
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 24,
+          "mentions": 10
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 24,
+          "mentions": 3
+        }
+      ],
+      "total": {
+        "trials": 144,
+        "mentions": 34
+      }
+    },
+    {
+      "id": "1da31467-1336-432b-8204-7cfe8d6d38c7",
+      "slug": "tesla-model-y-rwd",
+      "name": "Tesla Model Y RWD",
+      "rank": 10,
+      "pinned": false,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 24,
+          "mentions": 2
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 24,
+          "mentions": 5
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 24,
+          "mentions": 7
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 24,
+          "mentions": 7
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 24,
+          "mentions": 11
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 24,
+          "mentions": 1
+        }
+      ],
+      "total": {
+        "trials": 144,
+        "mentions": 33
+      }
+    }
+  ]
+}
