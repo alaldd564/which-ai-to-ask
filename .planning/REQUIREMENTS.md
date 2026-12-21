@@ -71,7 +71,7 @@
 ### 운영 (OPS)
 
 - [x] **OPS-01**: GitHub Actions가 매주 월요일 03:00 UTC와 수동 실행으로 데이터를 갱신하고, 변경 시 커밋한다 (키는 `secrets.GENRANK_API_KEY`)
-- [ ] **OPS-02**: Vercel 배포 주소에서 누구나 사이트를 열 수 있고, 데이터 커밋 시 자동 재배포된다
+- [x] **OPS-02**: Vercel 배포 주소에서 누구나 사이트를 열 수 있고, 데이터 커밋 시 자동 재배포된다
 
 ### 제출 (SUBM)
 
@@ -134,7 +134,7 @@
 | SEO-01 | Phase 6 | Complete |
 | SEO-02 | Phase 6 | Complete |
 | OPS-01 | Phase 6 | Complete |
-| OPS-02 | Phase 6 | Pending |
+| OPS-02 | Phase 6 | Complete |
 | SUBM-01 | Phase 7 | Pending |
 | SUBM-02 | Phase 7 | Pending |
 | SUBM-03 | Phase 7 | Pending |

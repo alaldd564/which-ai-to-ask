@@ -1,11 +1,10 @@
 ---
 phase: 06-seo-automation-deploy
 plan: 01
-status: code-complete (배포 대기)
+status: complete
 completed: 2026-12-21
 branches: [feat/FE/seo-og, chore/Infra/weekly-data-workflow]
-requirements: [TYPE-02, SEO-01, SEO-02, OPS-01]
-pending: [OPS-02]
+requirements: [TYPE-02, SEO-01, SEO-02, OPS-01, OPS-02]
 ---
 
 # Plan 06-01 Summary — SEO·자동화 (배포 전)
@@ -31,8 +30,10 @@ pending: [OPS-02]
 | 404 | ✓ |
 | 테스트 27/27, 빌드 결과 키 없음 | ✓ |
 
-## 사용자 작업 필요 (OPS-02)
-1. 작업 브랜치들을 main에 병합 (PR)
-2. GitHub Secrets `GENRANK_API_KEY` 등록, Actions가 PR을 만들 수 있게 설정
-3. Vercel에서 저장소 연결 → 배포 주소 확인 → `NEXT_PUBLIC_SITE_URL` 설정(주소가 다르면)
-4. 배포 후 확인: OG 이미지 응답 형식, 워크플로 수동 실행
+## 배포 (OPS-02)
+- 배포 주소: https://which-ai-to-ask.vercel.app (Vercel, main 자동 배포, PR마다 미리보기 배포)
+- 작업 브랜치 11개 → PR #1~#11 merge commit으로 main 병합 (gh CLI), OG 수정 PR #12
+- 저장소 설정: Secret `GENRANK_API_KEY` 등록(사용자), Actions 쓰기 권한·PR 생성 허용
+- 배포 확인: 모든 페이지 200, 없는 주소 404, sitemap·robots 200, `/og/*.png` 200 + image/png, 모바일 빠른 시작 → 내 길잡이 정상, 콘솔 오류 없음
+- 주간 갱신 수동 실행(run 50761391897): API 28회 200, 같은 주차라 "변경 없음"으로 정상 종료
+- 아직 실제로 안 탄 경로: 데이터가 바뀐 주의 브랜치→PR→병합 단계 (다음 주 월요일 2026-12-28 첫 실행에서 확인)
