@@ -3,9 +3,11 @@ import data from '@/data/genrank.json';
 import SourceNote from '@/components/SourceNote';
 import HomeStatus from '@/components/HomeStatus';
 import { slimData, surfaceFavorites, leaderSpread } from '@/lib/guide';
+import { buildFindings, rankOneMap } from '@/lib/findings';
 import { SITE, TYPES, TYPE_KEYS, formatWindow, formatWeek, josa } from '@/lib/site';
 
 const slim = slimData(data);
+const findings = buildFindings(slim, rankOneMap(data));
 
 // 히어로 예시: 카페에서 AI마다 "다른 AI보다 유독 자주" 꺼낸 보기 브랜드
 function heroLines() {
@@ -68,6 +70,18 @@ export default function Home() {
           </figcaption>
         </figure>
       </section>
+
+      {findings.length > 0 && (
+        <section className="landing-block" aria-labelledby="fx-home-title">
+          <h2 id="fx-home-title" className="display section-title">이번 주 발견</h2>
+          <ul className="home-fx">
+            {findings.slice(0, 3).map((f) => (
+              <li key={f.id}><Link href={`/findings/#${f.id}`}>{f.title}</Link></li>
+            ))}
+          </ul>
+          <p className="small muted"><Link href="/findings/">발견 {findings.length}개 전체 보기</Link> · {formatWeek(data.week)} 측정, 매주 다시 계산</p>
+        </section>
+      )}
 
       <section id="categories" className="landing-block" aria-labelledby="cat-title">
         <h2 id="cat-title" className="display section-title">카테고리</h2>

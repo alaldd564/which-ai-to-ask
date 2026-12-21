@@ -1,10 +1,11 @@
-// 공유 미리보기 이미지: /og/home.png, /og/c-<카테고리키>.png, /og/ai-<AI키>.png
+// 공유 미리보기 이미지: /og/home.png, /og/findings.png, /og/c-<카테고리키>.png, /og/ai-<AI키>.png
 // .png 주소로 정적 생성해야 Vercel 이 리다이렉트 없이 image/png 로 내보낸다
 // (확장자 없는 opengraph-image 파일은 trailingSlash 리다이렉트 + application/octet-stream 이 됨)
 import data from '@/data/genrank.json';
 import { slimData, surfaceFavorites, topBrandBySurface } from '@/lib/guide';
 import { TYPES, TYPE_KEYS, josa } from '@/lib/site';
 import { ogImage } from '@/lib/og';
+import { soloBrands, biggestGaps } from '@/lib/findings';
 
 export const dynamic = 'force-static';
 export const dynamicParams = false;
@@ -14,6 +15,7 @@ const slim = slimData(data);
 export function generateStaticParams() {
   return [
     { file: 'home.png' },
+    { file: 'findings.png' },
     ...slim.categories.map((c) => ({ file: `c-${c.key}.png` })),
     ...TYPE_KEYS.map((k) => ({ file: `ai-${k}.png` })),
   ];
@@ -27,6 +29,16 @@ function spec(file) {
       title: '같은 질문에도 AI마다 답이 달라요',
       rows: slim.surfaces.map((s) => ({ ai: s, left: TYPES[s].name, right: surfaceFavorites(cafe, s, { choicesOnly: true })[0]?.brand.label ?? '' })),
       note: '“카페 어디가 좋아?”',
+    };
+  }
+  if (name === 'findings') {
+    // 한 AI가 유독 자주 꺼낸 브랜드: 혼자 꺼내는 브랜드 + 차이가 큰 브랜드
+    const picks = [...soloBrands(slim, { limit: 2 }).map((x) => ({ ai: x.surface, brand: x.brand, n: x.mentions, cat: x.category })),
+      ...biggestGaps(slim, 3).map((g) => ({ ai: g.hi.surface, brand: g.brand, n: g.hi.mentions, cat: g.category }))].slice(0, 5);
+    return {
+      title: '이번 주 발견: AI마다 유독 자주 꺼낸 이름',
+      rows: picks.map((x) => ({ ai: x.ai, left: TYPES[x.ai].name, right: `${x.cat.label} ${x.brand.label} ${x.n}번` })),
+      note: '답변 속 언급 횟수',
     };
   }
   if (name.startsWith('c-')) {
