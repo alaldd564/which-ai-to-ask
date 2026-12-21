@@ -13,6 +13,7 @@ import { mkdir, readFile, writeFile, rename } from 'node:fs/promises';
 import { existsSync } from 'node:fs';
 import path from 'node:path';
 import { buildGenrankData, sameContent } from '../lib/genrank-transform.mjs';
+import { SPOTS } from '../lib/near.js';
 
 const BASE = 'https://www.genrank.com/api/v2';
 const CONFIG_PATH = path.join('config', 'categories.json');
@@ -123,14 +124,31 @@ async function main() {
     graphs[c.key] = await get(`/categories/${encodeURIComponent(c.key)}/graph`, [['nodes', 50], ['domains', 15]]);
   }
 
+  // 동네 질문 "○○ 카페 추천해 줘" (내 주변 지도용). 하나가 실패해도 나머지는 계속, 이전 값 유지
+  const regionals = {};
+  for (const spot of SPOTS) {
+    if (!spot.region) continue;
+    try {
+      regionals[spot.key] = await get(`/questions/${encodeURIComponent(`places-cafes--${spot.region}`)}/results`);
+    } catch (err) {
+      if (err.code === 'QUOTA_EXCEEDED') throw err;
+      console.warn(`  동네 질문 ${spot.key}: ${err.code ?? err.message} (이전 값 유지)`);
+    }
+  }
+
   // 2) 가공·검증 — 실패하면 throw (기존 파일 유지)
   let built;
   try {
-    built = buildGenrankData({ config, runs, models, matrices, graphs, fetchedAt: new Date().toISOString(), topN: TOP_N });
+    built = buildGenrankData({ config, runs, models, matrices, graphs, regionals, fetchedAt: new Date().toISOString(), topN: TOP_N });
   } catch (err) {
     throw new ApiError(`검증 실패: ${err.message}`, 'VALIDATION');
   }
   const { data, warnings } = built;
+  // 이번에 못 받은 동네는 이전 값을 그대로 둔다
+  const prevData = await readJson(OUT_PATH);
+  for (const [k, v] of Object.entries(prevData?.regional ?? {})) {
+    if (!data.regional?.[k]) data.regional = { ...(data.regional ?? {}), [k]: v };
+  }
   for (const w of warnings) console.warn(`  경고: ${w}`);
 
   // 3) 변경 없으면 그대로 둔다
@@ -146,6 +164,7 @@ async function main() {
   await writeAtomic(path.join(RAW_DIR, 'models.json'), models);
   for (const [key, m] of Object.entries(matrices)) await writeAtomic(path.join(RAW_DIR, `matrix-${key}.json`), m);
   for (const [key, g] of Object.entries(graphs)) await writeAtomic(path.join(RAW_DIR, `graph-${key}.json`), g);
+  for (const [key, q] of Object.entries(regionals)) await writeAtomic(path.join(RAW_DIR, `question-cafes-${key}.json`), q);
   await writeAtomic(OUT_PATH, data);
   console.log(`저장 완료: ${OUT_PATH} (주차 ${data.week}, 카테고리 ${data.categories.length}개, 호출 ${calls}회)${prev ? ` · 이전 주차 ${prev.week}` : ''}`);
   return { week: data.week, changed: true };

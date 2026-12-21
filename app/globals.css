@@ -563,3 +563,13 @@ button { font: inherit; color: inherit; }
 .home-near-fig { margin: 0; }
 .home-near-fig .near-map { max-width: none; border-radius: 14px; }
 .home-near-fig .near-label { display: none; }
+.near-named { stroke: var(--ink); stroke-width: 2; }
+.lg-named { background: var(--hl); border: 2px solid var(--ink); border-radius: 2px; transform: rotate(45deg) scale(.85); }
+.near-q { margin: 1.4rem 0; padding-top: .4rem; border-top: 1px solid var(--line); }
+.near-qlist { list-style: none; margin: .3rem 0 .6rem; padding: 0; }
+.near-qlist li { display: grid; gap: .05rem; padding: .5rem 0; border-bottom: 1px solid var(--line); }
+.near-qname { font-weight: 700; }
+.bar-btn { font: inherit; background: none; border: 0; padding: 0; text-align: left; color: inherit; cursor: pointer; text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: .2em; }
+.near-lead-fact { margin: .2rem 0 0; padding: .8rem 1rem; background: var(--white); border: 1.5px solid var(--ink); border-radius: 14px; line-height: 1.55; }
+.near-q .near-pick-h { margin-top: 1rem; }
+.reminder { margin: 1.5rem 0 0; display: flex; flex-wrap: wrap; align-items: center; gap: .4rem .6rem; }

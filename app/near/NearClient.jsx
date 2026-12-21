@@ -3,7 +3,7 @@
 import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import NearResult from '@/components/NearResult';
-import { buildNear, overpassQuery, parseOverpass, OVERPASS_ENDPOINTS, SPOTS, NEAR_RADIUS } from '@/lib/near';
+import { buildNear, overpassQuery, parseOverpass, nearestRegional, OVERPASS_ENDPOINTS, SPOTS, NEAR_RADIUS } from '@/lib/near';
 
 const TIMEOUT = 20000;
 const SLOW = 6000;
@@ -32,7 +32,7 @@ async function fetchPlaces(lat, lon, radius, onTry) {
 }
 
 /** 내 주변: 위치 권한 → 지도 데이터 → GenRank.com 데이터와 겹치기 */
-export default function NearClient({ index, initial, initialLabel, week, initialNote }) {
+export default function NearClient({ index, regionals = {}, initial, initialLabel, week, initialNote }) {
   const [state, setState] = useState({ phase: 'idle' });
   const [slow, setSlow] = useState(false);
   const outRef = useRef(null);
@@ -47,7 +47,7 @@ export default function NearClient({ index, initial, initialLabel, week, initial
     setState({ phase: 'loading', host: '' , lat, lon, radius });
     try {
       const places = await fetchPlaces(lat, lon, radius, (host) => setState((s) => ({ ...s, host })));
-      const near = buildNear(index, places, { lat, lon });
+      const near = buildNear(index, places, { lat, lon }, { regional: nearestRegional(regionals, { lat, lon }) });
       const total = near.kinds.reduce((a, k) => a + k.total, 0);
       setState(total ? { phase: 'ok', near, at: new Date(), lat, lon } : { phase: 'empty', lat, lon, radius });
     } catch (e) {
