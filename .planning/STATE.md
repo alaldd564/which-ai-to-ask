@@ -5,21 +5,21 @@
 See: .planning/PROJECT.md (updated 2026-12-21)
 
 **Core value:** 내 브랜드 취향이 어느 AI의 실제 언급 패턴과 가장 닮았는지, GenRank.com 데이터로 근거를 보여주며 공유하고 싶은 결과로 돌려준다.
-**Current focus:** Phase 1 — API 탐색
+**Current focus:** Phase 2 — 카테고리 확정
 
 ## Current Position
 
-Phase: 1 of 7 (API 탐색)
+Phase: 2 of 7 (카테고리 확정)
 Plan: 0 of 1 in current phase
 Status: Ready to plan
-Last activity: 2026-12-21 — Project initialized
+Last activity: 2026-12-21 — Phase 1 complete (API 원본·필드 구조 확인)
 
-Progress: [░░░░░░░░░░] 0%
+Progress: [█░░░░░░░░░] 14%
 
 ## Performance Metrics
 
 **Velocity:**
-- Total plans completed: 0
+- Total plans completed: 1
 - Average duration: -
 - Total execution time: 0 hours
 
@@ -37,13 +37,14 @@ Progress: [░░░░░░░░░░] 0%
 
 Decisions are logged in PROJECT.md Key Decisions table.
 
+- [Phase 1]: 유형 키는 provider 기반 고정 키, 주차는 일요일 날짜(meta.week_start), 선택지 브랜드는 수동 고정 + pin, 탐색 원본은 미커밋
+
 ### Pending Todos
 
 None yet.
 
 ### Blockers/Concerns
 
-- Phase 1 시작 전 사용자가 `.env.local`에 `GENRANK_API_KEY`를 넣어야 함
 - Phase 6: GitHub 공개 저장소·Secrets·Vercel 연결은 사용자 계정 작업
 
 ## Deferred Items
@@ -55,5 +56,5 @@ None yet.
 ## Session Continuity
 
 Last session: 2026-12-21
-Stopped at: Roadmap approved, starting Phase 1
+Stopped at: Phase 1 complete, ready for Phase 2
 Resume file: None

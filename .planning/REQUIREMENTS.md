@@ -7,9 +7,9 @@
 
 ### 데이터 탐색 (DATA)
 
-- [ ] **DATA-01**: 개발자가 `.env.local`의 키로 `/categories`, `/models`, `/runs` 응답을 받아 `data/raw/`에 원본 그대로 저장할 수 있다
-- [ ] **DATA-02**: 후보 카테고리 하나의 `/rankings`, `/matrix` 원본이 `data/raw/`에 저장되고, 실제 필드 구조(표면 키, 브랜드 id/slug, mentions/attempts, 주차 표기)가 문서로 정리된다
-- [ ] **DATA-03**: 키 값이 코드·로그·커밋 어디에도 나타나지 않는다 (`.gitignore`, `.env.example`만 커밋)
+- [x] **DATA-01**: 개발자가 `.env.local`의 키로 `/categories`, `/models`, `/runs` 응답을 받아 `data/raw/`에 원본 그대로 저장할 수 있다
+- [x] **DATA-02**: 후보 카테고리 하나의 `/rankings`, `/matrix` 원본이 `data/raw/`에 저장되고, 실제 필드 구조(표면 키, 브랜드 id/slug, mentions/attempts, 주차 표기)가 문서로 정리된다
+- [x] **DATA-03**: 키 값이 코드·로그·커밋 어디에도 나타나지 않는다 (`.gitignore`, `.env.example`만 커밋)
 
 ### 카테고리 (CAT)
 
@@ -90,9 +90,9 @@
 
 | Requirement | Phase | Status |
 |-------------|-------|--------|
-| DATA-01 | Phase 1 | Pending |
-| DATA-02 | Phase 1 | Pending |
-| DATA-03 | Phase 1 | Pending |
+| DATA-01 | Phase 1 | Complete |
+| DATA-02 | Phase 1 | Complete |
+| DATA-03 | Phase 1 | Complete |
 | CAT-01 | Phase 2 | Pending |
 | CAT-02 | Phase 2 | Pending |
 | PIPE-01 | Phase 3 | Pending |
