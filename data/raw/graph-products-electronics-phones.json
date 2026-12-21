@@ -1,0 +1,3244 @@
+{
+  "meta": {
+    "api_version": "v2",
+    "language": "ko",
+    "scope": "national",
+    "region_id": null,
+    "methodology_version": "7.2",
+    "week_start": "2026-12-20",
+    "measured_at": null,
+    "generated_at": "2026-12-21T14:56:59.609Z"
+  },
+  "category": {
+    "key": "products-electronics-phones",
+    "name_ko": "스마트폰 및 태블릿",
+    "name_en": "Smartphones & Tablets",
+    "level": 3,
+    "geo_mode": null
+  },
+  "window": {
+    "from_week": "2026-11-29",
+    "to_week": "2026-12-20",
+    "weeks": 4
+  },
+  "nodes": [
+    {
+      "id": "d211c2ab-a7e0-4e22-8234-240383b218a0",
+      "slug": "삼성-갤럭시-s26-울트라",
+      "name": "삼성 갤럭시 S26 울트라",
+      "rank": 1,
+      "answers": 51
+    },
+    {
+      "id": "98cfb8cc-b804-4a85-9057-b45eba297461",
+      "slug": "애플-아이폰-18-프로-맥스",
+      "name": "애플 아이폰 18 프로 맥스",
+      "rank": 2,
+      "answers": 31
+    },
+    {
+      "id": "552a203b-21e1-46c6-a7ee-027a08982d2c",
+      "slug": "갤럭시탭-s10-fe",
+      "name": "갤럭시탭 S10 FE",
+      "rank": 3,
+      "answers": 35
+    },
+    {
+      "id": "ab311139-6791-45bf-a5c6-0e87f4404aa6",
+      "slug": "삼성-갤럭시-a37",
+      "name": "삼성 갤럭시 A37",
+      "rank": 4,
+      "answers": 34
+    },
+    {
+      "id": "2495855f-9347-455c-a419-eba078c9107c",
+      "slug": "삼성-갤럭시-a17",
+      "name": "삼성 갤럭시 A17",
+      "rank": 5,
+      "answers": 23
+    },
+    {
+      "id": "588bb7a5-ecf5-4aae-b656-926ba1165704",
+      "slug": "iphone-18-pro",
+      "name": "iPhone 18 Pro",
+      "rank": 6,
+      "answers": 20
+    },
+    {
+      "id": "14c464f4-d87a-4c37-aa95-d4a1986a1dc6",
+      "slug": "z-폴드8",
+      "name": "Z 폴드8",
+      "rank": 7,
+      "answers": 19
+    },
+    {
+      "id": "16b3704e-e29d-4e12-9783-cb62316dcc7b",
+      "slug": "갤럭시-z플립8",
+      "name": "갤럭시 Z플립8",
+      "rank": 8,
+      "answers": 18
+    },
+    {
+      "id": "979d6b7e-c31d-4bf8-8fb7-e6e1304198fc",
+      "slug": "삼성-갤럭시-z-폴드-8-울트라",
+      "name": "삼성 갤럭시 Z 폴드 8 울트라",
+      "rank": 9,
+      "answers": 18
+    },
+    {
+      "id": "8aee4f7b-9a8c-4760-8def-f47992d815f9",
+      "slug": "갤럭시-탭-s10-라이트",
+      "name": "갤럭시 탭 S10 라이트",
+      "rank": 10,
+      "answers": 17
+    },
+    {
+      "id": "64537d37-6f30-4ae0-af98-7de8097f798e",
+      "slug": "삼성-갤럭시-a17-lte",
+      "name": "삼성 갤럭시 A17 LTE",
+      "rank": 11,
+      "answers": 8
+    },
+    {
+      "id": "5cd0333a-7b60-4bb3-9dd3-302ab262959d",
+      "slug": "google-pixel-10a-2",
+      "name": "Google Pixel 10a",
+      "rank": 12,
+      "answers": 14
+    },
+    {
+      "id": "6de2561c-0be0-4e85-8179-5076833a76d9",
+      "slug": "xiaomi-17-ultra-2",
+      "name": "Xiaomi 17 Ultra",
+      "rank": 13,
+      "answers": 12
+    },
+    {
+      "id": "f2001de6-17b6-49b4-a6cf-797dd1f4f8e9",
+      "slug": "samsung-galaxy-tab-s11-2",
+      "name": "Samsung Galaxy Tab S11",
+      "rank": 14,
+      "answers": 11
+    },
+    {
+      "id": "90349a89-1f92-4980-bc23-6d3afa1395b9",
+      "slug": "iphone-duo",
+      "name": "iPhone Duo",
+      "rank": 15,
+      "answers": 12
+    },
+    {
+      "id": "94346cb5-5ddc-43c8-8801-65ed72938edd",
+      "slug": "xiaomi-redmi-pad-2-2",
+      "name": "Xiaomi Redmi Pad 2",
+      "rank": 16,
+      "answers": 8
+    },
+    {
+      "id": "2aca1f3b-0159-46b0-a5b8-e1c0833b831d",
+      "slug": "갤럭시-a36",
+      "name": "갤럭시 A36",
+      "rank": 17,
+      "answers": 13
+    },
+    {
+      "id": "156678ab-25cf-46dd-a025-814410d8d552",
+      "slug": "삼성-갤럭시-z-fold-8",
+      "name": "삼성 갤럭시 Z Fold 8",
+      "rank": 18,
+      "answers": 11
+    },
+    {
+      "id": "8d266862-55ef-4ed1-9c81-3bfedd63d7d9",
+      "slug": "삼성-갤럭시-a35-5g",
+      "name": "삼성 갤럭시 A35 5G",
+      "rank": 19,
+      "answers": 11
+    },
+    {
+      "id": "d455c9b0-a57b-4f67-99d9-89511523b6f2",
+      "slug": "갤럭시-a18-lte",
+      "name": "갤럭시 A18 LTE",
+      "rank": 20,
+      "answers": 7
+    },
+    {
+      "id": "15bb6963-cebd-4116-948f-6f83557990d4",
+      "slug": "갤럭시-s23",
+      "name": "갤럭시 S23",
+      "rank": 21,
+      "answers": 13
+    },
+    {
+      "id": "c579fa0f-9327-4bc2-abe9-704514e09194",
+      "slug": "아이폰-17-프로-맥스",
+      "name": "아이폰 17 프로 맥스",
+      "rank": 22,
+      "answers": 12
+    },
+    {
+      "id": "4cc8c075-3e43-43e6-bfbf-16bee39fedac",
+      "slug": "ipad-11th-generation",
+      "name": "iPad 11세대",
+      "rank": 23,
+      "answers": 12
+    },
+    {
+      "id": "d466536e-07f1-45c6-8f2b-e9fe4f7b77ea",
+      "slug": "샤오미-포코-m8-5g",
+      "name": "샤오미 포코 M8 5G",
+      "rank": 24,
+      "answers": 9
+    },
+    {
+      "id": "b82b53f8-c048-4d1c-8dd8-c2b8e750a8d7",
+      "slug": "삼성-갤럭시탭-s10-fe-플러스",
+      "name": "삼성 갤럭시탭 S10 FE 플러스",
+      "rank": 25,
+      "answers": 11
+    },
+    {
+      "id": "8095c167-c5ff-435d-8473-0ce177ed1482",
+      "slug": "oppo-find-x9-ultra",
+      "name": "Oppo Find X9 Ultra",
+      "rank": 26,
+      "answers": 7
+    },
+    {
+      "id": "b47a1a45-90a3-4ff6-a4ac-91b7cc79b086",
+      "slug": "samsung-galaxy-folder2",
+      "name": "Samsung Galaxy Folder2",
+      "rank": 27,
+      "answers": 8
+    },
+    {
+      "id": "9c2d6c42-5e07-4cd1-95e6-0a85dbce5648",
+      "slug": "갤럭시-탭-a11-wi-fi-128gb",
+      "name": "갤럭시 탭 A11+ Wi‑Fi 128GB",
+      "rank": 28,
+      "answers": 4
+    },
+    {
+      "id": "10e094ef-e1c7-45ce-9132-7ab105599a3f",
+      "slug": "samsung-galaxy-tab-a9-2",
+      "name": "Samsung Galaxy Tab A9+",
+      "rank": 29,
+      "answers": 8
+    },
+    {
+      "id": "3f7dc2d0-906a-41a0-8554-52f22353b214",
+      "slug": "vivo-x300-ultra-2",
+      "name": "Vivo X300 Ultra",
+      "rank": 30,
+      "answers": 6
+    },
+    {
+      "id": "fb5bca4f-b81a-4f10-9556-2610066ed6ea",
+      "slug": "samsung-galaxy-s26-fe",
+      "name": "Samsung Galaxy S26 FE",
+      "rank": 31,
+      "answers": 10
+    },
+    {
+      "id": "0b40d134-ce2b-4718-9c77-9a45567fa1d9",
+      "slug": "갤럭시-a56",
+      "name": "갤럭시 A56",
+      "rank": 32,
+      "answers": 8
+    },
+    {
+      "id": "2a3658f7-cb64-4872-94b4-8cc520ace48c",
+      "slug": "삼성-갤럭시-a16",
+      "name": "삼성 갤럭시 A16",
+      "rank": 33,
+      "answers": 8
+    },
+    {
+      "id": "f2bce0dc-a41f-4245-a508-6ebc18ee14aa",
+      "slug": "아이패드-에어-m4",
+      "name": "아이패드 에어 M4",
+      "rank": 34,
+      "answers": 4
+    },
+    {
+      "id": "a8857ba4-3999-4b25-9fe7-c7ea323e336d",
+      "slug": "samsung-notes",
+      "name": "Samsung Notes",
+      "rank": 35,
+      "answers": 7
+    },
+    {
+      "id": "4b1a5a54-8bbe-4bef-8f88-082754583f9f",
+      "slug": "갤럭시-s24-fe",
+      "name": "갤럭시 S24 FE",
+      "rank": 36,
+      "answers": 12
+    },
+    {
+      "id": "56ab18c1-49a9-43d2-94ac-421a2de0b5cb",
+      "slug": "삼성-갤럭시-s25-ultra",
+      "name": "삼성 갤럭시 S25 Ultra",
+      "rank": 37,
+      "answers": 6
+    },
+    {
+      "id": "5ad15b4d-fef4-41cb-9628-5053bb61283b",
+      "slug": "레노버-샤오신패드",
+      "name": "레노버 샤오신패드",
+      "rank": 38,
+      "answers": 4
+    },
+    {
+      "id": "211a7a3a-3fbc-4f6b-9baa-4df700c5c2ee",
+      "slug": "갤럭시-탭-fe-시리즈",
+      "name": "갤럭시 탭 FE 시리즈",
+      "rank": 39,
+      "answers": 6
+    },
+    {
+      "id": "0bcf6d09-e403-4ae9-92f2-d0330cd7a6c5",
+      "slug": "삼성-갤럭시-s25-fe",
+      "name": "삼성 갤럭시 S25 FE",
+      "rank": 40,
+      "answers": 6
+    },
+    {
+      "id": "7a6fddb8-febb-4fef-a05f-91d1b59eb1ab",
+      "slug": "삼성-갤럭시-a-시리즈",
+      "name": "삼성 갤럭시 A 시리즈",
+      "rank": 41,
+      "answers": 4
+    },
+    {
+      "id": "d6e86dda-258d-401c-b2a3-a4fdd129db3a",
+      "slug": "레노버-샤오신-패드-프로-13",
+      "name": "레노버 샤오신 패드 프로 13",
+      "rank": 42,
+      "answers": 5
+    },
+    {
+      "id": "d9f87cb5-d28d-47b9-a6e6-f7fa3fee0ab4",
+      "slug": "애플펜슬",
+      "name": "애플펜슬",
+      "rank": 43,
+      "answers": 5
+    },
+    {
+      "id": "e77be2ce-30dc-4d35-bfd9-4c6719f84034",
+      "slug": "lg-와인폰",
+      "name": "LG 와인폰",
+      "rank": 44,
+      "answers": 4
+    },
+    {
+      "id": "60f5a16b-42fa-47b7-8109-09f312e11706",
+      "slug": "samsung-galaxy-a25",
+      "name": "Samsung Galaxy A25",
+      "rank": 45,
+      "answers": 5
+    },
+    {
+      "id": "2e167d0e-cbca-4ff1-8905-19e989d94814",
+      "slug": "pixel-11-pro-xl",
+      "name": "Pixel 11 Pro XL",
+      "rank": 46,
+      "answers": 6
+    },
+    {
+      "id": "a6080e75-4dc8-4903-bfbe-9d7126c65656",
+      "slug": "샤오미-포코-x7-프로",
+      "name": "샤오미 포코 X7 프로",
+      "rank": 47,
+      "answers": 4
+    },
+    {
+      "id": "5cf4ac37-d793-4b65-be93-72547789a89c",
+      "slug": "갤럭시-a07",
+      "name": "갤럭시 A07",
+      "rank": 48,
+      "answers": 4
+    },
+    {
+      "id": "7084f54c-4ef2-4586-801d-d1958d96dd74",
+      "slug": "레노버-아이디어탭-11",
+      "name": "레노버 아이디어탭 11",
+      "rank": 49,
+      "answers": 6
+    },
+    {
+      "id": "d366c03f-efe7-4b0a-b904-c087ecce2a8e",
+      "slug": "iphone-17-pro",
+      "name": "iPhone 17 Pro",
+      "rank": 50,
+      "answers": 4
+    }
+  ],
+  "edges": [
+    {
+      "a": "98cfb8cc-b804-4a85-9057-b45eba297461",
+      "b": "d211c2ab-a7e0-4e22-8234-240383b218a0",
+      "answers": 28,
+      "questions": 2,
+      "surfaces": 8
+    },
+    {
+      "a": "588bb7a5-ecf5-4aae-b656-926ba1165704",
+      "b": "d211c2ab-a7e0-4e22-8234-240383b218a0",
+      "answers": 19,
+      "questions": 2,
+      "surfaces": 6
+    },
+    {
+      "a": "2495855f-9347-455c-a419-eba078c9107c",
+      "b": "ab311139-6791-45bf-a5c6-0e87f4404aa6",
+      "answers": 13,
+      "questions": 2,
+      "surfaces": 4
+    },
+    {
+      "a": "14c464f4-d87a-4c37-aa95-d4a1986a1dc6",
+      "b": "16b3704e-e29d-4e12-9783-cb62316dcc7b",
+      "answers": 12,
+      "questions": 2,
+      "surfaces": 4
+    },
+    {
+      "a": "6de2561c-0be0-4e85-8179-5076833a76d9",
+      "b": "d211c2ab-a7e0-4e22-8234-240383b218a0",
+      "answers": 12,
+      "questions": 2,
+      "surfaces": 4
+    },
+    {
+      "a": "552a203b-21e1-46c6-a7ee-027a08982d2c",
+      "b": "8aee4f7b-9a8c-4760-8def-f47992d815f9",
+      "answers": 12,
+      "questions": 2,
+      "surfaces": 5
+    },
+    {
+      "a": "4cc8c075-3e43-43e6-bfbf-16bee39fedac",
+      "b": "552a203b-21e1-46c6-a7ee-027a08982d2c",
+      "answers": 11,
+      "questions": 2,
+      "surfaces": 7
+    },
+    {
+      "a": "16b3704e-e29d-4e12-9783-cb62316dcc7b",
+      "b": "979d6b7e-c31d-4bf8-8fb7-e6e1304198fc",
+      "answers": 11,
+      "questions": 1,
+      "surfaces": 6
+    },
+    {
+      "a": "552a203b-21e1-46c6-a7ee-027a08982d2c",
+      "b": "b82b53f8-c048-4d1c-8dd8-c2b8e750a8d7",
+      "answers": 10,
+      "questions": 2,
+      "surfaces": 5
+    },
+    {
+      "a": "5cd0333a-7b60-4bb3-9dd3-302ab262959d",
+      "b": "d211c2ab-a7e0-4e22-8234-240383b218a0",
+      "answers": 10,
+      "questions": 2,
+      "surfaces": 3
+    },
+    {
+      "a": "588bb7a5-ecf5-4aae-b656-926ba1165704",
+      "b": "98cfb8cc-b804-4a85-9057-b45eba297461",
+      "answers": 9,
+      "questions": 2,
+      "surfaces": 5
+    },
+    {
+      "a": "14c464f4-d87a-4c37-aa95-d4a1986a1dc6",
+      "b": "979d6b7e-c31d-4bf8-8fb7-e6e1304198fc",
+      "answers": 9,
+      "questions": 2,
+      "surfaces": 4
+    },
+    {
+      "a": "4b1a5a54-8bbe-4bef-8f88-082754583f9f",
+      "b": "ab311139-6791-45bf-a5c6-0e87f4404aa6",
+      "answers": 9,
+      "questions": 2,
+      "surfaces": 5
+    },
+    {
+      "a": "2495855f-9347-455c-a419-eba078c9107c",
+      "b": "2aca1f3b-0159-46b0-a5b8-e1c0833b831d",
+      "answers": 8,
+      "questions": 2,
+      "surfaces": 4
+    },
+    {
+      "a": "552a203b-21e1-46c6-a7ee-027a08982d2c",
+      "b": "f2001de6-17b6-49b4-a6cf-797dd1f4f8e9",
+      "answers": 8,
+      "questions": 1,
+      "surfaces": 4
+    },
+    {
+      "a": "8aee4f7b-9a8c-4760-8def-f47992d815f9",
+      "b": "f2001de6-17b6-49b4-a6cf-797dd1f4f8e9",
+      "answers": 8,
+      "questions": 1,
+      "surfaces": 3
+    },
+    {
+      "a": "8aee4f7b-9a8c-4760-8def-f47992d815f9",
+      "b": "b82b53f8-c048-4d1c-8dd8-c2b8e750a8d7",
+      "answers": 7,
+      "questions": 2,
+      "surfaces": 4
+    },
+    {
+      "a": "90349a89-1f92-4980-bc23-6d3afa1395b9",
+      "b": "979d6b7e-c31d-4bf8-8fb7-e6e1304198fc",
+      "answers": 7,
+      "questions": 2,
+      "surfaces": 4
+    },
+    {
+      "a": "64537d37-6f30-4ae0-af98-7de8097f798e",
+      "b": "ab311139-6791-45bf-a5c6-0e87f4404aa6",
+      "answers": 7,
+      "questions": 2,
+      "surfaces": 2
+    },
+    {
+      "a": "14c464f4-d87a-4c37-aa95-d4a1986a1dc6",
+      "b": "90349a89-1f92-4980-bc23-6d3afa1395b9",
+      "answers": 7,
+      "questions": 1,
+      "surfaces": 4
+    },
+    {
+      "a": "5cd0333a-7b60-4bb3-9dd3-302ab262959d",
+      "b": "98cfb8cc-b804-4a85-9057-b45eba297461",
+      "answers": 7,
+      "questions": 2,
+      "surfaces": 2
+    },
+    {
+      "a": "15bb6963-cebd-4116-948f-6f83557990d4",
+      "b": "ab311139-6791-45bf-a5c6-0e87f4404aa6",
+      "answers": 7,
+      "questions": 2,
+      "surfaces": 5
+    },
+    {
+      "a": "6de2561c-0be0-4e85-8179-5076833a76d9",
+      "b": "98cfb8cc-b804-4a85-9057-b45eba297461",
+      "answers": 7,
+      "questions": 2,
+      "surfaces": 2
+    },
+    {
+      "a": "8095c167-c5ff-435d-8473-0ce177ed1482",
+      "b": "d211c2ab-a7e0-4e22-8234-240383b218a0",
+      "answers": 7,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "552a203b-21e1-46c6-a7ee-027a08982d2c",
+      "b": "a8857ba4-3999-4b25-9fe7-c7ea323e336d",
+      "answers": 6,
+      "questions": 1,
+      "surfaces": 3
+    },
+    {
+      "a": "ab311139-6791-45bf-a5c6-0e87f4404aa6",
+      "b": "d466536e-07f1-45c6-8f2b-e9fe4f7b77ea",
+      "answers": 6,
+      "questions": 1,
+      "surfaces": 3
+    },
+    {
+      "a": "2e167d0e-cbca-4ff1-8905-19e989d94814",
+      "b": "d211c2ab-a7e0-4e22-8234-240383b218a0",
+      "answers": 6,
+      "questions": 2,
+      "surfaces": 3
+    },
+    {
+      "a": "552a203b-21e1-46c6-a7ee-027a08982d2c",
+      "b": "94346cb5-5ddc-43c8-8801-65ed72938edd",
+      "answers": 6,
+      "questions": 1,
+      "surfaces": 4
+    },
+    {
+      "a": "156678ab-25cf-46dd-a025-814410d8d552",
+      "b": "16b3704e-e29d-4e12-9783-cb62316dcc7b",
+      "answers": 6,
+      "questions": 1,
+      "surfaces": 6
+    },
+    {
+      "a": "15bb6963-cebd-4116-948f-6f83557990d4",
+      "b": "4b1a5a54-8bbe-4bef-8f88-082754583f9f",
+      "answers": 6,
+      "questions": 2,
+      "surfaces": 4
+    },
+    {
+      "a": "16b3704e-e29d-4e12-9783-cb62316dcc7b",
+      "b": "90349a89-1f92-4980-bc23-6d3afa1395b9",
+      "answers": 6,
+      "questions": 1,
+      "surfaces": 4
+    },
+    {
+      "a": "3f7dc2d0-906a-41a0-8554-52f22353b214",
+      "b": "8095c167-c5ff-435d-8473-0ce177ed1482",
+      "answers": 6,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "15bb6963-cebd-4116-948f-6f83557990d4",
+      "b": "2495855f-9347-455c-a419-eba078c9107c",
+      "answers": 6,
+      "questions": 1,
+      "surfaces": 4
+    },
+    {
+      "a": "588bb7a5-ecf5-4aae-b656-926ba1165704",
+      "b": "5cd0333a-7b60-4bb3-9dd3-302ab262959d",
+      "answers": 6,
+      "questions": 2,
+      "surfaces": 2
+    },
+    {
+      "a": "6de2561c-0be0-4e85-8179-5076833a76d9",
+      "b": "8095c167-c5ff-435d-8473-0ce177ed1482",
+      "answers": 6,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "3f7dc2d0-906a-41a0-8554-52f22353b214",
+      "b": "d211c2ab-a7e0-4e22-8234-240383b218a0",
+      "answers": 6,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "ab311139-6791-45bf-a5c6-0e87f4404aa6",
+      "b": "fb5bca4f-b81a-4f10-9556-2610066ed6ea",
+      "answers": 5,
+      "questions": 1,
+      "surfaces": 3
+    },
+    {
+      "a": "b82b53f8-c048-4d1c-8dd8-c2b8e750a8d7",
+      "b": "f2001de6-17b6-49b4-a6cf-797dd1f4f8e9",
+      "answers": 5,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "3f7dc2d0-906a-41a0-8554-52f22353b214",
+      "b": "98cfb8cc-b804-4a85-9057-b45eba297461",
+      "answers": 5,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "3f7dc2d0-906a-41a0-8554-52f22353b214",
+      "b": "6de2561c-0be0-4e85-8179-5076833a76d9",
+      "answers": 5,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "0b40d134-ce2b-4718-9c77-9a45567fa1d9",
+      "b": "d466536e-07f1-45c6-8f2b-e9fe4f7b77ea",
+      "answers": 5,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "2e167d0e-cbca-4ff1-8905-19e989d94814",
+      "b": "98cfb8cc-b804-4a85-9057-b45eba297461",
+      "answers": 5,
+      "questions": 2,
+      "surfaces": 3
+    },
+    {
+      "a": "2aca1f3b-0159-46b0-a5b8-e1c0833b831d",
+      "b": "d466536e-07f1-45c6-8f2b-e9fe4f7b77ea",
+      "answers": 5,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "2aca1f3b-0159-46b0-a5b8-e1c0833b831d",
+      "b": "ab311139-6791-45bf-a5c6-0e87f4404aa6",
+      "answers": 5,
+      "questions": 2,
+      "surfaces": 3
+    },
+    {
+      "a": "0b40d134-ce2b-4718-9c77-9a45567fa1d9",
+      "b": "2495855f-9347-455c-a419-eba078c9107c",
+      "answers": 5,
+      "questions": 2,
+      "surfaces": 2
+    },
+    {
+      "a": "8095c167-c5ff-435d-8473-0ce177ed1482",
+      "b": "98cfb8cc-b804-4a85-9057-b45eba297461",
+      "answers": 5,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "552a203b-21e1-46c6-a7ee-027a08982d2c",
+      "b": "7084f54c-4ef2-4586-801d-d1958d96dd74",
+      "answers": 5,
+      "questions": 1,
+      "surfaces": 4
+    },
+    {
+      "a": "4cc8c075-3e43-43e6-bfbf-16bee39fedac",
+      "b": "b82b53f8-c048-4d1c-8dd8-c2b8e750a8d7",
+      "answers": 5,
+      "questions": 1,
+      "surfaces": 3
+    },
+    {
+      "a": "156678ab-25cf-46dd-a025-814410d8d552",
+      "b": "979d6b7e-c31d-4bf8-8fb7-e6e1304198fc",
+      "answers": 5,
+      "questions": 1,
+      "surfaces": 5
+    },
+    {
+      "a": "a8857ba4-3999-4b25-9fe7-c7ea323e336d",
+      "b": "f2001de6-17b6-49b4-a6cf-797dd1f4f8e9",
+      "answers": 5,
+      "questions": 1,
+      "surfaces": 3
+    },
+    {
+      "a": "ab311139-6791-45bf-a5c6-0e87f4404aa6",
+      "b": "d455c9b0-a57b-4f67-99d9-89511523b6f2",
+      "answers": 5,
+      "questions": 2,
+      "surfaces": 4
+    },
+    {
+      "a": "2495855f-9347-455c-a419-eba078c9107c",
+      "b": "7a6fddb8-febb-4fef-a05f-91d1b59eb1ab",
+      "answers": 4,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "56ab18c1-49a9-43d2-94ac-421a2de0b5cb",
+      "b": "6de2561c-0be0-4e85-8179-5076833a76d9",
+      "answers": 4,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "2aca1f3b-0159-46b0-a5b8-e1c0833b831d",
+      "b": "a6080e75-4dc8-4903-bfbe-9d7126c65656",
+      "answers": 4,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "8aee4f7b-9a8c-4760-8def-f47992d815f9",
+      "b": "f2bce0dc-a41f-4245-a508-6ebc18ee14aa",
+      "answers": 4,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "2495855f-9347-455c-a419-eba078c9107c",
+      "b": "2a3658f7-cb64-4872-94b4-8cc520ace48c",
+      "answers": 4,
+      "questions": 2,
+      "surfaces": 2
+    },
+    {
+      "a": "5cf4ac37-d793-4b65-be93-72547789a89c",
+      "b": "d211c2ab-a7e0-4e22-8234-240383b218a0",
+      "answers": 4,
+      "questions": 2,
+      "surfaces": 1
+    },
+    {
+      "a": "2aca1f3b-0159-46b0-a5b8-e1c0833b831d",
+      "b": "5cd0333a-7b60-4bb3-9dd3-302ab262959d",
+      "answers": 4,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "4cc8c075-3e43-43e6-bfbf-16bee39fedac",
+      "b": "8aee4f7b-9a8c-4760-8def-f47992d815f9",
+      "answers": 4,
+      "questions": 1,
+      "surfaces": 3
+    },
+    {
+      "a": "60f5a16b-42fa-47b7-8109-09f312e11706",
+      "b": "8d266862-55ef-4ed1-9c81-3bfedd63d7d9",
+      "answers": 4,
+      "questions": 2,
+      "surfaces": 1
+    },
+    {
+      "a": "156678ab-25cf-46dd-a025-814410d8d552",
+      "b": "d211c2ab-a7e0-4e22-8234-240383b218a0",
+      "answers": 4,
+      "questions": 1,
+      "surfaces": 3
+    },
+    {
+      "a": "14c464f4-d87a-4c37-aa95-d4a1986a1dc6",
+      "b": "588bb7a5-ecf5-4aae-b656-926ba1165704",
+      "answers": 4,
+      "questions": 2,
+      "surfaces": 2
+    },
+    {
+      "a": "2495855f-9347-455c-a419-eba078c9107c",
+      "b": "8d266862-55ef-4ed1-9c81-3bfedd63d7d9",
+      "answers": 4,
+      "questions": 2,
+      "surfaces": 2
+    },
+    {
+      "a": "0b40d134-ce2b-4718-9c77-9a45567fa1d9",
+      "b": "fb5bca4f-b81a-4f10-9556-2610066ed6ea",
+      "answers": 4,
+      "questions": 2,
+      "surfaces": 2
+    },
+    {
+      "a": "2a3658f7-cb64-4872-94b4-8cc520ace48c",
+      "b": "b47a1a45-90a3-4ff6-a4ac-91b7cc79b086",
+      "answers": 4,
+      "questions": 1,
+      "surfaces": 3
+    },
+    {
+      "a": "588bb7a5-ecf5-4aae-b656-926ba1165704",
+      "b": "6de2561c-0be0-4e85-8179-5076833a76d9",
+      "answers": 4,
+      "questions": 2,
+      "surfaces": 2
+    },
+    {
+      "a": "0b40d134-ce2b-4718-9c77-9a45567fa1d9",
+      "b": "2aca1f3b-0159-46b0-a5b8-e1c0833b831d",
+      "answers": 4,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "979d6b7e-c31d-4bf8-8fb7-e6e1304198fc",
+      "b": "98cfb8cc-b804-4a85-9057-b45eba297461",
+      "answers": 4,
+      "questions": 2,
+      "surfaces": 3
+    },
+    {
+      "a": "979d6b7e-c31d-4bf8-8fb7-e6e1304198fc",
+      "b": "d211c2ab-a7e0-4e22-8234-240383b218a0",
+      "answers": 4,
+      "questions": 2,
+      "surfaces": 3
+    },
+    {
+      "a": "0b40d134-ce2b-4718-9c77-9a45567fa1d9",
+      "b": "ab311139-6791-45bf-a5c6-0e87f4404aa6",
+      "answers": 4,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "2a3658f7-cb64-4872-94b4-8cc520ace48c",
+      "b": "ab311139-6791-45bf-a5c6-0e87f4404aa6",
+      "answers": 4,
+      "questions": 2,
+      "surfaces": 2
+    },
+    {
+      "a": "5cd0333a-7b60-4bb3-9dd3-302ab262959d",
+      "b": "a6080e75-4dc8-4903-bfbe-9d7126c65656",
+      "answers": 4,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "4b1a5a54-8bbe-4bef-8f88-082754583f9f",
+      "b": "d211c2ab-a7e0-4e22-8234-240383b218a0",
+      "answers": 4,
+      "questions": 2,
+      "surfaces": 2
+    },
+    {
+      "a": "2495855f-9347-455c-a419-eba078c9107c",
+      "b": "d455c9b0-a57b-4f67-99d9-89511523b6f2",
+      "answers": 4,
+      "questions": 2,
+      "surfaces": 3
+    },
+    {
+      "a": "2495855f-9347-455c-a419-eba078c9107c",
+      "b": "d466536e-07f1-45c6-8f2b-e9fe4f7b77ea",
+      "answers": 4,
+      "questions": 1,
+      "surfaces": 3
+    },
+    {
+      "a": "d211c2ab-a7e0-4e22-8234-240383b218a0",
+      "b": "d366c03f-efe7-4b0a-b904-c087ecce2a8e",
+      "answers": 4,
+      "questions": 2,
+      "surfaces": 2
+    },
+    {
+      "a": "56ab18c1-49a9-43d2-94ac-421a2de0b5cb",
+      "b": "d211c2ab-a7e0-4e22-8234-240383b218a0",
+      "answers": 4,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "14c464f4-d87a-4c37-aa95-d4a1986a1dc6",
+      "b": "d211c2ab-a7e0-4e22-8234-240383b218a0",
+      "answers": 4,
+      "questions": 2,
+      "surfaces": 2
+    },
+    {
+      "a": "211a7a3a-3fbc-4f6b-9baa-4df700c5c2ee",
+      "b": "552a203b-21e1-46c6-a7ee-027a08982d2c",
+      "answers": 4,
+      "questions": 2,
+      "surfaces": 1
+    },
+    {
+      "a": "2495855f-9347-455c-a419-eba078c9107c",
+      "b": "fb5bca4f-b81a-4f10-9556-2610066ed6ea",
+      "answers": 4,
+      "questions": 2,
+      "surfaces": 4
+    },
+    {
+      "a": "5cf4ac37-d793-4b65-be93-72547789a89c",
+      "b": "6de2561c-0be0-4e85-8179-5076833a76d9",
+      "answers": 4,
+      "questions": 2,
+      "surfaces": 1
+    },
+    {
+      "a": "0bcf6d09-e403-4ae9-92f2-d0330cd7a6c5",
+      "b": "2495855f-9347-455c-a419-eba078c9107c",
+      "answers": 4,
+      "questions": 2,
+      "surfaces": 3
+    },
+    {
+      "a": "5cd0333a-7b60-4bb3-9dd3-302ab262959d",
+      "b": "8095c167-c5ff-435d-8473-0ce177ed1482",
+      "answers": 4,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "2495855f-9347-455c-a419-eba078c9107c",
+      "b": "4b1a5a54-8bbe-4bef-8f88-082754583f9f",
+      "answers": 4,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "7084f54c-4ef2-4586-801d-d1958d96dd74",
+      "b": "94346cb5-5ddc-43c8-8801-65ed72938edd",
+      "answers": 4,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "0b40d134-ce2b-4718-9c77-9a45567fa1d9",
+      "b": "5cd0333a-7b60-4bb3-9dd3-302ab262959d",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "5cd0333a-7b60-4bb3-9dd3-302ab262959d",
+      "b": "6de2561c-0be0-4e85-8179-5076833a76d9",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "0b40d134-ce2b-4718-9c77-9a45567fa1d9",
+      "b": "60f5a16b-42fa-47b7-8109-09f312e11706",
+      "answers": 3,
+      "questions": 2,
+      "surfaces": 1
+    },
+    {
+      "a": "5cd0333a-7b60-4bb3-9dd3-302ab262959d",
+      "b": "d466536e-07f1-45c6-8f2b-e9fe4f7b77ea",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "5cf4ac37-d793-4b65-be93-72547789a89c",
+      "b": "98cfb8cc-b804-4a85-9057-b45eba297461",
+      "answers": 3,
+      "questions": 2,
+      "surfaces": 1
+    },
+    {
+      "a": "0bcf6d09-e403-4ae9-92f2-d0330cd7a6c5",
+      "b": "8d266862-55ef-4ed1-9c81-3bfedd63d7d9",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "60f5a16b-42fa-47b7-8109-09f312e11706",
+      "b": "e77be2ce-30dc-4d35-bfd9-4c6719f84034",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "211a7a3a-3fbc-4f6b-9baa-4df700c5c2ee",
+      "b": "5ad15b4d-fef4-41cb-9628-5053bb61283b",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "0bcf6d09-e403-4ae9-92f2-d0330cd7a6c5",
+      "b": "ab311139-6791-45bf-a5c6-0e87f4404aa6",
+      "answers": 3,
+      "questions": 2,
+      "surfaces": 2
+    },
+    {
+      "a": "211a7a3a-3fbc-4f6b-9baa-4df700c5c2ee",
+      "b": "a8857ba4-3999-4b25-9fe7-c7ea323e336d",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "6de2561c-0be0-4e85-8179-5076833a76d9",
+      "b": "d366c03f-efe7-4b0a-b904-c087ecce2a8e",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "0b40d134-ce2b-4718-9c77-9a45567fa1d9",
+      "b": "8d266862-55ef-4ed1-9c81-3bfedd63d7d9",
+      "answers": 3,
+      "questions": 2,
+      "surfaces": 1
+    },
+    {
+      "a": "7a6fddb8-febb-4fef-a05f-91d1b59eb1ab",
+      "b": "ab311139-6791-45bf-a5c6-0e87f4404aa6",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "0b40d134-ce2b-4718-9c77-9a45567fa1d9",
+      "b": "a6080e75-4dc8-4903-bfbe-9d7126c65656",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "8aee4f7b-9a8c-4760-8def-f47992d815f9",
+      "b": "a8857ba4-3999-4b25-9fe7-c7ea323e336d",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "8d266862-55ef-4ed1-9c81-3bfedd63d7d9",
+      "b": "ab311139-6791-45bf-a5c6-0e87f4404aa6",
+      "answers": 3,
+      "questions": 2,
+      "surfaces": 3
+    },
+    {
+      "a": "8d266862-55ef-4ed1-9c81-3bfedd63d7d9",
+      "b": "b47a1a45-90a3-4ff6-a4ac-91b7cc79b086",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 3
+    },
+    {
+      "a": "8d266862-55ef-4ed1-9c81-3bfedd63d7d9",
+      "b": "e77be2ce-30dc-4d35-bfd9-4c6719f84034",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "2495855f-9347-455c-a419-eba078c9107c",
+      "b": "b47a1a45-90a3-4ff6-a4ac-91b7cc79b086",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 3
+    },
+    {
+      "a": "98cfb8cc-b804-4a85-9057-b45eba297461",
+      "b": "ab311139-6791-45bf-a5c6-0e87f4404aa6",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 3
+    },
+    {
+      "a": "a6080e75-4dc8-4903-bfbe-9d7126c65656",
+      "b": "d466536e-07f1-45c6-8f2b-e9fe4f7b77ea",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "a8857ba4-3999-4b25-9fe7-c7ea323e336d",
+      "b": "b82b53f8-c048-4d1c-8dd8-c2b8e750a8d7",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "a8857ba4-3999-4b25-9fe7-c7ea323e336d",
+      "b": "d9f87cb5-d28d-47b9-a6e6-f7fa3fee0ab4",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "ab311139-6791-45bf-a5c6-0e87f4404aa6",
+      "b": "d211c2ab-a7e0-4e22-8234-240383b218a0",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 3
+    },
+    {
+      "a": "b82b53f8-c048-4d1c-8dd8-c2b8e750a8d7",
+      "b": "f2bce0dc-a41f-4245-a508-6ebc18ee14aa",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "d466536e-07f1-45c6-8f2b-e9fe4f7b77ea",
+      "b": "fb5bca4f-b81a-4f10-9556-2610066ed6ea",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "f2001de6-17b6-49b4-a6cf-797dd1f4f8e9",
+      "b": "f2bce0dc-a41f-4245-a508-6ebc18ee14aa",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "10e094ef-e1c7-45ce-9132-7ab105599a3f",
+      "b": "552a203b-21e1-46c6-a7ee-027a08982d2c",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "10e094ef-e1c7-45ce-9132-7ab105599a3f",
+      "b": "5ad15b4d-fef4-41cb-9628-5053bb61283b",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "10e094ef-e1c7-45ce-9132-7ab105599a3f",
+      "b": "7084f54c-4ef2-4586-801d-d1958d96dd74",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "10e094ef-e1c7-45ce-9132-7ab105599a3f",
+      "b": "94346cb5-5ddc-43c8-8801-65ed72938edd",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "2aca1f3b-0159-46b0-a5b8-e1c0833b831d",
+      "b": "60f5a16b-42fa-47b7-8109-09f312e11706",
+      "answers": 3,
+      "questions": 2,
+      "surfaces": 1
+    },
+    {
+      "a": "2aca1f3b-0159-46b0-a5b8-e1c0833b831d",
+      "b": "8d266862-55ef-4ed1-9c81-3bfedd63d7d9",
+      "answers": 3,
+      "questions": 2,
+      "surfaces": 2
+    },
+    {
+      "a": "2aca1f3b-0159-46b0-a5b8-e1c0833b831d",
+      "b": "b47a1a45-90a3-4ff6-a4ac-91b7cc79b086",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 3
+    },
+    {
+      "a": "2aca1f3b-0159-46b0-a5b8-e1c0833b831d",
+      "b": "fb5bca4f-b81a-4f10-9556-2610066ed6ea",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "2e167d0e-cbca-4ff1-8905-19e989d94814",
+      "b": "5cd0333a-7b60-4bb3-9dd3-302ab262959d",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "14c464f4-d87a-4c37-aa95-d4a1986a1dc6",
+      "b": "98cfb8cc-b804-4a85-9057-b45eba297461",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "3f7dc2d0-906a-41a0-8554-52f22353b214",
+      "b": "56ab18c1-49a9-43d2-94ac-421a2de0b5cb",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "3f7dc2d0-906a-41a0-8554-52f22353b214",
+      "b": "5cd0333a-7b60-4bb3-9dd3-302ab262959d",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "156678ab-25cf-46dd-a025-814410d8d552",
+      "b": "90349a89-1f92-4980-bc23-6d3afa1395b9",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 3
+    },
+    {
+      "a": "4cc8c075-3e43-43e6-bfbf-16bee39fedac",
+      "b": "a8857ba4-3999-4b25-9fe7-c7ea323e336d",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "552a203b-21e1-46c6-a7ee-027a08982d2c",
+      "b": "9c2d6c42-5e07-4cd1-95e6-0a85dbce5648",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "552a203b-21e1-46c6-a7ee-027a08982d2c",
+      "b": "d6e86dda-258d-401c-b2a3-a4fdd129db3a",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "552a203b-21e1-46c6-a7ee-027a08982d2c",
+      "b": "d9f87cb5-d28d-47b9-a6e6-f7fa3fee0ab4",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "552a203b-21e1-46c6-a7ee-027a08982d2c",
+      "b": "f2bce0dc-a41f-4245-a508-6ebc18ee14aa",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "56ab18c1-49a9-43d2-94ac-421a2de0b5cb",
+      "b": "8095c167-c5ff-435d-8473-0ce177ed1482",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "56ab18c1-49a9-43d2-94ac-421a2de0b5cb",
+      "b": "98cfb8cc-b804-4a85-9057-b45eba297461",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "588bb7a5-ecf5-4aae-b656-926ba1165704",
+      "b": "8095c167-c5ff-435d-8473-0ce177ed1482",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "15bb6963-cebd-4116-948f-6f83557990d4",
+      "b": "98cfb8cc-b804-4a85-9057-b45eba297461",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "15bb6963-cebd-4116-948f-6f83557990d4",
+      "b": "d211c2ab-a7e0-4e22-8234-240383b218a0",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "d9f87cb5-d28d-47b9-a6e6-f7fa3fee0ab4",
+      "b": "f2001de6-17b6-49b4-a6cf-797dd1f4f8e9",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "d455c9b0-a57b-4f67-99d9-89511523b6f2",
+      "b": "fb5bca4f-b81a-4f10-9556-2610066ed6ea",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "10e094ef-e1c7-45ce-9132-7ab105599a3f",
+      "b": "211a7a3a-3fbc-4f6b-9baa-4df700c5c2ee",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "d211c2ab-a7e0-4e22-8234-240383b218a0",
+      "b": "fb5bca4f-b81a-4f10-9556-2610066ed6ea",
+      "answers": 2,
+      "questions": 2,
+      "surfaces": 1
+    },
+    {
+      "a": "3f7dc2d0-906a-41a0-8554-52f22353b214",
+      "b": "d366c03f-efe7-4b0a-b904-c087ecce2a8e",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "2a3658f7-cb64-4872-94b4-8cc520ace48c",
+      "b": "2aca1f3b-0159-46b0-a5b8-e1c0833b831d",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "0b40d134-ce2b-4718-9c77-9a45567fa1d9",
+      "b": "2a3658f7-cb64-4872-94b4-8cc520ace48c",
+      "answers": 2,
+      "questions": 2,
+      "surfaces": 1
+    },
+    {
+      "a": "b47a1a45-90a3-4ff6-a4ac-91b7cc79b086",
+      "b": "e77be2ce-30dc-4d35-bfd9-4c6719f84034",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "156678ab-25cf-46dd-a025-814410d8d552",
+      "b": "588bb7a5-ecf5-4aae-b656-926ba1165704",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "4b1a5a54-8bbe-4bef-8f88-082754583f9f",
+      "b": "98cfb8cc-b804-4a85-9057-b45eba297461",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "ab311139-6791-45bf-a5c6-0e87f4404aa6",
+      "b": "b47a1a45-90a3-4ff6-a4ac-91b7cc79b086",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "a8857ba4-3999-4b25-9fe7-c7ea323e336d",
+      "b": "f2bce0dc-a41f-4245-a508-6ebc18ee14aa",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "98cfb8cc-b804-4a85-9057-b45eba297461",
+      "b": "d366c03f-efe7-4b0a-b904-c087ecce2a8e",
+      "answers": 2,
+      "questions": 2,
+      "surfaces": 2
+    },
+    {
+      "a": "588bb7a5-ecf5-4aae-b656-926ba1165704",
+      "b": "5cf4ac37-d793-4b65-be93-72547789a89c",
+      "answers": 2,
+      "questions": 2,
+      "surfaces": 1
+    },
+    {
+      "a": "94346cb5-5ddc-43c8-8801-65ed72938edd",
+      "b": "d6e86dda-258d-401c-b2a3-a4fdd129db3a",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "156678ab-25cf-46dd-a025-814410d8d552",
+      "b": "98cfb8cc-b804-4a85-9057-b45eba297461",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "2495855f-9347-455c-a419-eba078c9107c",
+      "b": "a6080e75-4dc8-4903-bfbe-9d7126c65656",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "8d266862-55ef-4ed1-9c81-3bfedd63d7d9",
+      "b": "fb5bca4f-b81a-4f10-9556-2610066ed6ea",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "4cc8c075-3e43-43e6-bfbf-16bee39fedac",
+      "b": "7084f54c-4ef2-4586-801d-d1958d96dd74",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "8d266862-55ef-4ed1-9c81-3bfedd63d7d9",
+      "b": "d466536e-07f1-45c6-8f2b-e9fe4f7b77ea",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "0b40d134-ce2b-4718-9c77-9a45567fa1d9",
+      "b": "15bb6963-cebd-4116-948f-6f83557990d4",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "8d266862-55ef-4ed1-9c81-3bfedd63d7d9",
+      "b": "a6080e75-4dc8-4903-bfbe-9d7126c65656",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "60f5a16b-42fa-47b7-8109-09f312e11706",
+      "b": "a6080e75-4dc8-4903-bfbe-9d7126c65656",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "8aee4f7b-9a8c-4760-8def-f47992d815f9",
+      "b": "d9f87cb5-d28d-47b9-a6e6-f7fa3fee0ab4",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "15bb6963-cebd-4116-948f-6f83557990d4",
+      "b": "2a3658f7-cb64-4872-94b4-8cc520ace48c",
+      "answers": 2,
+      "questions": 2,
+      "surfaces": 2
+    },
+    {
+      "a": "15bb6963-cebd-4116-948f-6f83557990d4",
+      "b": "2aca1f3b-0159-46b0-a5b8-e1c0833b831d",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "4cc8c075-3e43-43e6-bfbf-16bee39fedac",
+      "b": "f2001de6-17b6-49b4-a6cf-797dd1f4f8e9",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "4cc8c075-3e43-43e6-bfbf-16bee39fedac",
+      "b": "f2bce0dc-a41f-4245-a508-6ebc18ee14aa",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "552a203b-21e1-46c6-a7ee-027a08982d2c",
+      "b": "5ad15b4d-fef4-41cb-9628-5053bb61283b",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "8aee4f7b-9a8c-4760-8def-f47992d815f9",
+      "b": "94346cb5-5ddc-43c8-8801-65ed72938edd",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "8095c167-c5ff-435d-8473-0ce177ed1482",
+      "b": "d366c03f-efe7-4b0a-b904-c087ecce2a8e",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "2495855f-9347-455c-a419-eba078c9107c",
+      "b": "5cd0333a-7b60-4bb3-9dd3-302ab262959d",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "5cd0333a-7b60-4bb3-9dd3-302ab262959d",
+      "b": "8d266862-55ef-4ed1-9c81-3bfedd63d7d9",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "7084f54c-4ef2-4586-801d-d1958d96dd74",
+      "b": "8aee4f7b-9a8c-4760-8def-f47992d815f9",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "0bcf6d09-e403-4ae9-92f2-d0330cd7a6c5",
+      "b": "b47a1a45-90a3-4ff6-a4ac-91b7cc79b086",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "5cd0333a-7b60-4bb3-9dd3-302ab262959d",
+      "b": "60f5a16b-42fa-47b7-8109-09f312e11706",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "588bb7a5-ecf5-4aae-b656-926ba1165704",
+      "b": "979d6b7e-c31d-4bf8-8fb7-e6e1304198fc",
+      "answers": 2,
+      "questions": 2,
+      "surfaces": 2
+    },
+    {
+      "a": "211a7a3a-3fbc-4f6b-9baa-4df700c5c2ee",
+      "b": "f2001de6-17b6-49b4-a6cf-797dd1f4f8e9",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "5cf4ac37-d793-4b65-be93-72547789a89c",
+      "b": "d366c03f-efe7-4b0a-b904-c087ecce2a8e",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "211a7a3a-3fbc-4f6b-9baa-4df700c5c2ee",
+      "b": "d9f87cb5-d28d-47b9-a6e6-f7fa3fee0ab4",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "15bb6963-cebd-4116-948f-6f83557990d4",
+      "b": "5cd0333a-7b60-4bb3-9dd3-302ab262959d",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "0b40d134-ce2b-4718-9c77-9a45567fa1d9",
+      "b": "56ab18c1-49a9-43d2-94ac-421a2de0b5cb",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "56ab18c1-49a9-43d2-94ac-421a2de0b5cb",
+      "b": "60f5a16b-42fa-47b7-8109-09f312e11706",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "60f5a16b-42fa-47b7-8109-09f312e11706",
+      "b": "fb5bca4f-b81a-4f10-9556-2610066ed6ea",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "5cf4ac37-d793-4b65-be93-72547789a89c",
+      "b": "8095c167-c5ff-435d-8473-0ce177ed1482",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "56ab18c1-49a9-43d2-94ac-421a2de0b5cb",
+      "b": "8d266862-55ef-4ed1-9c81-3bfedd63d7d9",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "15bb6963-cebd-4116-948f-6f83557990d4",
+      "b": "a6080e75-4dc8-4903-bfbe-9d7126c65656",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "0bcf6d09-e403-4ae9-92f2-d0330cd7a6c5",
+      "b": "4b1a5a54-8bbe-4bef-8f88-082754583f9f",
+      "answers": 2,
+      "questions": 2,
+      "surfaces": 1
+    },
+    {
+      "a": "2aca1f3b-0159-46b0-a5b8-e1c0833b831d",
+      "b": "d455c9b0-a57b-4f67-99d9-89511523b6f2",
+      "answers": 2,
+      "questions": 2,
+      "surfaces": 2
+    },
+    {
+      "a": "14c464f4-d87a-4c37-aa95-d4a1986a1dc6",
+      "b": "5cd0333a-7b60-4bb3-9dd3-302ab262959d",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "2aca1f3b-0159-46b0-a5b8-e1c0833b831d",
+      "b": "4b1a5a54-8bbe-4bef-8f88-082754583f9f",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "60f5a16b-42fa-47b7-8109-09f312e11706",
+      "b": "d466536e-07f1-45c6-8f2b-e9fe4f7b77ea",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "2e167d0e-cbca-4ff1-8905-19e989d94814",
+      "b": "3f7dc2d0-906a-41a0-8554-52f22353b214",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "2e167d0e-cbca-4ff1-8905-19e989d94814",
+      "b": "588bb7a5-ecf5-4aae-b656-926ba1165704",
+      "answers": 2,
+      "questions": 2,
+      "surfaces": 2
+    },
+    {
+      "a": "15bb6963-cebd-4116-948f-6f83557990d4",
+      "b": "7a6fddb8-febb-4fef-a05f-91d1b59eb1ab",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "2a3658f7-cb64-4872-94b4-8cc520ace48c",
+      "b": "fb5bca4f-b81a-4f10-9556-2610066ed6ea",
+      "answers": 2,
+      "questions": 2,
+      "surfaces": 2
+    },
+    {
+      "a": "2e167d0e-cbca-4ff1-8905-19e989d94814",
+      "b": "8095c167-c5ff-435d-8473-0ce177ed1482",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "0b40d134-ce2b-4718-9c77-9a45567fa1d9",
+      "b": "e77be2ce-30dc-4d35-bfd9-4c6719f84034",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "56ab18c1-49a9-43d2-94ac-421a2de0b5cb",
+      "b": "e77be2ce-30dc-4d35-bfd9-4c6719f84034",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "e77be2ce-30dc-4d35-bfd9-4c6719f84034",
+      "b": "fb5bca4f-b81a-4f10-9556-2610066ed6ea",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "56ab18c1-49a9-43d2-94ac-421a2de0b5cb",
+      "b": "fb5bca4f-b81a-4f10-9556-2610066ed6ea",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "3f7dc2d0-906a-41a0-8554-52f22353b214",
+      "b": "588bb7a5-ecf5-4aae-b656-926ba1165704",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "60f5a16b-42fa-47b7-8109-09f312e11706",
+      "b": "b47a1a45-90a3-4ff6-a4ac-91b7cc79b086",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "3f7dc2d0-906a-41a0-8554-52f22353b214",
+      "b": "5cf4ac37-d793-4b65-be93-72547789a89c",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    }
+  ],
+  "sources": {
+    "domains": [
+      {
+        "domain": "youtube.com",
+        "type": "social",
+        "answers": 96
+      },
+      {
+        "domain": "blog.naver.com",
+        "type": "portal",
+        "answers": 88
+      },
+      {
+        "domain": "ajd.co.kr",
+        "type": "other",
+        "answers": 81
+      },
+      {
+        "domain": "product.shopping.naver.com",
+        "type": "shopping",
+        "answers": 71
+      },
+      {
+        "domain": "m.blog.naver.com",
+        "type": "portal",
+        "answers": 55
+      },
+      {
+        "domain": "samsung.com",
+        "type": "other",
+        "answers": 44
+      },
+      {
+        "domain": "genrank.com",
+        "type": "other",
+        "answers": 40
+      },
+      {
+        "domain": "nosearch.com",
+        "type": "other",
+        "answers": 40
+      },
+      {
+        "domain": "androidheadlines.com",
+        "type": "other",
+        "answers": 38
+      },
+      {
+        "domain": "news.samsung.com",
+        "type": "other",
+        "answers": 37
+      },
+      {
+        "domain": "pick.cvsprice.com",
+        "type": "other",
+        "answers": 37
+      },
+      {
+        "domain": "reddit.com",
+        "type": "community",
+        "answers": 34
+      },
+      {
+        "domain": "tomsguide.com",
+        "type": "media",
+        "answers": 31
+      },
+      {
+        "domain": "cnn.com",
+        "type": "media",
+        "answers": 29
+      },
+      {
+        "domain": "news.jkn.co.kr",
+        "type": "media",
+        "answers": 29
+      }
+    ],
+    "entities": [
+      {
+        "id": "d211c2ab-a7e0-4e22-8234-240383b218a0",
+        "slug": "삼성-갤럭시-s26-울트라",
+        "name": "삼성 갤럭시 S26 울트라",
+        "rank": 1
+      },
+      {
+        "id": "98cfb8cc-b804-4a85-9057-b45eba297461",
+        "slug": "애플-아이폰-18-프로-맥스",
+        "name": "애플 아이폰 18 프로 맥스",
+        "rank": 2
+      },
+      {
+        "id": "552a203b-21e1-46c6-a7ee-027a08982d2c",
+        "slug": "갤럭시탭-s10-fe",
+        "name": "갤럭시탭 S10 FE",
+        "rank": 3
+      },
+      {
+        "id": "ab311139-6791-45bf-a5c6-0e87f4404aa6",
+        "slug": "삼성-갤럭시-a37",
+        "name": "삼성 갤럭시 A37",
+        "rank": 4
+      },
+      {
+        "id": "2495855f-9347-455c-a419-eba078c9107c",
+        "slug": "삼성-갤럭시-a17",
+        "name": "삼성 갤럭시 A17",
+        "rank": 5
+      },
+      {
+        "id": "588bb7a5-ecf5-4aae-b656-926ba1165704",
+        "slug": "iphone-18-pro",
+        "name": "iPhone 18 Pro",
+        "rank": 6
+      },
+      {
+        "id": "14c464f4-d87a-4c37-aa95-d4a1986a1dc6",
+        "slug": "z-폴드8",
+        "name": "Z 폴드8",
+        "rank": 7
+      },
+      {
+        "id": "16b3704e-e29d-4e12-9783-cb62316dcc7b",
+        "slug": "갤럭시-z플립8",
+        "name": "갤럭시 Z플립8",
+        "rank": 8
+      },
+      {
+        "id": "979d6b7e-c31d-4bf8-8fb7-e6e1304198fc",
+        "slug": "삼성-갤럭시-z-폴드-8-울트라",
+        "name": "삼성 갤럭시 Z 폴드 8 울트라",
+        "rank": 9
+      },
+      {
+        "id": "8aee4f7b-9a8c-4760-8def-f47992d815f9",
+        "slug": "갤럭시-탭-s10-라이트",
+        "name": "갤럭시 탭 S10 라이트",
+        "rank": 10
+      },
+      {
+        "id": "64537d37-6f30-4ae0-af98-7de8097f798e",
+        "slug": "삼성-갤럭시-a17-lte",
+        "name": "삼성 갤럭시 A17 LTE",
+        "rank": 11
+      },
+      {
+        "id": "5cd0333a-7b60-4bb3-9dd3-302ab262959d",
+        "slug": "google-pixel-10a-2",
+        "name": "Google Pixel 10a",
+        "rank": 12
+      },
+      {
+        "id": "6de2561c-0be0-4e85-8179-5076833a76d9",
+        "slug": "xiaomi-17-ultra-2",
+        "name": "Xiaomi 17 Ultra",
+        "rank": 13
+      },
+      {
+        "id": "f2001de6-17b6-49b4-a6cf-797dd1f4f8e9",
+        "slug": "samsung-galaxy-tab-s11-2",
+        "name": "Samsung Galaxy Tab S11",
+        "rank": 14
+      },
+      {
+        "id": "90349a89-1f92-4980-bc23-6d3afa1395b9",
+        "slug": "iphone-duo",
+        "name": "iPhone Duo",
+        "rank": 15
+      },
+      {
+        "id": "94346cb5-5ddc-43c8-8801-65ed72938edd",
+        "slug": "xiaomi-redmi-pad-2-2",
+        "name": "Xiaomi Redmi Pad 2",
+        "rank": 16
+      },
+      {
+        "id": "2aca1f3b-0159-46b0-a5b8-e1c0833b831d",
+        "slug": "갤럭시-a36",
+        "name": "갤럭시 A36",
+        "rank": 17
+      },
+      {
+        "id": "156678ab-25cf-46dd-a025-814410d8d552",
+        "slug": "삼성-갤럭시-z-fold-8",
+        "name": "삼성 갤럭시 Z Fold 8",
+        "rank": 18
+      },
+      {
+        "id": "8d266862-55ef-4ed1-9c81-3bfedd63d7d9",
+        "slug": "삼성-갤럭시-a35-5g",
+        "name": "삼성 갤럭시 A35 5G",
+        "rank": 19
+      },
+      {
+        "id": "d455c9b0-a57b-4f67-99d9-89511523b6f2",
+        "slug": "갤럭시-a18-lte",
+        "name": "갤럭시 A18 LTE",
+        "rank": 20
+      },
+      {
+        "id": "15bb6963-cebd-4116-948f-6f83557990d4",
+        "slug": "갤럭시-s23",
+        "name": "갤럭시 S23",
+        "rank": 21
+      },
+      {
+        "id": "c579fa0f-9327-4bc2-abe9-704514e09194",
+        "slug": "아이폰-17-프로-맥스",
+        "name": "아이폰 17 프로 맥스",
+        "rank": 22
+      },
+      {
+        "id": "4cc8c075-3e43-43e6-bfbf-16bee39fedac",
+        "slug": "ipad-11th-generation",
+        "name": "iPad 11세대",
+        "rank": 23
+      },
+      {
+        "id": "d466536e-07f1-45c6-8f2b-e9fe4f7b77ea",
+        "slug": "샤오미-포코-m8-5g",
+        "name": "샤오미 포코 M8 5G",
+        "rank": 24
+      },
+      {
+        "id": "b82b53f8-c048-4d1c-8dd8-c2b8e750a8d7",
+        "slug": "삼성-갤럭시탭-s10-fe-플러스",
+        "name": "삼성 갤럭시탭 S10 FE 플러스",
+        "rank": 25
+      },
+      {
+        "id": "8095c167-c5ff-435d-8473-0ce177ed1482",
+        "slug": "oppo-find-x9-ultra",
+        "name": "Oppo Find X9 Ultra",
+        "rank": 26
+      },
+      {
+        "id": "b47a1a45-90a3-4ff6-a4ac-91b7cc79b086",
+        "slug": "samsung-galaxy-folder2",
+        "name": "Samsung Galaxy Folder2",
+        "rank": 27
+      },
+      {
+        "id": "9c2d6c42-5e07-4cd1-95e6-0a85dbce5648",
+        "slug": "갤럭시-탭-a11-wi-fi-128gb",
+        "name": "갤럭시 탭 A11+ Wi‑Fi 128GB",
+        "rank": 28
+      },
+      {
+        "id": "10e094ef-e1c7-45ce-9132-7ab105599a3f",
+        "slug": "samsung-galaxy-tab-a9-2",
+        "name": "Samsung Galaxy Tab A9+",
+        "rank": 29
+      },
+      {
+        "id": "3f7dc2d0-906a-41a0-8554-52f22353b214",
+        "slug": "vivo-x300-ultra-2",
+        "name": "Vivo X300 Ultra",
+        "rank": 30
+      }
+    ],
+    "links": [
+      {
+        "domain": "youtube.com",
+        "entity_id": "552a203b-21e1-46c6-a7ee-027a08982d2c",
+        "answers": 12
+      },
+      {
+        "domain": "youtube.com",
+        "entity_id": "ab311139-6791-45bf-a5c6-0e87f4404aa6",
+        "answers": 11
+      },
+      {
+        "domain": "youtube.com",
+        "entity_id": "d211c2ab-a7e0-4e22-8234-240383b218a0",
+        "answers": 10
+      },
+      {
+        "domain": "blog.naver.com",
+        "entity_id": "552a203b-21e1-46c6-a7ee-027a08982d2c",
+        "answers": 10
+      },
+      {
+        "domain": "ajd.co.kr",
+        "entity_id": "ab311139-6791-45bf-a5c6-0e87f4404aa6",
+        "answers": 10
+      },
+      {
+        "domain": "youtube.com",
+        "entity_id": "2495855f-9347-455c-a419-eba078c9107c",
+        "answers": 9
+      },
+      {
+        "domain": "ajd.co.kr",
+        "entity_id": "d211c2ab-a7e0-4e22-8234-240383b218a0",
+        "answers": 9
+      },
+      {
+        "domain": "nosearch.com",
+        "entity_id": "552a203b-21e1-46c6-a7ee-027a08982d2c",
+        "answers": 9
+      },
+      {
+        "domain": "pick.cvsprice.com",
+        "entity_id": "d211c2ab-a7e0-4e22-8234-240383b218a0",
+        "answers": 8
+      },
+      {
+        "domain": "m.blog.naver.com",
+        "entity_id": "552a203b-21e1-46c6-a7ee-027a08982d2c",
+        "answers": 8
+      },
+      {
+        "domain": "product.shopping.naver.com",
+        "entity_id": "ab311139-6791-45bf-a5c6-0e87f4404aa6",
+        "answers": 7
+      },
+      {
+        "domain": "pick.cvsprice.com",
+        "entity_id": "6de2561c-0be0-4e85-8179-5076833a76d9",
+        "answers": 7
+      },
+      {
+        "domain": "genrank.com",
+        "entity_id": "d211c2ab-a7e0-4e22-8234-240383b218a0",
+        "answers": 7
+      },
+      {
+        "domain": "product.shopping.naver.com",
+        "entity_id": "d211c2ab-a7e0-4e22-8234-240383b218a0",
+        "answers": 7
+      },
+      {
+        "domain": "m.blog.naver.com",
+        "entity_id": "d211c2ab-a7e0-4e22-8234-240383b218a0",
+        "answers": 7
+      },
+      {
+        "domain": "pick.cvsprice.com",
+        "entity_id": "98cfb8cc-b804-4a85-9057-b45eba297461",
+        "answers": 7
+      },
+      {
+        "domain": "news.samsung.com",
+        "entity_id": "16b3704e-e29d-4e12-9783-cb62316dcc7b",
+        "answers": 7
+      },
+      {
+        "domain": "tomsguide.com",
+        "entity_id": "d211c2ab-a7e0-4e22-8234-240383b218a0",
+        "answers": 7
+      },
+      {
+        "domain": "tomsguide.com",
+        "entity_id": "98cfb8cc-b804-4a85-9057-b45eba297461",
+        "answers": 7
+      },
+      {
+        "domain": "genrank.com",
+        "entity_id": "98cfb8cc-b804-4a85-9057-b45eba297461",
+        "answers": 7
+      },
+      {
+        "domain": "ajd.co.kr",
+        "entity_id": "15bb6963-cebd-4116-948f-6f83557990d4",
+        "answers": 7
+      },
+      {
+        "domain": "blog.naver.com",
+        "entity_id": "d211c2ab-a7e0-4e22-8234-240383b218a0",
+        "answers": 7
+      },
+      {
+        "domain": "blog.naver.com",
+        "entity_id": "ab311139-6791-45bf-a5c6-0e87f4404aa6",
+        "answers": 7
+      },
+      {
+        "domain": "blog.naver.com",
+        "entity_id": "98cfb8cc-b804-4a85-9057-b45eba297461",
+        "answers": 6
+      },
+      {
+        "domain": "ajd.co.kr",
+        "entity_id": "98cfb8cc-b804-4a85-9057-b45eba297461",
+        "answers": 6
+      },
+      {
+        "domain": "product.shopping.naver.com",
+        "entity_id": "588bb7a5-ecf5-4aae-b656-926ba1165704",
+        "answers": 6
+      },
+      {
+        "domain": "androidheadlines.com",
+        "entity_id": "d211c2ab-a7e0-4e22-8234-240383b218a0",
+        "answers": 6
+      },
+      {
+        "domain": "blog.naver.com",
+        "entity_id": "2495855f-9347-455c-a419-eba078c9107c",
+        "answers": 6
+      },
+      {
+        "domain": "youtube.com",
+        "entity_id": "15bb6963-cebd-4116-948f-6f83557990d4",
+        "answers": 6
+      },
+      {
+        "domain": "reddit.com",
+        "entity_id": "d211c2ab-a7e0-4e22-8234-240383b218a0",
+        "answers": 6
+      },
+      {
+        "domain": "ajd.co.kr",
+        "entity_id": "2495855f-9347-455c-a419-eba078c9107c",
+        "answers": 6
+      },
+      {
+        "domain": "news.jkn.co.kr",
+        "entity_id": "94346cb5-5ddc-43c8-8801-65ed72938edd",
+        "answers": 6
+      },
+      {
+        "domain": "genrank.com",
+        "entity_id": "6de2561c-0be0-4e85-8179-5076833a76d9",
+        "answers": 6
+      },
+      {
+        "domain": "blog.naver.com",
+        "entity_id": "8aee4f7b-9a8c-4760-8def-f47992d815f9",
+        "answers": 6
+      },
+      {
+        "domain": "product.shopping.naver.com",
+        "entity_id": "14c464f4-d87a-4c37-aa95-d4a1986a1dc6",
+        "answers": 6
+      },
+      {
+        "domain": "nosearch.com",
+        "entity_id": "8aee4f7b-9a8c-4760-8def-f47992d815f9",
+        "answers": 5
+      },
+      {
+        "domain": "youtube.com",
+        "entity_id": "16b3704e-e29d-4e12-9783-cb62316dcc7b",
+        "answers": 5
+      },
+      {
+        "domain": "news.samsung.com",
+        "entity_id": "ab311139-6791-45bf-a5c6-0e87f4404aa6",
+        "answers": 5
+      },
+      {
+        "domain": "news.samsung.com",
+        "entity_id": "979d6b7e-c31d-4bf8-8fb7-e6e1304198fc",
+        "answers": 5
+      },
+      {
+        "domain": "news.samsung.com",
+        "entity_id": "14c464f4-d87a-4c37-aa95-d4a1986a1dc6",
+        "answers": 5
+      },
+      {
+        "domain": "androidheadlines.com",
+        "entity_id": "5cd0333a-7b60-4bb3-9dd3-302ab262959d",
+        "answers": 5
+      },
+      {
+        "domain": "ajd.co.kr",
+        "entity_id": "552a203b-21e1-46c6-a7ee-027a08982d2c",
+        "answers": 5
+      },
+      {
+        "domain": "androidheadlines.com",
+        "entity_id": "98cfb8cc-b804-4a85-9057-b45eba297461",
+        "answers": 5
+      },
+      {
+        "domain": "samsung.com",
+        "entity_id": "8aee4f7b-9a8c-4760-8def-f47992d815f9",
+        "answers": 5
+      },
+      {
+        "domain": "blog.naver.com",
+        "entity_id": "15bb6963-cebd-4116-948f-6f83557990d4",
+        "answers": 5
+      },
+      {
+        "domain": "blog.naver.com",
+        "entity_id": "4cc8c075-3e43-43e6-bfbf-16bee39fedac",
+        "answers": 5
+      },
+      {
+        "domain": "blog.naver.com",
+        "entity_id": "8d266862-55ef-4ed1-9c81-3bfedd63d7d9",
+        "answers": 5
+      },
+      {
+        "domain": "blog.naver.com",
+        "entity_id": "979d6b7e-c31d-4bf8-8fb7-e6e1304198fc",
+        "answers": 5
+      },
+      {
+        "domain": "cnn.com",
+        "entity_id": "14c464f4-d87a-4c37-aa95-d4a1986a1dc6",
+        "answers": 5
+      },
+      {
+        "domain": "product.shopping.naver.com",
+        "entity_id": "90349a89-1f92-4980-bc23-6d3afa1395b9",
+        "answers": 5
+      },
+      {
+        "domain": "ajd.co.kr",
+        "entity_id": "6de2561c-0be0-4e85-8179-5076833a76d9",
+        "answers": 5
+      },
+      {
+        "domain": "product.shopping.naver.com",
+        "entity_id": "552a203b-21e1-46c6-a7ee-027a08982d2c",
+        "answers": 5
+      },
+      {
+        "domain": "product.shopping.naver.com",
+        "entity_id": "2aca1f3b-0159-46b0-a5b8-e1c0833b831d",
+        "answers": 5
+      },
+      {
+        "domain": "product.shopping.naver.com",
+        "entity_id": "2495855f-9347-455c-a419-eba078c9107c",
+        "answers": 5
+      },
+      {
+        "domain": "samsung.com",
+        "entity_id": "d211c2ab-a7e0-4e22-8234-240383b218a0",
+        "answers": 4
+      },
+      {
+        "domain": "product.shopping.naver.com",
+        "entity_id": "98cfb8cc-b804-4a85-9057-b45eba297461",
+        "answers": 4
+      },
+      {
+        "domain": "product.shopping.naver.com",
+        "entity_id": "979d6b7e-c31d-4bf8-8fb7-e6e1304198fc",
+        "answers": 4
+      },
+      {
+        "domain": "m.blog.naver.com",
+        "entity_id": "4cc8c075-3e43-43e6-bfbf-16bee39fedac",
+        "answers": 4
+      },
+      {
+        "domain": "nosearch.com",
+        "entity_id": "4cc8c075-3e43-43e6-bfbf-16bee39fedac",
+        "answers": 4
+      },
+      {
+        "domain": "cnn.com",
+        "entity_id": "16b3704e-e29d-4e12-9783-cb62316dcc7b",
+        "answers": 4
+      },
+      {
+        "domain": "tomsguide.com",
+        "entity_id": "5cd0333a-7b60-4bb3-9dd3-302ab262959d",
+        "answers": 4
+      },
+      {
+        "domain": "cnn.com",
+        "entity_id": "5cd0333a-7b60-4bb3-9dd3-302ab262959d",
+        "answers": 4
+      },
+      {
+        "domain": "ajd.co.kr",
+        "entity_id": "10e094ef-e1c7-45ce-9132-7ab105599a3f",
+        "answers": 4
+      },
+      {
+        "domain": "pick.cvsprice.com",
+        "entity_id": "3f7dc2d0-906a-41a0-8554-52f22353b214",
+        "answers": 4
+      },
+      {
+        "domain": "youtube.com",
+        "entity_id": "4cc8c075-3e43-43e6-bfbf-16bee39fedac",
+        "answers": 4
+      },
+      {
+        "domain": "cnn.com",
+        "entity_id": "d211c2ab-a7e0-4e22-8234-240383b218a0",
+        "answers": 4
+      },
+      {
+        "domain": "nosearch.com",
+        "entity_id": "f2001de6-17b6-49b4-a6cf-797dd1f4f8e9",
+        "answers": 4
+      },
+      {
+        "domain": "nosearch.com",
+        "entity_id": "b82b53f8-c048-4d1c-8dd8-c2b8e750a8d7",
+        "answers": 4
+      },
+      {
+        "domain": "ajd.co.kr",
+        "entity_id": "2aca1f3b-0159-46b0-a5b8-e1c0833b831d",
+        "answers": 4
+      },
+      {
+        "domain": "m.blog.naver.com",
+        "entity_id": "16b3704e-e29d-4e12-9783-cb62316dcc7b",
+        "answers": 4
+      },
+      {
+        "domain": "product.shopping.naver.com",
+        "entity_id": "16b3704e-e29d-4e12-9783-cb62316dcc7b",
+        "answers": 4
+      },
+      {
+        "domain": "androidheadlines.com",
+        "entity_id": "14c464f4-d87a-4c37-aa95-d4a1986a1dc6",
+        "answers": 4
+      },
+      {
+        "domain": "youtube.com",
+        "entity_id": "156678ab-25cf-46dd-a025-814410d8d552",
+        "answers": 4
+      },
+      {
+        "domain": "news.jkn.co.kr",
+        "entity_id": "552a203b-21e1-46c6-a7ee-027a08982d2c",
+        "answers": 4
+      },
+      {
+        "domain": "ajd.co.kr",
+        "entity_id": "8d266862-55ef-4ed1-9c81-3bfedd63d7d9",
+        "answers": 4
+      },
+      {
+        "domain": "news.samsung.com",
+        "entity_id": "64537d37-6f30-4ae0-af98-7de8097f798e",
+        "answers": 4
+      },
+      {
+        "domain": "pick.cvsprice.com",
+        "entity_id": "8095c167-c5ff-435d-8473-0ce177ed1482",
+        "answers": 4
+      },
+      {
+        "domain": "blog.naver.com",
+        "entity_id": "90349a89-1f92-4980-bc23-6d3afa1395b9",
+        "answers": 4
+      },
+      {
+        "domain": "product.shopping.naver.com",
+        "entity_id": "d466536e-07f1-45c6-8f2b-e9fe4f7b77ea",
+        "answers": 4
+      },
+      {
+        "domain": "nosearch.com",
+        "entity_id": "15bb6963-cebd-4116-948f-6f83557990d4",
+        "answers": 4
+      },
+      {
+        "domain": "reddit.com",
+        "entity_id": "552a203b-21e1-46c6-a7ee-027a08982d2c",
+        "answers": 4
+      },
+      {
+        "domain": "blog.naver.com",
+        "entity_id": "14c464f4-d87a-4c37-aa95-d4a1986a1dc6",
+        "answers": 4
+      },
+      {
+        "domain": "samsung.com",
+        "entity_id": "ab311139-6791-45bf-a5c6-0e87f4404aa6",
+        "answers": 4
+      },
+      {
+        "domain": "youtube.com",
+        "entity_id": "979d6b7e-c31d-4bf8-8fb7-e6e1304198fc",
+        "answers": 4
+      },
+      {
+        "domain": "youtube.com",
+        "entity_id": "f2001de6-17b6-49b4-a6cf-797dd1f4f8e9",
+        "answers": 3
+      },
+      {
+        "domain": "ajd.co.kr",
+        "entity_id": "94346cb5-5ddc-43c8-8801-65ed72938edd",
+        "answers": 3
+      },
+      {
+        "domain": "ajd.co.kr",
+        "entity_id": "b47a1a45-90a3-4ff6-a4ac-91b7cc79b086",
+        "answers": 3
+      },
+      {
+        "domain": "androidheadlines.com",
+        "entity_id": "156678ab-25cf-46dd-a025-814410d8d552",
+        "answers": 3
+      },
+      {
+        "domain": "androidheadlines.com",
+        "entity_id": "16b3704e-e29d-4e12-9783-cb62316dcc7b",
+        "answers": 3
+      },
+      {
+        "domain": "androidheadlines.com",
+        "entity_id": "588bb7a5-ecf5-4aae-b656-926ba1165704",
+        "answers": 3
+      },
+      {
+        "domain": "androidheadlines.com",
+        "entity_id": "979d6b7e-c31d-4bf8-8fb7-e6e1304198fc",
+        "answers": 3
+      },
+      {
+        "domain": "blog.naver.com",
+        "entity_id": "6de2561c-0be0-4e85-8179-5076833a76d9",
+        "answers": 3
+      },
+      {
+        "domain": "blog.naver.com",
+        "entity_id": "b82b53f8-c048-4d1c-8dd8-c2b8e750a8d7",
+        "answers": 3
+      },
+      {
+        "domain": "cnn.com",
+        "entity_id": "588bb7a5-ecf5-4aae-b656-926ba1165704",
+        "answers": 3
+      },
+      {
+        "domain": "cnn.com",
+        "entity_id": "979d6b7e-c31d-4bf8-8fb7-e6e1304198fc",
+        "answers": 3
+      },
+      {
+        "domain": "cnn.com",
+        "entity_id": "98cfb8cc-b804-4a85-9057-b45eba297461",
+        "answers": 3
+      },
+      {
+        "domain": "genrank.com",
+        "entity_id": "3f7dc2d0-906a-41a0-8554-52f22353b214",
+        "answers": 3
+      },
+      {
+        "domain": "genrank.com",
+        "entity_id": "8095c167-c5ff-435d-8473-0ce177ed1482",
+        "answers": 3
+      },
+      {
+        "domain": "m.blog.naver.com",
+        "entity_id": "8aee4f7b-9a8c-4760-8def-f47992d815f9",
+        "answers": 3
+      },
+      {
+        "domain": "m.blog.naver.com",
+        "entity_id": "8d266862-55ef-4ed1-9c81-3bfedd63d7d9",
+        "answers": 3
+      },
+      {
+        "domain": "m.blog.naver.com",
+        "entity_id": "979d6b7e-c31d-4bf8-8fb7-e6e1304198fc",
+        "answers": 3
+      },
+      {
+        "domain": "m.blog.naver.com",
+        "entity_id": "ab311139-6791-45bf-a5c6-0e87f4404aa6",
+        "answers": 3
+      },
+      {
+        "domain": "m.blog.naver.com",
+        "entity_id": "b47a1a45-90a3-4ff6-a4ac-91b7cc79b086",
+        "answers": 3
+      },
+      {
+        "domain": "m.blog.naver.com",
+        "entity_id": "b82b53f8-c048-4d1c-8dd8-c2b8e750a8d7",
+        "answers": 3
+      },
+      {
+        "domain": "news.jkn.co.kr",
+        "entity_id": "10e094ef-e1c7-45ce-9132-7ab105599a3f",
+        "answers": 3
+      },
+      {
+        "domain": "news.jkn.co.kr",
+        "entity_id": "d466536e-07f1-45c6-8f2b-e9fe4f7b77ea",
+        "answers": 3
+      },
+      {
+        "domain": "nosearch.com",
+        "entity_id": "ab311139-6791-45bf-a5c6-0e87f4404aa6",
+        "answers": 3
+      },
+      {
+        "domain": "product.shopping.naver.com",
+        "entity_id": "b82b53f8-c048-4d1c-8dd8-c2b8e750a8d7",
+        "answers": 3
+      },
+      {
+        "domain": "reddit.com",
+        "entity_id": "16b3704e-e29d-4e12-9783-cb62316dcc7b",
+        "answers": 3
+      },
+      {
+        "domain": "reddit.com",
+        "entity_id": "8aee4f7b-9a8c-4760-8def-f47992d815f9",
+        "answers": 3
+      },
+      {
+        "domain": "samsung.com",
+        "entity_id": "16b3704e-e29d-4e12-9783-cb62316dcc7b",
+        "answers": 3
+      },
+      {
+        "domain": "samsung.com",
+        "entity_id": "552a203b-21e1-46c6-a7ee-027a08982d2c",
+        "answers": 3
+      },
+      {
+        "domain": "samsung.com",
+        "entity_id": "9c2d6c42-5e07-4cd1-95e6-0a85dbce5648",
+        "answers": 3
+      },
+      {
+        "domain": "samsung.com",
+        "entity_id": "f2001de6-17b6-49b4-a6cf-797dd1f4f8e9",
+        "answers": 3
+      },
+      {
+        "domain": "youtube.com",
+        "entity_id": "10e094ef-e1c7-45ce-9132-7ab105599a3f",
+        "answers": 3
+      },
+      {
+        "domain": "youtube.com",
+        "entity_id": "8aee4f7b-9a8c-4760-8def-f47992d815f9",
+        "answers": 3
+      },
+      {
+        "domain": "youtube.com",
+        "entity_id": "98cfb8cc-b804-4a85-9057-b45eba297461",
+        "answers": 3
+      },
+      {
+        "domain": "youtube.com",
+        "entity_id": "b47a1a45-90a3-4ff6-a4ac-91b7cc79b086",
+        "answers": 3
+      },
+      {
+        "domain": "youtube.com",
+        "entity_id": "b82b53f8-c048-4d1c-8dd8-c2b8e750a8d7",
+        "answers": 3
+      },
+      {
+        "domain": "youtube.com",
+        "entity_id": "6de2561c-0be0-4e85-8179-5076833a76d9",
+        "answers": 2
+      },
+      {
+        "domain": "samsung.com",
+        "entity_id": "979d6b7e-c31d-4bf8-8fb7-e6e1304198fc",
+        "answers": 2
+      },
+      {
+        "domain": "samsung.com",
+        "entity_id": "98cfb8cc-b804-4a85-9057-b45eba297461",
+        "answers": 2
+      },
+      {
+        "domain": "ajd.co.kr",
+        "entity_id": "588bb7a5-ecf5-4aae-b656-926ba1165704",
+        "answers": 2
+      },
+      {
+        "domain": "blog.naver.com",
+        "entity_id": "64537d37-6f30-4ae0-af98-7de8097f798e",
+        "answers": 2
+      },
+      {
+        "domain": "m.blog.naver.com",
+        "entity_id": "156678ab-25cf-46dd-a025-814410d8d552",
+        "answers": 2
+      },
+      {
+        "domain": "reddit.com",
+        "entity_id": "14c464f4-d87a-4c37-aa95-d4a1986a1dc6",
+        "answers": 2
+      },
+      {
+        "domain": "samsung.com",
+        "entity_id": "d455c9b0-a57b-4f67-99d9-89511523b6f2",
+        "answers": 2
+      },
+      {
+        "domain": "reddit.com",
+        "entity_id": "156678ab-25cf-46dd-a025-814410d8d552",
+        "answers": 2
+      },
+      {
+        "domain": "nosearch.com",
+        "entity_id": "d211c2ab-a7e0-4e22-8234-240383b218a0",
+        "answers": 2
+      },
+      {
+        "domain": "m.blog.naver.com",
+        "entity_id": "14c464f4-d87a-4c37-aa95-d4a1986a1dc6",
+        "answers": 2
+      },
+      {
+        "domain": "reddit.com",
+        "entity_id": "4cc8c075-3e43-43e6-bfbf-16bee39fedac",
+        "answers": 2
+      },
+      {
+        "domain": "genrank.com",
+        "entity_id": "588bb7a5-ecf5-4aae-b656-926ba1165704",
+        "answers": 2
+      },
+      {
+        "domain": "pick.cvsprice.com",
+        "entity_id": "15bb6963-cebd-4116-948f-6f83557990d4",
+        "answers": 2
+      },
+      {
+        "domain": "reddit.com",
+        "entity_id": "6de2561c-0be0-4e85-8179-5076833a76d9",
+        "answers": 2
+      },
+      {
+        "domain": "youtube.com",
+        "entity_id": "90349a89-1f92-4980-bc23-6d3afa1395b9",
+        "answers": 2
+      },
+      {
+        "domain": "reddit.com",
+        "entity_id": "979d6b7e-c31d-4bf8-8fb7-e6e1304198fc",
+        "answers": 2
+      },
+      {
+        "domain": "genrank.com",
+        "entity_id": "2495855f-9347-455c-a419-eba078c9107c",
+        "answers": 2
+      },
+      {
+        "domain": "tomsguide.com",
+        "entity_id": "588bb7a5-ecf5-4aae-b656-926ba1165704",
+        "answers": 2
+      },
+      {
+        "domain": "m.blog.naver.com",
+        "entity_id": "98cfb8cc-b804-4a85-9057-b45eba297461",
+        "answers": 2
+      },
+      {
+        "domain": "reddit.com",
+        "entity_id": "b82b53f8-c048-4d1c-8dd8-c2b8e750a8d7",
+        "answers": 2
+      },
+      {
+        "domain": "genrank.com",
+        "entity_id": "15bb6963-cebd-4116-948f-6f83557990d4",
+        "answers": 2
+      },
+      {
+        "domain": "blog.naver.com",
+        "entity_id": "16b3704e-e29d-4e12-9783-cb62316dcc7b",
+        "answers": 2
+      },
+      {
+        "domain": "androidheadlines.com",
+        "entity_id": "15bb6963-cebd-4116-948f-6f83557990d4",
+        "answers": 2
+      },
+      {
+        "domain": "pick.cvsprice.com",
+        "entity_id": "588bb7a5-ecf5-4aae-b656-926ba1165704",
+        "answers": 2
+      },
+      {
+        "domain": "ajd.co.kr",
+        "entity_id": "3f7dc2d0-906a-41a0-8554-52f22353b214",
+        "answers": 2
+      },
+      {
+        "domain": "youtube.com",
+        "entity_id": "14c464f4-d87a-4c37-aa95-d4a1986a1dc6",
+        "answers": 2
+      },
+      {
+        "domain": "samsung.com",
+        "entity_id": "14c464f4-d87a-4c37-aa95-d4a1986a1dc6",
+        "answers": 2
+      },
+      {
+        "domain": "m.blog.naver.com",
+        "entity_id": "2495855f-9347-455c-a419-eba078c9107c",
+        "answers": 2
+      },
+      {
+        "domain": "ajd.co.kr",
+        "entity_id": "5cd0333a-7b60-4bb3-9dd3-302ab262959d",
+        "answers": 2
+      },
+      {
+        "domain": "ajd.co.kr",
+        "entity_id": "8aee4f7b-9a8c-4760-8def-f47992d815f9",
+        "answers": 2
+      },
+      {
+        "domain": "youtube.com",
+        "entity_id": "2aca1f3b-0159-46b0-a5b8-e1c0833b831d",
+        "answers": 2
+      },
+      {
+        "domain": "ajd.co.kr",
+        "entity_id": "8095c167-c5ff-435d-8473-0ce177ed1482",
+        "answers": 2
+      },
+      {
+        "domain": "cnn.com",
+        "entity_id": "156678ab-25cf-46dd-a025-814410d8d552",
+        "answers": 2
+      },
+      {
+        "domain": "news.jkn.co.kr",
+        "entity_id": "5cd0333a-7b60-4bb3-9dd3-302ab262959d",
+        "answers": 2
+      },
+      {
+        "domain": "m.blog.naver.com",
+        "entity_id": "90349a89-1f92-4980-bc23-6d3afa1395b9",
+        "answers": 2
+      },
+      {
+        "domain": "news.jkn.co.kr",
+        "entity_id": "8d266862-55ef-4ed1-9c81-3bfedd63d7d9",
+        "answers": 2
+      },
+      {
+        "domain": "genrank.com",
+        "entity_id": "d455c9b0-a57b-4f67-99d9-89511523b6f2",
+        "answers": 2
+      },
+      {
+        "domain": "news.jkn.co.kr",
+        "entity_id": "ab311139-6791-45bf-a5c6-0e87f4404aa6",
+        "answers": 2
+      },
+      {
+        "domain": "samsung.com",
+        "entity_id": "64537d37-6f30-4ae0-af98-7de8097f798e",
+        "answers": 2
+      },
+      {
+        "domain": "youtube.com",
+        "entity_id": "588bb7a5-ecf5-4aae-b656-926ba1165704",
+        "answers": 2
+      },
+      {
+        "domain": "news.jkn.co.kr",
+        "entity_id": "2aca1f3b-0159-46b0-a5b8-e1c0833b831d",
+        "answers": 2
+      },
+      {
+        "domain": "news.samsung.com",
+        "entity_id": "156678ab-25cf-46dd-a025-814410d8d552",
+        "answers": 2
+      },
+      {
+        "domain": "news.jkn.co.kr",
+        "entity_id": "2495855f-9347-455c-a419-eba078c9107c",
+        "answers": 2
+      },
+      {
+        "domain": "blog.naver.com",
+        "entity_id": "d455c9b0-a57b-4f67-99d9-89511523b6f2",
+        "answers": 2
+      },
+      {
+        "domain": "news.samsung.com",
+        "entity_id": "d211c2ab-a7e0-4e22-8234-240383b218a0",
+        "answers": 2
+      },
+      {
+        "domain": "nosearch.com",
+        "entity_id": "2495855f-9347-455c-a419-eba078c9107c",
+        "answers": 2
+      },
+      {
+        "domain": "blog.naver.com",
+        "entity_id": "94346cb5-5ddc-43c8-8801-65ed72938edd",
+        "answers": 2
+      },
+      {
+        "domain": "androidheadlines.com",
+        "entity_id": "ab311139-6791-45bf-a5c6-0e87f4404aa6",
+        "answers": 1
+      },
+      {
+        "domain": "samsung.com",
+        "entity_id": "d466536e-07f1-45c6-8f2b-e9fe4f7b77ea",
+        "answers": 1
+      },
+      {
+        "domain": "youtube.com",
+        "entity_id": "d455c9b0-a57b-4f67-99d9-89511523b6f2",
+        "answers": 1
+      },
+      {
+        "domain": "tomsguide.com",
+        "entity_id": "10e094ef-e1c7-45ce-9132-7ab105599a3f",
+        "answers": 1
+      },
+      {
+        "domain": "tomsguide.com",
+        "entity_id": "14c464f4-d87a-4c37-aa95-d4a1986a1dc6",
+        "answers": 1
+      },
+      {
+        "domain": "tomsguide.com",
+        "entity_id": "156678ab-25cf-46dd-a025-814410d8d552",
+        "answers": 1
+      },
+      {
+        "domain": "tomsguide.com",
+        "entity_id": "15bb6963-cebd-4116-948f-6f83557990d4",
+        "answers": 1
+      },
+      {
+        "domain": "tomsguide.com",
+        "entity_id": "2495855f-9347-455c-a419-eba078c9107c",
+        "answers": 1
+      },
+      {
+        "domain": "tomsguide.com",
+        "entity_id": "2aca1f3b-0159-46b0-a5b8-e1c0833b831d",
+        "answers": 1
+      },
+      {
+        "domain": "tomsguide.com",
+        "entity_id": "4cc8c075-3e43-43e6-bfbf-16bee39fedac",
+        "answers": 1
+      },
+      {
+        "domain": "tomsguide.com",
+        "entity_id": "552a203b-21e1-46c6-a7ee-027a08982d2c",
+        "answers": 1
+      },
+      {
+        "domain": "androidheadlines.com",
+        "entity_id": "2aca1f3b-0159-46b0-a5b8-e1c0833b831d",
+        "answers": 1
+      },
+      {
+        "domain": "tomsguide.com",
+        "entity_id": "94346cb5-5ddc-43c8-8801-65ed72938edd",
+        "answers": 1
+      },
+      {
+        "domain": "tomsguide.com",
+        "entity_id": "979d6b7e-c31d-4bf8-8fb7-e6e1304198fc",
+        "answers": 1
+      },
+      {
+        "domain": "androidheadlines.com",
+        "entity_id": "2495855f-9347-455c-a419-eba078c9107c",
+        "answers": 1
+      },
+      {
+        "domain": "tomsguide.com",
+        "entity_id": "d466536e-07f1-45c6-8f2b-e9fe4f7b77ea",
+        "answers": 1
+      },
+      {
+        "domain": "ajd.co.kr",
+        "entity_id": "d466536e-07f1-45c6-8f2b-e9fe4f7b77ea",
+        "answers": 1
+      },
+      {
+        "domain": "ajd.co.kr",
+        "entity_id": "d455c9b0-a57b-4f67-99d9-89511523b6f2",
+        "answers": 1
+      },
+      {
+        "domain": "ajd.co.kr",
+        "entity_id": "979d6b7e-c31d-4bf8-8fb7-e6e1304198fc",
+        "answers": 1
+      },
+      {
+        "domain": "ajd.co.kr",
+        "entity_id": "64537d37-6f30-4ae0-af98-7de8097f798e",
+        "answers": 1
+      },
+      {
+        "domain": "news.jkn.co.kr",
+        "entity_id": "8aee4f7b-9a8c-4760-8def-f47992d815f9",
+        "answers": 1
+      },
+      {
+        "domain": "news.jkn.co.kr",
+        "entity_id": "4cc8c075-3e43-43e6-bfbf-16bee39fedac",
+        "answers": 1
+      },
+      {
+        "domain": "news.jkn.co.kr",
+        "entity_id": "d455c9b0-a57b-4f67-99d9-89511523b6f2",
+        "answers": 1
+      },
+      {
+        "domain": "news.samsung.com",
+        "entity_id": "552a203b-21e1-46c6-a7ee-027a08982d2c",
+        "answers": 1
+      },
+      {
+        "domain": "news.samsung.com",
+        "entity_id": "588bb7a5-ecf5-4aae-b656-926ba1165704",
+        "answers": 1
+      },
+      {
+        "domain": "m.blog.naver.com",
+        "entity_id": "f2001de6-17b6-49b4-a6cf-797dd1f4f8e9",
+        "answers": 1
+      },
+      {
+        "domain": "news.samsung.com",
+        "entity_id": "94346cb5-5ddc-43c8-8801-65ed72938edd",
+        "answers": 1
+      },
+      {
+        "domain": "news.samsung.com",
+        "entity_id": "8aee4f7b-9a8c-4760-8def-f47992d815f9",
+        "answers": 1
+      },
+      {
+        "domain": "news.samsung.com",
+        "entity_id": "98cfb8cc-b804-4a85-9057-b45eba297461",
+        "answers": 1
+      },
+      {
+        "domain": "news.samsung.com",
+        "entity_id": "9c2d6c42-5e07-4cd1-95e6-0a85dbce5648",
+        "answers": 1
+      },
+      {
+        "domain": "news.samsung.com",
+        "entity_id": "d455c9b0-a57b-4f67-99d9-89511523b6f2",
+        "answers": 1
+      },
+      {
+        "domain": "nosearch.com",
+        "entity_id": "10e094ef-e1c7-45ce-9132-7ab105599a3f",
+        "answers": 1
+      },
+      {
+        "domain": "m.blog.naver.com",
+        "entity_id": "6de2561c-0be0-4e85-8179-5076833a76d9",
+        "answers": 1
+      },
+      {
+        "domain": "m.blog.naver.com",
+        "entity_id": "2aca1f3b-0159-46b0-a5b8-e1c0833b831d",
+        "answers": 1
+      },
+      {
+        "domain": "m.blog.naver.com",
+        "entity_id": "15bb6963-cebd-4116-948f-6f83557990d4",
+        "answers": 1
+      },
+      {
+        "domain": "nosearch.com",
+        "entity_id": "8d266862-55ef-4ed1-9c81-3bfedd63d7d9",
+        "answers": 1
+      },
+      {
+        "domain": "nosearch.com",
+        "entity_id": "98cfb8cc-b804-4a85-9057-b45eba297461",
+        "answers": 1
+      },
+      {
+        "domain": "genrank.com",
+        "entity_id": "d466536e-07f1-45c6-8f2b-e9fe4f7b77ea",
+        "answers": 1
+      },
+      {
+        "domain": "pick.cvsprice.com",
+        "entity_id": "5cd0333a-7b60-4bb3-9dd3-302ab262959d",
+        "answers": 1
+      },
+      {
+        "domain": "pick.cvsprice.com",
+        "entity_id": "64537d37-6f30-4ae0-af98-7de8097f798e",
+        "answers": 1
+      },
+      {
+        "domain": "genrank.com",
+        "entity_id": "979d6b7e-c31d-4bf8-8fb7-e6e1304198fc",
+        "answers": 1
+      },
+      {
+        "domain": "pick.cvsprice.com",
+        "entity_id": "979d6b7e-c31d-4bf8-8fb7-e6e1304198fc",
+        "answers": 1
+      },
+      {
+        "domain": "genrank.com",
+        "entity_id": "94346cb5-5ddc-43c8-8801-65ed72938edd",
+        "answers": 1
+      },
+      {
+        "domain": "genrank.com",
+        "entity_id": "64537d37-6f30-4ae0-af98-7de8097f798e",
+        "answers": 1
+      },
+      {
+        "domain": "genrank.com",
+        "entity_id": "5cd0333a-7b60-4bb3-9dd3-302ab262959d",
+        "answers": 1
+      },
+      {
+        "domain": "product.shopping.naver.com",
+        "entity_id": "156678ab-25cf-46dd-a025-814410d8d552",
+        "answers": 1
+      },
+      {
+        "domain": "genrank.com",
+        "entity_id": "552a203b-21e1-46c6-a7ee-027a08982d2c",
+        "answers": 1
+      },
+      {
+        "domain": "product.shopping.naver.com",
+        "entity_id": "4cc8c075-3e43-43e6-bfbf-16bee39fedac",
+        "answers": 1
+      },
+      {
+        "domain": "cnn.com",
+        "entity_id": "90349a89-1f92-4980-bc23-6d3afa1395b9",
+        "answers": 1
+      },
+      {
+        "domain": "product.shopping.naver.com",
+        "entity_id": "8aee4f7b-9a8c-4760-8def-f47992d815f9",
+        "answers": 1
+      },
+      {
+        "domain": "product.shopping.naver.com",
+        "entity_id": "94346cb5-5ddc-43c8-8801-65ed72938edd",
+        "answers": 1
+      },
+      {
+        "domain": "blog.naver.com",
+        "entity_id": "f2001de6-17b6-49b4-a6cf-797dd1f4f8e9",
+        "answers": 1
+      },
+      {
+        "domain": "blog.naver.com",
+        "entity_id": "b47a1a45-90a3-4ff6-a4ac-91b7cc79b086",
+        "answers": 1
+      },
+      {
+        "domain": "youtube.com",
+        "entity_id": "c579fa0f-9327-4bc2-abe9-704514e09194",
+        "answers": 1
+      },
+      {
+        "domain": "product.shopping.naver.com",
+        "entity_id": "d455c9b0-a57b-4f67-99d9-89511523b6f2",
+        "answers": 1
+      },
+      {
+        "domain": "product.shopping.naver.com",
+        "entity_id": "f2001de6-17b6-49b4-a6cf-797dd1f4f8e9",
+        "answers": 1
+      },
+      {
+        "domain": "youtube.com",
+        "entity_id": "8d266862-55ef-4ed1-9c81-3bfedd63d7d9",
+        "answers": 1
+      },
+      {
+        "domain": "reddit.com",
+        "entity_id": "2495855f-9347-455c-a419-eba078c9107c",
+        "answers": 1
+      },
+      {
+        "domain": "blog.naver.com",
+        "entity_id": "2aca1f3b-0159-46b0-a5b8-e1c0833b831d",
+        "answers": 1
+      },
+      {
+        "domain": "reddit.com",
+        "entity_id": "588bb7a5-ecf5-4aae-b656-926ba1165704",
+        "answers": 1
+      },
+      {
+        "domain": "reddit.com",
+        "entity_id": "98cfb8cc-b804-4a85-9057-b45eba297461",
+        "answers": 1
+      },
+      {
+        "domain": "reddit.com",
+        "entity_id": "ab311139-6791-45bf-a5c6-0e87f4404aa6",
+        "answers": 1
+      },
+      {
+        "domain": "reddit.com",
+        "entity_id": "c579fa0f-9327-4bc2-abe9-704514e09194",
+        "answers": 1
+      },
+      {
+        "domain": "reddit.com",
+        "entity_id": "f2001de6-17b6-49b4-a6cf-797dd1f4f8e9",
+        "answers": 1
+      },
+      {
+        "domain": "samsung.com",
+        "entity_id": "156678ab-25cf-46dd-a025-814410d8d552",
+        "answers": 1
+      },
+      {
+        "domain": "samsung.com",
+        "entity_id": "4cc8c075-3e43-43e6-bfbf-16bee39fedac",
+        "answers": 1
+      },
+      {
+        "domain": "ajd.co.kr",
+        "entity_id": "4cc8c075-3e43-43e6-bfbf-16bee39fedac",
+        "answers": 1
+      },
+      {
+        "domain": "samsung.com",
+        "entity_id": "588bb7a5-ecf5-4aae-b656-926ba1165704",
+        "answers": 1
+      },
+      {
+        "domain": "samsung.com",
+        "entity_id": "6de2561c-0be0-4e85-8179-5076833a76d9",
+        "answers": 1
+      },
+      {
+        "domain": "blog.naver.com",
+        "entity_id": "156678ab-25cf-46dd-a025-814410d8d552",
+        "answers": 1
+      },
+      {
+        "domain": "samsung.com",
+        "entity_id": "8d266862-55ef-4ed1-9c81-3bfedd63d7d9",
+        "answers": 1
+      },
+      {
+        "domain": "samsung.com",
+        "entity_id": "90349a89-1f92-4980-bc23-6d3afa1395b9",
+        "answers": 1
+      },
+      {
+        "domain": "samsung.com",
+        "entity_id": "94346cb5-5ddc-43c8-8801-65ed72938edd",
+        "answers": 1
+      },
+      {
+        "domain": "androidheadlines.com",
+        "entity_id": "d466536e-07f1-45c6-8f2b-e9fe4f7b77ea",
+        "answers": 1
+      },
+      {
+        "domain": "samsung.com",
+        "entity_id": "b47a1a45-90a3-4ff6-a4ac-91b7cc79b086",
+        "answers": 1
+      }
+    ]
+  }
+}

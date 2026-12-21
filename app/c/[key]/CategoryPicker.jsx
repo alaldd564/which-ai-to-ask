@@ -75,6 +75,31 @@ export default function CategoryPicker({ category, surfaces }) {
               ))}
             </ol>}
             <AskAI prompt={askPrompt(category.label, guide.brand.label)} primary={guide.even ? null : guide.ask} />
+            {category.together?.[guide.brand.id]?.length > 0 && (
+              <div className="together">
+                <p className="small" style={{ margin: '0 0 .45rem' }}>
+                  AI 답변에서 <strong>{josa(guide.brand.label, '과와')} 함께</strong> 자주 나온 이름
+                </p>
+                <ul className="chips">
+                  {category.together[guide.brand.id].map((t) => {
+                    const inPool = category.pool.some((b) => b.id === t.id);
+                    return (
+                      <li key={t.id}>
+                        {inPool ? (
+                          <button type="button" onClick={() => { setShowAll(true); pick(category.key, t.id); }}
+                            aria-label={`${t.label} 고르기 (함께 나온 답변 ${t.n}번)`}>
+                            {t.label} <span className="muted">{t.n}번</span>
+                          </button>
+                        ) : (
+                          <a href={t.url} target="_blank" rel="noopener">{t.label} <span className="muted">{t.n}번</span></a>
+                        )}
+                      </li>
+                    );
+                  })}
+                </ul>
+                <p className="small muted" style={{ margin: '.4rem 0 0' }}>6개 AI의 최근 4주 답변 가운데 두 이름이 한 답변에 같이 나온 횟수예요. 누르면 그 브랜드로 다시 볼 수 있어요.</p>
+              </div>
+            )}
             <p className="answer-next small">
               내 길잡이에 저장했어요 ({total}개).{' '}
               <Link href="/me/">내 길잡이 보기</Link>

@@ -123,3 +123,41 @@ test('buildCategory: 비교용 top 은 순위순 상위 N개, 표면별 언급 �
   // quick 기본값은 true (기존 config 호환)
   assert.equal(buildCategory(CFG, MATRIX).category.quick, true);
 });
+
+test('buildGraph: 함께 나온 이름은 횟수 많은 순 3개, 출처는 사이트별·종류별 합', async () => {
+  const { buildGraph } = await import('../lib/genrank-transform.mjs');
+  const n = (id, name) => ({ id, slug: name, name, rank: 1, answers: 10 });
+  const graph = {
+    window: { from_week: '2026-11-29', to_week: '2026-12-20' },
+    nodes: [n('a', '스타벅스'), n('b', '투썸'), n('c', '메가'), n('d', '빽다방'), n('e', '이디야')],
+    edges: [
+      { a: 'a', b: 'b', answers: 30 }, { a: 'c', b: 'a', answers: 22 }, { a: 'a', b: 'd', answers: 19 },
+      { a: 'a', b: 'e', answers: 5 }, { a: 'b', b: 'c', answers: 9 }, { a: 'a', b: 'zz', answers: 99 },
+    ],
+    sources: {
+      domains: [
+        { domain: 'blog.naver.com', type: 'portal', answers: 224 }, { domain: 'youtube.com', type: 'social', answers: 73 },
+        { domain: 'instagram.com', type: 'social', answers: 63 }, { domain: 'empty.com', type: 'other', answers: 0 },
+      ],
+      entities: [], links: [],
+    },
+  };
+  const g = buildGraph(graph, ['a', 'b', 'x']);
+  assert.deepEqual(g.together.a.map((t) => [t.name, t.answers]), [['투썸', 30], ['메가', 22], ['빽다방', 19]], '노드에 없는 상대(zz)는 제외');
+  assert.equal(g.together.a[0].url, entityUrl('투썸'));
+  assert.deepEqual(g.together.b.map((t) => t.name), ['스타벅스', '메가']);
+  assert.equal(g.together.x, undefined, '함께 나온 기록이 없으면 키 없음');
+  assert.deepEqual(g.sources.domains.map((d) => d.domain), ['blog.naver.com', 'youtube.com', 'instagram.com']);
+  assert.deepEqual(g.sources.byType, { portal: 224, social: 136 });
+  assert.deepEqual(g.window, { from: '2026-11-29', to: '2026-12-20' });
+  assert.equal(buildGraph(null, ['a']), null);
+});
+
+test('buildGenrankData: graph 가 있으면 카테고리에 붙고, 없어도 가공은 성공', () => {
+  const base = { config: { categories: [CFG] }, runs: { runs: [{ week_start: '2026-12-20', status: 'completed' }] }, models: MODELS, matrices: { 'places-cafes': MATRIX }, fetchedAt: 'x' };
+  const without = buildGenrankData(base).data.categories[0];
+  assert.equal(without.graph, undefined);
+  const graphs = { 'places-cafes': { nodes: [{ id: 'a', slug: 's', name: '스타벅스' }, { id: 'b', slug: 'm', name: '메가커피' }], edges: [{ a: 'a', b: 'b', answers: 4 }], sources: { domains: [] } } };
+  const withG = buildGenrankData({ ...base, graphs }).data.categories[0];
+  assert.deepEqual(withG.graph.together.a.map((t) => t.name), ['메가커피']);
+});

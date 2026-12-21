@@ -117,11 +117,16 @@ async function main() {
     if (c.brands.length > PIN_MAX) console.warn(`  ${c.key}: 선택지 ${c.brands.length}개 중 앞 ${PIN_MAX}개만 pin`);
     matrices[c.key] = await get(`/categories/${encodeURIComponent(c.key)}/matrix`, [['limit', TOP_N], ...pins]);
   }
+  // 함께 언급된 브랜드·출처 사이트 (최근 4주)
+  const graphs = {};
+  for (const c of cats) {
+    graphs[c.key] = await get(`/categories/${encodeURIComponent(c.key)}/graph`, [['nodes', 50], ['domains', 15]]);
+  }
 
   // 2) 가공·검증 — 실패하면 throw (기존 파일 유지)
   let built;
   try {
-    built = buildGenrankData({ config, runs, models, matrices, fetchedAt: new Date().toISOString(), topN: TOP_N });
+    built = buildGenrankData({ config, runs, models, matrices, graphs, fetchedAt: new Date().toISOString(), topN: TOP_N });
   } catch (err) {
     throw new ApiError(`검증 실패: ${err.message}`, 'VALIDATION');
   }
@@ -140,6 +145,7 @@ async function main() {
   await writeAtomic(path.join(RAW_DIR, 'runs.json'), runs);
   await writeAtomic(path.join(RAW_DIR, 'models.json'), models);
   for (const [key, m] of Object.entries(matrices)) await writeAtomic(path.join(RAW_DIR, `matrix-${key}.json`), m);
+  for (const [key, g] of Object.entries(graphs)) await writeAtomic(path.join(RAW_DIR, `graph-${key}.json`), g);
   await writeAtomic(OUT_PATH, data);
   console.log(`저장 완료: ${OUT_PATH} (주차 ${data.week}, 카테고리 ${data.categories.length}개, 호출 ${calls}회)${prev ? ` · 이전 주차 ${prev.week}` : ''}`);
   return { week: data.week, changed: true };
