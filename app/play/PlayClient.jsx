@@ -152,7 +152,7 @@ export default function PlayClient({ quiz, week, weekLabel, windowLabel, url }) 
         {quiz.map((x, i) => <span key={x.id} data-done={String(i < step)} data-current={String(i === step)} />)}
       </div>
 
-      <p className="muted small" style={{ margin: 0 }}>{q.category.label} · 최근 4주 같은 질문에 대한 답변 {q.category.attempts}번</p>
+      <p className="muted small" style={{ margin: 0 }}>{q.category.label} · 최근 4주 같은 질문에 대한 답변 {q.category.attempts}번 · <a href={q.category.url} target="_blank" rel="noopener">GenRank.com</a></p>
       <h1 className="display test-q" tabIndex={-1} ref={headRef}>{questionText(q)}</h1>
 
       <ul className={`choices${q.type === 'who' ? ' play-ai' : ''}`}>

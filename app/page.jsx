@@ -92,6 +92,7 @@ export default function Home() {
             {quizFirst && <span className="home-quiz-q">{quizFirst}</span>}
             <span className="home-quiz-go">이번 주 {quiz.length}문제 풀기</span>
           </Link>
+          {quiz[0] && <p className="small muted">1번 문제 데이터: <a href={quiz[0].category.url} target="_blank" rel="noopener">GenRank.com {quiz[0].category.label} 순위</a></p>}
           <p className="small muted">실제 측정 데이터로 매주 월요일 새 문제. 다 풀면 결과를 🟩🟥 칸으로 공유할 수 있어요.</p>
         </section>
       )}
@@ -101,7 +102,10 @@ export default function Home() {
           <h2 id="fx-home-title" className="display section-title">이번 주 발견</h2>
           <ul className="home-fx">
             {findings.slice(0, 3).map((f) => (
-              <li key={f.id}><Link href={`/findings/#${f.id}`}>{f.title}</Link></li>
+              <li key={f.id}>
+                <Link href={`/findings/#${f.id}`} className="home-fx-title">{f.title}</Link>
+                {(() => { const l = f.links.find((x) => x.external) ?? { href: 'https://www.genrank.com/ko-kr', label: 'GenRank.com 전체 카테고리' }; return <a href={l.href} target="_blank" rel="noopener" className="home-fx-src small">근거: {l.label}</a>; })()}
+              </li>
             ))}
           </ul>
           <p className="small muted"><Link href="/findings/">발견 {findings.length}개 전체 보기</Link> · {formatWeek(data.week)} 측정, 매주 다시 계산</p>
@@ -124,6 +128,7 @@ export default function Home() {
                         <span className="cat-row-name">{c.label}</span>
                         <span className="cat-row-meta small muted">1위 {n}가지</span>
                       </Link>
+                      <a href={c.url} target="_blank" rel="noopener" className="cat-src" aria-label={`GenRank.com ${c.label} 순위`}>GenRank</a>
                     </li>
                   );
                 })}
@@ -142,8 +147,10 @@ export default function Home() {
               <li key={k}>
                 <Link href={`/ai/${k}/`} className="type-row">
                   <span className="type-row-name"><span className="mark" data-ai={k}>{TYPES[k].name}</span></span>
-                  <span className="type-row-nick muted">{fav.map((f) => `${f.category.label} ${f.brand.label}`).join(', ')}</span>
                 </Link>
+                <p className="type-row-nick muted">
+                  {fav.map((f, i) => <span key={f.brand.id}>{i ? ', ' : ''}{f.category.label} <a href={f.brand.url} target="_blank" rel="noopener">{f.brand.label}</a></span>)}
+                </p>
               </li>
             );
           })}

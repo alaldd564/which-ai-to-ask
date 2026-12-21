@@ -71,6 +71,7 @@ export default async function CategoryPage({ params }) {
         &ldquo;{c.label} 추천해 줘&rdquo;라고 물으면 AI마다 먼저 꺼내는 이름이 달라요.
         내가 좋아하는 브랜드를 고르면, 그 브랜드를 가장 자주 언급하는 AI를 알려 드려요.
       </p>
+      <p className="small muted">데이터: <a href={c.url} target="_blank" rel="noopener">GenRank.com {c.name} 순위</a> · {formatWindow(c.window)}</p>
 
       {!hasData(c) && (
         <p className="notice-inline" role="status">
@@ -129,7 +130,7 @@ export default async function CategoryPage({ params }) {
               </li>
             ))}
           </ol>
-          <p className="small muted">숫자는 최근 4주 답변 가운데 그 사이트를 출처로 든 답변 수예요. AI가 어디를 보고 추천하는지 알면, 답을 직접 확인해 볼 곳도 알 수 있어요.</p>
+          <p className="small muted">숫자는 최근 4주 답변 가운데 그 사이트를 출처로 든 답변 수예요. AI가 어디를 보고 추천하는지 알면, 답을 직접 확인해 볼 곳도 알 수 있어요. 출처 집계: <a href={c.url} target="_blank" rel="noopener">GenRank.com {c.name}</a></p>
         </section>
       )}
 
