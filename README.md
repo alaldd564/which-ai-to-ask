@@ -21,6 +21,44 @@ npm run build                # 정적 사이트 → out/
 
 Node.js 22 이상. 데이터를 새로 받을 때만 `.env.local`에 `GENRANK_API_KEY`를 넣고 `npm run fetch` ([자세히](#로컬-실행)).
 
+## 호출하는 GenRank.com API
+
+모두 `GET https://www.genrank.com/api/v2…`, 헤더 `Authorization: Bearer $GENRANK_API_KEY`, 쿼리에 항상 `language=ko`. 호출 코드는 [`scripts/fetch-genrank.mjs` 40행 `get`](scripts/fetch-genrank.mjs#L40)입니다.
+
+| 호출 (실제 경로와 파라미터) | 무엇에 쓰나 | 저장 위치 |
+|---|---|---|
+| `GET /api/v2/runs?language=ko` | 최신 측정 주차 확인 (화면의 "2026년 12월 20일 주 측정") | [`data/raw/runs.json`](data/raw/runs.json) |
+| `GET /api/v2/models?language=ko` | 측정 AI 6곳의 키와 이름 | [`data/raw/models.json`](data/raw/models.json) |
+| `GET /api/v2/categories/{key}/matrix?language=ko&limit=10&pin={brandId}…` | **핵심.** AI별 브랜드 언급·시도 횟수 → 물어볼 AI, 퀴즈, 발견 | `data/raw/matrix-<key>.json` 26개 (예: [카페](data/raw/matrix-places-cafes.json)) |
+| `GET /api/v2/categories/{key}/graph?language=ko&nodes=50&domains=15` | 한 답변에 함께 나온 브랜드, AI 답변이 출처로 든 사이트 | `data/raw/graph-<key>.json` 26개 (예: [카페](data/raw/graph-places-cafes.json)) |
+| `GET /api/v2/categories?language=ko` | 카테고리 고르기용 (`config/categories.json`이 비었을 때만) | `data/raw/_explore/` (전체 목록 재배포 금지 규정 때문에 저장소에 올리지 않음) |
+
+한 번 갱신에 54회(runs 1 + models 1 + 26 × matrix·graph), 호출 사이 2.5초. 429·503은 `Retry-After`만큼 기다렸다 재시도하고, 하나라도 실패하면 기존 데이터를 덮어쓰지 않습니다. 가공 결과는 [`data/genrank.json`](data/genrank.json), 실행 결과는 [`data/status.json`](data/status.json).
+
+**새 주차 자동 갱신** ([`.github/workflows/update-data.yml`](.github/workflows/update-data.yml))
+
+```yaml
+on:
+  schedule:
+    - cron: '0 3 * * 1'   # 매주 월요일 03:00 UTC = 12:00 KST (GenRank 일요일 측정 이후)
+  workflow_dispatch:
+```
+
+받은 데이터가 바뀌었으면 `chore/BE/Batch/weekly-data-update-<주차>` 브랜치 → 테스트·빌드 → PR 병합 → Vercel 재배포. 최근 실행: [2026-12-21 수동 실행, 54/54 성공](https://github.com/alaldd564/which-ai-to-ask/actions/runs/50761391897).
+
+## 페이지마다 다른 제목과 공유 그림 (실제 배포 값)
+
+| 주소 | `<title>` | 공유 그림 |
+|---|---|---|
+| [/](https://which-ai-to-ask.vercel.app/) | 어느 AI에게 물어볼까: 카테고리별 AI 추천 길잡이 | [home.png](https://which-ai-to-ask.vercel.app/og/home.png) |
+| [/c/places-cafes/](https://which-ai-to-ask.vercel.app/c/places-cafes/) | 카페 추천, 어느 AI에게 물어볼까 | [c-places-cafes.png](https://which-ai-to-ask.vercel.app/og/c-places-cafes.png) |
+| [/b/0dcec988/](https://which-ai-to-ask.vercel.app/b/0dcec988/) (브랜드 261개) | 스타벅스를 좋아한다면 어느 AI에게 물어볼까 | [b-0dcec988.png](https://which-ai-to-ask.vercel.app/og/b-0dcec988.png) |
+| [/ai/claude/](https://which-ai-to-ask.vercel.app/ai/claude/) | Claude에게 물으면 자주 나오는 브랜드 | [ai-claude.png](https://which-ai-to-ask.vercel.app/og/ai-claude.png) |
+| [/play/](https://which-ai-to-ask.vercel.app/play/) | 이 답은 어느 AI가 했을까? 이번 주 5문제 (2026년 12월 20일 주) | [play.png](https://which-ai-to-ask.vercel.app/og/play.png) |
+| [/findings/](https://which-ai-to-ask.vercel.app/findings/) | 이번 주 발견: AI마다 이렇게 달라요 (2026년 12월 20일 주) | [findings.png](https://which-ai-to-ask.vercel.app/og/findings.png) |
+
+설명(meta description)도 페이지마다 그 페이지의 실제 결과로 씁니다. 예: 스타벅스 "스타벅스를 좋아한다면 네이버 AI탭에게 물어보세요. 카페 질문에 대한 AI 6곳의 최근 4주 답변에서…". 색인 대상 297개 주소는 [sitemap.xml](https://which-ai-to-ask.vercel.app/sitemap.xml), `robots.txt`는 차단 없음.
+
 ## 심사 조건별 확인 위치
 
 | 조건 | 배포 화면에서 | 코드에서 |
@@ -38,6 +76,7 @@ Node.js 22 이상. 데이터를 새로 받을 때만 `.env.local`에 `GENRANK_AP
 | 페이지마다 제목·설명·공유 그림 | 브랜드 261 + 카테고리 26 + AI 6 + 홈·빠른 시작·퀴즈·발견·내 길잡이가 각각 다름 (예: 브랜드 "스타벅스를 좋아한다면 어느 AI에게 물어볼까", 카테고리 "카페 추천, 어느 AI에게 물어볼까") | [`app/b/%5Bkey%5D/page.jsx` 28행 `generateMetadata`](app/b/%5Bkey%5D/page.jsx#L28), [`app/c/%5Bkey%5D/page.jsx` 17행](app/c/%5Bkey%5D/page.jsx#L17), [`app/ai/%5Bkey%5D/page.jsx` 30행](app/ai/%5Bkey%5D/page.jsx#L30), 공유 그림 296장 [`app/og/[file]/route.jsx`](app/og/%5Bfile%5D/route.jsx), [`app/sitemap.js`](app/sitemap.js) (주소 297개) |
 | GenRank.com 링크·측정 주 | **배포 HTML 301쪽에 GenRank.com 링크 1,975개**(서로 다른 주소 424개: 카테고리 26개, 브랜드 397개 페이지 등). 첫 HTML에 바로 들어 있음: 홈 52개(질문 카드 머리 "카페 · GenRank.com 순위", 카페 예시의 브랜드 6개, 퀴즈 1번 문제 데이터, 발견 미리보기마다 "근거:", 카테고리 목록 줄마다 "GenRank", AI별 대표 브랜드), [카테고리](https://which-ai-to-ask.vercel.app/c/places-cafes/) 30개(제목 바로 아래 "데이터: GenRank.com 카페 및 베이커리 순위", 브랜드 줄마다, 출처 사이트, 비교표), 빠른 시작·퀴즈 질문마다 카테고리 링크. 측정 주는 모든 페이지에 "2026년 12월 20일 주 측정" | [`app/page.jsx`](app/page.jsx), [`app/c/%5Bkey%5D/page.jsx`](app/c/%5Bkey%5D/page.jsx), [`components/HomeQuick.jsx`](components/HomeQuick.jsx), [`components/SourceNote.jsx`](components/SourceNote.jsx) |
 | 매주 갱신 | 매주 월요일 12:00 KST | [`.github/workflows/update-data.yml`](.github/workflows/update-data.yml), 실패해도 기존 데이터 유지 |
+| README에 쓴 API 경로 | 위 [호출하는 GenRank.com API](#호출하는-genrankcom-api) 표: 실제 경로·파라미터·저장 파일 | [`scripts/fetch-genrank.mjs`](scripts/fetch-genrank.mjs) |
 | API 키 비공개 | 브라우저는 API를 부르지 않음 | 키는 `.env.local`(gitignore)과 GitHub Secrets에만, CI가 매번 빌드 결과물에서 `grk_` 패턴 검사 ([`.github/workflows/ci.yml`](.github/workflows/ci.yml)) |
 | 휴대폰 화면 | 아래 [휴대폰 화면](#휴대폰-화면) 10장 (390×844) | [디자인 결정](#디자인-결정) |
 
