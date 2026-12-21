@@ -14,7 +14,7 @@ export const metadata = {
 export default function StartPage() {
   // 클라이언트에는 질문과 큐레이션 선택지만 넘긴다
   const categories = quick.map((c) => ({
-    key: c.key, label: c.label, question: c.question,
+    key: c.key, label: c.label, question: c.question, url: c.url,
     brands: c.pool.filter((b) => b.choice).map((b) => ({ id: b.id, label: b.label })),
   }));
   return <StartClient categories={categories} />;

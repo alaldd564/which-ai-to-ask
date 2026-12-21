@@ -46,7 +46,7 @@ export default function StartClient({ categories }) {
         ))}
       </div>
 
-      <p className="muted small" style={{ margin: 0 }}>{cat.label}</p>
+      <p className="muted small" style={{ margin: 0 }}>{cat.label} · <a href={cat.url} target="_blank" rel="noopener">GenRank.com 순위</a></p>
       <h1 className="display test-q" tabIndex={-1} ref={headingRef}>{cat.question}</h1>
 
       <ul className="choices">

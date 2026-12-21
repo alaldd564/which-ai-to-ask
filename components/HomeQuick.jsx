@@ -43,7 +43,7 @@ export default function HomeQuick({ categories, surfaces }) {
   return (
     <section className="hq" aria-labelledby="hq-q">
       <div className="hq-head small">
-        <span className="hq-cat">{c.label}</span>
+        <span><span className="hq-cat">{c.label}</span> · <a href={c.url} target="_blank" rel="noopener">GenRank.com 순위</a></span>
         <span aria-live="polite">{idx + 1} / {n}{done > 0 ? ` · ${done}개 고름` : ''}</span>
       </div>
       <h2 id="hq-q" className="hq-q" tabIndex={-1} ref={qRef}>{c.question}</h2>
