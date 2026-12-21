@@ -11,7 +11,7 @@ GenRank API 응답을 실제로 받아 구조를 확인하는 것에서 시작�
 - Decimal phases (2.1, 2.2): Urgent insertions (marked with INSERTED)
 
 - [x] **Phase 1: API 탐색** - 실제 API 응답을 `data/raw/`에 저장하고 필드 구조 확인
-- [ ] **Phase 2: 카테고리 확정** - 데이터 근거로 친숙한 카테고리 8~10개 선정
+- [x] **Phase 2: 카테고리 확정** - 데이터 근거로 친숙한 카테고리 8~10개 선정
 - [ ] **Phase 3: 데이터 파이프라인** - fetch 스크립트와 `data/genrank.json` 생성
 - [ ] **Phase 4: 점수 로직** - `lib/score.js`와 단위 테스트
 - [ ] **Phase 5: 화면** - 랜딩·테스트·결과·유형 페이지와 디자인
@@ -105,7 +105,7 @@ GenRank API 응답을 실제로 받아 구조를 확인하는 것에서 시작�
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
 | 1. API 탐색 | 1/1 | Complete | 2026-12-21 |
-| 2. 카테고리 확정 | 0/1 | Not started | - |
+| 2. 카테고리 확정 | 1/1 | Complete | 2026-12-21 |
 | 3. 데이터 파이프라인 | 0/2 | Not started | - |
 | 4. 점수 로직 | 0/1 | Not started | - |
 | 5. 화면 | 0/3 | Not started | - |
