@@ -31,26 +31,26 @@
 
 ### 랜딩 (LAND)
 
-- [ ] **LAND-01**: 사용자가 `/`에서 한 줄 소개, 시작 버튼, "출처: GenRank.com", 측정 주차를 본다
+- [x] **LAND-01**: 사용자가 `/`에서 한 줄 소개, 시작 버튼, "출처: GenRank.com", 측정 주차를 본다
 
 ### 테스트 (TEST)
 
-- [ ] **TEST-01**: 사용자가 `/test`에서 카테고리마다 브랜드 하나를 고르며 진행 바로 진행 상황을 본다 (모바일 우선)
-- [ ] **TEST-02**: 마지막 선택 후 선택이 `p` 파라미터에 인코딩된 `/result` 주소로 이동한다
+- [x] **TEST-01**: 사용자가 `/test`에서 카테고리마다 브랜드 하나를 고르며 진행 바로 진행 상황을 본다 (모바일 우선)
+- [x] **TEST-02**: 마지막 선택 후 선택이 `p` 파라미터에 인코딩된 `/result` 주소로 이동한다
 
 ### 결과 (RES)
 
-- [ ] **RES-01**: 사용자가 "당신은 ○○형"과 일치율, 6개 AI 순위 막대를 본다
-- [ ] **RES-02**: 카테고리별로 내 픽, 그 브랜드를 가장 많이 언급한 AI, GenRank 카테고리·브랜드 링크를 본다
-- [ ] **RES-03**: 측정 주차, "출처: GenRank.com", "AI 답변에 자주 등장하는 정도이며 품질 순위가 아닙니다" 안내가 보인다
-- [ ] **RES-04**: 사용자가 결과 카드를 이미지로 저장할 수 있다 (html-to-image)
-- [ ] **RES-05**: 사용자가 navigator.share 또는 링크 복사로 공유하고, 받은 사람은 같은 결과를 본다
-- [ ] **RES-06**: 잘못된 `p` 파라미터는 오류 대신 테스트 처음으로 안내한다
-- [ ] **RES-07**: 사용자가 "다시 하기"로 테스트를 처음부터 할 수 있다
+- [x] **RES-01**: 사용자가 "당신은 ○○형"과 일치율, 6개 AI 순위 막대를 본다
+- [x] **RES-02**: 카테고리별로 내 픽, 그 브랜드를 가장 많이 언급한 AI, GenRank 카테고리·브랜드 링크를 본다
+- [x] **RES-03**: 측정 주차, "출처: GenRank.com", "AI 답변에 자주 등장하는 정도이며 품질 순위가 아닙니다" 안내가 보인다
+- [x] **RES-04**: 사용자가 결과 카드를 이미지로 저장할 수 있다 (html-to-image)
+- [x] **RES-05**: 사용자가 navigator.share 또는 링크 복사로 공유하고, 받은 사람은 같은 결과를 본다
+- [x] **RES-06**: 잘못된 `p` 파라미터는 오류 대신 테스트 처음으로 안내한다
+- [x] **RES-07**: 사용자가 "다시 하기"로 테스트를 처음부터 할 수 있다
 
 ### 유형 페이지 (TYPE)
 
-- [ ] **TYPE-01**: `/type/[key]` 정적 페이지 6개가 재미 위주 유형 설명을 보여주며 특정 AI를 깎아내리지 않는다
+- [x] **TYPE-01**: `/type/[key]` 정적 페이지 6개가 재미 위주 유형 설명을 보여주며 특정 AI를 깎아내리지 않는다
 - [ ] **TYPE-02**: 각 유형 페이지에 고유 title/description/OG 메타데이터가 있다
 
 ### 검색 노출 (SEO)
@@ -102,17 +102,17 @@
 | SCORE-01 | Phase 4 | Complete |
 | SCORE-02 | Phase 4 | Complete |
 | SCORE-03 | Phase 4 | Complete |
-| LAND-01 | Phase 5 | Pending |
-| TEST-01 | Phase 5 | Pending |
-| TEST-02 | Phase 5 | Pending |
-| RES-01 | Phase 5 | Pending |
-| RES-02 | Phase 5 | Pending |
-| RES-03 | Phase 5 | Pending |
-| RES-04 | Phase 5 | Pending |
-| RES-05 | Phase 5 | Pending |
-| RES-06 | Phase 5 | Pending |
-| RES-07 | Phase 5 | Pending |
-| TYPE-01 | Phase 5 | Pending |
+| LAND-01 | Phase 5 | Complete |
+| TEST-01 | Phase 5 | Complete |
+| TEST-02 | Phase 5 | Complete |
+| RES-01 | Phase 5 | Complete |
+| RES-02 | Phase 5 | Complete |
+| RES-03 | Phase 5 | Complete |
+| RES-04 | Phase 5 | Complete |
+| RES-05 | Phase 5 | Complete |
+| RES-06 | Phase 5 | Complete |
+| RES-07 | Phase 5 | Complete |
+| TYPE-01 | Phase 5 | Complete |
 | TYPE-02 | Phase 6 | Pending |
 | SEO-01 | Phase 6 | Pending |
 | SEO-02 | Phase 6 | Pending |

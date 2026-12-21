@@ -5,9 +5,20 @@
   "type": "module",
   "description": "GenRank AI 성향 테스트 — 내 브랜드 취향과 가장 닮은 AI 찾기 (데이터: GenRank.com API)",
   "license": "MIT",
-  "engines": { "node": ">=22" },
+  "engines": {
+    "node": ">=22"
+  },
   "scripts": {
+    "dev": "next dev",
+    "build": "next build",
     "fetch": "node scripts/fetch-genrank.mjs",
-    "test": "node --test \"test/**/*.test.mjs\""
+    "test": "node --test \"test/**/*.test.mjs\"",
+    "simulate": "node scripts/simulate-types.mjs"
+  },
+  "dependencies": {
+    "html-to-image": "^2.0.1",
+    "next": "^16.5.3",
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
   }
 }
