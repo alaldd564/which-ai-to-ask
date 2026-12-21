@@ -11,6 +11,23 @@
 > AI 답변에 자주 등장하는 정도를 비교한 것이며, 품질이나 판매 순위가 아닙니다.
 > 언급 비중과 "맞는 정도"는 GenRank.com의 공개 데이터로 이 서비스가 직접 계산한 값으로, GenRank.com의 공식 지표가 아닙니다.
 
+## 휴대폰 화면
+
+배포 사이트(https://which-ai-to-ask.vercel.app)를 390×844 휴대폰 크기로 찍은 실제 화면입니다 (2026년 12월 20일 주 측정 데이터).
+
+<table>
+<tr>
+<td width="33%" valign="top"><img src="docs/screenshots/01-home.png" alt="홈 첫 화면: 질문 카드에서 스타벅스를 누르자 네이버 AI탭에게 물어보라는 답과 바로 묻기 버튼이 나온 모습" width="260"><br><b>홈</b> 첫 화면에서 브랜드 하나를 누르면 바로 답과 "○○에서 묻기"</td>
+<td width="33%" valign="top"><img src="docs/screenshots/02-category.png" alt="라면 카테고리: 신라면을 고르면 네이버 AI탭에게 물어보라는 답, AI별 언급 비중 막대, 질문 문구와 바로 묻기 버튼" width="260"><br><b>카테고리</b> AI별 언급 비중 근거 → 추천 AI로 질문 넘기기</td>
+<td width="33%" valign="top"><img src="docs/screenshots/03-me.png" alt="내 길잡이 카드: 내 취향에 가장 잘 맞는 AI와 6개 AI의 맞는 정도 막대, 출처와 측정 주차" width="260"><br><b>내 길잡이</b> 가장 잘 맞는 AI 카드, 공유·이미지 저장</td>
+</tr>
+<tr>
+<td valign="top"><img src="docs/screenshots/04-me-list.png" alt="내 길잡이 목록: 주간 변화 안내와 카테고리별 물어볼 AI, 줄마다 묻기 버튼" width="260"><br><b>카테고리별로 물어볼 AI</b> 줄마다 묻기 버튼, 매주 바뀐 곳 알림</td>
+<td valign="top"><img src="docs/screenshots/05-findings.png" alt="이번 주 발견: 지니뮤직을 Claude는 19번, ChatGPT는 0번 꺼냈다는 사실과 AI별 언급 횟수 막대, GenRank.com 링크" width="260"><br><b>이번 주 발견</b> 데이터에서 자동으로 뽑은 사실과 근거</td>
+<td valign="top"><img src="docs/screenshots/06-ai.png" alt="Claude 프로필: Claude가 유독 자주 꺼내는 브랜드 목록과 비중, 6개 AI 평균 대비 배수" width="260"><br><b>AI 프로필</b> 그 AI가 유독 자주 꺼내는 이름</td>
+</tr>
+</table>
+
 ## 왜 만들었나
 
 AI에게 "카페 추천해 줘", "선크림 뭐가 좋아?"라고 묻는 사람이 늘었지만, 어느 AI에 묻느냐에 따라 먼저 나오는 이름이 다르다는 건 잘 알려져 있지 않습니다.
