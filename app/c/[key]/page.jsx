@@ -76,7 +76,7 @@ export default async function CategoryPage({ params }) {
 
       <section aria-labelledby="table-title">
         <h2 id="table-title" className="display section-title">브랜드별로 펼쳐 보면</h2>
-        <p className="small muted">숫자는 언급 횟수예요. 색이 칠해진 칸이 그 브랜드를 가장 큰 비중으로 언급한 AI예요.</p>
+        <p className="small muted">숫자는 언급 횟수예요. 색이 칠해진 칸이 그 브랜드를 가장 큰 비중으로 언급한 AI예요.<span className="scroll-hint"> 표는 옆으로 밀어 볼 수 있어요.</span></p>
         <div className="table-scroll" role="region" aria-labelledby="table-title" tabIndex={0}>
           <table className="cmp">
             <thead>

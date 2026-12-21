@@ -241,6 +241,12 @@ button { font: inherit; color: inherit; }
 .leader-brand a { text-decoration: none; }
 .leader-brand a:hover { text-decoration: underline; }
 .table-scroll { position: relative; overflow-x: auto; margin: .75rem calc(var(--gap) * -1) 0; padding: 0 var(--gap); }
+.scroll-hint { display: none; }
+@media (max-width: 47.99rem) { .scroll-hint { display: inline; } }
+/* 넓은 화면에서는 표가 본문 칼럼(30rem)보다 넓게 펼쳐져 6개 AI 열이 다 보이게 */
+@media (min-width: 48rem) {
+  .cat .table-scroll { width: min(44rem, calc(100vw - var(--gap) * 2)); margin-left: calc(50% - min(22rem, 50vw - var(--gap))); margin-right: 0; padding: 0; }
+}
 .cmp { border-collapse: collapse; width: 100%; min-width: 30rem; font-size: var(--step--1); font-variant-numeric: tabular-nums; }
 .cmp th, .cmp td { padding: .5rem .4rem; border-bottom: 1px solid var(--line); text-align: right; white-space: nowrap; }
 .cmp thead th { font-weight: 500; color: var(--ink-2); }
