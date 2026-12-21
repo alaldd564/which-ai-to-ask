@@ -1,9 +1,9 @@
 {
-  "name": "genrank-ai-type-test",
+  "name": "which-ai-to-ask",
   "version": "0.1.0",
   "private": true,
   "type": "module",
-  "description": "GenRank AI 성향 테스트 — 내 브랜드 취향과 가장 닮은 AI 찾기 (데이터: GenRank.com API)",
+  "description": "어느 AI에게 물어볼까 — 카테고리별 AI 추천 길잡이 (데이터: GenRank.com API)",
   "license": "MIT",
   "engines": {
     "node": ">=22"
@@ -20,5 +20,10 @@
     "next": "^16.5.3",
     "react": "^19.3.1",
     "react-dom": "^19.3.1"
-  }
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/alaldd564/which-ai-to-ask"
+  },
+  "homepage": "https://which-ai-to-ask.vercel.app"
 }
