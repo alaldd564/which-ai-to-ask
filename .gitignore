@@ -17,3 +17,6 @@ Thumbs.db
 
 # Phase 1 탐색용 원본 (전체 카테고리 목록 등) — 지수 재배포 금지 규정 때문에 공개 저장소에 올리지 않음
 data/raw/_explore/
+
+# design QA screenshots (taste skill)
+.taste-skill/

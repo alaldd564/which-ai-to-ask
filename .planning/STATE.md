@@ -5,21 +5,21 @@
 See: .planning/PROJECT.md (updated 2026-12-21)
 
 **Core value:** 내 브랜드 취향이 어느 AI의 실제 언급 패턴과 가장 닮았는지, GenRank.com 데이터로 근거를 보여주며 공유하고 싶은 결과로 돌려준다.
-**Current focus:** Phase 5 — 화면
+**Current focus:** Phase 6 — SEO·자동화·배포
 
 ## Current Position
 
-Phase: 5 of 7 (화면)
-Plan: 0 of 3 in current phase
+Phase: 6 of 7 (SEO·자동화·배포)
+Plan: 0 of 2 in current phase
 Status: Ready to plan
-Last activity: 2026-12-21 — Phase 4 complete (lib/score.js, lib/picks.js, 테스트 19개)
+Last activity: 2026-12-21 — Phase 5 complete (랜딩·테스트·결과·유형 화면)
 
-Progress: [██████░░░░] 57%
+Progress: [███████░░░] 71%
 
 ## Performance Metrics
 
 **Velocity:**
-- Total plans completed: 4
+- Total plans completed: 5
 - Average duration: -
 - Total execution time: 0 hours
 
@@ -41,6 +41,7 @@ Decisions are logged in PROJECT.md Key Decisions table.
 - [Phase 2]: 10개 카테고리(카페·OTT·쇼핑앱·라면·과자·탄산·음악앱·여행지·스마트폰·이어폰), share 분모=선택지 합, 스무딩은 Phase 4 결정
 - [Phase 3]: 주차 표기 YYYY-MM-DD(일요일), 실패·무변경 시 파일 보존, 전체 카테고리 목록은 gitignore 경로
 - [Phase 4]: α=1 평활, 유형=평균 share 최고, rate=공통 분모 정규화(0~100), p 형식 "1"+선택지 번호
+- [Phase 5]: 형광펜 콘셉트(Black Han Sans + IBM Plex Sans KR), 결과 페이지 noindex, SITE.url은 Phase 6에서 확정
 
 ### Pending Todos
 
@@ -59,5 +60,5 @@ None yet.
 ## Session Continuity
 
 Last session: 2026-12-21
-Stopped at: Phase 4 complete, ready for Phase 5
+Stopped at: Phase 5 complete, ready for Phase 6
 Resume file: None
