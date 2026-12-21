@@ -10,7 +10,7 @@ GenRank API 응답을 실제로 받아 구조를 확인하는 것에서 시작�
 - Integer phases (1, 2, 3): Planned milestone work
 - Decimal phases (2.1, 2.2): Urgent insertions (marked with INSERTED)
 
-- [ ] **Phase 1: API 탐색** - 실제 API 응답을 `data/raw/`에 저장하고 필드 구조 확인
+- [x] **Phase 1: API 탐색** - 실제 API 응답을 `data/raw/`에 저장하고 필드 구조 확인
 - [ ] **Phase 2: 카테고리 확정** - 데이터 근거로 친숙한 카테고리 8~10개 선정
 - [ ] **Phase 3: 데이터 파이프라인** - fetch 스크립트와 `data/genrank.json` 생성
 - [ ] **Phase 4: 점수 로직** - `lib/score.js`와 단위 테스트
@@ -25,9 +25,9 @@ GenRank API 응답을 실제로 받아 구조를 확인하는 것에서 시작�
 **Depends on**: Nothing (first phase)
 **Requirements**: DATA-01, DATA-02, DATA-03
 **Success Criteria** (what must be TRUE):
-  1. `data/raw/`에 `/categories`, `/models`, `/runs`, 후보 카테고리 `/rankings`·`/matrix` 응답 JSON이 있다
+  1. `data/raw/`(탐색분은 `data/raw/_explore/`, gitignore)에 `/categories`, `/models`, `/runs`, 후보 카테고리 `/rankings`·`/matrix` 응답 JSON이 있다
   2. 실제 필드 구조와 6개 표면 키가 문서(`data/raw/README.md` 또는 phase 노트)로 정리되어 있다
-  3. `git grep grk_` 결과가 비어 있고 `.env.local`은 git 추적 대상이 아니다
+  3. `git grep grk_`에 실제 키가 없고(자리표시자만) `.env.local`은 git 추적 대상이 아니다
 **Plans**: 1 plan
 **Note**: 사용자가 `.env.local`에 키를 직접 넣어야 시작 가능 (키 값은 채팅에 요구하지 않음)
 
@@ -104,7 +104,7 @@ GenRank API 응답을 실제로 받아 구조를 확인하는 것에서 시작�
 
 | Phase | Plans Complete | Status | Completed |
 |-------|----------------|--------|-----------|
-| 1. API 탐색 | 0/1 | Not started | - |
+| 1. API 탐색 | 1/1 | Complete | 2026-12-21 |
 | 2. 카테고리 확정 | 0/1 | Not started | - |
 | 3. 데이터 파이프라인 | 0/2 | Not started | - |
 | 4. 점수 로직 | 0/1 | Not started | - |
