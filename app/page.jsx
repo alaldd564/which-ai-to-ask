@@ -2,6 +2,7 @@ import Link from 'next/link';
 import data from '@/data/genrank.json';
 import SourceNote from '@/components/SourceNote';
 import HomeStatus from '@/components/HomeStatus';
+import HomeQuick from '@/components/HomeQuick';
 import { slimData, surfaceFavorites, leaderSpread } from '@/lib/guide';
 import { buildFindings, rankOneMap } from '@/lib/findings';
 import { SITE, TYPES, TYPE_KEYS, formatWindow, formatWeek, josa } from '@/lib/site';
@@ -42,18 +43,27 @@ export default function Home() {
         <div className="landing-lead">
           <h1 id="hero-title" className="display landing-title">같은 질문에도<br />AI마다 답이 달라요</h1>
           <p className="landing-intro">
-            카페, 라면, 여행지, 선크림까지 {slim.categories.length}개 카테고리. 내가 좋아하는 브랜드를 고르면
-            카테고리마다 어느 AI에게 물어보면 내 취향에 맞는 추천이 나올지 알려 드려요.
+            카페, 라면, 선크림 추천을 AI에게 묻기 전에 좋아하는 브랜드 하나만 눌러 보세요.
+            그 취향을 가장 자주 꺼내는 AI를 알려 드리고, 그 AI로 질문까지 넘겨 드려요.
           </p>
-          <div className="landing-ctas">
-            <Link href="/start/" className="btn">빠른 시작</Link>
-            <Link href="#categories" className="btn btn-ghost">카테고리 둘러보기</Link>
-          </div>
-          <p className="small muted landing-cta-note">빠른 시작은 {quick.length}문항, 1분이면 끝나요. 로그인 없이 이 브라우저에만 저장돼요.</p>
           <HomeStatus slim={slim} />
         </div>
 
-        <figure className="landing-answer">
+        <HomeQuick categories={quick} surfaces={slim.surfaces} />
+
+        <div className="landing-more">
+          <div className="landing-ctas">
+            <Link href="/start/" className="btn btn-ghost">{quick.length}문항 한 번에</Link>
+            <Link href="#categories" className="btn btn-ghost">카테고리 {slim.categories.length}개</Link>
+          </div>
+          <p className="small muted landing-cta-note">
+            매주 월요일 새 측정이 반영돼요. 다시 들어오면 내 길잡이에서 바뀐 곳을 알려 드려요.
+          </p>
+        </div>
+      </section>
+
+      <section className="landing-block" aria-label="카페 예시">
+          <figure className="landing-answer">
           <p className="landing-q">&ldquo;{cafe.label} 어디가 좋아?&rdquo;라고 물으면</p>
           <p className="landing-lines">
             {lines.map((l, i) => (
