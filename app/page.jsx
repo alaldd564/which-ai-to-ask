@@ -11,6 +11,9 @@ import { buildCheckIndex, checkAnswer, CHECK_EXAMPLE } from '@/lib/check';
 import { listBrands, brandPathMap } from '@/lib/brands';
 import { askPrompt } from '@/lib/ask';
 import AskAI from '@/components/AskAI';
+import { NearMap } from '@/components/NearResult';
+import osm from '@/data/osm-spots.json';
+import { buildNear, nearSummary, spotByKey, NEAR_KINDS, NEAR_RADIUS } from '@/lib/near';
 import { SITE, TYPES, TYPE_KEYS, formatWindow, formatWeek, josa } from '@/lib/site';
 
 const slim = slimData(data);
@@ -18,7 +21,13 @@ const findings = buildFindings(slim, rankOneMap(data));
 const quiz = buildQuiz(slim, data.week);
 const moments = buildMoments(slim);
 const brandPaths = brandPathMap(listBrands(slim));
-const checkEx = checkAnswer(buildCheckIndex(data, brandPaths), CHECK_EXAMPLE, { from: 'chatgpt' });
+const checkIndex = buildCheckIndex(data, brandPaths);
+const checkEx = checkAnswer(checkIndex, CHECK_EXAMPLE, { from: 'chatgpt' });
+// 내 주변 예시: 미리 받아 둔 광화문역 지도 + 13개 동네 합계
+const nearIndex = { ...checkIndex, categories: checkIndex.categories.filter((c) => Object.values(NEAR_KINDS).some((k) => k.category === c.key)) };
+const nearSpot = spotByKey('gwanghwamun');
+const nearCafe = osm.spots[nearSpot.key] ? buildNear(nearIndex, osm.spots[nearSpot.key], nearSpot).kinds.find((k) => k.kind.key === 'cafe') : null;
+const nearSum = nearSummary(nearIndex, osm.spots);
 const quizFirst = quiz[0]?.type === 'who' ? `${josa(quiz[0].brand.label, '을를')} 가장 자주 꺼낸 AI는?` : null;
 
 // 히어로 예시: 카페에서 AI마다 "다른 AI보다 유독 자주" 꺼낸 보기 브랜드
@@ -52,16 +61,20 @@ export default function Home() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, '\\u003c') }} />
       <section className="landing-hero" aria-labelledby="hero-title">
         <div className="landing-lead">
-          <h1 id="hero-title" className="display landing-title">같은 질문에도<br />AI마다 답이 달라요</h1>
+          <h1 id="hero-title" className="display landing-title">같은 질문,<br />같은 동네도<br />AI마다 달라요</h1>
           <p className="landing-intro">
-            야식 라면, 새 선크림, 휴가지를 AI에게 물어보기 직전에 여세요.
+            야식 라면, 새 선크림, 동네 카페를 AI에게 물어보기 직전에 여세요.
             좋아하는 브랜드 하나만 누르면 그 취향을 가장 자주 꺼내는 AI로 질문을 넘겨 드리고,
+            <Link href="/near/">지금 있는 곳의 실제 카페·은행 지도</Link>에서 AI마다 어느 매장이 보이는지,
             답을 받은 뒤엔 <Link href="/check/">붙여 넣기만 하면</Link> 다른 AI라면 뭐라고 했을지 알려 드려요.
           </p>
-          {findings[0]?.id === 'blind' && (
+          {nearSum.total > 0 && (
             <p className="home-headline">
-              <span className="small muted">이번 주 발견 · {formatWeek(slim.week)} 측정</span>
-              <Link href="/findings/#blind">{findings[0].title}</Link>
+              <span className="small muted">이번 주 발견 · {nearSum.spots}개 동네 지도 × {formatWeek(slim.week)} 측정</span>
+              <Link href="/near/">
+                카페 {nearSum.total}곳 중 {TYPES[nearSum.order[0]].name} 단골 브랜드 매장은 {nearSum.bySurface[nearSum.order[0]]}곳,{' '}
+                {TYPES[nearSum.order[nearSum.order.length - 1]].name} 단골은 {nearSum.bySurface[nearSum.order[nearSum.order.length - 1]]}곳
+              </Link>
             </p>
           )}
           <HomeStatus slim={slim} />
@@ -79,6 +92,31 @@ export default function Home() {
           </p>
         </div>
       </section>
+
+      {nearCafe && (
+        <section className="landing-block home-near" aria-labelledby="home-near-title">
+          <h2 id="home-near-title" className="display section-title">AI 눈으로 본 우리 동네</h2>
+          <p>
+            “{nearSpot.name} 근처 카페 추천해 줘”라고 물으면 어느 매장이 나올까요? {nearSpot.name} 반경 {NEAR_RADIUS}m 카페 {nearCafe.total}곳을
+            지도에 놓고 AI마다 단골로 꺼내는 브랜드(3위까지)의 매장을 칠하면,{' '}
+            <span className="mark" data-ai={nearCafe.best.surface}>{TYPES[nearCafe.best.surface].name}</span> {nearCafe.best.regular}곳,{' '}
+            <span className="mark" data-ai={nearCafe.worst.surface}>{TYPES[nearCafe.worst.surface].name}</span> {nearCafe.worst.regular}곳이에요.
+          </p>
+          <div className="home-near-maps">
+            {[nearCafe.best.surface, nearCafe.worst.surface].map((s) => (
+              <figure key={s} className="home-near-fig">
+                <NearMap k={nearCafe} center={nearSpot} surface={s} label={nearSpot.name} />
+                <figcaption className="small"><span className="mark" data-ai={s}>{TYPES[s].name}</span> 단골 매장 {nearCafe.bySurface.find((x) => x.surface === s).regular}곳</figcaption>
+              </figure>
+            ))}
+          </div>
+          <Link href="/near/" className="btn">지금 있는 곳, AI 눈으로 보기</Link>
+          <p className="small muted">
+            {nearSum.spots}개 동네를 합치면 카페 {nearSum.total}곳 가운데 AI 답에 자주 나오는 10개 브랜드의 매장은 {nearSum.branded}곳이고, 나머지 {nearSum.local}곳은 동네 가게예요.
+            지도 © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap 기여자</a> · AI 데이터 <a href={nearCafe.category.url} target="_blank" rel="noopener">GenRank.com {nearCafe.category.name}</a> {formatWeek(slim.week)} 측정
+          </p>
+        </section>
+      )}
 
       {checkEx.status === 'ok' && (
         <section className="landing-block home-check" aria-labelledby="home-check-title">

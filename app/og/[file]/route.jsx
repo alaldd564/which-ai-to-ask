@@ -8,17 +8,31 @@ import { ogImage } from '@/lib/og';
 import { listBrands } from '@/lib/brands';
 import { buildCheckIndex, checkAnswer, CHECK_EXAMPLE } from '@/lib/check';
 import { soloBrands, biggestGaps } from '@/lib/findings';
+import osm from '@/data/osm-spots.json';
+import { buildNear, SPOTS, spotByKey, NEAR_RADIUS } from '@/lib/near';
 
 export const dynamic = 'force-static';
 export const dynamicParams = false;
 
 const slim = slimData(data);
 const brands = listBrands(slim);
+const checkIndex = buildCheckIndex(data);
+const nearSpots = SPOTS.filter((s) => osm.spots[s.key]);
+function nearSpec(spot) {
+  const cafe = buildNear(checkIndex, osm.spots[spot.key], spot).kinds.find((k) => k.kind.key === 'cafe');
+  return {
+    title: `${spot.name} 카페 ${cafe.total}곳, AI 눈으로 보면`,
+    rows: [...cafe.bySurface].sort((a, b) => b.regular - a.regular).map((x) => ({ ai: x.surface, left: TYPES[x.surface].name, right: `${x.regular}곳` })),
+    note: `반경 ${NEAR_RADIUS}m · AI마다 가장 자주 꺼내는 브랜드(3위까지)의 매장`,
+  };
+}
 
 export function generateStaticParams() {
   return [
     { file: 'home.png' },
     { file: 'check.png' },
+    { file: 'near.png' },
+    ...nearSpots.map((s) => ({ file: `near-${s.key}.png` })),
     { file: 'play.png' },
     { file: 'findings.png' },
     ...slim.categories.map((c) => ({ file: `c-${c.key}.png` })),
@@ -45,6 +59,11 @@ function spec(file) {
       rows: r.like.order.map((s) => ({ ai: s, left: TYPES[s].name, right: `${Math.round(r.like.shares[s] * 100)}%` })),
       note: '이 답과 닮은 정도 · 빠진 이름 · 두 번째 의견',
     };
+  }
+  if (name === 'near') return nearSpec(spotByKey('gwanghwamun'));
+  if (name.startsWith('near-')) {
+    const spot = spotByKey(name.slice(5));
+    return spot && osm.spots[spot.key] ? nearSpec(spot) : null;
   }
   if (name === 'play') {
     return {

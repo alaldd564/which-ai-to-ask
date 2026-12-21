@@ -2,6 +2,8 @@ import data from '@/data/genrank.json';
 import { SITE, TYPE_KEYS } from '@/lib/site';
 import { slimData } from '@/lib/guide';
 import { listBrands } from '@/lib/brands';
+import osm from '@/data/osm-spots.json';
+import { SPOTS } from '@/lib/near';
 
 export const dynamic = 'force-static';
 
@@ -14,6 +16,8 @@ export default function sitemap() {
     { url: u('/start/'), lastModified, changeFrequency: 'monthly', priority: 0.6 },
     { url: u('/status/'), lastModified, changeFrequency: 'weekly', priority: 0.3 },
     { url: u('/check/'), lastModified, changeFrequency: 'weekly', priority: 0.95 },
+    { url: u('/near/'), lastModified, changeFrequency: 'weekly', priority: 0.95 },
+    ...SPOTS.filter((s) => osm.spots[s.key]).map((s) => ({ url: u(`/near/${s.key}/`), lastModified, changeFrequency: 'monthly', priority: 0.7 })),
     { url: u('/play/'), lastModified, changeFrequency: 'weekly', priority: 0.9 },
     { url: u('/findings/'), lastModified, changeFrequency: 'weekly', priority: 0.9 },
     ...data.categories.map((c) => ({ url: u(`/c/${c.key}/`), lastModified, changeFrequency: 'weekly', priority: 0.8 })),
