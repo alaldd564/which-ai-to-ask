@@ -26,7 +26,7 @@ Node.js 22 이상. 데이터를 새로 받을 때만 `.env.local`에 `GENRANK_AP
 | 조건 | 배포 화면에서 | 코드에서 |
 |---|---|---|
 | 핵심 결과를 GenRank.com API로 만든다 | 아무 카테고리, 예: [/c/products-food-instant](https://which-ai-to-ask.vercel.app/c/products-food-instant/) | 수집 [`scripts/fetch-genrank.mjs`](scripts/fetch-genrank.mjs) → 원본 [`data/raw/`](data/raw) → 가공 [`data/genrank.json`](data/genrank.json) → 계산 [`lib/guide.js` 62행 `categoryGuide`](lib/guide.js#L62) |
-| 고른 브랜드에 따라 결과가 달라진다 | 라면에서 신라면 → "네이버 AI탭", 불닭볶음면 → "ChatGPT" ([스크린샷](docs/screenshots/07-ask.png)) | [`lib/guide.js` 62행](lib/guide.js#L62), 테스트 [`test/guide.test.mjs`](test/guide.test.mjs) |
+| 고른 브랜드에 따라 결과가 달라진다 | 라면에서 신라면 → "네이버 AI탭", 불닭볶음면 → "ChatGPT", 짜파게티 → "Claude". 카테고리 페이지마다 **"브랜드별로 물어볼 AI"** 목록에 모든 브랜드의 결과와 묻기 링크가 미리 들어 있어, 누르지 않아도 첫 HTML에서 보입니다 (예: [/c/products-food-instant](https://which-ai-to-ask.vercel.app/c/products-food-instant/)) | 정적 생성 [`app/c/%5Bkey%5D/page.jsx`](app/c/%5Bkey%5D/page.jsx) (`categoryGuide`를 빌드 때 브랜드마다 실행), 계산 [`lib/guide.js` 62행](lib/guide.js#L62), 테스트 [`test/guide.test.mjs`](test/guide.test.mjs) |
 | 결과를 보고 바로 할 일을 화면에서 잇는다 (AI에게 질문 넘기기) | 답 아래 **"○○에서 묻기"** 버튼: 질문 복사 + 그 AI를 새 탭으로 열기, 나머지 5개 AI 버튼 ([스크린샷](docs/screenshots/07-ask.png)) | 링크 생성 [`lib/ask.js` 34행 `askLink`](lib/ask.js#L34) (`chatgpt.com/?q=`, `claude.ai/new?q=`, `google.com/search?q=`, `search.naver.com/search.naver?query=`), 버튼 [`components/AskAI.jsx`](components/AskAI.jsx), 테스트 [`test/ask.test.mjs`](test/ask.test.mjs) |
 | 다시 찾아올 이유 | 새 측정 주가 반영되면 [/me](https://which-ai-to-ask.vercel.app/me/)에서 "물어볼 AI가 바뀐 곳 N개" | [`lib/changes.js`](lib/changes.js), 테스트 [`test/changes.test.mjs`](test/changes.test.mjs) |
 | 데이터에서 찾은 사실과 근거 | [/findings](https://which-ai-to-ask.vercel.app/findings/) (예: 지니뮤직을 Claude 19번, ChatGPT 0번) | [`lib/findings.js` 138행 `buildFindings`](lib/findings.js#L138), 테스트 [`test/findings.test.mjs`](test/findings.test.mjs) |
@@ -81,7 +81,7 @@ GenRank.com은 매주 6개 AI 서비스에 같은 질문을 하고 답변에 나
 | 화면 | 내용 |
 |---|---|
 | 홈 `/` | **첫 화면에서 바로 쓰기**: 히어로의 질문 카드에서 브랜드 하나를 누르면 그 자리에서 "○○에게 물어보세요"와 그 AI로 바로 묻기 버튼. 다음 질문으로 넘기며 10개 카테고리를 고를 수 있고, 고른 것은 내 길잡이에 저장. 아래에 26개 카테고리 둘러보기(5개 그룹, 1위가 몇 가지로 갈리는지), 이번 주 발견 미리보기 |
-| 카테고리 `/c/[key]` | 브랜드를 고르면 즉시 **"○○에게 물어보세요"** 와 AI별 언급 비중 막대. 차이가 작으면 "어느 AI든 비슷"이라고 안내. **답 아래 "○○에서 묻기" 버튼으로 추천 AI를 새 탭에서 바로 열어 질문을 이어 갑니다**(다른 5개 AI에서도 견줘 보기). AI마다 가장 자주 꺼낸 이름, 브랜드×AI 언급 비교표, GenRank.com 카테고리·브랜드 링크 |
+| 카테고리 `/c/[key]` | 브랜드별로 물어볼 AI 목록(모든 브랜드, 줄마다 묻기). 브랜드를 고르면 즉시 **"○○에게 물어보세요"** 와 AI별 언급 비중 막대. 차이가 작으면 "어느 AI든 비슷"이라고 안내. **답 아래 "○○에서 묻기" 버튼으로 추천 AI를 새 탭에서 바로 열어 질문을 이어 갑니다**(다른 5개 AI에서도 견줘 보기). AI마다 가장 자주 꺼낸 이름, 브랜드×AI 언급 비교표, GenRank.com 카테고리·브랜드 링크 |
 | 내 길잡이 `/me` | **다시 올 이유**: 볼 때마다 길잡이를 브라우저에 기록해 두고, 매주 새 측정이 반영된 뒤 다시 들어오면 "물어볼 AI가 바뀐 곳"을 알려 줌(같은 브랜드인데 데이터 때문에 바뀐 경우만, [`lib/changes.js`](lib/changes.js)). 홈에도 "새 측정이 나왔어요" 표시. 고른 취향을 모아 카테고리별 "물어볼 AI" 목록(줄마다 **묻기** 버튼)과 나에게 가장 잘 맞는 AI 카드. 링크 공유(같은 결과), 카드 이미지 저장, 친구 링크의 취향 담기 |
 | 이번 주 발견 `/findings` | 같은 측정 숫자를 **AI끼리** 견줘 순위표만으로는 모르는 사실을 자동으로 뽑아 근거와 함께 보여 줌: 가장 닮은·다른 AI 쌍(같은 회사 AI끼리도 비교), 1위가 가장 많이 갈린 카테고리, 같은 브랜드를 두고 AI 사이 차이가 가장 큰 경우, 한 AI만 꺼내는 브랜드, AI별 브랜드 언급량, GenRank 종합 1위와 겹치는 정도. 모든 사실에 언급 수/답변 수와 GenRank.com 링크, 매주 새 데이터로 다시 계산 ([`lib/findings.js`](lib/findings.js)) |
 | 빠른 시작 `/start` | 10문항으로 취향을 한 번에 설정 |

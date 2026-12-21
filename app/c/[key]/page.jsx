@@ -2,7 +2,9 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import data from '@/data/genrank.json';
 import SourceNote from '@/components/SourceNote';
-import { slimData, topBrandBySurface, poolShares, hasData } from '@/lib/guide';
+import { slimData, topBrandBySurface, poolShares, hasData, categoryGuide } from '@/lib/guide';
+import { askPrompt } from '@/lib/ask';
+import AskAI from '@/components/AskAI';
 import { TYPES, CALC_NOTE, formatWindow, josa } from '@/lib/site';
 import CategoryPicker from './CategoryPicker';
 
@@ -41,6 +43,21 @@ export default async function CategoryPage({ params }) {
   // 비교표: 풀 전체, 표면별 언급 수와 그 AI 안에서의 비중
   const sharesBySurface = slim.surfaces.map((_, i) => poolShares(c, i));
   const rowMax = c.pool.map((_, r) => Math.max(...sharesBySurface.map((col) => col[r])));
+  // 브랜드마다 물어볼 AI (정적 생성: 누르지 않아도 HTML에 결과가 들어 있음)
+  const answers = c.pool.map((b) => ({ b, g: categoryGuide(slim, c, b.id) })).filter((x) => x.g);
+  const answerRow = ({ b, g }) => (
+    <li key={b.id} className="ans">
+      <a className="ans-brand" href={b.url} target="_blank" rel="noopener">{b.label}</a>
+      <span className="ans-ai">
+        {g.noData ? <span className="muted">이번 기간 언급 없음</span>
+          : g.even ? <span className="muted">어느 AI든 비슷</span>
+          : <><span className="mark" data-ai={g.ask}>{TYPES[g.ask].name}</span><span className="small muted"> {Math.round(g.shares[g.ask] * 100)}%</span></>}
+      </span>
+      {!g.even && <AskAI compact prompt={askPrompt(c.label, b.label)} primary={g.ask} />}
+    </li>
+  );
+  const picks = answers.filter((x) => x.b.choice);
+  const rest = answers.filter((x) => !x.b.choice);
 
   return (
     <main id="main" className="wrap cat">
@@ -59,6 +76,20 @@ export default async function CategoryPage({ params }) {
         </p>
       )}
       <CategoryPicker category={c} surfaces={slim.surfaces} />
+
+      {hasData(c) && (
+        <section aria-labelledby="answers-title">
+          <h2 id="answers-title" className="display section-title">브랜드별로 물어볼 AI</h2>
+          <p className="small muted">이 브랜드를 좋아한다면 이 AI에게 물어보세요. 퍼센트는 그 AI의 {c.label} 언급 가운데 이 브랜드가 차지한 비중이고, <strong>묻기</strong>를 누르면 질문을 복사하고 그 AI를 새 탭으로 열어요.</p>
+          <ul className="answers">{picks.map(answerRow)}</ul>
+          {rest.length > 0 && (
+            <details className="answers-more">
+              <summary>다른 브랜드 {rest.length}개도 보기</summary>
+              <ul className="answers">{rest.map(answerRow)}</ul>
+            </details>
+          )}
+        </section>
+      )}
 
       <section aria-labelledby="leaders-title">
         <h2 id="leaders-title" className="display section-title">AI마다 가장 자주 꺼낸 이름</h2>
