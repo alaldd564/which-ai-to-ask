@@ -4,7 +4,7 @@
 좋아하는 브랜드를 고르면, 카테고리마다 **어느 AI에게 물어봐야 내 취향에 맞는 추천이 나올지** 알려 드립니다.
 
 - 배포 주소: **https://which-ai-to-ask.vercel.app**
-- 시연 영상: **https://www.youtube.com/watch?v=O_fKEq6Mrbw** (6분 38초, 실제 배포 사이트 녹화)
+- 시연 영상: **https://www.youtube.com/watch?v=8m0kap6wwP4** (7분 33초, 실제 배포 사이트 녹화: 홈 질문 카드, 빠른 시작, 공유, 발견, 주간 퀴즈, AI 답의 출처)
 - 데이터: [GenRank.com](https://www.genrank.com/ko-kr) API v2
 - GenRank.com 개발·영상 공모전 2027 개발 트랙 출품작 (1인)
 
