@@ -10,8 +10,9 @@ import { TYPES } from '@/lib/site';
  * @param prompt  AI에게 보낼 질문
  * @param primary 추천 AI 키 (없으면 6개를 같은 크기로)
  * @param compact 목록 안에서 쓰는 작은 모양 (추천 AI 버튼 하나만)
+ * @param minimal 질문 문구 없이 버튼만 (홈 질문 카드용, 추천 AI가 없으면 6개 칩)
  */
-export default function AskAI({ prompt, primary = null, compact = false }) {
+export default function AskAI({ prompt, primary = null, compact = false, minimal = false }) {
   const [status, setStatus] = useState('');
   const main = primary ? askLink(primary, prompt) : null;
   const others = ASK_SURFACES.filter((s) => s !== primary).map((s) => askLink(s, prompt)).filter(Boolean);
@@ -46,6 +47,36 @@ export default function AskAI({ prompt, primary = null, compact = false }) {
     );
   }
 
+  const status_ = <p className="toast ask-status" role="status" aria-live="polite">{status}</p>;
+  const chips = (list) => (
+    <ul className="ask-list">
+      {list.map((l) => (
+        <li key={l.surface}>
+          <a href={l.href} target="_blank" rel="noopener noreferrer" className="ask-chip" onClick={() => onOpen(l)}>
+            <span className="ask-dot" style={{ '--hl': TYPES[l.surface].color }} aria-hidden="true" />
+            {TYPES[l.surface].name}
+            <span className="sr-only"> (새 탭)</span>
+          </a>
+        </li>
+      ))}
+    </ul>
+  );
+
+  if (minimal) {
+    return (
+      <div className="ask ask-minimal">
+        {main ? (
+          <a href={main.href} target="_blank" rel="noopener noreferrer" className="btn ask-main" onClick={() => onOpen(main)}>
+            <span className="ask-dot" style={{ '--hl': TYPES[main.surface].color }} aria-hidden="true" />
+            {label(main)}
+            <span className="sr-only"> (새 탭, 질문: {prompt})</span>
+          </a>
+        ) : chips(others)}
+        {status_}
+      </div>
+    );
+  }
+
   return (
     <div className="ask">
       <p className="ask-q">
@@ -61,18 +92,8 @@ export default function AskAI({ prompt, primary = null, compact = false }) {
         </a>
       )}
       <p className="ask-more-title small muted">{main ? '다른 AI에서도 견줘 보기' : '원하는 AI에서 바로 묻기'}</p>
-      <ul className="ask-list">
-        {others.map((l) => (
-          <li key={l.surface}>
-            <a href={l.href} target="_blank" rel="noopener noreferrer" className="ask-chip" onClick={() => onOpen(l)}>
-              <span className="ask-dot" style={{ '--hl': TYPES[l.surface].color }} aria-hidden="true" />
-              {TYPES[l.surface].name}
-              <span className="sr-only"> (새 탭)</span>
-            </a>
-          </li>
-        ))}
-      </ul>
-      <p className="toast ask-status" role="status" aria-live="polite">{status}</p>
+      {chips(others)}
+      {status_}
     </div>
   );
 }

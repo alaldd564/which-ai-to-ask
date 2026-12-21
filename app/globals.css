@@ -91,7 +91,7 @@ button { font: inherit; color: inherit; }
 .landing-title { font-size: var(--step-4); margin: 1.5rem 0 1rem; }
 .landing-intro { margin: 0 0 1.5rem; }
 .landing-cta { width: 100%; }
-.landing-cta-note { margin: .6rem 0 0; text-align: center; }
+.landing-cta-note { margin: .6rem 0 0; }
 .landing-answer {
   margin: 2rem 0 0; padding: 1.25rem 1.25rem 1rem;
   background: var(--white); border-left: 4px solid var(--ink);
@@ -112,7 +112,13 @@ button { font: inherit; color: inherit; }
 
 @media (min-width: 60rem) {
   .landing { max-width: 64rem; }
-  .landing-hero { display: grid; grid-template-columns: 1fr 1fr; gap: 3.5rem; align-items: end; min-height: 70vh; }
+  .landing-hero {
+    display: grid; grid-template-columns: 1fr 1fr; column-gap: 3.5rem; row-gap: 1.5rem; align-items: start;
+    grid-template-areas: 'lead quick' 'more quick';
+  }
+  .landing-lead { grid-area: lead; align-self: end; }
+  .hq { grid-area: quick; margin: 0; }
+  .landing-more { grid-area: more; }
   .landing-title { font-size: 3.6rem; }
   .landing-answer { margin: 0; padding: 1.75rem; }
   .landing-lines { font-size: 1.5rem; }
@@ -365,3 +371,33 @@ button { font: inherit; color: inherit; }
 .home-fx { list-style: none; margin: 0; padding: 0; border-top: 1px solid var(--line); }
 .home-fx a { display: block; padding: .85rem 0; border-bottom: 1px solid var(--line); text-decoration: none; font-weight: 700; line-height: 1.45; }
 .home-fx a:hover { text-decoration: underline; }
+
+/* ── 홈 질문 카드: 첫 화면에서 바로 쓰기 ── */
+.hq { background: var(--white); border: 2px solid var(--ink); border-radius: 20px; padding: 1.1rem 1.1rem 1rem; margin: 1.25rem 0 1rem; }
+.hq-head { display: flex; justify-content: space-between; gap: .5rem; color: var(--ink-2); }
+.hq-cat { font-weight: 700; color: var(--ink); }
+.hq-q { font-size: var(--step-1); line-height: 1.35; margin: .35rem 0 .85rem; }
+.hq-q:focus { outline: none; }
+.hq-q:focus-visible { outline: 2px solid var(--ink); outline-offset: 4px; }
+.hq-choices { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: 1fr 1fr; gap: .45rem; }
+.hq-choice {
+  width: 100%; min-height: 3rem; padding: .6rem .8rem; text-align: left;
+  background: var(--paper); border: 2px solid transparent; border-radius: 12px;
+  font-size: var(--step-0); font-weight: 500; cursor: pointer; color: var(--ink);
+}
+.hq-choice:hover { border-color: var(--line); }
+.hq-choice[aria-pressed='true'] { background: var(--white); border-color: var(--ink); font-weight: 700; }
+.hq-answer { margin-top: .9rem; padding-top: .9rem; border-top: 1px dashed var(--line); min-height: 4.5rem; }
+.hq-line { font-size: var(--step-1); font-weight: 700; line-height: 1.45; margin: 0 0 .35rem; }
+.hq-why { margin: 0; }
+.hq-empty { margin: 0; }
+.ask-minimal { margin: .8rem 0 0; padding: 0; background: none; }
+.hq-nav { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem; margin-top: .9rem; }
+.hq-me { margin-left: auto; font-weight: 700; display: inline-flex; align-items: center; min-height: 2.75rem; }
+
+/* ── 다시 찾아올 이유: 주차별 변화 ── */
+.home-news { flex-basis: 100%; color: var(--ink); background: var(--hl-google-aio); padding: .15rem .45rem; border-radius: 6px; width: fit-content; flex-grow: 0; }
+.weekly { margin: 1.75rem 0 0; padding: 1rem 1.1rem; background: var(--white); border: 1.5px solid var(--ink); border-radius: 14px; }
+.weekly-quiet { border-style: dashed; border-color: var(--line); color: var(--ink-2); }
+.weekly-title { font-size: var(--step-0); margin: 0 0 .5rem; line-height: 1.45; }
+.weekly-list { margin: 0; padding-left: 1.1rem; line-height: 1.9; }

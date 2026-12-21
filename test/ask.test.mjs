@@ -28,3 +28,9 @@ test('askLink: 모르는 표면·빈 질문은 null', () => {
   assert.equal(askLink('unknown', '질문'), null);
   assert.equal(askLink('chatgpt', '  '), null);
 });
+
+test('wasIt: 받침에 따라 이었어요/였어요', async () => {
+  const { wasIt } = await import('../lib/site.js');
+  assert.equal(wasIt('신라면'), '신라면이었어요');
+  assert.equal(wasIt('스타벅스'), '스타벅스였어요');
+});

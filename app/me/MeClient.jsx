@@ -1,6 +1,6 @@
 'use client';
 
-import { useMemo, useRef, useState } from 'react';
+import { useEffect, useMemo, useRef, useState } from 'react';
 import Link from 'next/link';
 import { useSearchParams } from 'next/navigation';
 import { usePicks } from '@/lib/usePicks';
@@ -9,6 +9,8 @@ import { TYPES, SITE, QUALITY_NOTE, CALC_NOTE, formatWeek, josa } from '@/lib/si
 import SourceFooter from './SourceFooter';
 import { askPrompt } from '@/lib/ask';
 import AskAI from '@/components/AskAI';
+import { snapshot, advanceRecord } from '@/lib/changes';
+import { readRecord, writeRecord, clearRecord } from '@/lib/record';
 
 const name = (s) => TYPES[s]?.name ?? s;
 
@@ -26,6 +28,15 @@ export default function MeClient({ slim }) {
   const [toast, setToast] = useState('');
   const [saving, setSaving] = useState(false);
   const [copyBox, setCopyBox] = useState(false);
+  const [last, setLast] = useState(null);
+
+  // 내 길잡이를 볼 때마다 기록을 남기고, 새 주차면 지난번과 달라진 곳을 계산한다 (공유 링크 보기는 제외)
+  useEffect(() => {
+    if (shared || !ready || !result) return;
+    const { next, last: l } = advanceRecord(readRecord(), snapshot(slim.week, result));
+    writeRecord(next);
+    setLast(l);
+  }, [shared, ready, result, slim.week]);
 
   if (!ready && !shared) {
     return <main id="main" className="wrap"><p className="muted">길잡이를 불러오고 있어요.</p></main>;
@@ -102,6 +113,7 @@ export default function MeClient({ slim }) {
   function reset() {
     if (window.confirm('이 브라우저에 저장한 취향을 모두 지울까요?')) {
       clear();
+      clearRecord();
       setToast('저장한 취향을 지웠어요.');
     }
   }
@@ -158,6 +170,8 @@ export default function MeClient({ slim }) {
       )}
       {result.tie && <p className="small muted">맞는 정도가 같은 AI가 있어서, 카테고리 1위를 더 많이 차지한 AI를 앞에 두었어요.</p>}
 
+      {!shared && <WeeklyNote slim={slim} last={last} />}
+
       <h2 className="display section-title">카테고리별로 물어볼 AI</h2>
       {!shared && unpicked > 0 && (
         <p className="small muted">아직 {unpicked}개 카테고리를 고르지 않았어요. 고를수록 길잡이가 정확해져요.</p>
@@ -210,5 +224,42 @@ export default function MeClient({ slim }) {
 
       <SourceFooter slim={slim} />
     </main>
+  );
+}
+
+const aiName = (a) => (a === 'even' ? '어느 AI든 비슷' : TYPES[a]?.name ?? a);
+
+/** 다시 찾아올 이유: 새 주차에 물어볼 AI가 바뀐 카테고리 */
+function WeeklyNote({ slim, last }) {
+  if (!last) {
+    return (
+      <p className="weekly weekly-quiet small">
+        {formatWeek(slim.week)} 측정 기준이에요. 매주 월요일 새 측정이 반영되면, 다시 들어왔을 때 물어볼 AI가 바뀐 곳을 여기서 알려 드려요.
+      </p>
+    );
+  }
+  const rows = last.changes.map((ch) => {
+    const c = slim.categories.find((x) => x.key === ch.key);
+    const b = c?.pool.find((x) => x.id === ch.brand);
+    return c && b ? { ...ch, c, b } : null;
+  }).filter(Boolean);
+  return (
+    <section className="weekly" aria-labelledby="weekly-t">
+      <h2 id="weekly-t" className="weekly-title">
+        {formatWeek(last.from)} → {formatWeek(last.to)}: {rows.length > 0 ? `물어볼 AI가 바뀐 곳 ${rows.length}개` : '내 길잡이는 그대로예요'}
+      </h2>
+      {rows.length > 0 ? (
+        <ul className="weekly-list">
+          {rows.map((r) => (
+            <li key={r.key}>
+              <Link href={`/c/${r.c.key}/`}>{r.c.label}</Link> ({r.b.label}){' '}
+              <span className="muted">{aiName(r.before)}</span> → {r.after === 'even' ? <strong>어느 AI든 비슷</strong> : <span className="mark" data-ai={r.after}>{aiName(r.after)}</span>}
+            </li>
+          ))}
+        </ul>
+      ) : (
+        <p className="small muted" style={{ margin: 0 }}>새 측정에서도 고른 카테고리마다 물어볼 AI가 지난번과 같아요.</p>
+      )}
+    </section>
   );
 }
