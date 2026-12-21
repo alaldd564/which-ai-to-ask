@@ -6,11 +6,17 @@ import HomeQuick from '@/components/HomeQuick';
 import { slimData, surfaceFavorites, leaderSpread } from '@/lib/guide';
 import { buildFindings, rankOneMap } from '@/lib/findings';
 import { buildQuiz } from '@/lib/quiz';
+import { buildMoments } from '@/lib/moments';
+import { listBrands, brandPathMap } from '@/lib/brands';
+import { askPrompt } from '@/lib/ask';
+import AskAI from '@/components/AskAI';
 import { SITE, TYPES, TYPE_KEYS, formatWindow, formatWeek, josa } from '@/lib/site';
 
 const slim = slimData(data);
 const findings = buildFindings(slim, rankOneMap(data));
 const quiz = buildQuiz(slim, data.week);
+const moments = buildMoments(slim);
+const brandPaths = brandPathMap(listBrands(slim));
 const quizFirst = quiz[0]?.type === 'who' ? `${josa(quiz[0].brand.label, '을를')} 가장 자주 꺼낸 AI는?` : null;
 
 // 히어로 예시: 카페에서 AI마다 "다른 AI보다 유독 자주" 꺼낸 보기 브랜드
@@ -46,8 +52,8 @@ export default function Home() {
         <div className="landing-lead">
           <h1 id="hero-title" className="display landing-title">같은 질문에도<br />AI마다 답이 달라요</h1>
           <p className="landing-intro">
-            카페, 라면, 선크림 추천을 AI에게 묻기 전에 좋아하는 브랜드 하나만 눌러 보세요.
-            그 취향을 가장 자주 꺼내는 AI를 알려 드리고, 그 AI로 질문까지 넘겨 드려요.
+            야식 라면, 새 선크림, 휴가지를 AI에게 물어보기 직전에 여세요.
+            평소 좋아하는 브랜드 하나만 누르면 그 취향을 가장 자주 꺼내는 AI를 알려 드리고, 그 AI로 질문까지 넘겨 드려요.
           </p>
           <HomeStatus slim={slim} />
         </div>
@@ -64,6 +70,30 @@ export default function Home() {
           </p>
         </div>
       </section>
+
+      {moments.length > 0 && (
+        <section className="landing-block" aria-labelledby="moments-title">
+          <h2 id="moments-title" className="display section-title">이럴 때 열어 보세요</h2>
+          <ul className="moments">
+            {moments.map((m) => (
+              <li key={m.category.key} className="moment">
+                <p className="moment-who">{m.who}</p>
+                <p className="moment-ask">&ldquo;{m.ask}&rdquo;</p>
+                <p className="moment-answer">
+                  {m.like}{' '}
+                  <Link href={brandPaths[m.brand.id]} className="mark" data-ai={m.guide.ask}>{TYPES[m.guide.ask].name}</Link>에게
+                </p>
+                <p className="small muted moment-why">
+                  {TYPES[m.guide.ask].name} 답변의 {m.category.label} 언급 중 {Math.round(m.guide.shares[m.guide.ask] * 100)}%가 {m.brand.label}, 6개 AI 평균의 {m.guide.lift.toFixed(1)}배.{' '}
+                  <a href={m.category.url} target="_blank" rel="noopener">GenRank.com {m.category.label}</a>
+                </p>
+                <AskAI compact prompt={askPrompt(m.category.label, m.brand.label)} primary={m.guide.ask} />
+              </li>
+            ))}
+          </ul>
+          <p className="small muted">결과는 {formatWeek(slim.week)} 측정 데이터로 매주 다시 계산해요.</p>
+        </section>
+      )}
 
       <section className="landing-block" aria-label="카페 예시">
           <figure className="landing-answer">
