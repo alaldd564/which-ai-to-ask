@@ -4,7 +4,7 @@
 좋아하는 브랜드를 고르면, 카테고리마다 **어느 AI에게 물어봐야 내 취향에 맞는 추천이 나올지** 알려 드립니다.
 
 - 배포 주소: **https://which-ai-to-ask.vercel.app**
-- 시연 영상: (촬영 후 추가)
+- 시연 영상: **https://www.youtube.com/watch?v=O_fKEq6Mrbw** (6분 38초, 실제 배포 사이트 녹화)
 - 데이터: [GenRank.com](https://www.genrank.com/ko-kr) API v2
 - GenRank.com 개발·영상 공모전 2027 개발 트랙 출품작 (1인)
 
@@ -141,6 +141,7 @@ npm run fetch
 - 만든 사람(참가자)이 정한 것: 서비스 방향(1회성 테스트 → 추천 길잡이로 전환), 저장소 이름과 브랜치 규칙, 단계별 승인, API 키 관리·GitHub·Vercel 설정, 결과 검토
 - Claude Code가 한 것: 계획 문서, 데이터 탐색과 카테고리 후보 평가, 수집·가공 스크립트, 계산 로직과 테스트, 화면 구현과 디자인, SEO·공유 이미지, GitHub Actions, 브라우저 QA, 이 README 초안
 - 사용한 Claude Code 스킬: get-shit-done(단계 계획·검증), frontend-design(디자인 방향·화면), design-taste-frontend(홈·AI 프로필 점검), agent-browser(배포 사이트 QA)
+- 시연 영상: 슬라이드·화면 녹화·편집은 Claude Code가 스크립트로 만들었습니다(agent-browser 녹화, ffmpeg 편집). 내레이션은 Microsoft Edge 신경망 음성(ko-KR-SunHiNeural, edge-tts), 배경음악은 샘플 없이 Python으로 합성한 자작곡입니다. 슬라이드 글꼴은 Pretendard(SIL OFL)
 - 규칙: GenRank.com 데이터는 API로만 받았고 화면 스크래핑은 하지 않았습니다. API 키는 저장소·채팅·로그 어디에도 넣지 않았습니다
 
 ## 라이선스
