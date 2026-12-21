@@ -5,6 +5,7 @@ import SourceNote from '@/components/SourceNote';
 import { slimData, topBrandBySurface, poolShares, hasData, categoryGuide } from '@/lib/guide';
 import { askPrompt } from '@/lib/ask';
 import AskAI from '@/components/AskAI';
+import { sourceSummary, typeName } from '@/lib/sources';
 import { TYPES, CALC_NOTE, formatWindow, josa } from '@/lib/site';
 import CategoryPicker from './CategoryPicker';
 
@@ -56,6 +57,7 @@ export default async function CategoryPage({ params }) {
       {!g.even && <AskAI compact prompt={askPrompt(c.label, b.label)} primary={g.ask} />}
     </li>
   );
+  const src = sourceSummary(c);
   const picks = answers.filter((x) => x.b.choice);
   const rest = answers.filter((x) => !x.b.choice);
 
@@ -109,6 +111,27 @@ export default async function CategoryPage({ params }) {
           <a href={c.url} target="_blank" rel="noopener">GenRank.com {c.name} 순위</a>
         </p>
       </section>
+
+      {src && (
+        <section aria-labelledby="sources-title">
+          <h2 id="sources-title" className="display section-title">AI 답변이 근거로 든 사이트</h2>
+          <p className="small muted">
+            {c.label} 질문에 AI 6곳이 답하면서 출처로 든 사이트예요. 종류로 보면{' '}
+            {src.types.slice(0, 3).map((t, i) => <span key={t.type}>{i ? ', ' : ''}{t.name} {Math.round(t.share * 100)}%</span>)}
+            {' '}(상위 {c.sources.domains.length}곳 기준).
+          </p>
+          <ol className="fx-rows">
+            {src.top.map((d) => (
+              <li key={d.domain} className="fx-row">
+                <span className="fx-label">{d.domain}<br /><span className="muted">{typeName(d.type)}</span></span>
+                <span className="fx-track" aria-hidden="true"><span className="fx-fill" style={{ width: `${(d.answers / src.top[0].answers) * 100}%`, '--hl': 'var(--ink-2)' }} /></span>
+                <span className="fx-value">{d.answers}번</span>
+              </li>
+            ))}
+          </ol>
+          <p className="small muted">숫자는 최근 4주 답변 가운데 그 사이트를 출처로 든 답변 수예요. AI가 어디를 보고 추천하는지 알면, 답을 직접 확인해 볼 곳도 알 수 있어요.</p>
+        </section>
+      )}
 
       <section aria-labelledby="table-title">
         <h2 id="table-title" className="display section-title">브랜드별로 펼쳐 보면</h2>

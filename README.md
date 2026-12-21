@@ -15,7 +15,7 @@
 
 ```bash
 npm install && npm run dev   # http://localhost:3000 — 저장된 data/ 사용, API 키 필요 없음
-npm test                     # 단위 테스트 56개
+npm test                     # 단위 테스트 62개
 npm run build                # 정적 사이트 → out/
 ```
 
@@ -31,6 +31,7 @@ Node.js 22 이상. 데이터를 새로 받을 때만 `.env.local`에 `GENRANK_AP
 | 다시 찾아올 이유 | 새 측정 주가 반영되면 [/me](https://which-ai-to-ask.vercel.app/me/)에서 "물어볼 AI가 바뀐 곳 N개" | [`lib/changes.js`](lib/changes.js), 테스트 [`test/changes.test.mjs`](test/changes.test.mjs) |
 | 데이터에서 찾은 사실과 근거 | [/findings](https://which-ai-to-ask.vercel.app/findings/) (예: 지니뮤직을 Claude 19번, ChatGPT 0번) | [`lib/findings.js` 138행 `buildFindings`](lib/findings.js#L138), 테스트 [`test/findings.test.mjs`](test/findings.test.mjs) |
 | GenRank.com 데이터 + 게임 | [/play](https://which-ai-to-ask.vercel.app/play/) 주간 퀴즈 "이 답은 어느 AI가 했을까?": 측정 주차를 씨앗으로 매주 새 5문제, 정답마다 언급 횟수 근거와 GenRank.com 링크, 결과를 🟩🟥 칸으로 공유 ([스크린샷](docs/screenshots/09-play.png)) | 문제 생성 [`lib/quiz.js`](lib/quiz.js) (동점·근소한 차이·표본 적은 문제는 내지 않음), 화면 [`app/play/PlayClient.jsx`](app/play/PlayClient.jsx), 테스트 [`test/quiz.test.mjs`](test/quiz.test.mjs) |
+| GenRank.com 데이터의 새 쓰임: 출처와 함께 나온 이름 | 카테고리마다 **"AI 답변이 근거로 든 사이트"** (예: [선크림](https://which-ai-to-ask.vercel.app/c/products-beauty-suncare/)은 glowpick.com 185번, oliveyoung.co.kr 91번), 브랜드를 고르면 **"AI 답변에서 함께 자주 나온 이름"** (스타벅스 → 투썸플레이스 30번, 컴포즈커피 22번), [/findings](https://which-ai-to-ask.vercel.app/findings/#sources) "AI 답의 출처도 카테고리마다 달라요" (26곳 중 16곳은 네이버 블로그, 선크림·영양제·스킨케어는 리뷰 앱) | `/graph` 수집 [`scripts/fetch-genrank.mjs`](scripts/fetch-genrank.mjs) → 가공 [`lib/genrank-transform.mjs` `buildGraph`](lib/genrank-transform.mjs) → 요약 [`lib/sources.js`](lib/sources.js), 테스트 [`test/sources.test.mjs`](test/sources.test.mjs), [`test/genrank-transform.test.mjs`](test/genrank-transform.test.mjs) |
 | **빈 결과·API 오류를 화면에 알린다** | 갱신 실패 시 모든 페이지 맨 위 빨간 안내 ([스크린샷](docs/screenshots/08-update-failed.png)), 언급 없는 브랜드는 "어느 AI도 언급하지 않았어요" | 실패 기록 [`scripts/fetch-genrank.mjs` 149행 `writeStatus`](scripts/fetch-genrank.mjs#L149) → [`data/status.json`](data/status.json) → 판단 [`lib/freshness.js` 48행](lib/freshness.js#L48) → 표시 [`components/DataNotice.jsx`](components/DataNotice.jsx) ([`app/layout.jsx` 30행](app/layout.jsx#L30)에서 모든 페이지에), 빈 결과 [`app/c/%5Bkey%5D/CategoryPicker.jsx` 51행](app/c/%5Bkey%5D/CategoryPicker.jsx#L51), 렌더링 오류 [`app/error.jsx`](app/error.jsx). 전체 목록: [오류와 빈 상태](#화면에서-알려-주는-오류와-빈-상태) |
 | **느린 응답을 화면에 알린다** | 카드 이미지 저장이 12초를 넘으면 중단 안내 | [`app/me/MeClient.jsx` 84행](app/me/MeClient.jsx#L84) |
 | 페이지마다 제목·설명·공유 그림 | 카테고리 26 + AI 6 + 홈·빠른 시작·퀴즈·발견·내 길잡이가 각각 다름 | [`app/c/%5Bkey%5D/page.jsx` 17행 `generateMetadata`](app/c/%5Bkey%5D/page.jsx#L17), [`app/ai/%5Bkey%5D/page.jsx` 28행](app/ai/%5Bkey%5D/page.jsx#L28), 공유 그림 35장 [`app/og/[file]/route.jsx`](app/og/%5Bfile%5D/route.jsx), [`app/sitemap.js`](app/sitemap.js) (주소 36개) |
@@ -86,7 +87,7 @@ GenRank.com은 매주 6개 AI 서비스에 같은 질문을 하고 답변에 나
 | 화면 | 내용 |
 |---|---|
 | 홈 `/` | **첫 화면에서 바로 쓰기**: 히어로의 질문 카드에서 브랜드 하나를 누르면 그 자리에서 "○○에게 물어보세요"와 그 AI로 바로 묻기 버튼. 다음 질문으로 넘기며 10개 카테고리를 고를 수 있고, 고른 것은 내 길잡이에 저장. 아래에 26개 카테고리 둘러보기(5개 그룹, 1위가 몇 가지로 갈리는지), 이번 주 발견 미리보기 |
-| 카테고리 `/c/[key]` | 브랜드별로 물어볼 AI 목록(모든 브랜드, 줄마다 묻기). 브랜드를 고르면 즉시 **"○○에게 물어보세요"** 와 AI별 언급 비중 막대. 차이가 작으면 "어느 AI든 비슷"이라고 안내. **답 아래 "○○에서 묻기" 버튼으로 추천 AI를 새 탭에서 바로 열어 질문을 이어 갑니다**(다른 5개 AI에서도 견줘 보기). AI마다 가장 자주 꺼낸 이름, 브랜드×AI 언급 비교표, GenRank.com 카테고리·브랜드 링크 |
+| 카테고리 `/c/[key]` | 브랜드별로 물어볼 AI 목록(모든 브랜드, 줄마다 묻기), AI 답변이 근거로 든 사이트(상위 5곳과 종류별 비중). 브랜드를 고르면 즉시 **"○○에게 물어보세요"** 와 AI별 언급 비중 막대. 차이가 작으면 "어느 AI든 비슷"이라고 안내. **답 아래 "○○에서 묻기" 버튼으로 추천 AI를 새 탭에서 바로 열어 질문을 이어 갑니다**(다른 5개 AI에서도 견줘 보기). 그 아래 AI 답변에서 고른 브랜드와 **함께 자주 나온 이름**(누르면 그 브랜드로 다시 보기). AI마다 가장 자주 꺼낸 이름, 브랜드×AI 언급 비교표, GenRank.com 카테고리·브랜드 링크 |
 | 내 길잡이 `/me` | **다시 올 이유**: 볼 때마다 길잡이를 브라우저에 기록해 두고, 매주 새 측정이 반영된 뒤 다시 들어오면 "물어볼 AI가 바뀐 곳"을 알려 줌(같은 브랜드인데 데이터 때문에 바뀐 경우만, [`lib/changes.js`](lib/changes.js)). 홈에도 "새 측정이 나왔어요" 표시. 고른 취향을 모아 카테고리별 "물어볼 AI" 목록(줄마다 **묻기** 버튼)과 나에게 가장 잘 맞는 AI 카드. 링크 공유(같은 결과), 카드 이미지 저장, 친구 링크의 취향 담기 |
 | 이번 주 발견 `/findings` | 같은 측정 숫자를 **AI끼리** 견줘 순위표만으로는 모르는 사실을 자동으로 뽑아 근거와 함께 보여 줌: 가장 닮은·다른 AI 쌍(같은 회사 AI끼리도 비교), 1위가 가장 많이 갈린 카테고리, 같은 브랜드를 두고 AI 사이 차이가 가장 큰 경우, 한 AI만 꺼내는 브랜드, AI별 브랜드 언급량, GenRank 종합 1위와 겹치는 정도. 모든 사실에 언급 수/답변 수와 GenRank.com 링크, 매주 새 데이터로 다시 계산 ([`lib/findings.js`](lib/findings.js)) |
 | 주간 퀴즈 `/play` | **"이 답은 어느 AI가 했을까?"** 그 주 측정 데이터로 자동으로 만든 5문제: "에너지 음료에서 레드불을 가장 자주 꺼낸 AI는?"(보기 AI 6곳), "Claude에게 스킨케어 추천을 물으면 가장 자주 나오는 이름은?"(보기 브랜드 4개). 고르면 바로 정답과 AI별 언급 횟수 막대, GenRank.com 링크. 다 풀면 점수를 🟩🟥 칸으로 공유하고, 문제마다 그 카테고리에서 내가 물어볼 AI 찾기로 이어집니다. 새 측정이 들어오는 매주 월요일 문제가 바뀌고, 정답이 애매한 문제(동점, 1·2등 차이 30% 미만, 언급 4~5번 미만)는 내지 않습니다 ([`lib/quiz.js`](lib/quiz.js)) |
@@ -103,7 +104,7 @@ GenRank.com은 매주 6개 AI 서비스에 같은 질문을 하고 답변에 나
 
 - 출처: **GenRank.com API v2** (`https://www.genrank.com/api/v2`, `language=ko`)
 - 현재 데이터: **2026년 12월 20일 주** 측정, 방법론 7.2, 언급 집계 기간 2026-11-29 ~ 2026-12-20 (최근 4주)
-- 사용 엔드포인트: `/runs`(최신 측정 주차), `/models`(측정 AI 6개), `/categories/{key}/matrix`(AI별 브랜드 언급·시도 횟수)
+- 사용 엔드포인트: `/runs`(최신 측정 주차), `/models`(측정 AI 6개), `/categories/{key}/matrix`(AI별 브랜드 언급·시도 횟수), `/categories/{key}/graph`(한 답변에 함께 나온 브랜드, AI 답변이 출처로 든 사이트)
 - 데이터가 보이는 모든 곳에 GenRank.com 카테고리·브랜드 페이지 링크와 측정 주차, "출처: GenRank.com"을 표시합니다
 - 원본 응답은 [`data/raw/`](data/raw), 가공본은 [`data/genrank.json`](data/genrank.json)에 저장합니다
 - **매주 월요일 12:00(KST) GitHub Actions가 새 주차 데이터로 갱신**합니다 ([`update-data.yml`](.github/workflows/update-data.yml)). 바뀐 게 있으면 `chore/BE/Batch/weekly-data-update-<주차>` 브랜치 → PR → 병합 → Vercel 자동 재배포. 커밋 이력이 갱신 기록입니다
@@ -121,7 +122,7 @@ GenRank.com API v2 ──(GitHub Actions, 매주)──▶ scripts/fetch-genrank
 ```
 
 - 브라우저는 API를 직접 부르지 않습니다(키 노출 없음). API 키는 GitHub Secrets에만 있습니다
-- 수집 스크립트: 호출 간 2.5초, 429/503은 대기 후 재시도, 쿼터 소진 시 즉시 중단. **하나라도 실패하면 기존 데이터를 그대로 둡니다.** 데이터 내용이 같으면 `data/genrank.json`·`data/raw/`는 바꾸지 않습니다. 주간 호출 28회
+- 수집 스크립트: 호출 간 2.5초, 429/503은 대기 후 재시도, 쿼터 소진 시 즉시 중단. **하나라도 실패하면 기존 데이터를 그대로 둡니다.** 데이터 내용이 같으면 `data/genrank.json`·`data/raw/`는 바꾸지 않습니다. 주간 호출 54회 (runs 1 + models 1 + 카테고리 26개 × matrix·graph)
 - 실행 결과(성공·변경 없음·실패와 오류 종류: `QUOTA_EXCEEDED`, `RATE_LIMITED`, `HTTP_503`, `NETWORK`, `VALIDATION` 등)는 매번 [`data/status.json`](data/status.json)에 남깁니다. 키나 원문 오류 메시지는 남기지 않습니다. 실패해도 이 기록은 PR로 반영되고 작업은 실패로 표시됩니다
 
 **계산** ([`lib/guide.js`](lib/guide.js), 테스트 [`test/guide.test.mjs`](test/guide.test.mjs))

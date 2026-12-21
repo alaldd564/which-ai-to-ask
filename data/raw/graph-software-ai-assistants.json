@@ -1,0 +1,3150 @@
+{
+  "meta": {
+    "api_version": "v2",
+    "language": "ko",
+    "scope": "national",
+    "region_id": null,
+    "methodology_version": "7.2",
+    "week_start": "2026-12-20",
+    "measured_at": null,
+    "generated_at": "2026-12-21T14:56:42.193Z"
+  },
+  "category": {
+    "key": "software-ai-assistants",
+    "name_ko": "AI 어시스턴트 및 챗봇",
+    "name_en": "AI Assistants & Chatbots",
+    "level": 3,
+    "geo_mode": null
+  },
+  "window": {
+    "from_week": "2026-11-29",
+    "to_week": "2026-12-20",
+    "weeks": 4
+  },
+  "nodes": [
+    {
+      "id": "82371df6-bbd8-4d4d-b0ee-3ccbd98bcd63",
+      "slug": "chatgpt-2",
+      "name": "ChatGPT",
+      "rank": 1,
+      "answers": 132
+    },
+    {
+      "id": "fdd4b4a1-4403-46f3-a768-c38d9e896c4e",
+      "slug": "google-gemini",
+      "name": "Google Gemini",
+      "rank": 2,
+      "answers": 122
+    },
+    {
+      "id": "fc7f71db-55e4-418d-b71e-6ee678888def",
+      "slug": "claude-2",
+      "name": "Claude",
+      "rank": 3,
+      "answers": 118
+    },
+    {
+      "id": "f2dd0048-d4e6-43c6-b834-0d4a2324e7b9",
+      "slug": "perplexity-ai",
+      "name": "Perplexity AI",
+      "rank": 4,
+      "answers": 99
+    },
+    {
+      "id": "a7e3c925-dd08-438d-9a58-13e4ad75e4d1",
+      "slug": "마이크로소프트-365-코파일럿",
+      "name": "마이크로소프트 365 코파일럿",
+      "rank": 5,
+      "answers": 21
+    },
+    {
+      "id": "38e4e4a2-af1d-436f-a155-85d91975166f",
+      "slug": "zeta",
+      "name": "Zeta",
+      "rank": 6,
+      "answers": 21
+    },
+    {
+      "id": "d65ef584-b0d4-4fd1-97e3-c67783ad62fb",
+      "slug": "microsoft-copilot-microsoft-365용",
+      "name": "Microsoft Copilot (Microsoft 365용)",
+      "rank": 7,
+      "answers": 20
+    },
+    {
+      "id": "e75dc52d-23fb-4b9b-8492-21d6f6874f1e",
+      "slug": "character-ai",
+      "name": "Character.AI",
+      "rank": 8,
+      "answers": 19
+    },
+    {
+      "id": "b943b32b-fa59-43ff-a72e-3c775b067705",
+      "slug": "openai-chatgpt-enterprise",
+      "name": "OpenAI ChatGPT Enterprise",
+      "rank": 9,
+      "answers": 18
+    },
+    {
+      "id": "95ce825d-f0c6-490a-83f6-42218f5f32ab",
+      "slug": "microsoft-copilot-2",
+      "name": "Microsoft Copilot",
+      "rank": 10,
+      "answers": 16
+    },
+    {
+      "id": "9bcfc0bb-97fe-4945-a987-ac312ea2c2ce",
+      "slug": "크랙-ai-캐릭터-앱",
+      "name": "크랙 (AI 캐릭터 앱)",
+      "rank": 11,
+      "answers": 11
+    },
+    {
+      "id": "03c36aef-08c0-434b-b6af-a6be6833f28f",
+      "slug": "뤼튼-wrtn",
+      "name": "뤼튼 (Wrtn)",
+      "rank": 12,
+      "answers": 18
+    },
+    {
+      "id": "c27601bb-c152-4ebc-84ae-087c7e5bdd26",
+      "slug": "google-gemini-enterprise",
+      "name": "Google Gemini Enterprise",
+      "rank": 13,
+      "answers": 9
+    },
+    {
+      "id": "3d9f855d-5d7a-44c4-83cf-39b4f9c03855",
+      "slug": "deepseek-2",
+      "name": "DeepSeek",
+      "rank": 14,
+      "answers": 10
+    },
+    {
+      "id": "339709bc-a577-43c6-8758-ba3cb16b01ec",
+      "slug": "siri-2",
+      "name": "Siri",
+      "rank": 15,
+      "answers": 10
+    },
+    {
+      "id": "809fb608-9c92-4cee-9647-8b0f6b03598b",
+      "slug": "notebooklm-2",
+      "name": "NotebookLM",
+      "rank": 16,
+      "answers": 11
+    },
+    {
+      "id": "488b2f8b-4a41-4794-8859-c650ca363085",
+      "slug": "claude-for-enterprise",
+      "name": "Claude for Enterprise",
+      "rank": 17,
+      "answers": 11
+    },
+    {
+      "id": "86c7e6b5-9030-4323-b11a-df7e2267d1d3",
+      "slug": "bixby",
+      "name": "Bixby",
+      "rank": 18,
+      "answers": 9
+    },
+    {
+      "id": "1d2f5e99-35cd-4fe4-962c-4e3427ca89b1",
+      "slug": "케이브덕-ai-캐릭터-앱",
+      "name": "케이브덕 (AI 캐릭터 앱)",
+      "rank": 19,
+      "answers": 10
+    },
+    {
+      "id": "e744cc4e-5b78-406b-a1d3-23bbb6d07ab8",
+      "slug": "피클-실행형-ai-비서",
+      "name": "피클 (실행형 AI 비서)",
+      "rank": 20,
+      "answers": 9
+    },
+    {
+      "id": "bf7a281f-a72b-4bf1-a2e9-1d3eaa91cb51",
+      "slug": "에이닷",
+      "name": "에이닷",
+      "rank": 21,
+      "answers": 11
+    },
+    {
+      "id": "bffc32d9-a812-4a4c-8530-fb67543be829",
+      "slug": "clovanote",
+      "name": "ClovaNote",
+      "rank": 22,
+      "answers": 8
+    },
+    {
+      "id": "7dfeb666-3943-45b1-9a7d-dad528acbf4c",
+      "slug": "talkie",
+      "name": "Talkie",
+      "rank": 23,
+      "answers": 6
+    },
+    {
+      "id": "fa410363-c393-41ac-9656-9ccdecc7f293",
+      "slug": "galaxy-ai",
+      "name": "Galaxy AI",
+      "rank": 24,
+      "answers": 6
+    },
+    {
+      "id": "1a5fd2e4-8dd9-4936-bec0-99e4211b9f8d",
+      "slug": "elicit-2",
+      "name": "Elicit",
+      "rank": 25,
+      "answers": 7
+    },
+    {
+      "id": "c7233667-d3e2-480f-a0e8-ae2a4dcc900c",
+      "slug": "glean",
+      "name": "Glean",
+      "rank": 26,
+      "answers": 7
+    },
+    {
+      "id": "e1a56342-3e1c-455e-a72a-4df53d5d343e",
+      "slug": "claude-pro-2",
+      "name": "Claude Pro",
+      "rank": 27,
+      "answers": 5
+    },
+    {
+      "id": "5b011777-e3c5-4da6-95d8-7cdbf532e18a",
+      "slug": "gemini-챗봇",
+      "name": "Gemini (챗봇)",
+      "rank": 28,
+      "answers": 5
+    },
+    {
+      "id": "11263515-72e1-4e13-a19f-aa7036d6c115",
+      "slug": "클로바-x",
+      "name": "클로바 X",
+      "rank": 29,
+      "answers": 8
+    },
+    {
+      "id": "53c4db6a-fc69-4e32-9d82-7fb74d494ee9",
+      "slug": "스토리엔진",
+      "name": "스토리엔진",
+      "rank": 30,
+      "answers": 4
+    },
+    {
+      "id": "47a7ffca-62a3-40b5-8d72-008b1933e018",
+      "slug": "chatgpt-business-2",
+      "name": "ChatGPT Business",
+      "rank": 31,
+      "answers": 5
+    },
+    {
+      "id": "4f3e455b-6a5c-4248-bb21-43d1ce4bb31d",
+      "slug": "polybuzz",
+      "name": "PolyBuzz",
+      "rank": 32,
+      "answers": 4
+    },
+    {
+      "id": "b62d0f8b-5226-42c5-9d3e-d43db4bf41e6",
+      "slug": "notion-ai-2",
+      "name": "Notion AI",
+      "rank": 33,
+      "answers": 9
+    },
+    {
+      "id": "bc67f6de-0fd9-4603-950c-0c04b7d78330",
+      "slug": "gemini-ai-어시스턴트",
+      "name": "Gemini (AI 어시스턴트)",
+      "rank": 34,
+      "answers": 4
+    },
+    {
+      "id": "653fc7cf-21bb-485f-9269-511a4b82677d",
+      "slug": "리핀-ai-캐릭터-앱",
+      "name": "리핀 (AI 캐릭터 앱)",
+      "rank": 35,
+      "answers": 4
+    },
+    {
+      "id": "66b00ad9-9433-42ea-aaa6-5d37f4f2feda",
+      "slug": "chai-2",
+      "name": "Chai",
+      "rank": 36,
+      "answers": 5
+    },
+    {
+      "id": "e3824db6-ec46-4165-8013-10bb0dd4efc2",
+      "slug": "openai-2",
+      "name": "OpenAI",
+      "rank": 37,
+      "answers": 5
+    },
+    {
+      "id": "6e8d1c03-31ec-4332-82c8-083428d786eb",
+      "slug": "google-workspace-2",
+      "name": "Google Workspace",
+      "rank": 38,
+      "answers": 6
+    },
+    {
+      "id": "b8b5bb23-a1dd-4cfe-aa65-f6367411eaca",
+      "slug": "루비-ai-캐릭터-앱",
+      "name": "루비 (AI 캐릭터 앱)",
+      "rank": 39,
+      "answers": 3
+    },
+    {
+      "id": "d465a858-4a04-4187-a568-1b91c7311740",
+      "slug": "claude-team",
+      "name": "Claude Team",
+      "rank": 40,
+      "answers": 5
+    },
+    {
+      "id": "bd79d5f0-93bb-4986-8775-25ad15eb1b4c",
+      "slug": "duck-ai",
+      "name": "Duck.ai",
+      "rank": 41,
+      "answers": 4
+    },
+    {
+      "id": "bce6aa19-dcfe-453f-bc4d-18ae8e8b91e3",
+      "slug": "consensus-2",
+      "name": "Consensus",
+      "rank": 42,
+      "answers": 4
+    },
+    {
+      "id": "2de2818c-0621-425f-a785-c9acdd1f16d3",
+      "slug": "amazon-q-business-2",
+      "name": "Amazon Q Business",
+      "rank": 43,
+      "answers": 4
+    },
+    {
+      "id": "3616dcb8-020a-40ae-a804-b644e724bacf",
+      "slug": "anthropic-2",
+      "name": "Anthropic",
+      "rank": 44,
+      "answers": 5
+    },
+    {
+      "id": "1c7de254-adab-4168-a844-cff3169b635e",
+      "slug": "agent-factory",
+      "name": "Agent Factory",
+      "rank": 45,
+      "answers": 2
+    },
+    {
+      "id": "760fcf2c-c1a2-454a-9020-d7e3fd826130",
+      "slug": "피클-pickle",
+      "name": "피클 (Pickle)",
+      "rank": 46,
+      "answers": 3
+    },
+    {
+      "id": "f5fcc5a4-f6ef-49af-b68f-829552007cce",
+      "slug": "나비-ai친구",
+      "name": "나비 AI친구",
+      "rank": 47,
+      "answers": 3
+    },
+    {
+      "id": "6f996e54-3993-4792-9df5-ffb42bc7b7e3",
+      "slug": "otter-ai-3",
+      "name": "Otter.ai",
+      "rank": 48,
+      "answers": 3
+    },
+    {
+      "id": "5617b7d4-5670-429f-b36c-bb9455da29b0",
+      "slug": "nomi",
+      "name": "Nomi",
+      "rank": 49,
+      "answers": 4
+    },
+    {
+      "id": "2bcb802b-eb7e-4388-9cad-84eaf71ee710",
+      "slug": "fireflies-ai-2",
+      "name": "Fireflies.ai",
+      "rank": 50,
+      "answers": 3
+    }
+  ],
+  "edges": [
+    {
+      "a": "82371df6-bbd8-4d4d-b0ee-3ccbd98bcd63",
+      "b": "fc7f71db-55e4-418d-b71e-6ee678888def",
+      "answers": 112,
+      "questions": 6,
+      "surfaces": 8
+    },
+    {
+      "a": "82371df6-bbd8-4d4d-b0ee-3ccbd98bcd63",
+      "b": "f2dd0048-d4e6-43c6-b834-0d4a2324e7b9",
+      "answers": 96,
+      "questions": 6,
+      "surfaces": 8
+    },
+    {
+      "a": "82371df6-bbd8-4d4d-b0ee-3ccbd98bcd63",
+      "b": "fdd4b4a1-4403-46f3-a768-c38d9e896c4e",
+      "answers": 85,
+      "questions": 6,
+      "surfaces": 8
+    },
+    {
+      "a": "f2dd0048-d4e6-43c6-b834-0d4a2324e7b9",
+      "b": "fc7f71db-55e4-418d-b71e-6ee678888def",
+      "answers": 83,
+      "questions": 6,
+      "surfaces": 8
+    },
+    {
+      "a": "fc7f71db-55e4-418d-b71e-6ee678888def",
+      "b": "fdd4b4a1-4403-46f3-a768-c38d9e896c4e",
+      "answers": 75,
+      "questions": 6,
+      "surfaces": 8
+    },
+    {
+      "a": "f2dd0048-d4e6-43c6-b834-0d4a2324e7b9",
+      "b": "fdd4b4a1-4403-46f3-a768-c38d9e896c4e",
+      "answers": 66,
+      "questions": 5,
+      "surfaces": 8
+    },
+    {
+      "a": "03c36aef-08c0-434b-b6af-a6be6833f28f",
+      "b": "82371df6-bbd8-4d4d-b0ee-3ccbd98bcd63",
+      "answers": 17,
+      "questions": 3,
+      "surfaces": 6
+    },
+    {
+      "a": "03c36aef-08c0-434b-b6af-a6be6833f28f",
+      "b": "fc7f71db-55e4-418d-b71e-6ee678888def",
+      "answers": 16,
+      "questions": 3,
+      "surfaces": 6
+    },
+    {
+      "a": "82371df6-bbd8-4d4d-b0ee-3ccbd98bcd63",
+      "b": "95ce825d-f0c6-490a-83f6-42218f5f32ab",
+      "answers": 16,
+      "questions": 4,
+      "surfaces": 8
+    },
+    {
+      "a": "a7e3c925-dd08-438d-9a58-13e4ad75e4d1",
+      "b": "b943b32b-fa59-43ff-a72e-3c775b067705",
+      "answers": 15,
+      "questions": 1,
+      "surfaces": 7
+    },
+    {
+      "a": "38e4e4a2-af1d-436f-a155-85d91975166f",
+      "b": "e75dc52d-23fb-4b9b-8492-21d6f6874f1e",
+      "answers": 14,
+      "questions": 1,
+      "surfaces": 7
+    },
+    {
+      "a": "82371df6-bbd8-4d4d-b0ee-3ccbd98bcd63",
+      "b": "d65ef584-b0d4-4fd1-97e3-c67783ad62fb",
+      "answers": 14,
+      "questions": 4,
+      "surfaces": 6
+    },
+    {
+      "a": "95ce825d-f0c6-490a-83f6-42218f5f32ab",
+      "b": "fc7f71db-55e4-418d-b71e-6ee678888def",
+      "answers": 14,
+      "questions": 3,
+      "surfaces": 7
+    },
+    {
+      "a": "95ce825d-f0c6-490a-83f6-42218f5f32ab",
+      "b": "f2dd0048-d4e6-43c6-b834-0d4a2324e7b9",
+      "answers": 12,
+      "questions": 3,
+      "surfaces": 7
+    },
+    {
+      "a": "d65ef584-b0d4-4fd1-97e3-c67783ad62fb",
+      "b": "fc7f71db-55e4-418d-b71e-6ee678888def",
+      "answers": 12,
+      "questions": 4,
+      "surfaces": 6
+    },
+    {
+      "a": "95ce825d-f0c6-490a-83f6-42218f5f32ab",
+      "b": "fdd4b4a1-4403-46f3-a768-c38d9e896c4e",
+      "answers": 12,
+      "questions": 4,
+      "surfaces": 7
+    },
+    {
+      "a": "03c36aef-08c0-434b-b6af-a6be6833f28f",
+      "b": "f2dd0048-d4e6-43c6-b834-0d4a2324e7b9",
+      "answers": 11,
+      "questions": 3,
+      "surfaces": 5
+    },
+    {
+      "a": "488b2f8b-4a41-4794-8859-c650ca363085",
+      "b": "b943b32b-fa59-43ff-a72e-3c775b067705",
+      "answers": 11,
+      "questions": 1,
+      "surfaces": 5
+    },
+    {
+      "a": "82371df6-bbd8-4d4d-b0ee-3ccbd98bcd63",
+      "b": "bf7a281f-a72b-4bf1-a2e9-1d3eaa91cb51",
+      "answers": 11,
+      "questions": 3,
+      "surfaces": 5
+    },
+    {
+      "a": "809fb608-9c92-4cee-9647-8b0f6b03598b",
+      "b": "82371df6-bbd8-4d4d-b0ee-3ccbd98bcd63",
+      "answers": 11,
+      "questions": 2,
+      "surfaces": 6
+    },
+    {
+      "a": "9bcfc0bb-97fe-4945-a987-ac312ea2c2ce",
+      "b": "e75dc52d-23fb-4b9b-8492-21d6f6874f1e",
+      "answers": 10,
+      "questions": 1,
+      "surfaces": 5
+    },
+    {
+      "a": "339709bc-a577-43c6-8758-ba3cb16b01ec",
+      "b": "82371df6-bbd8-4d4d-b0ee-3ccbd98bcd63",
+      "answers": 10,
+      "questions": 1,
+      "surfaces": 6
+    },
+    {
+      "a": "488b2f8b-4a41-4794-8859-c650ca363085",
+      "b": "a7e3c925-dd08-438d-9a58-13e4ad75e4d1",
+      "answers": 10,
+      "questions": 1,
+      "surfaces": 4
+    },
+    {
+      "a": "3d9f855d-5d7a-44c4-83cf-39b4f9c03855",
+      "b": "fc7f71db-55e4-418d-b71e-6ee678888def",
+      "answers": 10,
+      "questions": 2,
+      "surfaces": 2
+    },
+    {
+      "a": "3d9f855d-5d7a-44c4-83cf-39b4f9c03855",
+      "b": "f2dd0048-d4e6-43c6-b834-0d4a2324e7b9",
+      "answers": 10,
+      "questions": 2,
+      "surfaces": 2
+    },
+    {
+      "a": "3d9f855d-5d7a-44c4-83cf-39b4f9c03855",
+      "b": "82371df6-bbd8-4d4d-b0ee-3ccbd98bcd63",
+      "answers": 10,
+      "questions": 2,
+      "surfaces": 2
+    },
+    {
+      "a": "bf7a281f-a72b-4bf1-a2e9-1d3eaa91cb51",
+      "b": "f2dd0048-d4e6-43c6-b834-0d4a2324e7b9",
+      "answers": 10,
+      "questions": 3,
+      "surfaces": 5
+    },
+    {
+      "a": "809fb608-9c92-4cee-9647-8b0f6b03598b",
+      "b": "f2dd0048-d4e6-43c6-b834-0d4a2324e7b9",
+      "answers": 10,
+      "questions": 2,
+      "surfaces": 6
+    },
+    {
+      "a": "809fb608-9c92-4cee-9647-8b0f6b03598b",
+      "b": "fc7f71db-55e4-418d-b71e-6ee678888def",
+      "answers": 10,
+      "questions": 2,
+      "surfaces": 6
+    },
+    {
+      "a": "03c36aef-08c0-434b-b6af-a6be6833f28f",
+      "b": "fdd4b4a1-4403-46f3-a768-c38d9e896c4e",
+      "answers": 10,
+      "questions": 2,
+      "surfaces": 6
+    },
+    {
+      "a": "1d2f5e99-35cd-4fe4-962c-4e3427ca89b1",
+      "b": "e75dc52d-23fb-4b9b-8492-21d6f6874f1e",
+      "answers": 9,
+      "questions": 1,
+      "surfaces": 6
+    },
+    {
+      "a": "339709bc-a577-43c6-8758-ba3cb16b01ec",
+      "b": "f2dd0048-d4e6-43c6-b834-0d4a2324e7b9",
+      "answers": 9,
+      "questions": 1,
+      "surfaces": 6
+    },
+    {
+      "a": "82371df6-bbd8-4d4d-b0ee-3ccbd98bcd63",
+      "b": "86c7e6b5-9030-4323-b11a-df7e2267d1d3",
+      "answers": 9,
+      "questions": 1,
+      "surfaces": 4
+    },
+    {
+      "a": "d65ef584-b0d4-4fd1-97e3-c67783ad62fb",
+      "b": "f2dd0048-d4e6-43c6-b834-0d4a2324e7b9",
+      "answers": 9,
+      "questions": 4,
+      "surfaces": 4
+    },
+    {
+      "a": "1d2f5e99-35cd-4fe4-962c-4e3427ca89b1",
+      "b": "38e4e4a2-af1d-436f-a155-85d91975166f",
+      "answers": 9,
+      "questions": 1,
+      "surfaces": 6
+    },
+    {
+      "a": "b943b32b-fa59-43ff-a72e-3c775b067705",
+      "b": "c27601bb-c152-4ebc-84ae-087c7e5bdd26",
+      "answers": 8,
+      "questions": 1,
+      "surfaces": 3
+    },
+    {
+      "a": "339709bc-a577-43c6-8758-ba3cb16b01ec",
+      "b": "fdd4b4a1-4403-46f3-a768-c38d9e896c4e",
+      "answers": 8,
+      "questions": 1,
+      "surfaces": 5
+    },
+    {
+      "a": "86c7e6b5-9030-4323-b11a-df7e2267d1d3",
+      "b": "f2dd0048-d4e6-43c6-b834-0d4a2324e7b9",
+      "answers": 8,
+      "questions": 1,
+      "surfaces": 3
+    },
+    {
+      "a": "38e4e4a2-af1d-436f-a155-85d91975166f",
+      "b": "9bcfc0bb-97fe-4945-a987-ac312ea2c2ce",
+      "answers": 8,
+      "questions": 1,
+      "surfaces": 6
+    },
+    {
+      "a": "11263515-72e1-4e13-a19f-aa7036d6c115",
+      "b": "82371df6-bbd8-4d4d-b0ee-3ccbd98bcd63",
+      "answers": 8,
+      "questions": 2,
+      "surfaces": 4
+    },
+    {
+      "a": "86c7e6b5-9030-4323-b11a-df7e2267d1d3",
+      "b": "fdd4b4a1-4403-46f3-a768-c38d9e896c4e",
+      "answers": 8,
+      "questions": 1,
+      "surfaces": 4
+    },
+    {
+      "a": "a7e3c925-dd08-438d-9a58-13e4ad75e4d1",
+      "b": "fdd4b4a1-4403-46f3-a768-c38d9e896c4e",
+      "answers": 8,
+      "questions": 2,
+      "surfaces": 5
+    },
+    {
+      "a": "e744cc4e-5b78-406b-a1d3-23bbb6d07ab8",
+      "b": "fdd4b4a1-4403-46f3-a768-c38d9e896c4e",
+      "answers": 8,
+      "questions": 2,
+      "surfaces": 3
+    },
+    {
+      "a": "3d9f855d-5d7a-44c4-83cf-39b4f9c03855",
+      "b": "fdd4b4a1-4403-46f3-a768-c38d9e896c4e",
+      "answers": 8,
+      "questions": 2,
+      "surfaces": 2
+    },
+    {
+      "a": "bf7a281f-a72b-4bf1-a2e9-1d3eaa91cb51",
+      "b": "fc7f71db-55e4-418d-b71e-6ee678888def",
+      "answers": 8,
+      "questions": 3,
+      "surfaces": 5
+    },
+    {
+      "a": "b62d0f8b-5226-42c5-9d3e-d43db4bf41e6",
+      "b": "fdd4b4a1-4403-46f3-a768-c38d9e896c4e",
+      "answers": 7,
+      "questions": 2,
+      "surfaces": 4
+    },
+    {
+      "a": "82371df6-bbd8-4d4d-b0ee-3ccbd98bcd63",
+      "b": "b62d0f8b-5226-42c5-9d3e-d43db4bf41e6",
+      "answers": 7,
+      "questions": 2,
+      "surfaces": 3
+    },
+    {
+      "a": "bf7a281f-a72b-4bf1-a2e9-1d3eaa91cb51",
+      "b": "fdd4b4a1-4403-46f3-a768-c38d9e896c4e",
+      "answers": 7,
+      "questions": 3,
+      "surfaces": 5
+    },
+    {
+      "a": "11263515-72e1-4e13-a19f-aa7036d6c115",
+      "b": "fc7f71db-55e4-418d-b71e-6ee678888def",
+      "answers": 7,
+      "questions": 2,
+      "surfaces": 4
+    },
+    {
+      "a": "1a5fd2e4-8dd9-4936-bec0-99e4211b9f8d",
+      "b": "82371df6-bbd8-4d4d-b0ee-3ccbd98bcd63",
+      "answers": 7,
+      "questions": 1,
+      "surfaces": 4
+    },
+    {
+      "a": "1a5fd2e4-8dd9-4936-bec0-99e4211b9f8d",
+      "b": "f2dd0048-d4e6-43c6-b834-0d4a2324e7b9",
+      "answers": 7,
+      "questions": 1,
+      "surfaces": 4
+    },
+    {
+      "a": "1a5fd2e4-8dd9-4936-bec0-99e4211b9f8d",
+      "b": "fc7f71db-55e4-418d-b71e-6ee678888def",
+      "answers": 7,
+      "questions": 1,
+      "surfaces": 4
+    },
+    {
+      "a": "b943b32b-fa59-43ff-a72e-3c775b067705",
+      "b": "c7233667-d3e2-480f-a0e8-ae2a4dcc900c",
+      "answers": 7,
+      "questions": 1,
+      "surfaces": 3
+    },
+    {
+      "a": "a7e3c925-dd08-438d-9a58-13e4ad75e4d1",
+      "b": "c7233667-d3e2-480f-a0e8-ae2a4dcc900c",
+      "answers": 7,
+      "questions": 1,
+      "surfaces": 3
+    },
+    {
+      "a": "d65ef584-b0d4-4fd1-97e3-c67783ad62fb",
+      "b": "fdd4b4a1-4403-46f3-a768-c38d9e896c4e",
+      "answers": 7,
+      "questions": 3,
+      "surfaces": 5
+    },
+    {
+      "a": "82371df6-bbd8-4d4d-b0ee-3ccbd98bcd63",
+      "b": "a7e3c925-dd08-438d-9a58-13e4ad75e4d1",
+      "answers": 6,
+      "questions": 2,
+      "surfaces": 4
+    },
+    {
+      "a": "b62d0f8b-5226-42c5-9d3e-d43db4bf41e6",
+      "b": "f2dd0048-d4e6-43c6-b834-0d4a2324e7b9",
+      "answers": 6,
+      "questions": 2,
+      "surfaces": 4
+    },
+    {
+      "a": "82371df6-bbd8-4d4d-b0ee-3ccbd98bcd63",
+      "b": "fa410363-c393-41ac-9656-9ccdecc7f293",
+      "answers": 6,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "bffc32d9-a812-4a4c-8530-fb67543be829",
+      "b": "f2dd0048-d4e6-43c6-b834-0d4a2324e7b9",
+      "answers": 6,
+      "questions": 2,
+      "surfaces": 3
+    },
+    {
+      "a": "82371df6-bbd8-4d4d-b0ee-3ccbd98bcd63",
+      "b": "bffc32d9-a812-4a4c-8530-fb67543be829",
+      "answers": 6,
+      "questions": 2,
+      "surfaces": 3
+    },
+    {
+      "a": "488b2f8b-4a41-4794-8859-c650ca363085",
+      "b": "c7233667-d3e2-480f-a0e8-ae2a4dcc900c",
+      "answers": 6,
+      "questions": 1,
+      "surfaces": 3
+    },
+    {
+      "a": "a7e3c925-dd08-438d-9a58-13e4ad75e4d1",
+      "b": "fc7f71db-55e4-418d-b71e-6ee678888def",
+      "answers": 6,
+      "questions": 2,
+      "surfaces": 4
+    },
+    {
+      "a": "b62d0f8b-5226-42c5-9d3e-d43db4bf41e6",
+      "b": "fc7f71db-55e4-418d-b71e-6ee678888def",
+      "answers": 6,
+      "questions": 2,
+      "surfaces": 4
+    },
+    {
+      "a": "a7e3c925-dd08-438d-9a58-13e4ad75e4d1",
+      "b": "c27601bb-c152-4ebc-84ae-087c7e5bdd26",
+      "answers": 6,
+      "questions": 1,
+      "surfaces": 3
+    },
+    {
+      "a": "488b2f8b-4a41-4794-8859-c650ca363085",
+      "b": "c27601bb-c152-4ebc-84ae-087c7e5bdd26",
+      "answers": 6,
+      "questions": 1,
+      "surfaces": 3
+    },
+    {
+      "a": "82371df6-bbd8-4d4d-b0ee-3ccbd98bcd63",
+      "b": "e744cc4e-5b78-406b-a1d3-23bbb6d07ab8",
+      "answers": 6,
+      "questions": 2,
+      "surfaces": 3
+    },
+    {
+      "a": "86c7e6b5-9030-4323-b11a-df7e2267d1d3",
+      "b": "fc7f71db-55e4-418d-b71e-6ee678888def",
+      "answers": 6,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "809fb608-9c92-4cee-9647-8b0f6b03598b",
+      "b": "fdd4b4a1-4403-46f3-a768-c38d9e896c4e",
+      "answers": 6,
+      "questions": 2,
+      "surfaces": 4
+    },
+    {
+      "a": "47a7ffca-62a3-40b5-8d72-008b1933e018",
+      "b": "488b2f8b-4a41-4794-8859-c650ca363085",
+      "answers": 5,
+      "questions": 1,
+      "surfaces": 4
+    },
+    {
+      "a": "488b2f8b-4a41-4794-8859-c650ca363085",
+      "b": "d465a858-4a04-4187-a568-1b91c7311740",
+      "answers": 5,
+      "questions": 1,
+      "surfaces": 3
+    },
+    {
+      "a": "3616dcb8-020a-40ae-a804-b644e724bacf",
+      "b": "e3824db6-ec46-4165-8013-10bb0dd4efc2",
+      "answers": 5,
+      "questions": 2,
+      "surfaces": 3
+    },
+    {
+      "a": "e1a56342-3e1c-455e-a72a-4df53d5d343e",
+      "b": "fdd4b4a1-4403-46f3-a768-c38d9e896c4e",
+      "answers": 5,
+      "questions": 1,
+      "surfaces": 5
+    },
+    {
+      "a": "a7e3c925-dd08-438d-9a58-13e4ad75e4d1",
+      "b": "d465a858-4a04-4187-a568-1b91c7311740",
+      "answers": 5,
+      "questions": 1,
+      "surfaces": 3
+    },
+    {
+      "a": "339709bc-a577-43c6-8758-ba3cb16b01ec",
+      "b": "fc7f71db-55e4-418d-b71e-6ee678888def",
+      "answers": 5,
+      "questions": 1,
+      "surfaces": 3
+    },
+    {
+      "a": "5b011777-e3c5-4da6-95d8-7cdbf532e18a",
+      "b": "82371df6-bbd8-4d4d-b0ee-3ccbd98bcd63",
+      "answers": 5,
+      "questions": 1,
+      "surfaces": 5
+    },
+    {
+      "a": "bffc32d9-a812-4a4c-8530-fb67543be829",
+      "b": "fdd4b4a1-4403-46f3-a768-c38d9e896c4e",
+      "answers": 5,
+      "questions": 2,
+      "surfaces": 4
+    },
+    {
+      "a": "7dfeb666-3943-45b1-9a7d-dad528acbf4c",
+      "b": "e75dc52d-23fb-4b9b-8492-21d6f6874f1e",
+      "answers": 5,
+      "questions": 1,
+      "surfaces": 3
+    },
+    {
+      "a": "5b011777-e3c5-4da6-95d8-7cdbf532e18a",
+      "b": "fc7f71db-55e4-418d-b71e-6ee678888def",
+      "answers": 5,
+      "questions": 1,
+      "surfaces": 5
+    },
+    {
+      "a": "82371df6-bbd8-4d4d-b0ee-3ccbd98bcd63",
+      "b": "e1a56342-3e1c-455e-a72a-4df53d5d343e",
+      "answers": 5,
+      "questions": 1,
+      "surfaces": 5
+    },
+    {
+      "a": "1d2f5e99-35cd-4fe4-962c-4e3427ca89b1",
+      "b": "9bcfc0bb-97fe-4945-a987-ac312ea2c2ce",
+      "answers": 5,
+      "questions": 1,
+      "surfaces": 4
+    },
+    {
+      "a": "03c36aef-08c0-434b-b6af-a6be6833f28f",
+      "b": "bf7a281f-a72b-4bf1-a2e9-1d3eaa91cb51",
+      "answers": 5,
+      "questions": 2,
+      "surfaces": 3
+    },
+    {
+      "a": "b943b32b-fa59-43ff-a72e-3c775b067705",
+      "b": "d65ef584-b0d4-4fd1-97e3-c67783ad62fb",
+      "answers": 5,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "339709bc-a577-43c6-8758-ba3cb16b01ec",
+      "b": "86c7e6b5-9030-4323-b11a-df7e2267d1d3",
+      "answers": 5,
+      "questions": 1,
+      "surfaces": 3
+    },
+    {
+      "a": "f2dd0048-d4e6-43c6-b834-0d4a2324e7b9",
+      "b": "fa410363-c393-41ac-9656-9ccdecc7f293",
+      "answers": 5,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "b943b32b-fa59-43ff-a72e-3c775b067705",
+      "b": "d465a858-4a04-4187-a568-1b91c7311740",
+      "answers": 5,
+      "questions": 1,
+      "surfaces": 3
+    },
+    {
+      "a": "47a7ffca-62a3-40b5-8d72-008b1933e018",
+      "b": "b943b32b-fa59-43ff-a72e-3c775b067705",
+      "answers": 5,
+      "questions": 1,
+      "surfaces": 4
+    },
+    {
+      "a": "66b00ad9-9433-42ea-aaa6-5d37f4f2feda",
+      "b": "e75dc52d-23fb-4b9b-8492-21d6f6874f1e",
+      "answers": 5,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "1a5fd2e4-8dd9-4936-bec0-99e4211b9f8d",
+      "b": "fdd4b4a1-4403-46f3-a768-c38d9e896c4e",
+      "answers": 4,
+      "questions": 1,
+      "surfaces": 3
+    },
+    {
+      "a": "fa410363-c393-41ac-9656-9ccdecc7f293",
+      "b": "fdd4b4a1-4403-46f3-a768-c38d9e896c4e",
+      "answers": 4,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "47a7ffca-62a3-40b5-8d72-008b1933e018",
+      "b": "c27601bb-c152-4ebc-84ae-087c7e5bdd26",
+      "answers": 4,
+      "questions": 1,
+      "surfaces": 3
+    },
+    {
+      "a": "e3824db6-ec46-4165-8013-10bb0dd4efc2",
+      "b": "fc7f71db-55e4-418d-b71e-6ee678888def",
+      "answers": 4,
+      "questions": 2,
+      "surfaces": 3
+    },
+    {
+      "a": "47a7ffca-62a3-40b5-8d72-008b1933e018",
+      "b": "d465a858-4a04-4187-a568-1b91c7311740",
+      "answers": 4,
+      "questions": 1,
+      "surfaces": 3
+    },
+    {
+      "a": "53c4db6a-fc69-4e32-9d82-7fb74d494ee9",
+      "b": "e75dc52d-23fb-4b9b-8492-21d6f6874f1e",
+      "answers": 4,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "82371df6-bbd8-4d4d-b0ee-3ccbd98bcd63",
+      "b": "bd79d5f0-93bb-4986-8775-25ad15eb1b4c",
+      "answers": 4,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "1a5fd2e4-8dd9-4936-bec0-99e4211b9f8d",
+      "b": "bce6aa19-dcfe-453f-bc4d-18ae8e8b91e3",
+      "answers": 4,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "3616dcb8-020a-40ae-a804-b644e724bacf",
+      "b": "82371df6-bbd8-4d4d-b0ee-3ccbd98bcd63",
+      "answers": 4,
+      "questions": 2,
+      "surfaces": 3
+    },
+    {
+      "a": "11263515-72e1-4e13-a19f-aa7036d6c115",
+      "b": "f2dd0048-d4e6-43c6-b834-0d4a2324e7b9",
+      "answers": 4,
+      "questions": 2,
+      "surfaces": 2
+    },
+    {
+      "a": "6e8d1c03-31ec-4332-82c8-083428d786eb",
+      "b": "fc7f71db-55e4-418d-b71e-6ee678888def",
+      "answers": 4,
+      "questions": 2,
+      "surfaces": 3
+    },
+    {
+      "a": "e744cc4e-5b78-406b-a1d3-23bbb6d07ab8",
+      "b": "f2dd0048-d4e6-43c6-b834-0d4a2324e7b9",
+      "answers": 4,
+      "questions": 2,
+      "surfaces": 3
+    },
+    {
+      "a": "b943b32b-fa59-43ff-a72e-3c775b067705",
+      "b": "fc7f71db-55e4-418d-b71e-6ee678888def",
+      "answers": 4,
+      "questions": 1,
+      "surfaces": 4
+    },
+    {
+      "a": "3d9f855d-5d7a-44c4-83cf-39b4f9c03855",
+      "b": "bd79d5f0-93bb-4986-8775-25ad15eb1b4c",
+      "answers": 4,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "b62d0f8b-5226-42c5-9d3e-d43db4bf41e6",
+      "b": "bffc32d9-a812-4a4c-8530-fb67543be829",
+      "answers": 4,
+      "questions": 1,
+      "surfaces": 3
+    },
+    {
+      "a": "4f3e455b-6a5c-4248-bb21-43d1ce4bb31d",
+      "b": "e75dc52d-23fb-4b9b-8492-21d6f6874f1e",
+      "answers": 4,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "3616dcb8-020a-40ae-a804-b644e724bacf",
+      "b": "fc7f71db-55e4-418d-b71e-6ee678888def",
+      "answers": 4,
+      "questions": 2,
+      "surfaces": 3
+    },
+    {
+      "a": "bd79d5f0-93bb-4986-8775-25ad15eb1b4c",
+      "b": "f2dd0048-d4e6-43c6-b834-0d4a2324e7b9",
+      "answers": 4,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "bce6aa19-dcfe-453f-bc4d-18ae8e8b91e3",
+      "b": "fc7f71db-55e4-418d-b71e-6ee678888def",
+      "answers": 4,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "4f3e455b-6a5c-4248-bb21-43d1ce4bb31d",
+      "b": "66b00ad9-9433-42ea-aaa6-5d37f4f2feda",
+      "answers": 4,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "bd79d5f0-93bb-4986-8775-25ad15eb1b4c",
+      "b": "fc7f71db-55e4-418d-b71e-6ee678888def",
+      "answers": 4,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "47a7ffca-62a3-40b5-8d72-008b1933e018",
+      "b": "a7e3c925-dd08-438d-9a58-13e4ad75e4d1",
+      "answers": 4,
+      "questions": 1,
+      "surfaces": 3
+    },
+    {
+      "a": "5617b7d4-5670-429f-b36c-bb9455da29b0",
+      "b": "66b00ad9-9433-42ea-aaa6-5d37f4f2feda",
+      "answers": 4,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "82371df6-bbd8-4d4d-b0ee-3ccbd98bcd63",
+      "b": "bce6aa19-dcfe-453f-bc4d-18ae8e8b91e3",
+      "answers": 4,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "a7e3c925-dd08-438d-9a58-13e4ad75e4d1",
+      "b": "f2dd0048-d4e6-43c6-b834-0d4a2324e7b9",
+      "answers": 4,
+      "questions": 2,
+      "surfaces": 3
+    },
+    {
+      "a": "5617b7d4-5670-429f-b36c-bb9455da29b0",
+      "b": "e75dc52d-23fb-4b9b-8492-21d6f6874f1e",
+      "answers": 4,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "bce6aa19-dcfe-453f-bc4d-18ae8e8b91e3",
+      "b": "f2dd0048-d4e6-43c6-b834-0d4a2324e7b9",
+      "answers": 4,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "e1a56342-3e1c-455e-a72a-4df53d5d343e",
+      "b": "f2dd0048-d4e6-43c6-b834-0d4a2324e7b9",
+      "answers": 4,
+      "questions": 1,
+      "surfaces": 4
+    },
+    {
+      "a": "38e4e4a2-af1d-436f-a155-85d91975166f",
+      "b": "653fc7cf-21bb-485f-9269-511a4b82677d",
+      "answers": 4,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "82371df6-bbd8-4d4d-b0ee-3ccbd98bcd63",
+      "b": "e3824db6-ec46-4165-8013-10bb0dd4efc2",
+      "answers": 4,
+      "questions": 2,
+      "surfaces": 3
+    },
+    {
+      "a": "2de2818c-0621-425f-a785-c9acdd1f16d3",
+      "b": "b943b32b-fa59-43ff-a72e-3c775b067705",
+      "answers": 4,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "c27601bb-c152-4ebc-84ae-087c7e5bdd26",
+      "b": "d65ef584-b0d4-4fd1-97e3-c67783ad62fb",
+      "answers": 4,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "2de2818c-0621-425f-a785-c9acdd1f16d3",
+      "b": "a7e3c925-dd08-438d-9a58-13e4ad75e4d1",
+      "answers": 4,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "2de2818c-0621-425f-a785-c9acdd1f16d3",
+      "b": "c7233667-d3e2-480f-a0e8-ae2a4dcc900c",
+      "answers": 4,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "38e4e4a2-af1d-436f-a155-85d91975166f",
+      "b": "7dfeb666-3943-45b1-9a7d-dad528acbf4c",
+      "answers": 4,
+      "questions": 1,
+      "surfaces": 3
+    },
+    {
+      "a": "c27601bb-c152-4ebc-84ae-087c7e5bdd26",
+      "b": "c7233667-d3e2-480f-a0e8-ae2a4dcc900c",
+      "answers": 4,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "66b00ad9-9433-42ea-aaa6-5d37f4f2feda",
+      "b": "7dfeb666-3943-45b1-9a7d-dad528acbf4c",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "2de2818c-0621-425f-a785-c9acdd1f16d3",
+      "b": "488b2f8b-4a41-4794-8859-c650ca363085",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "bd79d5f0-93bb-4986-8775-25ad15eb1b4c",
+      "b": "fdd4b4a1-4403-46f3-a768-c38d9e896c4e",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "c7233667-d3e2-480f-a0e8-ae2a4dcc900c",
+      "b": "d465a858-4a04-4187-a568-1b91c7311740",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "e744cc4e-5b78-406b-a1d3-23bbb6d07ab8",
+      "b": "fc7f71db-55e4-418d-b71e-6ee678888def",
+      "answers": 3,
+      "questions": 2,
+      "surfaces": 3
+    },
+    {
+      "a": "3616dcb8-020a-40ae-a804-b644e724bacf",
+      "b": "f2dd0048-d4e6-43c6-b834-0d4a2324e7b9",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "38e4e4a2-af1d-436f-a155-85d91975166f",
+      "b": "53c4db6a-fc69-4e32-9d82-7fb74d494ee9",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "653fc7cf-21bb-485f-9269-511a4b82677d",
+      "b": "9bcfc0bb-97fe-4945-a987-ac312ea2c2ce",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "38e4e4a2-af1d-436f-a155-85d91975166f",
+      "b": "66b00ad9-9433-42ea-aaa6-5d37f4f2feda",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "11263515-72e1-4e13-a19f-aa7036d6c115",
+      "b": "fdd4b4a1-4403-46f3-a768-c38d9e896c4e",
+      "answers": 3,
+      "questions": 2,
+      "surfaces": 2
+    },
+    {
+      "a": "1a5fd2e4-8dd9-4936-bec0-99e4211b9f8d",
+      "b": "809fb608-9c92-4cee-9647-8b0f6b03598b",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 3
+    },
+    {
+      "a": "b943b32b-fa59-43ff-a72e-3c775b067705",
+      "b": "fdd4b4a1-4403-46f3-a768-c38d9e896c4e",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 3
+    },
+    {
+      "a": "38e4e4a2-af1d-436f-a155-85d91975166f",
+      "b": "fc7f71db-55e4-418d-b71e-6ee678888def",
+      "answers": 3,
+      "questions": 2,
+      "surfaces": 2
+    },
+    {
+      "a": "653fc7cf-21bb-485f-9269-511a4b82677d",
+      "b": "e75dc52d-23fb-4b9b-8492-21d6f6874f1e",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "3d9f855d-5d7a-44c4-83cf-39b4f9c03855",
+      "b": "86c7e6b5-9030-4323-b11a-df7e2267d1d3",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "3d9f855d-5d7a-44c4-83cf-39b4f9c03855",
+      "b": "fa410363-c393-41ac-9656-9ccdecc7f293",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "d65ef584-b0d4-4fd1-97e3-c67783ad62fb",
+      "b": "e1a56342-3e1c-455e-a72a-4df53d5d343e",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 3
+    },
+    {
+      "a": "6f996e54-3993-4792-9df5-ffb42bc7b7e3",
+      "b": "82371df6-bbd8-4d4d-b0ee-3ccbd98bcd63",
+      "answers": 3,
+      "questions": 2,
+      "surfaces": 2
+    },
+    {
+      "a": "6e8d1c03-31ec-4332-82c8-083428d786eb",
+      "b": "82371df6-bbd8-4d4d-b0ee-3ccbd98bcd63",
+      "answers": 3,
+      "questions": 2,
+      "surfaces": 3
+    },
+    {
+      "a": "e3824db6-ec46-4165-8013-10bb0dd4efc2",
+      "b": "f2dd0048-d4e6-43c6-b834-0d4a2324e7b9",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "6e8d1c03-31ec-4332-82c8-083428d786eb",
+      "b": "d65ef584-b0d4-4fd1-97e3-c67783ad62fb",
+      "answers": 3,
+      "questions": 2,
+      "surfaces": 3
+    },
+    {
+      "a": "2bcb802b-eb7e-4388-9cad-84eaf71ee710",
+      "b": "82371df6-bbd8-4d4d-b0ee-3ccbd98bcd63",
+      "answers": 3,
+      "questions": 2,
+      "surfaces": 2
+    },
+    {
+      "a": "a7e3c925-dd08-438d-9a58-13e4ad75e4d1",
+      "b": "b62d0f8b-5226-42c5-9d3e-d43db4bf41e6",
+      "answers": 3,
+      "questions": 2,
+      "surfaces": 2
+    },
+    {
+      "a": "2bcb802b-eb7e-4388-9cad-84eaf71ee710",
+      "b": "6f996e54-3993-4792-9df5-ffb42bc7b7e3",
+      "answers": 3,
+      "questions": 2,
+      "surfaces": 2
+    },
+    {
+      "a": "4f3e455b-6a5c-4248-bb21-43d1ce4bb31d",
+      "b": "5617b7d4-5670-429f-b36c-bb9455da29b0",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "4f3e455b-6a5c-4248-bb21-43d1ce4bb31d",
+      "b": "7dfeb666-3943-45b1-9a7d-dad528acbf4c",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "53c4db6a-fc69-4e32-9d82-7fb74d494ee9",
+      "b": "653fc7cf-21bb-485f-9269-511a4b82677d",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "53c4db6a-fc69-4e32-9d82-7fb74d494ee9",
+      "b": "9bcfc0bb-97fe-4945-a987-ac312ea2c2ce",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "03c36aef-08c0-434b-b6af-a6be6833f28f",
+      "b": "11263515-72e1-4e13-a19f-aa7036d6c115",
+      "answers": 3,
+      "questions": 2,
+      "surfaces": 2
+    },
+    {
+      "a": "bffc32d9-a812-4a4c-8530-fb67543be829",
+      "b": "fc7f71db-55e4-418d-b71e-6ee678888def",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 3
+    },
+    {
+      "a": "fa410363-c393-41ac-9656-9ccdecc7f293",
+      "b": "fc7f71db-55e4-418d-b71e-6ee678888def",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "2de2818c-0621-425f-a785-c9acdd1f16d3",
+      "b": "c27601bb-c152-4ebc-84ae-087c7e5bdd26",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "c27601bb-c152-4ebc-84ae-087c7e5bdd26",
+      "b": "d465a858-4a04-4187-a568-1b91c7311740",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "6e8d1c03-31ec-4332-82c8-083428d786eb",
+      "b": "b943b32b-fa59-43ff-a72e-3c775b067705",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "1c7de254-adab-4168-a844-cff3169b635e",
+      "b": "82371df6-bbd8-4d4d-b0ee-3ccbd98bcd63",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "1c7de254-adab-4168-a844-cff3169b635e",
+      "b": "fc7f71db-55e4-418d-b71e-6ee678888def",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "1d2f5e99-35cd-4fe4-962c-4e3427ca89b1",
+      "b": "5617b7d4-5670-429f-b36c-bb9455da29b0",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "1d2f5e99-35cd-4fe4-962c-4e3427ca89b1",
+      "b": "66b00ad9-9433-42ea-aaa6-5d37f4f2feda",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "2bcb802b-eb7e-4388-9cad-84eaf71ee710",
+      "b": "f2dd0048-d4e6-43c6-b834-0d4a2324e7b9",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "2bcb802b-eb7e-4388-9cad-84eaf71ee710",
+      "b": "fc7f71db-55e4-418d-b71e-6ee678888def",
+      "answers": 2,
+      "questions": 2,
+      "surfaces": 2
+    },
+    {
+      "a": "2bcb802b-eb7e-4388-9cad-84eaf71ee710",
+      "b": "fdd4b4a1-4403-46f3-a768-c38d9e896c4e",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "339709bc-a577-43c6-8758-ba3cb16b01ec",
+      "b": "bf7a281f-a72b-4bf1-a2e9-1d3eaa91cb51",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "339709bc-a577-43c6-8758-ba3cb16b01ec",
+      "b": "e744cc4e-5b78-406b-a1d3-23bbb6d07ab8",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "339709bc-a577-43c6-8758-ba3cb16b01ec",
+      "b": "fa410363-c393-41ac-9656-9ccdecc7f293",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "3616dcb8-020a-40ae-a804-b644e724bacf",
+      "b": "6e8d1c03-31ec-4332-82c8-083428d786eb",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "3616dcb8-020a-40ae-a804-b644e724bacf",
+      "b": "a7e3c925-dd08-438d-9a58-13e4ad75e4d1",
+      "answers": 2,
+      "questions": 2,
+      "surfaces": 1
+    },
+    {
+      "a": "3616dcb8-020a-40ae-a804-b644e724bacf",
+      "b": "bc67f6de-0fd9-4603-950c-0c04b7d78330",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "3616dcb8-020a-40ae-a804-b644e724bacf",
+      "b": "d65ef584-b0d4-4fd1-97e3-c67783ad62fb",
+      "answers": 2,
+      "questions": 2,
+      "surfaces": 2
+    },
+    {
+      "a": "3616dcb8-020a-40ae-a804-b644e724bacf",
+      "b": "fdd4b4a1-4403-46f3-a768-c38d9e896c4e",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "38e4e4a2-af1d-436f-a155-85d91975166f",
+      "b": "4f3e455b-6a5c-4248-bb21-43d1ce4bb31d",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "38e4e4a2-af1d-436f-a155-85d91975166f",
+      "b": "5617b7d4-5670-429f-b36c-bb9455da29b0",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "38e4e4a2-af1d-436f-a155-85d91975166f",
+      "b": "82371df6-bbd8-4d4d-b0ee-3ccbd98bcd63",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "38e4e4a2-af1d-436f-a155-85d91975166f",
+      "b": "b8b5bb23-a1dd-4cfe-aa65-f6367411eaca",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "38e4e4a2-af1d-436f-a155-85d91975166f",
+      "b": "f2dd0048-d4e6-43c6-b834-0d4a2324e7b9",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "38e4e4a2-af1d-436f-a155-85d91975166f",
+      "b": "f5fcc5a4-f6ef-49af-b68f-829552007cce",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "38e4e4a2-af1d-436f-a155-85d91975166f",
+      "b": "fdd4b4a1-4403-46f3-a768-c38d9e896c4e",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "47a7ffca-62a3-40b5-8d72-008b1933e018",
+      "b": "6e8d1c03-31ec-4332-82c8-083428d786eb",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "47a7ffca-62a3-40b5-8d72-008b1933e018",
+      "b": "bc67f6de-0fd9-4603-950c-0c04b7d78330",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "47a7ffca-62a3-40b5-8d72-008b1933e018",
+      "b": "c7233667-d3e2-480f-a0e8-ae2a4dcc900c",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "488b2f8b-4a41-4794-8859-c650ca363085",
+      "b": "6e8d1c03-31ec-4332-82c8-083428d786eb",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "488b2f8b-4a41-4794-8859-c650ca363085",
+      "b": "bc67f6de-0fd9-4603-950c-0c04b7d78330",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "53c4db6a-fc69-4e32-9d82-7fb74d494ee9",
+      "b": "b8b5bb23-a1dd-4cfe-aa65-f6367411eaca",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "53c4db6a-fc69-4e32-9d82-7fb74d494ee9",
+      "b": "f5fcc5a4-f6ef-49af-b68f-829552007cce",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "5617b7d4-5670-429f-b36c-bb9455da29b0",
+      "b": "7dfeb666-3943-45b1-9a7d-dad528acbf4c",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "5b011777-e3c5-4da6-95d8-7cdbf532e18a",
+      "b": "bf7a281f-a72b-4bf1-a2e9-1d3eaa91cb51",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "5b011777-e3c5-4da6-95d8-7cdbf532e18a",
+      "b": "f2dd0048-d4e6-43c6-b834-0d4a2324e7b9",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "653fc7cf-21bb-485f-9269-511a4b82677d",
+      "b": "b8b5bb23-a1dd-4cfe-aa65-f6367411eaca",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "653fc7cf-21bb-485f-9269-511a4b82677d",
+      "b": "f5fcc5a4-f6ef-49af-b68f-829552007cce",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "6e8d1c03-31ec-4332-82c8-083428d786eb",
+      "b": "a7e3c925-dd08-438d-9a58-13e4ad75e4d1",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "6e8d1c03-31ec-4332-82c8-083428d786eb",
+      "b": "bc67f6de-0fd9-4603-950c-0c04b7d78330",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "6e8d1c03-31ec-4332-82c8-083428d786eb",
+      "b": "c27601bb-c152-4ebc-84ae-087c7e5bdd26",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "6e8d1c03-31ec-4332-82c8-083428d786eb",
+      "b": "d465a858-4a04-4187-a568-1b91c7311740",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "6e8d1c03-31ec-4332-82c8-083428d786eb",
+      "b": "e3824db6-ec46-4165-8013-10bb0dd4efc2",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "6f996e54-3993-4792-9df5-ffb42bc7b7e3",
+      "b": "f2dd0048-d4e6-43c6-b834-0d4a2324e7b9",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "6f996e54-3993-4792-9df5-ffb42bc7b7e3",
+      "b": "fc7f71db-55e4-418d-b71e-6ee678888def",
+      "answers": 2,
+      "questions": 2,
+      "surfaces": 2
+    },
+    {
+      "a": "6f996e54-3993-4792-9df5-ffb42bc7b7e3",
+      "b": "fdd4b4a1-4403-46f3-a768-c38d9e896c4e",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "760fcf2c-c1a2-454a-9020-d7e3fd826130",
+      "b": "82371df6-bbd8-4d4d-b0ee-3ccbd98bcd63",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "760fcf2c-c1a2-454a-9020-d7e3fd826130",
+      "b": "f2dd0048-d4e6-43c6-b834-0d4a2324e7b9",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "809fb608-9c92-4cee-9647-8b0f6b03598b",
+      "b": "bce6aa19-dcfe-453f-bc4d-18ae8e8b91e3",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "82371df6-bbd8-4d4d-b0ee-3ccbd98bcd63",
+      "b": "b943b32b-fa59-43ff-a72e-3c775b067705",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "82371df6-bbd8-4d4d-b0ee-3ccbd98bcd63",
+      "b": "bc67f6de-0fd9-4603-950c-0c04b7d78330",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "86c7e6b5-9030-4323-b11a-df7e2267d1d3",
+      "b": "fa410363-c393-41ac-9656-9ccdecc7f293",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "a7e3c925-dd08-438d-9a58-13e4ad75e4d1",
+      "b": "bc67f6de-0fd9-4603-950c-0c04b7d78330",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "a7e3c925-dd08-438d-9a58-13e4ad75e4d1",
+      "b": "d65ef584-b0d4-4fd1-97e3-c67783ad62fb",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "a7e3c925-dd08-438d-9a58-13e4ad75e4d1",
+      "b": "e3824db6-ec46-4165-8013-10bb0dd4efc2",
+      "answers": 2,
+      "questions": 2,
+      "surfaces": 1
+    },
+    {
+      "a": "b8b5bb23-a1dd-4cfe-aa65-f6367411eaca",
+      "b": "e75dc52d-23fb-4b9b-8492-21d6f6874f1e",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "b8b5bb23-a1dd-4cfe-aa65-f6367411eaca",
+      "b": "f5fcc5a4-f6ef-49af-b68f-829552007cce",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "b943b32b-fa59-43ff-a72e-3c775b067705",
+      "b": "bc67f6de-0fd9-4603-950c-0c04b7d78330",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "b943b32b-fa59-43ff-a72e-3c775b067705",
+      "b": "f2dd0048-d4e6-43c6-b834-0d4a2324e7b9",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "bc67f6de-0fd9-4603-950c-0c04b7d78330",
+      "b": "c27601bb-c152-4ebc-84ae-087c7e5bdd26",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "bc67f6de-0fd9-4603-950c-0c04b7d78330",
+      "b": "c7233667-d3e2-480f-a0e8-ae2a4dcc900c",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "bc67f6de-0fd9-4603-950c-0c04b7d78330",
+      "b": "d465a858-4a04-4187-a568-1b91c7311740",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "bc67f6de-0fd9-4603-950c-0c04b7d78330",
+      "b": "e3824db6-ec46-4165-8013-10bb0dd4efc2",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "bc67f6de-0fd9-4603-950c-0c04b7d78330",
+      "b": "fc7f71db-55e4-418d-b71e-6ee678888def",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "bf7a281f-a72b-4bf1-a2e9-1d3eaa91cb51",
+      "b": "e744cc4e-5b78-406b-a1d3-23bbb6d07ab8",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "d65ef584-b0d4-4fd1-97e3-c67783ad62fb",
+      "b": "e3824db6-ec46-4165-8013-10bb0dd4efc2",
+      "answers": 2,
+      "questions": 2,
+      "surfaces": 2
+    },
+    {
+      "a": "e3824db6-ec46-4165-8013-10bb0dd4efc2",
+      "b": "fdd4b4a1-4403-46f3-a768-c38d9e896c4e",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "e744cc4e-5b78-406b-a1d3-23bbb6d07ab8",
+      "b": "fa410363-c393-41ac-9656-9ccdecc7f293",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "e75dc52d-23fb-4b9b-8492-21d6f6874f1e",
+      "b": "f5fcc5a4-f6ef-49af-b68f-829552007cce",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    }
+  ],
+  "sources": {
+    "domains": [
+      {
+        "domain": "blog.naver.com",
+        "type": "portal",
+        "answers": 236
+      },
+      {
+        "domain": "whizi.io",
+        "type": "other",
+        "answers": 97
+      },
+      {
+        "domain": "simular.ai",
+        "type": "other",
+        "answers": 63
+      },
+      {
+        "domain": "chatsmith.io",
+        "type": "other",
+        "answers": 62
+      },
+      {
+        "domain": "perplexity.ai",
+        "type": "other",
+        "answers": 60
+      },
+      {
+        "domain": "skywork.ai",
+        "type": "other",
+        "answers": 53
+      },
+      {
+        "domain": "help.openai.com",
+        "type": "other",
+        "answers": 50
+      },
+      {
+        "domain": "my-blog.org",
+        "type": "other",
+        "answers": 50
+      },
+      {
+        "domain": "kimi.ai",
+        "type": "other",
+        "answers": 48
+      },
+      {
+        "domain": "manus.im",
+        "type": "other",
+        "answers": 48
+      },
+      {
+        "domain": "tools.ailearn.space",
+        "type": "other",
+        "answers": 47
+      },
+      {
+        "domain": "portalai.co.kr",
+        "type": "other",
+        "answers": 45
+      },
+      {
+        "domain": "lindy.ai",
+        "type": "other",
+        "answers": 44
+      },
+      {
+        "domain": "offloop.org",
+        "type": "other",
+        "answers": 44
+      },
+      {
+        "domain": "slack.com",
+        "type": "other",
+        "answers": 42
+      }
+    ],
+    "entities": [
+      {
+        "id": "82371df6-bbd8-4d4d-b0ee-3ccbd98bcd63",
+        "slug": "chatgpt-2",
+        "name": "ChatGPT",
+        "rank": 1
+      },
+      {
+        "id": "fdd4b4a1-4403-46f3-a768-c38d9e896c4e",
+        "slug": "google-gemini",
+        "name": "Google Gemini",
+        "rank": 2
+      },
+      {
+        "id": "fc7f71db-55e4-418d-b71e-6ee678888def",
+        "slug": "claude-2",
+        "name": "Claude",
+        "rank": 3
+      },
+      {
+        "id": "f2dd0048-d4e6-43c6-b834-0d4a2324e7b9",
+        "slug": "perplexity-ai",
+        "name": "Perplexity AI",
+        "rank": 4
+      },
+      {
+        "id": "a7e3c925-dd08-438d-9a58-13e4ad75e4d1",
+        "slug": "마이크로소프트-365-코파일럿",
+        "name": "마이크로소프트 365 코파일럿",
+        "rank": 5
+      },
+      {
+        "id": "38e4e4a2-af1d-436f-a155-85d91975166f",
+        "slug": "zeta",
+        "name": "Zeta",
+        "rank": 6
+      },
+      {
+        "id": "d65ef584-b0d4-4fd1-97e3-c67783ad62fb",
+        "slug": "microsoft-copilot-microsoft-365용",
+        "name": "Microsoft Copilot (Microsoft 365용)",
+        "rank": 7
+      },
+      {
+        "id": "e75dc52d-23fb-4b9b-8492-21d6f6874f1e",
+        "slug": "character-ai",
+        "name": "Character.AI",
+        "rank": 8
+      },
+      {
+        "id": "b943b32b-fa59-43ff-a72e-3c775b067705",
+        "slug": "openai-chatgpt-enterprise",
+        "name": "OpenAI ChatGPT Enterprise",
+        "rank": 9
+      },
+      {
+        "id": "95ce825d-f0c6-490a-83f6-42218f5f32ab",
+        "slug": "microsoft-copilot-2",
+        "name": "Microsoft Copilot",
+        "rank": 10
+      },
+      {
+        "id": "9bcfc0bb-97fe-4945-a987-ac312ea2c2ce",
+        "slug": "크랙-ai-캐릭터-앱",
+        "name": "크랙 (AI 캐릭터 앱)",
+        "rank": 11
+      },
+      {
+        "id": "03c36aef-08c0-434b-b6af-a6be6833f28f",
+        "slug": "뤼튼-wrtn",
+        "name": "뤼튼 (Wrtn)",
+        "rank": 12
+      },
+      {
+        "id": "c27601bb-c152-4ebc-84ae-087c7e5bdd26",
+        "slug": "google-gemini-enterprise",
+        "name": "Google Gemini Enterprise",
+        "rank": 13
+      },
+      {
+        "id": "3d9f855d-5d7a-44c4-83cf-39b4f9c03855",
+        "slug": "deepseek-2",
+        "name": "DeepSeek",
+        "rank": 14
+      },
+      {
+        "id": "339709bc-a577-43c6-8758-ba3cb16b01ec",
+        "slug": "siri-2",
+        "name": "Siri",
+        "rank": 15
+      },
+      {
+        "id": "809fb608-9c92-4cee-9647-8b0f6b03598b",
+        "slug": "notebooklm-2",
+        "name": "NotebookLM",
+        "rank": 16
+      },
+      {
+        "id": "488b2f8b-4a41-4794-8859-c650ca363085",
+        "slug": "claude-for-enterprise",
+        "name": "Claude for Enterprise",
+        "rank": 17
+      },
+      {
+        "id": "86c7e6b5-9030-4323-b11a-df7e2267d1d3",
+        "slug": "bixby",
+        "name": "Bixby",
+        "rank": 18
+      },
+      {
+        "id": "1d2f5e99-35cd-4fe4-962c-4e3427ca89b1",
+        "slug": "케이브덕-ai-캐릭터-앱",
+        "name": "케이브덕 (AI 캐릭터 앱)",
+        "rank": 19
+      },
+      {
+        "id": "e744cc4e-5b78-406b-a1d3-23bbb6d07ab8",
+        "slug": "피클-실행형-ai-비서",
+        "name": "피클 (실행형 AI 비서)",
+        "rank": 20
+      },
+      {
+        "id": "bf7a281f-a72b-4bf1-a2e9-1d3eaa91cb51",
+        "slug": "에이닷",
+        "name": "에이닷",
+        "rank": 21
+      },
+      {
+        "id": "bffc32d9-a812-4a4c-8530-fb67543be829",
+        "slug": "clovanote",
+        "name": "ClovaNote",
+        "rank": 22
+      },
+      {
+        "id": "7dfeb666-3943-45b1-9a7d-dad528acbf4c",
+        "slug": "talkie",
+        "name": "Talkie",
+        "rank": 23
+      },
+      {
+        "id": "fa410363-c393-41ac-9656-9ccdecc7f293",
+        "slug": "galaxy-ai",
+        "name": "Galaxy AI",
+        "rank": 24
+      },
+      {
+        "id": "1a5fd2e4-8dd9-4936-bec0-99e4211b9f8d",
+        "slug": "elicit-2",
+        "name": "Elicit",
+        "rank": 25
+      },
+      {
+        "id": "c7233667-d3e2-480f-a0e8-ae2a4dcc900c",
+        "slug": "glean",
+        "name": "Glean",
+        "rank": 26
+      },
+      {
+        "id": "e1a56342-3e1c-455e-a72a-4df53d5d343e",
+        "slug": "claude-pro-2",
+        "name": "Claude Pro",
+        "rank": 27
+      },
+      {
+        "id": "5b011777-e3c5-4da6-95d8-7cdbf532e18a",
+        "slug": "gemini-챗봇",
+        "name": "Gemini (챗봇)",
+        "rank": 28
+      },
+      {
+        "id": "11263515-72e1-4e13-a19f-aa7036d6c115",
+        "slug": "클로바-x",
+        "name": "클로바 X",
+        "rank": 29
+      },
+      {
+        "id": "53c4db6a-fc69-4e32-9d82-7fb74d494ee9",
+        "slug": "스토리엔진",
+        "name": "스토리엔진",
+        "rank": 30
+      }
+    ],
+    "links": [
+      {
+        "domain": "blog.naver.com",
+        "entity_id": "82371df6-bbd8-4d4d-b0ee-3ccbd98bcd63",
+        "answers": 45
+      },
+      {
+        "domain": "blog.naver.com",
+        "entity_id": "fc7f71db-55e4-418d-b71e-6ee678888def",
+        "answers": 42
+      },
+      {
+        "domain": "blog.naver.com",
+        "entity_id": "fdd4b4a1-4403-46f3-a768-c38d9e896c4e",
+        "answers": 35
+      },
+      {
+        "domain": "blog.naver.com",
+        "entity_id": "f2dd0048-d4e6-43c6-b834-0d4a2324e7b9",
+        "answers": 35
+      },
+      {
+        "domain": "whizi.io",
+        "entity_id": "82371df6-bbd8-4d4d-b0ee-3ccbd98bcd63",
+        "answers": 20
+      },
+      {
+        "domain": "whizi.io",
+        "entity_id": "fc7f71db-55e4-418d-b71e-6ee678888def",
+        "answers": 19
+      },
+      {
+        "domain": "whizi.io",
+        "entity_id": "f2dd0048-d4e6-43c6-b834-0d4a2324e7b9",
+        "answers": 18
+      },
+      {
+        "domain": "whizi.io",
+        "entity_id": "fdd4b4a1-4403-46f3-a768-c38d9e896c4e",
+        "answers": 16
+      },
+      {
+        "domain": "chatsmith.io",
+        "entity_id": "82371df6-bbd8-4d4d-b0ee-3ccbd98bcd63",
+        "answers": 15
+      },
+      {
+        "domain": "chatsmith.io",
+        "entity_id": "fc7f71db-55e4-418d-b71e-6ee678888def",
+        "answers": 15
+      },
+      {
+        "domain": "perplexity.ai",
+        "entity_id": "f2dd0048-d4e6-43c6-b834-0d4a2324e7b9",
+        "answers": 14
+      },
+      {
+        "domain": "perplexity.ai",
+        "entity_id": "82371df6-bbd8-4d4d-b0ee-3ccbd98bcd63",
+        "answers": 14
+      },
+      {
+        "domain": "help.openai.com",
+        "entity_id": "82371df6-bbd8-4d4d-b0ee-3ccbd98bcd63",
+        "answers": 13
+      },
+      {
+        "domain": "chatsmith.io",
+        "entity_id": "f2dd0048-d4e6-43c6-b834-0d4a2324e7b9",
+        "answers": 12
+      },
+      {
+        "domain": "skywork.ai",
+        "entity_id": "82371df6-bbd8-4d4d-b0ee-3ccbd98bcd63",
+        "answers": 12
+      },
+      {
+        "domain": "skywork.ai",
+        "entity_id": "fc7f71db-55e4-418d-b71e-6ee678888def",
+        "answers": 11
+      },
+      {
+        "domain": "perplexity.ai",
+        "entity_id": "fc7f71db-55e4-418d-b71e-6ee678888def",
+        "answers": 11
+      },
+      {
+        "domain": "chatsmith.io",
+        "entity_id": "fdd4b4a1-4403-46f3-a768-c38d9e896c4e",
+        "answers": 10
+      },
+      {
+        "domain": "simular.ai",
+        "entity_id": "82371df6-bbd8-4d4d-b0ee-3ccbd98bcd63",
+        "answers": 10
+      },
+      {
+        "domain": "my-blog.org",
+        "entity_id": "82371df6-bbd8-4d4d-b0ee-3ccbd98bcd63",
+        "answers": 10
+      },
+      {
+        "domain": "perplexity.ai",
+        "entity_id": "fdd4b4a1-4403-46f3-a768-c38d9e896c4e",
+        "answers": 10
+      },
+      {
+        "domain": "my-blog.org",
+        "entity_id": "fc7f71db-55e4-418d-b71e-6ee678888def",
+        "answers": 10
+      },
+      {
+        "domain": "offloop.org",
+        "entity_id": "82371df6-bbd8-4d4d-b0ee-3ccbd98bcd63",
+        "answers": 10
+      },
+      {
+        "domain": "skywork.ai",
+        "entity_id": "f2dd0048-d4e6-43c6-b834-0d4a2324e7b9",
+        "answers": 10
+      },
+      {
+        "domain": "skywork.ai",
+        "entity_id": "fdd4b4a1-4403-46f3-a768-c38d9e896c4e",
+        "answers": 9
+      },
+      {
+        "domain": "my-blog.org",
+        "entity_id": "f2dd0048-d4e6-43c6-b834-0d4a2324e7b9",
+        "answers": 9
+      },
+      {
+        "domain": "tools.ailearn.space",
+        "entity_id": "82371df6-bbd8-4d4d-b0ee-3ccbd98bcd63",
+        "answers": 9
+      },
+      {
+        "domain": "simular.ai",
+        "entity_id": "fc7f71db-55e4-418d-b71e-6ee678888def",
+        "answers": 9
+      },
+      {
+        "domain": "portalai.co.kr",
+        "entity_id": "fc7f71db-55e4-418d-b71e-6ee678888def",
+        "answers": 9
+      },
+      {
+        "domain": "help.openai.com",
+        "entity_id": "fdd4b4a1-4403-46f3-a768-c38d9e896c4e",
+        "answers": 9
+      },
+      {
+        "domain": "tools.ailearn.space",
+        "entity_id": "fc7f71db-55e4-418d-b71e-6ee678888def",
+        "answers": 9
+      },
+      {
+        "domain": "simular.ai",
+        "entity_id": "f2dd0048-d4e6-43c6-b834-0d4a2324e7b9",
+        "answers": 9
+      },
+      {
+        "domain": "portalai.co.kr",
+        "entity_id": "82371df6-bbd8-4d4d-b0ee-3ccbd98bcd63",
+        "answers": 9
+      },
+      {
+        "domain": "kimi.ai",
+        "entity_id": "82371df6-bbd8-4d4d-b0ee-3ccbd98bcd63",
+        "answers": 8
+      },
+      {
+        "domain": "blog.naver.com",
+        "entity_id": "38e4e4a2-af1d-436f-a155-85d91975166f",
+        "answers": 8
+      },
+      {
+        "domain": "tools.ailearn.space",
+        "entity_id": "f2dd0048-d4e6-43c6-b834-0d4a2324e7b9",
+        "answers": 8
+      },
+      {
+        "domain": "slack.com",
+        "entity_id": "82371df6-bbd8-4d4d-b0ee-3ccbd98bcd63",
+        "answers": 8
+      },
+      {
+        "domain": "blog.naver.com",
+        "entity_id": "95ce825d-f0c6-490a-83f6-42218f5f32ab",
+        "answers": 8
+      },
+      {
+        "domain": "blog.naver.com",
+        "entity_id": "e744cc4e-5b78-406b-a1d3-23bbb6d07ab8",
+        "answers": 8
+      },
+      {
+        "domain": "portalai.co.kr",
+        "entity_id": "f2dd0048-d4e6-43c6-b834-0d4a2324e7b9",
+        "answers": 8
+      },
+      {
+        "domain": "offloop.org",
+        "entity_id": "fdd4b4a1-4403-46f3-a768-c38d9e896c4e",
+        "answers": 8
+      },
+      {
+        "domain": "offloop.org",
+        "entity_id": "fc7f71db-55e4-418d-b71e-6ee678888def",
+        "answers": 8
+      },
+      {
+        "domain": "manus.im",
+        "entity_id": "82371df6-bbd8-4d4d-b0ee-3ccbd98bcd63",
+        "answers": 8
+      },
+      {
+        "domain": "kimi.ai",
+        "entity_id": "fdd4b4a1-4403-46f3-a768-c38d9e896c4e",
+        "answers": 8
+      },
+      {
+        "domain": "kimi.ai",
+        "entity_id": "fc7f71db-55e4-418d-b71e-6ee678888def",
+        "answers": 8
+      },
+      {
+        "domain": "kimi.ai",
+        "entity_id": "f2dd0048-d4e6-43c6-b834-0d4a2324e7b9",
+        "answers": 8
+      },
+      {
+        "domain": "slack.com",
+        "entity_id": "fdd4b4a1-4403-46f3-a768-c38d9e896c4e",
+        "answers": 7
+      },
+      {
+        "domain": "help.openai.com",
+        "entity_id": "fc7f71db-55e4-418d-b71e-6ee678888def",
+        "answers": 7
+      },
+      {
+        "domain": "lindy.ai",
+        "entity_id": "82371df6-bbd8-4d4d-b0ee-3ccbd98bcd63",
+        "answers": 7
+      },
+      {
+        "domain": "lindy.ai",
+        "entity_id": "f2dd0048-d4e6-43c6-b834-0d4a2324e7b9",
+        "answers": 7
+      },
+      {
+        "domain": "manus.im",
+        "entity_id": "f2dd0048-d4e6-43c6-b834-0d4a2324e7b9",
+        "answers": 7
+      },
+      {
+        "domain": "manus.im",
+        "entity_id": "fc7f71db-55e4-418d-b71e-6ee678888def",
+        "answers": 7
+      },
+      {
+        "domain": "my-blog.org",
+        "entity_id": "03c36aef-08c0-434b-b6af-a6be6833f28f",
+        "answers": 7
+      },
+      {
+        "domain": "my-blog.org",
+        "entity_id": "fdd4b4a1-4403-46f3-a768-c38d9e896c4e",
+        "answers": 7
+      },
+      {
+        "domain": "offloop.org",
+        "entity_id": "f2dd0048-d4e6-43c6-b834-0d4a2324e7b9",
+        "answers": 7
+      },
+      {
+        "domain": "simular.ai",
+        "entity_id": "fdd4b4a1-4403-46f3-a768-c38d9e896c4e",
+        "answers": 7
+      },
+      {
+        "domain": "slack.com",
+        "entity_id": "f2dd0048-d4e6-43c6-b834-0d4a2324e7b9",
+        "answers": 7
+      },
+      {
+        "domain": "slack.com",
+        "entity_id": "fc7f71db-55e4-418d-b71e-6ee678888def",
+        "answers": 7
+      },
+      {
+        "domain": "tools.ailearn.space",
+        "entity_id": "03c36aef-08c0-434b-b6af-a6be6833f28f",
+        "answers": 7
+      },
+      {
+        "domain": "blog.naver.com",
+        "entity_id": "809fb608-9c92-4cee-9647-8b0f6b03598b",
+        "answers": 6
+      },
+      {
+        "domain": "portalai.co.kr",
+        "entity_id": "fdd4b4a1-4403-46f3-a768-c38d9e896c4e",
+        "answers": 6
+      },
+      {
+        "domain": "blog.naver.com",
+        "entity_id": "03c36aef-08c0-434b-b6af-a6be6833f28f",
+        "answers": 6
+      },
+      {
+        "domain": "portalai.co.kr",
+        "entity_id": "03c36aef-08c0-434b-b6af-a6be6833f28f",
+        "answers": 6
+      },
+      {
+        "domain": "lindy.ai",
+        "entity_id": "fc7f71db-55e4-418d-b71e-6ee678888def",
+        "answers": 6
+      },
+      {
+        "domain": "tools.ailearn.space",
+        "entity_id": "fdd4b4a1-4403-46f3-a768-c38d9e896c4e",
+        "answers": 6
+      },
+      {
+        "domain": "simular.ai",
+        "entity_id": "a7e3c925-dd08-438d-9a58-13e4ad75e4d1",
+        "answers": 6
+      },
+      {
+        "domain": "help.openai.com",
+        "entity_id": "f2dd0048-d4e6-43c6-b834-0d4a2324e7b9",
+        "answers": 5
+      },
+      {
+        "domain": "blog.naver.com",
+        "entity_id": "9bcfc0bb-97fe-4945-a987-ac312ea2c2ce",
+        "answers": 5
+      },
+      {
+        "domain": "blog.naver.com",
+        "entity_id": "e75dc52d-23fb-4b9b-8492-21d6f6874f1e",
+        "answers": 5
+      },
+      {
+        "domain": "whizi.io",
+        "entity_id": "809fb608-9c92-4cee-9647-8b0f6b03598b",
+        "answers": 5
+      },
+      {
+        "domain": "manus.im",
+        "entity_id": "fdd4b4a1-4403-46f3-a768-c38d9e896c4e",
+        "answers": 5
+      },
+      {
+        "domain": "chatsmith.io",
+        "entity_id": "03c36aef-08c0-434b-b6af-a6be6833f28f",
+        "answers": 4
+      },
+      {
+        "domain": "help.openai.com",
+        "entity_id": "d65ef584-b0d4-4fd1-97e3-c67783ad62fb",
+        "answers": 4
+      },
+      {
+        "domain": "lindy.ai",
+        "entity_id": "a7e3c925-dd08-438d-9a58-13e4ad75e4d1",
+        "answers": 4
+      },
+      {
+        "domain": "my-blog.org",
+        "entity_id": "bf7a281f-a72b-4bf1-a2e9-1d3eaa91cb51",
+        "answers": 4
+      },
+      {
+        "domain": "tools.ailearn.space",
+        "entity_id": "bf7a281f-a72b-4bf1-a2e9-1d3eaa91cb51",
+        "answers": 4
+      },
+      {
+        "domain": "blog.naver.com",
+        "entity_id": "53c4db6a-fc69-4e32-9d82-7fb74d494ee9",
+        "answers": 4
+      },
+      {
+        "domain": "whizi.io",
+        "entity_id": "339709bc-a577-43c6-8758-ba3cb16b01ec",
+        "answers": 4
+      },
+      {
+        "domain": "manus.im",
+        "entity_id": "809fb608-9c92-4cee-9647-8b0f6b03598b",
+        "answers": 4
+      },
+      {
+        "domain": "simular.ai",
+        "entity_id": "488b2f8b-4a41-4794-8859-c650ca363085",
+        "answers": 4
+      },
+      {
+        "domain": "blog.naver.com",
+        "entity_id": "d65ef584-b0d4-4fd1-97e3-c67783ad62fb",
+        "answers": 4
+      },
+      {
+        "domain": "simular.ai",
+        "entity_id": "b943b32b-fa59-43ff-a72e-3c775b067705",
+        "answers": 4
+      },
+      {
+        "domain": "portalai.co.kr",
+        "entity_id": "bf7a281f-a72b-4bf1-a2e9-1d3eaa91cb51",
+        "answers": 3
+      },
+      {
+        "domain": "lindy.ai",
+        "entity_id": "c27601bb-c152-4ebc-84ae-087c7e5bdd26",
+        "answers": 3
+      },
+      {
+        "domain": "help.openai.com",
+        "entity_id": "a7e3c925-dd08-438d-9a58-13e4ad75e4d1",
+        "answers": 3
+      },
+      {
+        "domain": "blog.naver.com",
+        "entity_id": "bf7a281f-a72b-4bf1-a2e9-1d3eaa91cb51",
+        "answers": 3
+      },
+      {
+        "domain": "lindy.ai",
+        "entity_id": "fdd4b4a1-4403-46f3-a768-c38d9e896c4e",
+        "answers": 3
+      },
+      {
+        "domain": "whizi.io",
+        "entity_id": "bf7a281f-a72b-4bf1-a2e9-1d3eaa91cb51",
+        "answers": 3
+      },
+      {
+        "domain": "manus.im",
+        "entity_id": "488b2f8b-4a41-4794-8859-c650ca363085",
+        "answers": 3
+      },
+      {
+        "domain": "kimi.ai",
+        "entity_id": "a7e3c925-dd08-438d-9a58-13e4ad75e4d1",
+        "answers": 3
+      },
+      {
+        "domain": "perplexity.ai",
+        "entity_id": "339709bc-a577-43c6-8758-ba3cb16b01ec",
+        "answers": 3
+      },
+      {
+        "domain": "perplexity.ai",
+        "entity_id": "95ce825d-f0c6-490a-83f6-42218f5f32ab",
+        "answers": 3
+      },
+      {
+        "domain": "lindy.ai",
+        "entity_id": "488b2f8b-4a41-4794-8859-c650ca363085",
+        "answers": 3
+      },
+      {
+        "domain": "manus.im",
+        "entity_id": "a7e3c925-dd08-438d-9a58-13e4ad75e4d1",
+        "answers": 3
+      },
+      {
+        "domain": "simular.ai",
+        "entity_id": "d65ef584-b0d4-4fd1-97e3-c67783ad62fb",
+        "answers": 3
+      },
+      {
+        "domain": "manus.im",
+        "entity_id": "b943b32b-fa59-43ff-a72e-3c775b067705",
+        "answers": 3
+      },
+      {
+        "domain": "blog.naver.com",
+        "entity_id": "fa410363-c393-41ac-9656-9ccdecc7f293",
+        "answers": 3
+      },
+      {
+        "domain": "whizi.io",
+        "entity_id": "86c7e6b5-9030-4323-b11a-df7e2267d1d3",
+        "answers": 3
+      },
+      {
+        "domain": "blog.naver.com",
+        "entity_id": "bffc32d9-a812-4a4c-8530-fb67543be829",
+        "answers": 3
+      },
+      {
+        "domain": "simular.ai",
+        "entity_id": "3d9f855d-5d7a-44c4-83cf-39b4f9c03855",
+        "answers": 3
+      },
+      {
+        "domain": "blog.naver.com",
+        "entity_id": "b943b32b-fa59-43ff-a72e-3c775b067705",
+        "answers": 3
+      },
+      {
+        "domain": "lindy.ai",
+        "entity_id": "b943b32b-fa59-43ff-a72e-3c775b067705",
+        "answers": 3
+      },
+      {
+        "domain": "slack.com",
+        "entity_id": "a7e3c925-dd08-438d-9a58-13e4ad75e4d1",
+        "answers": 3
+      },
+      {
+        "domain": "portalai.co.kr",
+        "entity_id": "38e4e4a2-af1d-436f-a155-85d91975166f",
+        "answers": 2
+      },
+      {
+        "domain": "lindy.ai",
+        "entity_id": "1a5fd2e4-8dd9-4936-bec0-99e4211b9f8d",
+        "answers": 2
+      },
+      {
+        "domain": "kimi.ai",
+        "entity_id": "809fb608-9c92-4cee-9647-8b0f6b03598b",
+        "answers": 2
+      },
+      {
+        "domain": "manus.im",
+        "entity_id": "d65ef584-b0d4-4fd1-97e3-c67783ad62fb",
+        "answers": 2
+      },
+      {
+        "domain": "blog.naver.com",
+        "entity_id": "a7e3c925-dd08-438d-9a58-13e4ad75e4d1",
+        "answers": 2
+      },
+      {
+        "domain": "manus.im",
+        "entity_id": "c27601bb-c152-4ebc-84ae-087c7e5bdd26",
+        "answers": 2
+      },
+      {
+        "domain": "help.openai.com",
+        "entity_id": "339709bc-a577-43c6-8758-ba3cb16b01ec",
+        "answers": 2
+      },
+      {
+        "domain": "kimi.ai",
+        "entity_id": "bffc32d9-a812-4a4c-8530-fb67543be829",
+        "answers": 2
+      },
+      {
+        "domain": "simular.ai",
+        "entity_id": "c7233667-d3e2-480f-a0e8-ae2a4dcc900c",
+        "answers": 2
+      },
+      {
+        "domain": "chatsmith.io",
+        "entity_id": "809fb608-9c92-4cee-9647-8b0f6b03598b",
+        "answers": 2
+      },
+      {
+        "domain": "perplexity.ai",
+        "entity_id": "86c7e6b5-9030-4323-b11a-df7e2267d1d3",
+        "answers": 2
+      },
+      {
+        "domain": "offloop.org",
+        "entity_id": "339709bc-a577-43c6-8758-ba3cb16b01ec",
+        "answers": 2
+      },
+      {
+        "domain": "manus.im",
+        "entity_id": "c7233667-d3e2-480f-a0e8-ae2a4dcc900c",
+        "answers": 2
+      },
+      {
+        "domain": "chatsmith.io",
+        "entity_id": "1a5fd2e4-8dd9-4936-bec0-99e4211b9f8d",
+        "answers": 2
+      },
+      {
+        "domain": "lindy.ai",
+        "entity_id": "bffc32d9-a812-4a4c-8530-fb67543be829",
+        "answers": 2
+      },
+      {
+        "domain": "slack.com",
+        "entity_id": "95ce825d-f0c6-490a-83f6-42218f5f32ab",
+        "answers": 2
+      },
+      {
+        "domain": "slack.com",
+        "entity_id": "d65ef584-b0d4-4fd1-97e3-c67783ad62fb",
+        "answers": 2
+      },
+      {
+        "domain": "offloop.org",
+        "entity_id": "a7e3c925-dd08-438d-9a58-13e4ad75e4d1",
+        "answers": 2
+      },
+      {
+        "domain": "lindy.ai",
+        "entity_id": "c7233667-d3e2-480f-a0e8-ae2a4dcc900c",
+        "answers": 2
+      },
+      {
+        "domain": "blog.naver.com",
+        "entity_id": "1a5fd2e4-8dd9-4936-bec0-99e4211b9f8d",
+        "answers": 2
+      },
+      {
+        "domain": "help.openai.com",
+        "entity_id": "86c7e6b5-9030-4323-b11a-df7e2267d1d3",
+        "answers": 2
+      },
+      {
+        "domain": "blog.naver.com",
+        "entity_id": "11263515-72e1-4e13-a19f-aa7036d6c115",
+        "answers": 2
+      },
+      {
+        "domain": "tools.ailearn.space",
+        "entity_id": "38e4e4a2-af1d-436f-a155-85d91975166f",
+        "answers": 2
+      },
+      {
+        "domain": "offloop.org",
+        "entity_id": "bffc32d9-a812-4a4c-8530-fb67543be829",
+        "answers": 2
+      },
+      {
+        "domain": "whizi.io",
+        "entity_id": "d65ef584-b0d4-4fd1-97e3-c67783ad62fb",
+        "answers": 2
+      },
+      {
+        "domain": "lindy.ai",
+        "entity_id": "d65ef584-b0d4-4fd1-97e3-c67783ad62fb",
+        "answers": 2
+      },
+      {
+        "domain": "simular.ai",
+        "entity_id": "c27601bb-c152-4ebc-84ae-087c7e5bdd26",
+        "answers": 2
+      },
+      {
+        "domain": "simular.ai",
+        "entity_id": "95ce825d-f0c6-490a-83f6-42218f5f32ab",
+        "answers": 2
+      },
+      {
+        "domain": "my-blog.org",
+        "entity_id": "38e4e4a2-af1d-436f-a155-85d91975166f",
+        "answers": 2
+      },
+      {
+        "domain": "skywork.ai",
+        "entity_id": "03c36aef-08c0-434b-b6af-a6be6833f28f",
+        "answers": 2
+      },
+      {
+        "domain": "whizi.io",
+        "entity_id": "03c36aef-08c0-434b-b6af-a6be6833f28f",
+        "answers": 2
+      },
+      {
+        "domain": "whizi.io",
+        "entity_id": "1a5fd2e4-8dd9-4936-bec0-99e4211b9f8d",
+        "answers": 2
+      },
+      {
+        "domain": "blog.naver.com",
+        "entity_id": "339709bc-a577-43c6-8758-ba3cb16b01ec",
+        "answers": 2
+      },
+      {
+        "domain": "skywork.ai",
+        "entity_id": "3d9f855d-5d7a-44c4-83cf-39b4f9c03855",
+        "answers": 2
+      },
+      {
+        "domain": "whizi.io",
+        "entity_id": "e744cc4e-5b78-406b-a1d3-23bbb6d07ab8",
+        "answers": 1
+      },
+      {
+        "domain": "kimi.ai",
+        "entity_id": "e1a56342-3e1c-455e-a72a-4df53d5d343e",
+        "answers": 1
+      },
+      {
+        "domain": "help.openai.com",
+        "entity_id": "e1a56342-3e1c-455e-a72a-4df53d5d343e",
+        "answers": 1
+      },
+      {
+        "domain": "help.openai.com",
+        "entity_id": "c27601bb-c152-4ebc-84ae-087c7e5bdd26",
+        "answers": 1
+      },
+      {
+        "domain": "whizi.io",
+        "entity_id": "3d9f855d-5d7a-44c4-83cf-39b4f9c03855",
+        "answers": 1
+      },
+      {
+        "domain": "manus.im",
+        "entity_id": "1a5fd2e4-8dd9-4936-bec0-99e4211b9f8d",
+        "answers": 1
+      },
+      {
+        "domain": "help.openai.com",
+        "entity_id": "b943b32b-fa59-43ff-a72e-3c775b067705",
+        "answers": 1
+      },
+      {
+        "domain": "manus.im",
+        "entity_id": "e1a56342-3e1c-455e-a72a-4df53d5d343e",
+        "answers": 1
+      },
+      {
+        "domain": "my-blog.org",
+        "entity_id": "5b011777-e3c5-4da6-95d8-7cdbf532e18a",
+        "answers": 1
+      },
+      {
+        "domain": "help.openai.com",
+        "entity_id": "5b011777-e3c5-4da6-95d8-7cdbf532e18a",
+        "answers": 1
+      },
+      {
+        "domain": "offloop.org",
+        "entity_id": "86c7e6b5-9030-4323-b11a-df7e2267d1d3",
+        "answers": 1
+      },
+      {
+        "domain": "offloop.org",
+        "entity_id": "95ce825d-f0c6-490a-83f6-42218f5f32ab",
+        "answers": 1
+      },
+      {
+        "domain": "offloop.org",
+        "entity_id": "bf7a281f-a72b-4bf1-a2e9-1d3eaa91cb51",
+        "answers": 1
+      },
+      {
+        "domain": "offloop.org",
+        "entity_id": "e1a56342-3e1c-455e-a72a-4df53d5d343e",
+        "answers": 1
+      },
+      {
+        "domain": "offloop.org",
+        "entity_id": "e744cc4e-5b78-406b-a1d3-23bbb6d07ab8",
+        "answers": 1
+      },
+      {
+        "domain": "whizi.io",
+        "entity_id": "e1a56342-3e1c-455e-a72a-4df53d5d343e",
+        "answers": 1
+      },
+      {
+        "domain": "help.openai.com",
+        "entity_id": "11263515-72e1-4e13-a19f-aa7036d6c115",
+        "answers": 1
+      },
+      {
+        "domain": "chatsmith.io",
+        "entity_id": "95ce825d-f0c6-490a-83f6-42218f5f32ab",
+        "answers": 1
+      },
+      {
+        "domain": "perplexity.ai",
+        "entity_id": "03c36aef-08c0-434b-b6af-a6be6833f28f",
+        "answers": 1
+      },
+      {
+        "domain": "perplexity.ai",
+        "entity_id": "809fb608-9c92-4cee-9647-8b0f6b03598b",
+        "answers": 1
+      },
+      {
+        "domain": "perplexity.ai",
+        "entity_id": "bf7a281f-a72b-4bf1-a2e9-1d3eaa91cb51",
+        "answers": 1
+      },
+      {
+        "domain": "chatsmith.io",
+        "entity_id": "11263515-72e1-4e13-a19f-aa7036d6c115",
+        "answers": 1
+      },
+      {
+        "domain": "portalai.co.kr",
+        "entity_id": "5b011777-e3c5-4da6-95d8-7cdbf532e18a",
+        "answers": 1
+      },
+      {
+        "domain": "portalai.co.kr",
+        "entity_id": "95ce825d-f0c6-490a-83f6-42218f5f32ab",
+        "answers": 1
+      },
+      {
+        "domain": "blog.naver.com",
+        "entity_id": "e1a56342-3e1c-455e-a72a-4df53d5d343e",
+        "answers": 1
+      },
+      {
+        "domain": "simular.ai",
+        "entity_id": "bffc32d9-a812-4a4c-8530-fb67543be829",
+        "answers": 1
+      },
+      {
+        "domain": "simular.ai",
+        "entity_id": "e1a56342-3e1c-455e-a72a-4df53d5d343e",
+        "answers": 1
+      },
+      {
+        "domain": "blog.naver.com",
+        "entity_id": "c27601bb-c152-4ebc-84ae-087c7e5bdd26",
+        "answers": 1
+      },
+      {
+        "domain": "kimi.ai",
+        "entity_id": "d65ef584-b0d4-4fd1-97e3-c67783ad62fb",
+        "answers": 1
+      },
+      {
+        "domain": "skywork.ai",
+        "entity_id": "11263515-72e1-4e13-a19f-aa7036d6c115",
+        "answers": 1
+      },
+      {
+        "domain": "skywork.ai",
+        "entity_id": "339709bc-a577-43c6-8758-ba3cb16b01ec",
+        "answers": 1
+      },
+      {
+        "domain": "skywork.ai",
+        "entity_id": "86c7e6b5-9030-4323-b11a-df7e2267d1d3",
+        "answers": 1
+      },
+      {
+        "domain": "skywork.ai",
+        "entity_id": "95ce825d-f0c6-490a-83f6-42218f5f32ab",
+        "answers": 1
+      },
+      {
+        "domain": "skywork.ai",
+        "entity_id": "bf7a281f-a72b-4bf1-a2e9-1d3eaa91cb51",
+        "answers": 1
+      },
+      {
+        "domain": "skywork.ai",
+        "entity_id": "bffc32d9-a812-4a4c-8530-fb67543be829",
+        "answers": 1
+      },
+      {
+        "domain": "skywork.ai",
+        "entity_id": "e744cc4e-5b78-406b-a1d3-23bbb6d07ab8",
+        "answers": 1
+      },
+      {
+        "domain": "slack.com",
+        "entity_id": "488b2f8b-4a41-4794-8859-c650ca363085",
+        "answers": 1
+      },
+      {
+        "domain": "slack.com",
+        "entity_id": "809fb608-9c92-4cee-9647-8b0f6b03598b",
+        "answers": 1
+      },
+      {
+        "domain": "blog.naver.com",
+        "entity_id": "86c7e6b5-9030-4323-b11a-df7e2267d1d3",
+        "answers": 1
+      },
+      {
+        "domain": "slack.com",
+        "entity_id": "b943b32b-fa59-43ff-a72e-3c775b067705",
+        "answers": 1
+      },
+      {
+        "domain": "slack.com",
+        "entity_id": "bffc32d9-a812-4a4c-8530-fb67543be829",
+        "answers": 1
+      },
+      {
+        "domain": "slack.com",
+        "entity_id": "c7233667-d3e2-480f-a0e8-ae2a4dcc900c",
+        "answers": 1
+      },
+      {
+        "domain": "slack.com",
+        "entity_id": "e1a56342-3e1c-455e-a72a-4df53d5d343e",
+        "answers": 1
+      },
+      {
+        "domain": "blog.naver.com",
+        "entity_id": "1d2f5e99-35cd-4fe4-962c-4e3427ca89b1",
+        "answers": 1
+      },
+      {
+        "domain": "tools.ailearn.space",
+        "entity_id": "5b011777-e3c5-4da6-95d8-7cdbf532e18a",
+        "answers": 1
+      },
+      {
+        "domain": "tools.ailearn.space",
+        "entity_id": "95ce825d-f0c6-490a-83f6-42218f5f32ab",
+        "answers": 1
+      },
+      {
+        "domain": "blog.naver.com",
+        "entity_id": "488b2f8b-4a41-4794-8859-c650ca363085",
+        "answers": 1
+      },
+      {
+        "domain": "kimi.ai",
+        "entity_id": "03c36aef-08c0-434b-b6af-a6be6833f28f",
+        "answers": 1
+      },
+      {
+        "domain": "kimi.ai",
+        "entity_id": "1a5fd2e4-8dd9-4936-bec0-99e4211b9f8d",
+        "answers": 1
+      },
+      {
+        "domain": "kimi.ai",
+        "entity_id": "488b2f8b-4a41-4794-8859-c650ca363085",
+        "answers": 1
+      },
+      {
+        "domain": "kimi.ai",
+        "entity_id": "95ce825d-f0c6-490a-83f6-42218f5f32ab",
+        "answers": 1
+      },
+      {
+        "domain": "kimi.ai",
+        "entity_id": "b943b32b-fa59-43ff-a72e-3c775b067705",
+        "answers": 1
+      },
+      {
+        "domain": "kimi.ai",
+        "entity_id": "c27601bb-c152-4ebc-84ae-087c7e5bdd26",
+        "answers": 1
+      },
+      {
+        "domain": "kimi.ai",
+        "entity_id": "c7233667-d3e2-480f-a0e8-ae2a4dcc900c",
+        "answers": 1
+      }
+    ]
+  }
+}

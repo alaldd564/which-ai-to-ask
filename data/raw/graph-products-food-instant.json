@@ -1,0 +1,3378 @@
+{
+  "meta": {
+    "api_version": "v2",
+    "language": "ko",
+    "scope": "national",
+    "region_id": null,
+    "methodology_version": "7.2",
+    "week_start": "2026-12-20",
+    "measured_at": null,
+    "generated_at": "2026-12-21T14:56:12.048Z"
+  },
+  "category": {
+    "key": "products-food-instant",
+    "name_ko": "라면 및 간편식",
+    "name_en": "Instant Noodles & Ready Meals",
+    "level": 3,
+    "geo_mode": null
+  },
+  "window": {
+    "from_week": "2026-11-29",
+    "to_week": "2026-12-20",
+    "weeks": 4
+  },
+  "nodes": [
+    {
+      "id": "2513eb23-c109-4abb-b959-1a336b721d1c",
+      "slug": "농심-신라면",
+      "name": "농심 신라면",
+      "rank": 1,
+      "answers": 38
+    },
+    {
+      "id": "fb23615b-0ffa-4c64-92f0-a4e2890b5804",
+      "slug": "불닭볶음면",
+      "name": "불닭볶음면",
+      "rank": 2,
+      "answers": 42
+    },
+    {
+      "id": "fa99df3e-1930-4d28-87a3-508a3d054b29",
+      "slug": "노브랜드",
+      "name": "노브랜드",
+      "rank": 3,
+      "answers": 31
+    },
+    {
+      "id": "d1de9c49-c6d0-46ef-9a55-003bc66c473f",
+      "slug": "햇반",
+      "name": "햇반",
+      "rank": 4,
+      "answers": 22
+    },
+    {
+      "id": "d7327e62-7005-4118-85d0-e511bb8df4b4",
+      "slug": "오뚜기밥",
+      "name": "오뚜기밥",
+      "rank": 5,
+      "answers": 30
+    },
+    {
+      "id": "c3fad8e1-0f46-46f3-b20e-f41173c7c243",
+      "slug": "cj제일제당",
+      "name": "CJ제일제당",
+      "rank": 6,
+      "answers": 23
+    },
+    {
+      "id": "3c641b27-5918-4f6a-8fee-54f319c906d6",
+      "slug": "gs25",
+      "name": "GS25",
+      "rank": 7,
+      "answers": 21
+    },
+    {
+      "id": "5302a7cb-7f3e-491b-ab8d-3a890cbc2adf",
+      "slug": "팔도-틈새라면-빨계떡",
+      "name": "팔도 틈새라면 빨계떡",
+      "rank": 8,
+      "answers": 19
+    },
+    {
+      "id": "7a38800c-36d8-4ec1-8caf-b9da97396d23",
+      "slug": "신라면-더-레드",
+      "name": "신라면 더 레드",
+      "rank": 9,
+      "answers": 19
+    },
+    {
+      "id": "b6a01197-a567-4315-8679-bc81aec7f5c9",
+      "slug": "짜파게티",
+      "name": "짜파게티",
+      "rank": 10,
+      "answers": 20
+    },
+    {
+      "id": "5e1235d9-c1a6-4876-ba96-5fb9866d87dd",
+      "slug": "세븐일레븐",
+      "name": "세븐일레븐",
+      "rank": 11,
+      "answers": 20
+    },
+    {
+      "id": "61005d0b-a8de-464f-aae9-7caca5030709",
+      "slug": "cu",
+      "name": "CU",
+      "rank": 12,
+      "answers": 20
+    },
+    {
+      "id": "7c7d0fd0-87b5-41fb-91ea-ae41cc165e31",
+      "slug": "하림-식품-기업",
+      "name": "하림 (식품 기업)",
+      "rank": 13,
+      "answers": 23
+    },
+    {
+      "id": "e5a7dd46-573b-4dfb-8810-f93011a29c29",
+      "slug": "농심-신라면-건면",
+      "name": "농심 신라면 건면",
+      "rank": 14,
+      "answers": 16
+    },
+    {
+      "id": "a6b0239c-ed19-4ca1-a5c1-88ae60de23a5",
+      "slug": "까르보불닭",
+      "name": "까르보불닭",
+      "rank": 15,
+      "answers": 17
+    },
+    {
+      "id": "bac7a4c8-fe3f-4d56-b7ec-c808182c4ab9",
+      "slug": "cj-고메",
+      "name": "CJ 고메",
+      "rank": 16,
+      "answers": 14
+    },
+    {
+      "id": "531dbecb-f129-4ffc-97b2-86cd22005302",
+      "slug": "오뚜기-컵누들-매콤한맛",
+      "name": "오뚜기 컵누들 매콤한맛",
+      "rank": 17,
+      "answers": 14
+    },
+    {
+      "id": "871ca9b2-0e93-44a0-a11e-4e7bc4fc5eed",
+      "slug": "오뚜기",
+      "name": "오뚜기",
+      "rank": 18,
+      "answers": 17
+    },
+    {
+      "id": "771d1714-db0b-4cfe-a2c3-46c91e13d139",
+      "slug": "오뚜기-컵누들",
+      "name": "오뚜기 컵누들",
+      "rank": 19,
+      "answers": 13
+    },
+    {
+      "id": "bbcd276a-8359-49fc-bfea-06afa55af50f",
+      "slug": "사세",
+      "name": "사세",
+      "rank": 20,
+      "answers": 10
+    },
+    {
+      "id": "c32aa4e6-e624-4b00-84c0-71b2b23f6088",
+      "slug": "혜자로운-집밥-시리즈",
+      "name": "혜자로운 집밥 시리즈",
+      "rank": 21,
+      "answers": 12
+    },
+    {
+      "id": "cb2d9777-3a51-4586-a289-a5ef7484ac6a",
+      "slug": "혜자로운-집밥-한상가득-도시락",
+      "name": "혜자로운 집밥 한상가득 도시락",
+      "rank": 22,
+      "answers": 8
+    },
+    {
+      "id": "b03d0583-1b3a-4d22-80bc-7bdc45084d50",
+      "slug": "오뚜기-진라면",
+      "name": "오뚜기 진라면",
+      "rank": 23,
+      "answers": 12
+    },
+    {
+      "id": "1abbb0bc-8043-4ecf-98d9-f4d0ea14659f",
+      "slug": "쿠팡-곰곰",
+      "name": "쿠팡 곰곰",
+      "rank": 24,
+      "answers": 12
+    },
+    {
+      "id": "a6edf507-1134-4d77-9dab-6934d0d579b8",
+      "slug": "진라면-매운맛",
+      "name": "진라면 매운맛",
+      "rank": 25,
+      "answers": 13
+    },
+    {
+      "id": "9cb72064-5510-4b72-8957-ade898b7e7a0",
+      "slug": "오뚜기-열라면",
+      "name": "오뚜기 열라면",
+      "rank": 26,
+      "answers": 11
+    },
+    {
+      "id": "27afa4bf-d278-4ce2-a7e1-c1c4eb28ec11",
+      "slug": "틈새라면",
+      "name": "틈새라면",
+      "rank": 27,
+      "answers": 10
+    },
+    {
+      "id": "57f9c533-9ed7-4a09-835b-37bf2b470839",
+      "slug": "이마트24",
+      "name": "이마트24",
+      "rank": 28,
+      "answers": 8
+    },
+    {
+      "id": "7df7fad8-4dc0-45ff-9a84-efe912e2aabe",
+      "slug": "cj-비비고-왕교자",
+      "name": "CJ 비비고 왕교자",
+      "rank": 29,
+      "answers": 13
+    },
+    {
+      "id": "842adde0-723d-44b1-9285-98250f924939",
+      "slug": "cj-햇반",
+      "name": "CJ 햇반",
+      "rank": 30,
+      "answers": 10
+    },
+    {
+      "id": "aa3be944-95dd-4912-8435-bf401356b124",
+      "slug": "오뚜기-컵밥-시리즈",
+      "name": "오뚜기 컵밥 시리즈",
+      "rank": 31,
+      "answers": 8
+    },
+    {
+      "id": "b3a7bec0-fa77-4df4-b127-934616a9cd1b",
+      "slug": "세븐일레븐-한도초과-바싹불고기-함박-도시락",
+      "name": "세븐일레븐 한도초과 바싹불고기&함박 도시락",
+      "rank": 32,
+      "answers": 8
+    },
+    {
+      "id": "9d9ec5b8-a01f-4e25-bba7-82b18112697e",
+      "slug": "열라면",
+      "name": "열라면",
+      "rank": 33,
+      "answers": 10
+    },
+    {
+      "id": "3ef03bac-7028-4fad-ad7b-0594230539af",
+      "slug": "오뚜기-3분-카레",
+      "name": "오뚜기 3분 카레",
+      "rank": 34,
+      "answers": 9
+    },
+    {
+      "id": "cceea15f-f90c-4556-b461-312fcf7437c5",
+      "slug": "오뚜기-가뿐한끼-곤누들-비빔국수",
+      "name": "오뚜기 가뿐한끼 곤누들 비빔국수",
+      "rank": 35,
+      "answers": 7
+    },
+    {
+      "id": "6091c90f-3a25-48e8-9aea-d1d979ae0274",
+      "slug": "농심-누들핏-시리즈",
+      "name": "농심 누들핏 시리즈",
+      "rank": 36,
+      "answers": 6
+    },
+    {
+      "id": "9ee873c9-b2bf-4ab1-962d-d5d4e32fdda8",
+      "slug": "풀무원",
+      "name": "풀무원",
+      "rank": 37,
+      "answers": 11
+    },
+    {
+      "id": "4ec3d643-ba4b-441c-bd07-00e36b2db83f",
+      "slug": "비비고",
+      "name": "비비고",
+      "rank": 38,
+      "answers": 12
+    },
+    {
+      "id": "7e2e777e-2147-4a6b-8c5e-a8461d0161fe",
+      "slug": "오프라이스-한촌-정통설렁탕",
+      "name": "오프라이스 한촌 정통설렁탕",
+      "rank": 39,
+      "answers": 7
+    },
+    {
+      "id": "4abbe09e-0a79-4a67-b6a0-02d6e2475749",
+      "slug": "오꾸밥-구운-주먹밥-12봉-6가지-맛",
+      "name": "오꾸밥 구운 주먹밥 12봉(6가지 맛)",
+      "rank": 40,
+      "answers": 5
+    },
+    {
+      "id": "599c8b63-b011-444a-8b84-1f4dc786ceca",
+      "slug": "너구리",
+      "name": "너구리",
+      "rank": 41,
+      "answers": 9
+    },
+    {
+      "id": "af991f92-edee-4182-a620-67700ae416e3",
+      "slug": "컵누들-열라면",
+      "name": "컵누들 열라면",
+      "rank": 42,
+      "answers": 4
+    },
+    {
+      "id": "d47e0f68-d008-4a08-9a38-948cda0a547c",
+      "slug": "덕연이-딸-김치제육-도시락",
+      "name": "덕연이 딸 김치제육 도시락",
+      "rank": 43,
+      "answers": 4
+    },
+    {
+      "id": "9a3cf996-f99f-45e6-be0f-c66e853f2a67",
+      "slug": "풀무원-생면식감-순한맛",
+      "name": "풀무원 생면식감 순한맛",
+      "rank": 44,
+      "answers": 6
+    },
+    {
+      "id": "d15dd5b1-f04b-47cb-8d61-f1440a56be76",
+      "slug": "쉐푸드",
+      "name": "쉐푸드",
+      "rank": 45,
+      "answers": 3
+    },
+    {
+      "id": "2215380e-19a6-486b-9dbe-4b7b06a1dda8",
+      "slug": "풀무원-생면식감-매운맛",
+      "name": "풀무원 생면식감 매운맛",
+      "rank": 46,
+      "answers": 8
+    },
+    {
+      "id": "50abf2b8-aa2e-484c-98db-e757795b18de",
+      "slug": "아름-염라대왕라면",
+      "name": "아름 염라대왕라면",
+      "rank": 47,
+      "answers": 5
+    },
+    {
+      "id": "0e75bdf8-6ec6-42cd-9135-9531c0c2d1fb",
+      "slug": "용사라면",
+      "name": "용사라면",
+      "rank": 48,
+      "answers": 4
+    },
+    {
+      "id": "9d86f35d-3f66-4130-b769-3605b7d16cbd",
+      "slug": "신라면-툼바",
+      "name": "신라면 툼바",
+      "rank": 49,
+      "answers": 11
+    },
+    {
+      "id": "038a2f51-b4da-4dea-923c-3eb189942336",
+      "slug": "동원f-b",
+      "name": "동원F&B",
+      "rank": 50,
+      "answers": 6
+    }
+  ],
+  "edges": [
+    {
+      "a": "2513eb23-c109-4abb-b959-1a336b721d1c",
+      "b": "fb23615b-0ffa-4c64-92f0-a4e2890b5804",
+      "answers": 30,
+      "questions": 2,
+      "surfaces": 8
+    },
+    {
+      "a": "2513eb23-c109-4abb-b959-1a336b721d1c",
+      "b": "b6a01197-a567-4315-8679-bc81aec7f5c9",
+      "answers": 20,
+      "questions": 1,
+      "surfaces": 8
+    },
+    {
+      "a": "5e1235d9-c1a6-4876-ba96-5fb9866d87dd",
+      "b": "61005d0b-a8de-464f-aae9-7caca5030709",
+      "answers": 20,
+      "questions": 2,
+      "surfaces": 7
+    },
+    {
+      "a": "3c641b27-5918-4f6a-8fee-54f319c906d6",
+      "b": "5e1235d9-c1a6-4876-ba96-5fb9866d87dd",
+      "answers": 19,
+      "questions": 2,
+      "surfaces": 7
+    },
+    {
+      "a": "3c641b27-5918-4f6a-8fee-54f319c906d6",
+      "b": "61005d0b-a8de-464f-aae9-7caca5030709",
+      "answers": 19,
+      "questions": 2,
+      "surfaces": 7
+    },
+    {
+      "a": "d1de9c49-c6d0-46ef-9a55-003bc66c473f",
+      "b": "d7327e62-7005-4118-85d0-e511bb8df4b4",
+      "answers": 16,
+      "questions": 3,
+      "surfaces": 6
+    },
+    {
+      "a": "7c7d0fd0-87b5-41fb-91ea-ae41cc165e31",
+      "b": "c3fad8e1-0f46-46f3-b20e-f41173c7c243",
+      "answers": 16,
+      "questions": 4,
+      "surfaces": 5
+    },
+    {
+      "a": "5302a7cb-7f3e-491b-ab8d-3a890cbc2adf",
+      "b": "7a38800c-36d8-4ec1-8caf-b9da97396d23",
+      "answers": 16,
+      "questions": 1,
+      "surfaces": 6
+    },
+    {
+      "a": "7c7d0fd0-87b5-41fb-91ea-ae41cc165e31",
+      "b": "fa99df3e-1930-4d28-87a3-508a3d054b29",
+      "answers": 15,
+      "questions": 2,
+      "surfaces": 5
+    },
+    {
+      "a": "7a38800c-36d8-4ec1-8caf-b9da97396d23",
+      "b": "fb23615b-0ffa-4c64-92f0-a4e2890b5804",
+      "answers": 15,
+      "questions": 2,
+      "surfaces": 7
+    },
+    {
+      "a": "5302a7cb-7f3e-491b-ab8d-3a890cbc2adf",
+      "b": "fb23615b-0ffa-4c64-92f0-a4e2890b5804",
+      "answers": 15,
+      "questions": 1,
+      "surfaces": 6
+    },
+    {
+      "a": "b6a01197-a567-4315-8679-bc81aec7f5c9",
+      "b": "fb23615b-0ffa-4c64-92f0-a4e2890b5804",
+      "answers": 15,
+      "questions": 1,
+      "surfaces": 6
+    },
+    {
+      "a": "871ca9b2-0e93-44a0-a11e-4e7bc4fc5eed",
+      "b": "c3fad8e1-0f46-46f3-b20e-f41173c7c243",
+      "answers": 15,
+      "questions": 5,
+      "surfaces": 5
+    },
+    {
+      "a": "c3fad8e1-0f46-46f3-b20e-f41173c7c243",
+      "b": "fa99df3e-1930-4d28-87a3-508a3d054b29",
+      "answers": 14,
+      "questions": 3,
+      "surfaces": 6
+    },
+    {
+      "a": "2513eb23-c109-4abb-b959-1a336b721d1c",
+      "b": "a6edf507-1134-4d77-9dab-6934d0d579b8",
+      "answers": 13,
+      "questions": 2,
+      "surfaces": 6
+    },
+    {
+      "a": "a6b0239c-ed19-4ca1-a5c1-88ae60de23a5",
+      "b": "fb23615b-0ffa-4c64-92f0-a4e2890b5804",
+      "answers": 13,
+      "questions": 2,
+      "surfaces": 5
+    },
+    {
+      "a": "bac7a4c8-fe3f-4d56-b7ec-c808182c4ab9",
+      "b": "fa99df3e-1930-4d28-87a3-508a3d054b29",
+      "answers": 13,
+      "questions": 2,
+      "surfaces": 5
+    },
+    {
+      "a": "bac7a4c8-fe3f-4d56-b7ec-c808182c4ab9",
+      "b": "c3fad8e1-0f46-46f3-b20e-f41173c7c243",
+      "answers": 12,
+      "questions": 2,
+      "surfaces": 5
+    },
+    {
+      "a": "7c7d0fd0-87b5-41fb-91ea-ae41cc165e31",
+      "b": "871ca9b2-0e93-44a0-a11e-4e7bc4fc5eed",
+      "answers": 12,
+      "questions": 4,
+      "surfaces": 5
+    },
+    {
+      "a": "3c641b27-5918-4f6a-8fee-54f319c906d6",
+      "b": "c32aa4e6-e624-4b00-84c0-71b2b23f6088",
+      "answers": 12,
+      "questions": 1,
+      "surfaces": 5
+    },
+    {
+      "a": "5302a7cb-7f3e-491b-ab8d-3a890cbc2adf",
+      "b": "a6b0239c-ed19-4ca1-a5c1-88ae60de23a5",
+      "answers": 12,
+      "questions": 1,
+      "surfaces": 4
+    },
+    {
+      "a": "5e1235d9-c1a6-4876-ba96-5fb9866d87dd",
+      "b": "c32aa4e6-e624-4b00-84c0-71b2b23f6088",
+      "answers": 12,
+      "questions": 1,
+      "surfaces": 5
+    },
+    {
+      "a": "7c7d0fd0-87b5-41fb-91ea-ae41cc165e31",
+      "b": "bac7a4c8-fe3f-4d56-b7ec-c808182c4ab9",
+      "answers": 12,
+      "questions": 2,
+      "surfaces": 4
+    },
+    {
+      "a": "61005d0b-a8de-464f-aae9-7caca5030709",
+      "b": "c32aa4e6-e624-4b00-84c0-71b2b23f6088",
+      "answers": 12,
+      "questions": 1,
+      "surfaces": 5
+    },
+    {
+      "a": "7a38800c-36d8-4ec1-8caf-b9da97396d23",
+      "b": "a6b0239c-ed19-4ca1-a5c1-88ae60de23a5",
+      "answers": 11,
+      "questions": 2,
+      "surfaces": 4
+    },
+    {
+      "a": "a6edf507-1134-4d77-9dab-6934d0d579b8",
+      "b": "fb23615b-0ffa-4c64-92f0-a4e2890b5804",
+      "answers": 11,
+      "questions": 2,
+      "surfaces": 6
+    },
+    {
+      "a": "b03d0583-1b3a-4d22-80bc-7bdc45084d50",
+      "b": "fb23615b-0ffa-4c64-92f0-a4e2890b5804",
+      "answers": 11,
+      "questions": 3,
+      "surfaces": 6
+    },
+    {
+      "a": "771d1714-db0b-4cfe-a2c3-46c91e13d139",
+      "b": "e5a7dd46-573b-4dfb-8810-f93011a29c29",
+      "answers": 9,
+      "questions": 1,
+      "surfaces": 3
+    },
+    {
+      "a": "9cb72064-5510-4b72-8957-ade898b7e7a0",
+      "b": "fb23615b-0ffa-4c64-92f0-a4e2890b5804",
+      "answers": 9,
+      "questions": 2,
+      "surfaces": 4
+    },
+    {
+      "a": "27afa4bf-d278-4ce2-a7e1-c1c4eb28ec11",
+      "b": "fb23615b-0ffa-4c64-92f0-a4e2890b5804",
+      "answers": 9,
+      "questions": 2,
+      "surfaces": 5
+    },
+    {
+      "a": "871ca9b2-0e93-44a0-a11e-4e7bc4fc5eed",
+      "b": "fa99df3e-1930-4d28-87a3-508a3d054b29",
+      "answers": 9,
+      "questions": 3,
+      "surfaces": 4
+    },
+    {
+      "a": "bbcd276a-8359-49fc-bfea-06afa55af50f",
+      "b": "fa99df3e-1930-4d28-87a3-508a3d054b29",
+      "answers": 9,
+      "questions": 1,
+      "surfaces": 3
+    },
+    {
+      "a": "4ec3d643-ba4b-441c-bd07-00e36b2db83f",
+      "b": "c3fad8e1-0f46-46f3-b20e-f41173c7c243",
+      "answers": 9,
+      "questions": 3,
+      "surfaces": 3
+    },
+    {
+      "a": "1abbb0bc-8043-4ecf-98d9-f4d0ea14659f",
+      "b": "c3fad8e1-0f46-46f3-b20e-f41173c7c243",
+      "answers": 9,
+      "questions": 4,
+      "surfaces": 3
+    },
+    {
+      "a": "7c7d0fd0-87b5-41fb-91ea-ae41cc165e31",
+      "b": "bbcd276a-8359-49fc-bfea-06afa55af50f",
+      "answers": 9,
+      "questions": 1,
+      "surfaces": 4
+    },
+    {
+      "a": "2513eb23-c109-4abb-b959-1a336b721d1c",
+      "b": "27afa4bf-d278-4ce2-a7e1-c1c4eb28ec11",
+      "answers": 9,
+      "questions": 2,
+      "surfaces": 5
+    },
+    {
+      "a": "842adde0-723d-44b1-9285-98250f924939",
+      "b": "d7327e62-7005-4118-85d0-e511bb8df4b4",
+      "answers": 9,
+      "questions": 1,
+      "surfaces": 5
+    },
+    {
+      "a": "2513eb23-c109-4abb-b959-1a336b721d1c",
+      "b": "9cb72064-5510-4b72-8957-ade898b7e7a0",
+      "answers": 9,
+      "questions": 2,
+      "surfaces": 5
+    },
+    {
+      "a": "9ee873c9-b2bf-4ab1-962d-d5d4e32fdda8",
+      "b": "fa99df3e-1930-4d28-87a3-508a3d054b29",
+      "answers": 9,
+      "questions": 2,
+      "surfaces": 6
+    },
+    {
+      "a": "2513eb23-c109-4abb-b959-1a336b721d1c",
+      "b": "b03d0583-1b3a-4d22-80bc-7bdc45084d50",
+      "answers": 9,
+      "questions": 1,
+      "surfaces": 4
+    },
+    {
+      "a": "9d9ec5b8-a01f-4e25-bba7-82b18112697e",
+      "b": "fb23615b-0ffa-4c64-92f0-a4e2890b5804",
+      "answers": 9,
+      "questions": 2,
+      "surfaces": 6
+    },
+    {
+      "a": "9ee873c9-b2bf-4ab1-962d-d5d4e32fdda8",
+      "b": "c3fad8e1-0f46-46f3-b20e-f41173c7c243",
+      "answers": 8,
+      "questions": 2,
+      "surfaces": 4
+    },
+    {
+      "a": "9d86f35d-3f66-4130-b769-3605b7d16cbd",
+      "b": "a6b0239c-ed19-4ca1-a5c1-88ae60de23a5",
+      "answers": 8,
+      "questions": 1,
+      "surfaces": 3
+    },
+    {
+      "a": "61005d0b-a8de-464f-aae9-7caca5030709",
+      "b": "b3a7bec0-fa77-4df4-b127-934616a9cd1b",
+      "answers": 8,
+      "questions": 1,
+      "surfaces": 5
+    },
+    {
+      "a": "4ec3d643-ba4b-441c-bd07-00e36b2db83f",
+      "b": "871ca9b2-0e93-44a0-a11e-4e7bc4fc5eed",
+      "answers": 8,
+      "questions": 3,
+      "surfaces": 3
+    },
+    {
+      "a": "5302a7cb-7f3e-491b-ab8d-3a890cbc2adf",
+      "b": "9d86f35d-3f66-4130-b769-3605b7d16cbd",
+      "answers": 8,
+      "questions": 1,
+      "surfaces": 3
+    },
+    {
+      "a": "c3fad8e1-0f46-46f3-b20e-f41173c7c243",
+      "b": "d1de9c49-c6d0-46ef-9a55-003bc66c473f",
+      "answers": 8,
+      "questions": 4,
+      "surfaces": 4
+    },
+    {
+      "a": "5e1235d9-c1a6-4876-ba96-5fb9866d87dd",
+      "b": "b3a7bec0-fa77-4df4-b127-934616a9cd1b",
+      "answers": 8,
+      "questions": 1,
+      "surfaces": 5
+    },
+    {
+      "a": "2215380e-19a6-486b-9dbe-4b7b06a1dda8",
+      "b": "e5a7dd46-573b-4dfb-8810-f93011a29c29",
+      "answers": 8,
+      "questions": 1,
+      "surfaces": 4
+    },
+    {
+      "a": "3c641b27-5918-4f6a-8fee-54f319c906d6",
+      "b": "57f9c533-9ed7-4a09-835b-37bf2b470839",
+      "answers": 8,
+      "questions": 1,
+      "surfaces": 5
+    },
+    {
+      "a": "2513eb23-c109-4abb-b959-1a336b721d1c",
+      "b": "7a38800c-36d8-4ec1-8caf-b9da97396d23",
+      "answers": 8,
+      "questions": 2,
+      "surfaces": 4
+    },
+    {
+      "a": "3c641b27-5918-4f6a-8fee-54f319c906d6",
+      "b": "b3a7bec0-fa77-4df4-b127-934616a9cd1b",
+      "answers": 8,
+      "questions": 1,
+      "surfaces": 5
+    },
+    {
+      "a": "7a38800c-36d8-4ec1-8caf-b9da97396d23",
+      "b": "9d86f35d-3f66-4130-b769-3605b7d16cbd",
+      "answers": 8,
+      "questions": 1,
+      "surfaces": 3
+    },
+    {
+      "a": "b03d0583-1b3a-4d22-80bc-7bdc45084d50",
+      "b": "b6a01197-a567-4315-8679-bc81aec7f5c9",
+      "answers": 8,
+      "questions": 1,
+      "surfaces": 3
+    },
+    {
+      "a": "1abbb0bc-8043-4ecf-98d9-f4d0ea14659f",
+      "b": "871ca9b2-0e93-44a0-a11e-4e7bc4fc5eed",
+      "answers": 7,
+      "questions": 4,
+      "surfaces": 3
+    },
+    {
+      "a": "599c8b63-b011-444a-8b84-1f4dc786ceca",
+      "b": "fb23615b-0ffa-4c64-92f0-a4e2890b5804",
+      "answers": 7,
+      "questions": 2,
+      "surfaces": 4
+    },
+    {
+      "a": "2513eb23-c109-4abb-b959-1a336b721d1c",
+      "b": "599c8b63-b011-444a-8b84-1f4dc786ceca",
+      "answers": 7,
+      "questions": 1,
+      "surfaces": 4
+    },
+    {
+      "a": "57f9c533-9ed7-4a09-835b-37bf2b470839",
+      "b": "61005d0b-a8de-464f-aae9-7caca5030709",
+      "answers": 7,
+      "questions": 1,
+      "surfaces": 4
+    },
+    {
+      "a": "d7327e62-7005-4118-85d0-e511bb8df4b4",
+      "b": "fa99df3e-1930-4d28-87a3-508a3d054b29",
+      "answers": 7,
+      "questions": 2,
+      "surfaces": 3
+    },
+    {
+      "a": "3c641b27-5918-4f6a-8fee-54f319c906d6",
+      "b": "cb2d9777-3a51-4586-a289-a5ef7484ac6a",
+      "answers": 7,
+      "questions": 1,
+      "surfaces": 3
+    },
+    {
+      "a": "57f9c533-9ed7-4a09-835b-37bf2b470839",
+      "b": "5e1235d9-c1a6-4876-ba96-5fb9866d87dd",
+      "answers": 7,
+      "questions": 1,
+      "surfaces": 4
+    },
+    {
+      "a": "7c7d0fd0-87b5-41fb-91ea-ae41cc165e31",
+      "b": "9ee873c9-b2bf-4ab1-962d-d5d4e32fdda8",
+      "answers": 7,
+      "questions": 2,
+      "surfaces": 5
+    },
+    {
+      "a": "1abbb0bc-8043-4ecf-98d9-f4d0ea14659f",
+      "b": "7c7d0fd0-87b5-41fb-91ea-ae41cc165e31",
+      "answers": 7,
+      "questions": 3,
+      "surfaces": 3
+    },
+    {
+      "a": "4ec3d643-ba4b-441c-bd07-00e36b2db83f",
+      "b": "fa99df3e-1930-4d28-87a3-508a3d054b29",
+      "answers": 7,
+      "questions": 2,
+      "surfaces": 4
+    },
+    {
+      "a": "1abbb0bc-8043-4ecf-98d9-f4d0ea14659f",
+      "b": "fa99df3e-1930-4d28-87a3-508a3d054b29",
+      "answers": 6,
+      "questions": 2,
+      "surfaces": 2
+    },
+    {
+      "a": "bbcd276a-8359-49fc-bfea-06afa55af50f",
+      "b": "c3fad8e1-0f46-46f3-b20e-f41173c7c243",
+      "answers": 6,
+      "questions": 1,
+      "surfaces": 4
+    },
+    {
+      "a": "61005d0b-a8de-464f-aae9-7caca5030709",
+      "b": "cb2d9777-3a51-4586-a289-a5ef7484ac6a",
+      "answers": 6,
+      "questions": 1,
+      "surfaces": 3
+    },
+    {
+      "a": "531dbecb-f129-4ffc-97b2-86cd22005302",
+      "b": "cceea15f-f90c-4556-b461-312fcf7437c5",
+      "answers": 6,
+      "questions": 1,
+      "surfaces": 3
+    },
+    {
+      "a": "531dbecb-f129-4ffc-97b2-86cd22005302",
+      "b": "e5a7dd46-573b-4dfb-8810-f93011a29c29",
+      "answers": 6,
+      "questions": 1,
+      "surfaces": 5
+    },
+    {
+      "a": "5e1235d9-c1a6-4876-ba96-5fb9866d87dd",
+      "b": "cb2d9777-3a51-4586-a289-a5ef7484ac6a",
+      "answers": 6,
+      "questions": 1,
+      "surfaces": 3
+    },
+    {
+      "a": "bac7a4c8-fe3f-4d56-b7ec-c808182c4ab9",
+      "b": "bbcd276a-8359-49fc-bfea-06afa55af50f",
+      "answers": 6,
+      "questions": 1,
+      "surfaces": 3
+    },
+    {
+      "a": "2513eb23-c109-4abb-b959-1a336b721d1c",
+      "b": "5302a7cb-7f3e-491b-ab8d-3a890cbc2adf",
+      "answers": 6,
+      "questions": 1,
+      "surfaces": 3
+    },
+    {
+      "a": "2513eb23-c109-4abb-b959-1a336b721d1c",
+      "b": "a6b0239c-ed19-4ca1-a5c1-88ae60de23a5",
+      "answers": 6,
+      "questions": 2,
+      "surfaces": 4
+    },
+    {
+      "a": "9ee873c9-b2bf-4ab1-962d-d5d4e32fdda8",
+      "b": "bac7a4c8-fe3f-4d56-b7ec-c808182c4ab9",
+      "answers": 6,
+      "questions": 2,
+      "surfaces": 4
+    },
+    {
+      "a": "9d86f35d-3f66-4130-b769-3605b7d16cbd",
+      "b": "fb23615b-0ffa-4c64-92f0-a4e2890b5804",
+      "answers": 6,
+      "questions": 1,
+      "surfaces": 3
+    },
+    {
+      "a": "d1de9c49-c6d0-46ef-9a55-003bc66c473f",
+      "b": "fa99df3e-1930-4d28-87a3-508a3d054b29",
+      "answers": 6,
+      "questions": 3,
+      "surfaces": 3
+    },
+    {
+      "a": "9a3cf996-f99f-45e6-be0f-c66e853f2a67",
+      "b": "e5a7dd46-573b-4dfb-8810-f93011a29c29",
+      "answers": 6,
+      "questions": 1,
+      "surfaces": 3
+    },
+    {
+      "a": "871ca9b2-0e93-44a0-a11e-4e7bc4fc5eed",
+      "b": "d1de9c49-c6d0-46ef-9a55-003bc66c473f",
+      "answers": 6,
+      "questions": 4,
+      "surfaces": 3
+    },
+    {
+      "a": "871ca9b2-0e93-44a0-a11e-4e7bc4fc5eed",
+      "b": "bac7a4c8-fe3f-4d56-b7ec-c808182c4ab9",
+      "answers": 6,
+      "questions": 2,
+      "surfaces": 3
+    },
+    {
+      "a": "871ca9b2-0e93-44a0-a11e-4e7bc4fc5eed",
+      "b": "9ee873c9-b2bf-4ab1-962d-d5d4e32fdda8",
+      "answers": 6,
+      "questions": 2,
+      "surfaces": 3
+    },
+    {
+      "a": "038a2f51-b4da-4dea-923c-3eb189942336",
+      "b": "c3fad8e1-0f46-46f3-b20e-f41173c7c243",
+      "answers": 6,
+      "questions": 2,
+      "surfaces": 2
+    },
+    {
+      "a": "c3fad8e1-0f46-46f3-b20e-f41173c7c243",
+      "b": "d7327e62-7005-4118-85d0-e511bb8df4b4",
+      "answers": 6,
+      "questions": 3,
+      "surfaces": 3
+    },
+    {
+      "a": "4ec3d643-ba4b-441c-bd07-00e36b2db83f",
+      "b": "7c7d0fd0-87b5-41fb-91ea-ae41cc165e31",
+      "answers": 6,
+      "questions": 3,
+      "surfaces": 3
+    },
+    {
+      "a": "4ec3d643-ba4b-441c-bd07-00e36b2db83f",
+      "b": "9ee873c9-b2bf-4ab1-962d-d5d4e32fdda8",
+      "answers": 6,
+      "questions": 2,
+      "surfaces": 3
+    },
+    {
+      "a": "2513eb23-c109-4abb-b959-1a336b721d1c",
+      "b": "50abf2b8-aa2e-484c-98db-e757795b18de",
+      "answers": 5,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "2513eb23-c109-4abb-b959-1a336b721d1c",
+      "b": "9d9ec5b8-a01f-4e25-bba7-82b18112697e",
+      "answers": 5,
+      "questions": 2,
+      "surfaces": 3
+    },
+    {
+      "a": "b3a7bec0-fa77-4df4-b127-934616a9cd1b",
+      "b": "c32aa4e6-e624-4b00-84c0-71b2b23f6088",
+      "answers": 5,
+      "questions": 1,
+      "surfaces": 4
+    },
+    {
+      "a": "1abbb0bc-8043-4ecf-98d9-f4d0ea14659f",
+      "b": "4ec3d643-ba4b-441c-bd07-00e36b2db83f",
+      "answers": 5,
+      "questions": 2,
+      "surfaces": 1
+    },
+    {
+      "a": "4ec3d643-ba4b-441c-bd07-00e36b2db83f",
+      "b": "bac7a4c8-fe3f-4d56-b7ec-c808182c4ab9",
+      "answers": 5,
+      "questions": 2,
+      "surfaces": 3
+    },
+    {
+      "a": "7a38800c-36d8-4ec1-8caf-b9da97396d23",
+      "b": "9d9ec5b8-a01f-4e25-bba7-82b18112697e",
+      "answers": 5,
+      "questions": 1,
+      "surfaces": 4
+    },
+    {
+      "a": "1abbb0bc-8043-4ecf-98d9-f4d0ea14659f",
+      "b": "bac7a4c8-fe3f-4d56-b7ec-c808182c4ab9",
+      "answers": 5,
+      "questions": 2,
+      "surfaces": 2
+    },
+    {
+      "a": "038a2f51-b4da-4dea-923c-3eb189942336",
+      "b": "7c7d0fd0-87b5-41fb-91ea-ae41cc165e31",
+      "answers": 5,
+      "questions": 2,
+      "surfaces": 2
+    },
+    {
+      "a": "57f9c533-9ed7-4a09-835b-37bf2b470839",
+      "b": "b3a7bec0-fa77-4df4-b127-934616a9cd1b",
+      "answers": 5,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "599c8b63-b011-444a-8b84-1f4dc786ceca",
+      "b": "b6a01197-a567-4315-8679-bc81aec7f5c9",
+      "answers": 5,
+      "questions": 1,
+      "surfaces": 4
+    },
+    {
+      "a": "b3a7bec0-fa77-4df4-b127-934616a9cd1b",
+      "b": "cb2d9777-3a51-4586-a289-a5ef7484ac6a",
+      "answers": 5,
+      "questions": 1,
+      "surfaces": 3
+    },
+    {
+      "a": "2215380e-19a6-486b-9dbe-4b7b06a1dda8",
+      "b": "9a3cf996-f99f-45e6-be0f-c66e853f2a67",
+      "answers": 5,
+      "questions": 1,
+      "surfaces": 3
+    },
+    {
+      "a": "5302a7cb-7f3e-491b-ab8d-3a890cbc2adf",
+      "b": "9d9ec5b8-a01f-4e25-bba7-82b18112697e",
+      "answers": 5,
+      "questions": 1,
+      "surfaces": 4
+    },
+    {
+      "a": "57f9c533-9ed7-4a09-835b-37bf2b470839",
+      "b": "cb2d9777-3a51-4586-a289-a5ef7484ac6a",
+      "answers": 5,
+      "questions": 1,
+      "surfaces": 3
+    },
+    {
+      "a": "871ca9b2-0e93-44a0-a11e-4e7bc4fc5eed",
+      "b": "d7327e62-7005-4118-85d0-e511bb8df4b4",
+      "answers": 5,
+      "questions": 3,
+      "surfaces": 2
+    },
+    {
+      "a": "5302a7cb-7f3e-491b-ab8d-3a890cbc2adf",
+      "b": "9cb72064-5510-4b72-8957-ade898b7e7a0",
+      "answers": 5,
+      "questions": 1,
+      "surfaces": 3
+    },
+    {
+      "a": "038a2f51-b4da-4dea-923c-3eb189942336",
+      "b": "871ca9b2-0e93-44a0-a11e-4e7bc4fc5eed",
+      "answers": 5,
+      "questions": 2,
+      "surfaces": 2
+    },
+    {
+      "a": "27afa4bf-d278-4ce2-a7e1-c1c4eb28ec11",
+      "b": "b6a01197-a567-4315-8679-bc81aec7f5c9",
+      "answers": 5,
+      "questions": 1,
+      "surfaces": 3
+    },
+    {
+      "a": "7a38800c-36d8-4ec1-8caf-b9da97396d23",
+      "b": "9cb72064-5510-4b72-8957-ade898b7e7a0",
+      "answers": 5,
+      "questions": 1,
+      "surfaces": 3
+    },
+    {
+      "a": "7c7d0fd0-87b5-41fb-91ea-ae41cc165e31",
+      "b": "d1de9c49-c6d0-46ef-9a55-003bc66c473f",
+      "answers": 5,
+      "questions": 2,
+      "surfaces": 2
+    },
+    {
+      "a": "9d9ec5b8-a01f-4e25-bba7-82b18112697e",
+      "b": "a6b0239c-ed19-4ca1-a5c1-88ae60de23a5",
+      "answers": 5,
+      "questions": 2,
+      "surfaces": 3
+    },
+    {
+      "a": "50abf2b8-aa2e-484c-98db-e757795b18de",
+      "b": "7a38800c-36d8-4ec1-8caf-b9da97396d23",
+      "answers": 4,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "6091c90f-3a25-48e8-9aea-d1d979ae0274",
+      "b": "e5a7dd46-573b-4dfb-8810-f93011a29c29",
+      "answers": 4,
+      "questions": 1,
+      "surfaces": 3
+    },
+    {
+      "a": "50abf2b8-aa2e-484c-98db-e757795b18de",
+      "b": "fb23615b-0ffa-4c64-92f0-a4e2890b5804",
+      "answers": 4,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "27afa4bf-d278-4ce2-a7e1-c1c4eb28ec11",
+      "b": "b03d0583-1b3a-4d22-80bc-7bdc45084d50",
+      "answers": 4,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "9cb72064-5510-4b72-8957-ade898b7e7a0",
+      "b": "a6b0239c-ed19-4ca1-a5c1-88ae60de23a5",
+      "answers": 4,
+      "questions": 2,
+      "surfaces": 2
+    },
+    {
+      "a": "27afa4bf-d278-4ce2-a7e1-c1c4eb28ec11",
+      "b": "7a38800c-36d8-4ec1-8caf-b9da97396d23",
+      "answers": 4,
+      "questions": 2,
+      "surfaces": 4
+    },
+    {
+      "a": "0e75bdf8-6ec6-42cd-9135-9531c0c2d1fb",
+      "b": "2513eb23-c109-4abb-b959-1a336b721d1c",
+      "answers": 4,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "9d9ec5b8-a01f-4e25-bba7-82b18112697e",
+      "b": "b6a01197-a567-4315-8679-bc81aec7f5c9",
+      "answers": 4,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "57f9c533-9ed7-4a09-835b-37bf2b470839",
+      "b": "c32aa4e6-e624-4b00-84c0-71b2b23f6088",
+      "answers": 4,
+      "questions": 1,
+      "surfaces": 3
+    },
+    {
+      "a": "2513eb23-c109-4abb-b959-1a336b721d1c",
+      "b": "aa3be944-95dd-4912-8435-bf401356b124",
+      "answers": 4,
+      "questions": 1,
+      "surfaces": 3
+    },
+    {
+      "a": "a6b0239c-ed19-4ca1-a5c1-88ae60de23a5",
+      "b": "b6a01197-a567-4315-8679-bc81aec7f5c9",
+      "answers": 4,
+      "questions": 1,
+      "surfaces": 3
+    },
+    {
+      "a": "2513eb23-c109-4abb-b959-1a336b721d1c",
+      "b": "7df7fad8-4dc0-45ff-9a84-efe912e2aabe",
+      "answers": 4,
+      "questions": 1,
+      "surfaces": 4
+    },
+    {
+      "a": "7e2e777e-2147-4a6b-8c5e-a8461d0161fe",
+      "b": "aa3be944-95dd-4912-8435-bf401356b124",
+      "answers": 4,
+      "questions": 3,
+      "surfaces": 1
+    },
+    {
+      "a": "7df7fad8-4dc0-45ff-9a84-efe912e2aabe",
+      "b": "fb23615b-0ffa-4c64-92f0-a4e2890b5804",
+      "answers": 4,
+      "questions": 2,
+      "surfaces": 4
+    },
+    {
+      "a": "7df7fad8-4dc0-45ff-9a84-efe912e2aabe",
+      "b": "d1de9c49-c6d0-46ef-9a55-003bc66c473f",
+      "answers": 4,
+      "questions": 2,
+      "surfaces": 3
+    },
+    {
+      "a": "7df7fad8-4dc0-45ff-9a84-efe912e2aabe",
+      "b": "b6a01197-a567-4315-8679-bc81aec7f5c9",
+      "answers": 4,
+      "questions": 1,
+      "surfaces": 4
+    },
+    {
+      "a": "aa3be944-95dd-4912-8435-bf401356b124",
+      "b": "b03d0583-1b3a-4d22-80bc-7bdc45084d50",
+      "answers": 4,
+      "questions": 1,
+      "surfaces": 3
+    },
+    {
+      "a": "aa3be944-95dd-4912-8435-bf401356b124",
+      "b": "b6a01197-a567-4315-8679-bc81aec7f5c9",
+      "answers": 4,
+      "questions": 1,
+      "surfaces": 3
+    },
+    {
+      "a": "7c7d0fd0-87b5-41fb-91ea-ae41cc165e31",
+      "b": "d7327e62-7005-4118-85d0-e511bb8df4b4",
+      "answers": 4,
+      "questions": 2,
+      "surfaces": 2
+    },
+    {
+      "a": "cceea15f-f90c-4556-b461-312fcf7437c5",
+      "b": "e5a7dd46-573b-4dfb-8810-f93011a29c29",
+      "answers": 4,
+      "questions": 1,
+      "surfaces": 4
+    },
+    {
+      "a": "2215380e-19a6-486b-9dbe-4b7b06a1dda8",
+      "b": "771d1714-db0b-4cfe-a2c3-46c91e13d139",
+      "answers": 4,
+      "questions": 1,
+      "surfaces": 3
+    },
+    {
+      "a": "7a38800c-36d8-4ec1-8caf-b9da97396d23",
+      "b": "a6edf507-1134-4d77-9dab-6934d0d579b8",
+      "answers": 4,
+      "questions": 1,
+      "surfaces": 3
+    },
+    {
+      "a": "771d1714-db0b-4cfe-a2c3-46c91e13d139",
+      "b": "9a3cf996-f99f-45e6-be0f-c66e853f2a67",
+      "answers": 4,
+      "questions": 1,
+      "surfaces": 3
+    },
+    {
+      "a": "1abbb0bc-8043-4ecf-98d9-f4d0ea14659f",
+      "b": "d7327e62-7005-4118-85d0-e511bb8df4b4",
+      "answers": 4,
+      "questions": 3,
+      "surfaces": 2
+    },
+    {
+      "a": "1abbb0bc-8043-4ecf-98d9-f4d0ea14659f",
+      "b": "d1de9c49-c6d0-46ef-9a55-003bc66c473f",
+      "answers": 4,
+      "questions": 3,
+      "surfaces": 2
+    },
+    {
+      "a": "1abbb0bc-8043-4ecf-98d9-f4d0ea14659f",
+      "b": "9ee873c9-b2bf-4ab1-962d-d5d4e32fdda8",
+      "answers": 4,
+      "questions": 2,
+      "surfaces": 1
+    },
+    {
+      "a": "50abf2b8-aa2e-484c-98db-e757795b18de",
+      "b": "5302a7cb-7f3e-491b-ab8d-3a890cbc2adf",
+      "answers": 4,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "27afa4bf-d278-4ce2-a7e1-c1c4eb28ec11",
+      "b": "aa3be944-95dd-4912-8435-bf401356b124",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "038a2f51-b4da-4dea-923c-3eb189942336",
+      "b": "d1de9c49-c6d0-46ef-9a55-003bc66c473f",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "038a2f51-b4da-4dea-923c-3eb189942336",
+      "b": "d7327e62-7005-4118-85d0-e511bb8df4b4",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "038a2f51-b4da-4dea-923c-3eb189942336",
+      "b": "fa99df3e-1930-4d28-87a3-508a3d054b29",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "0e75bdf8-6ec6-42cd-9135-9531c0c2d1fb",
+      "b": "27afa4bf-d278-4ce2-a7e1-c1c4eb28ec11",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "0e75bdf8-6ec6-42cd-9135-9531c0c2d1fb",
+      "b": "50abf2b8-aa2e-484c-98db-e757795b18de",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "0e75bdf8-6ec6-42cd-9135-9531c0c2d1fb",
+      "b": "9cb72064-5510-4b72-8957-ade898b7e7a0",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "0e75bdf8-6ec6-42cd-9135-9531c0c2d1fb",
+      "b": "fb23615b-0ffa-4c64-92f0-a4e2890b5804",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "2215380e-19a6-486b-9dbe-4b7b06a1dda8",
+      "b": "531dbecb-f129-4ffc-97b2-86cd22005302",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 3
+    },
+    {
+      "a": "2513eb23-c109-4abb-b959-1a336b721d1c",
+      "b": "7e2e777e-2147-4a6b-8c5e-a8461d0161fe",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "27afa4bf-d278-4ce2-a7e1-c1c4eb28ec11",
+      "b": "5302a7cb-7f3e-491b-ab8d-3a890cbc2adf",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "27afa4bf-d278-4ce2-a7e1-c1c4eb28ec11",
+      "b": "7e2e777e-2147-4a6b-8c5e-a8461d0161fe",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "3ef03bac-7028-4fad-ad7b-0594230539af",
+      "b": "871ca9b2-0e93-44a0-a11e-4e7bc4fc5eed",
+      "answers": 3,
+      "questions": 2,
+      "surfaces": 2
+    },
+    {
+      "a": "3ef03bac-7028-4fad-ad7b-0594230539af",
+      "b": "c3fad8e1-0f46-46f3-b20e-f41173c7c243",
+      "answers": 3,
+      "questions": 2,
+      "surfaces": 2
+    },
+    {
+      "a": "3ef03bac-7028-4fad-ad7b-0594230539af",
+      "b": "d1de9c49-c6d0-46ef-9a55-003bc66c473f",
+      "answers": 3,
+      "questions": 2,
+      "surfaces": 3
+    },
+    {
+      "a": "3ef03bac-7028-4fad-ad7b-0594230539af",
+      "b": "d7327e62-7005-4118-85d0-e511bb8df4b4",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 3
+    },
+    {
+      "a": "4abbe09e-0a79-4a67-b6a0-02d6e2475749",
+      "b": "7e2e777e-2147-4a6b-8c5e-a8461d0161fe",
+      "answers": 3,
+      "questions": 2,
+      "surfaces": 1
+    },
+    {
+      "a": "4ec3d643-ba4b-441c-bd07-00e36b2db83f",
+      "b": "d1de9c49-c6d0-46ef-9a55-003bc66c473f",
+      "answers": 3,
+      "questions": 2,
+      "surfaces": 1
+    },
+    {
+      "a": "4ec3d643-ba4b-441c-bd07-00e36b2db83f",
+      "b": "d7327e62-7005-4118-85d0-e511bb8df4b4",
+      "answers": 3,
+      "questions": 2,
+      "surfaces": 1
+    },
+    {
+      "a": "50abf2b8-aa2e-484c-98db-e757795b18de",
+      "b": "a6edf507-1134-4d77-9dab-6934d0d579b8",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "5302a7cb-7f3e-491b-ab8d-3a890cbc2adf",
+      "b": "a6edf507-1134-4d77-9dab-6934d0d579b8",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 3
+    },
+    {
+      "a": "531dbecb-f129-4ffc-97b2-86cd22005302",
+      "b": "6091c90f-3a25-48e8-9aea-d1d979ae0274",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "531dbecb-f129-4ffc-97b2-86cd22005302",
+      "b": "771d1714-db0b-4cfe-a2c3-46c91e13d139",
+      "answers": 3,
+      "questions": 2,
+      "surfaces": 2
+    },
+    {
+      "a": "531dbecb-f129-4ffc-97b2-86cd22005302",
+      "b": "af991f92-edee-4182-a620-67700ae416e3",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "6091c90f-3a25-48e8-9aea-d1d979ae0274",
+      "b": "771d1714-db0b-4cfe-a2c3-46c91e13d139",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 3
+    },
+    {
+      "a": "7df7fad8-4dc0-45ff-9a84-efe912e2aabe",
+      "b": "b03d0583-1b3a-4d22-80bc-7bdc45084d50",
+      "answers": 3,
+      "questions": 2,
+      "surfaces": 3
+    },
+    {
+      "a": "7df7fad8-4dc0-45ff-9a84-efe912e2aabe",
+      "b": "d7327e62-7005-4118-85d0-e511bb8df4b4",
+      "answers": 3,
+      "questions": 2,
+      "surfaces": 2
+    },
+    {
+      "a": "7e2e777e-2147-4a6b-8c5e-a8461d0161fe",
+      "b": "b03d0583-1b3a-4d22-80bc-7bdc45084d50",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "7e2e777e-2147-4a6b-8c5e-a8461d0161fe",
+      "b": "b6a01197-a567-4315-8679-bc81aec7f5c9",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "7e2e777e-2147-4a6b-8c5e-a8461d0161fe",
+      "b": "fb23615b-0ffa-4c64-92f0-a4e2890b5804",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "871ca9b2-0e93-44a0-a11e-4e7bc4fc5eed",
+      "b": "bbcd276a-8359-49fc-bfea-06afa55af50f",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "9cb72064-5510-4b72-8957-ade898b7e7a0",
+      "b": "9d86f35d-3f66-4130-b769-3605b7d16cbd",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "9cb72064-5510-4b72-8957-ade898b7e7a0",
+      "b": "a6edf507-1134-4d77-9dab-6934d0d579b8",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 3
+    },
+    {
+      "a": "9d86f35d-3f66-4130-b769-3605b7d16cbd",
+      "b": "9d9ec5b8-a01f-4e25-bba7-82b18112697e",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "9d9ec5b8-a01f-4e25-bba7-82b18112697e",
+      "b": "a6edf507-1134-4d77-9dab-6934d0d579b8",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "a6b0239c-ed19-4ca1-a5c1-88ae60de23a5",
+      "b": "a6edf507-1134-4d77-9dab-6934d0d579b8",
+      "answers": 3,
+      "questions": 2,
+      "surfaces": 3
+    },
+    {
+      "a": "a6b0239c-ed19-4ca1-a5c1-88ae60de23a5",
+      "b": "b03d0583-1b3a-4d22-80bc-7bdc45084d50",
+      "answers": 3,
+      "questions": 2,
+      "surfaces": 3
+    },
+    {
+      "a": "a6edf507-1134-4d77-9dab-6934d0d579b8",
+      "b": "b6a01197-a567-4315-8679-bc81aec7f5c9",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "aa3be944-95dd-4912-8435-bf401356b124",
+      "b": "fb23615b-0ffa-4c64-92f0-a4e2890b5804",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "cb2d9777-3a51-4586-a289-a5ef7484ac6a",
+      "b": "d47e0f68-d008-4a08-9a38-948cda0a547c",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "d15dd5b1-f04b-47cb-8d61-f1440a56be76",
+      "b": "fa99df3e-1930-4d28-87a3-508a3d054b29",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "9d9ec5b8-a01f-4e25-bba7-82b18112697e",
+      "b": "b03d0583-1b3a-4d22-80bc-7bdc45084d50",
+      "answers": 2,
+      "questions": 2,
+      "surfaces": 2
+    },
+    {
+      "a": "50abf2b8-aa2e-484c-98db-e757795b18de",
+      "b": "9cb72064-5510-4b72-8957-ade898b7e7a0",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "3ef03bac-7028-4fad-ad7b-0594230539af",
+      "b": "4ec3d643-ba4b-441c-bd07-00e36b2db83f",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "2513eb23-c109-4abb-b959-1a336b721d1c",
+      "b": "d1de9c49-c6d0-46ef-9a55-003bc66c473f",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "9ee873c9-b2bf-4ab1-962d-d5d4e32fdda8",
+      "b": "bbcd276a-8359-49fc-bfea-06afa55af50f",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "2513eb23-c109-4abb-b959-1a336b721d1c",
+      "b": "c3fad8e1-0f46-46f3-b20e-f41173c7c243",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "4abbe09e-0a79-4a67-b6a0-02d6e2475749",
+      "b": "aa3be944-95dd-4912-8435-bf401356b124",
+      "answers": 2,
+      "questions": 2,
+      "surfaces": 1
+    },
+    {
+      "a": "c32aa4e6-e624-4b00-84c0-71b2b23f6088",
+      "b": "cb2d9777-3a51-4586-a289-a5ef7484ac6a",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "3ef03bac-7028-4fad-ad7b-0594230539af",
+      "b": "fb23615b-0ffa-4c64-92f0-a4e2890b5804",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "599c8b63-b011-444a-8b84-1f4dc786ceca",
+      "b": "7df7fad8-4dc0-45ff-9a84-efe912e2aabe",
+      "answers": 2,
+      "questions": 2,
+      "surfaces": 2
+    },
+    {
+      "a": "a6b0239c-ed19-4ca1-a5c1-88ae60de23a5",
+      "b": "aa3be944-95dd-4912-8435-bf401356b124",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "038a2f51-b4da-4dea-923c-3eb189942336",
+      "b": "bac7a4c8-fe3f-4d56-b7ec-c808182c4ab9",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "4ec3d643-ba4b-441c-bd07-00e36b2db83f",
+      "b": "7df7fad8-4dc0-45ff-9a84-efe912e2aabe",
+      "answers": 2,
+      "questions": 2,
+      "surfaces": 1
+    },
+    {
+      "a": "3ef03bac-7028-4fad-ad7b-0594230539af",
+      "b": "b03d0583-1b3a-4d22-80bc-7bdc45084d50",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "3c641b27-5918-4f6a-8fee-54f319c906d6",
+      "b": "d47e0f68-d008-4a08-9a38-948cda0a547c",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "842adde0-723d-44b1-9285-98250f924939",
+      "b": "fa99df3e-1930-4d28-87a3-508a3d054b29",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "3ef03bac-7028-4fad-ad7b-0594230539af",
+      "b": "9d86f35d-3f66-4130-b769-3605b7d16cbd",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "3ef03bac-7028-4fad-ad7b-0594230539af",
+      "b": "7df7fad8-4dc0-45ff-9a84-efe912e2aabe",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "2513eb23-c109-4abb-b959-1a336b721d1c",
+      "b": "61005d0b-a8de-464f-aae9-7caca5030709",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "2513eb23-c109-4abb-b959-1a336b721d1c",
+      "b": "5e1235d9-c1a6-4876-ba96-5fb9866d87dd",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "7df7fad8-4dc0-45ff-9a84-efe912e2aabe",
+      "b": "7e2e777e-2147-4a6b-8c5e-a8461d0161fe",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "0e75bdf8-6ec6-42cd-9135-9531c0c2d1fb",
+      "b": "a6edf507-1134-4d77-9dab-6934d0d579b8",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "7df7fad8-4dc0-45ff-9a84-efe912e2aabe",
+      "b": "871ca9b2-0e93-44a0-a11e-4e7bc4fc5eed",
+      "answers": 2,
+      "questions": 2,
+      "surfaces": 1
+    },
+    {
+      "a": "038a2f51-b4da-4dea-923c-3eb189942336",
+      "b": "1abbb0bc-8043-4ecf-98d9-f4d0ea14659f",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "af991f92-edee-4182-a620-67700ae416e3",
+      "b": "cceea15f-f90c-4556-b461-312fcf7437c5",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "af991f92-edee-4182-a620-67700ae416e3",
+      "b": "e5a7dd46-573b-4dfb-8810-f93011a29c29",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "27afa4bf-d278-4ce2-a7e1-c1c4eb28ec11",
+      "b": "a6edf507-1134-4d77-9dab-6934d0d579b8",
+      "answers": 2,
+      "questions": 2,
+      "surfaces": 2
+    },
+    {
+      "a": "27afa4bf-d278-4ce2-a7e1-c1c4eb28ec11",
+      "b": "a6b0239c-ed19-4ca1-a5c1-88ae60de23a5",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "b03d0583-1b3a-4d22-80bc-7bdc45084d50",
+      "b": "d1de9c49-c6d0-46ef-9a55-003bc66c473f",
+      "answers": 2,
+      "questions": 2,
+      "surfaces": 2
+    },
+    {
+      "a": "9a3cf996-f99f-45e6-be0f-c66e853f2a67",
+      "b": "cceea15f-f90c-4556-b461-312fcf7437c5",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "27afa4bf-d278-4ce2-a7e1-c1c4eb28ec11",
+      "b": "9d9ec5b8-a01f-4e25-bba7-82b18112697e",
+      "answers": 2,
+      "questions": 2,
+      "surfaces": 2
+    },
+    {
+      "a": "0e75bdf8-6ec6-42cd-9135-9531c0c2d1fb",
+      "b": "7a38800c-36d8-4ec1-8caf-b9da97396d23",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "2215380e-19a6-486b-9dbe-4b7b06a1dda8",
+      "b": "cceea15f-f90c-4556-b461-312fcf7437c5",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "27afa4bf-d278-4ce2-a7e1-c1c4eb28ec11",
+      "b": "9cb72064-5510-4b72-8957-ade898b7e7a0",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "b6a01197-a567-4315-8679-bc81aec7f5c9",
+      "b": "c3fad8e1-0f46-46f3-b20e-f41173c7c243",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "b6a01197-a567-4315-8679-bc81aec7f5c9",
+      "b": "d1de9c49-c6d0-46ef-9a55-003bc66c473f",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "61005d0b-a8de-464f-aae9-7caca5030709",
+      "b": "d47e0f68-d008-4a08-9a38-948cda0a547c",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "771d1714-db0b-4cfe-a2c3-46c91e13d139",
+      "b": "cceea15f-f90c-4556-b461-312fcf7437c5",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "7df7fad8-4dc0-45ff-9a84-efe912e2aabe",
+      "b": "a6b0239c-ed19-4ca1-a5c1-88ae60de23a5",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "1abbb0bc-8043-4ecf-98d9-f4d0ea14659f",
+      "b": "bbcd276a-8359-49fc-bfea-06afa55af50f",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "7df7fad8-4dc0-45ff-9a84-efe912e2aabe",
+      "b": "aa3be944-95dd-4912-8435-bf401356b124",
+      "answers": 2,
+      "questions": 2,
+      "surfaces": 2
+    },
+    {
+      "a": "531dbecb-f129-4ffc-97b2-86cd22005302",
+      "b": "9a3cf996-f99f-45e6-be0f-c66e853f2a67",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "61005d0b-a8de-464f-aae9-7caca5030709",
+      "b": "fb23615b-0ffa-4c64-92f0-a4e2890b5804",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "61005d0b-a8de-464f-aae9-7caca5030709",
+      "b": "b6a01197-a567-4315-8679-bc81aec7f5c9",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "0e75bdf8-6ec6-42cd-9135-9531c0c2d1fb",
+      "b": "5302a7cb-7f3e-491b-ab8d-3a890cbc2adf",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "599c8b63-b011-444a-8b84-1f4dc786ceca",
+      "b": "a6edf507-1134-4d77-9dab-6934d0d579b8",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "7df7fad8-4dc0-45ff-9a84-efe912e2aabe",
+      "b": "c3fad8e1-0f46-46f3-b20e-f41173c7c243",
+      "answers": 2,
+      "questions": 2,
+      "surfaces": 1
+    },
+    {
+      "a": "3ef03bac-7028-4fad-ad7b-0594230539af",
+      "b": "599c8b63-b011-444a-8b84-1f4dc786ceca",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "9d86f35d-3f66-4130-b769-3605b7d16cbd",
+      "b": "d7327e62-7005-4118-85d0-e511bb8df4b4",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "5e1235d9-c1a6-4876-ba96-5fb9866d87dd",
+      "b": "b03d0583-1b3a-4d22-80bc-7bdc45084d50",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "599c8b63-b011-444a-8b84-1f4dc786ceca",
+      "b": "9d9ec5b8-a01f-4e25-bba7-82b18112697e",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "5e1235d9-c1a6-4876-ba96-5fb9866d87dd",
+      "b": "b6a01197-a567-4315-8679-bc81aec7f5c9",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "61005d0b-a8de-464f-aae9-7caca5030709",
+      "b": "b03d0583-1b3a-4d22-80bc-7bdc45084d50",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "27afa4bf-d278-4ce2-a7e1-c1c4eb28ec11",
+      "b": "50abf2b8-aa2e-484c-98db-e757795b18de",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "5e1235d9-c1a6-4876-ba96-5fb9866d87dd",
+      "b": "d47e0f68-d008-4a08-9a38-948cda0a547c",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "5e1235d9-c1a6-4876-ba96-5fb9866d87dd",
+      "b": "fb23615b-0ffa-4c64-92f0-a4e2890b5804",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "1abbb0bc-8043-4ecf-98d9-f4d0ea14659f",
+      "b": "7df7fad8-4dc0-45ff-9a84-efe912e2aabe",
+      "answers": 2,
+      "questions": 2,
+      "surfaces": 1
+    },
+    {
+      "a": "6091c90f-3a25-48e8-9aea-d1d979ae0274",
+      "b": "cceea15f-f90c-4556-b461-312fcf7437c5",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    }
+  ],
+  "sources": {
+    "domains": [
+      {
+        "domain": "youtube.com",
+        "type": "social",
+        "answers": 146
+      },
+      {
+        "domain": "blog.naver.com",
+        "type": "portal",
+        "answers": 135
+      },
+      {
+        "domain": "v.daum.net",
+        "type": "portal",
+        "answers": 83
+      },
+      {
+        "domain": "m.blog.naver.com",
+        "type": "portal",
+        "answers": 81
+      },
+      {
+        "domain": "ddolmang.com",
+        "type": "other",
+        "answers": 72
+      },
+      {
+        "domain": "instagram.com",
+        "type": "social",
+        "answers": 40
+      },
+      {
+        "domain": "product.shopping.naver.com",
+        "type": "shopping",
+        "answers": 40
+      },
+      {
+        "domain": "news.jkn.co.kr",
+        "type": "media",
+        "answers": 31
+      },
+      {
+        "domain": "brikorea.com",
+        "type": "other",
+        "answers": 28
+      },
+      {
+        "domain": "consumer.go.kr",
+        "type": "public",
+        "answers": 25
+      },
+      {
+        "domain": "genrank.com",
+        "type": "other",
+        "answers": 25
+      },
+      {
+        "domain": "the-edit.co.kr",
+        "type": "other",
+        "answers": 25
+      },
+      {
+        "domain": "dtoday.co.kr",
+        "type": "other",
+        "answers": 24
+      },
+      {
+        "domain": "juleslog.tistory.com",
+        "type": "portal",
+        "answers": 24
+      },
+      {
+        "domain": "modutier.com",
+        "type": "other",
+        "answers": 24
+      }
+    ],
+    "entities": [
+      {
+        "id": "2513eb23-c109-4abb-b959-1a336b721d1c",
+        "slug": "농심-신라면",
+        "name": "농심 신라면",
+        "rank": 1
+      },
+      {
+        "id": "fb23615b-0ffa-4c64-92f0-a4e2890b5804",
+        "slug": "불닭볶음면",
+        "name": "불닭볶음면",
+        "rank": 2
+      },
+      {
+        "id": "fa99df3e-1930-4d28-87a3-508a3d054b29",
+        "slug": "노브랜드",
+        "name": "노브랜드",
+        "rank": 3
+      },
+      {
+        "id": "d1de9c49-c6d0-46ef-9a55-003bc66c473f",
+        "slug": "햇반",
+        "name": "햇반",
+        "rank": 4
+      },
+      {
+        "id": "d7327e62-7005-4118-85d0-e511bb8df4b4",
+        "slug": "오뚜기밥",
+        "name": "오뚜기밥",
+        "rank": 5
+      },
+      {
+        "id": "c3fad8e1-0f46-46f3-b20e-f41173c7c243",
+        "slug": "cj제일제당",
+        "name": "CJ제일제당",
+        "rank": 6
+      },
+      {
+        "id": "3c641b27-5918-4f6a-8fee-54f319c906d6",
+        "slug": "gs25",
+        "name": "GS25",
+        "rank": 7
+      },
+      {
+        "id": "5302a7cb-7f3e-491b-ab8d-3a890cbc2adf",
+        "slug": "팔도-틈새라면-빨계떡",
+        "name": "팔도 틈새라면 빨계떡",
+        "rank": 8
+      },
+      {
+        "id": "7a38800c-36d8-4ec1-8caf-b9da97396d23",
+        "slug": "신라면-더-레드",
+        "name": "신라면 더 레드",
+        "rank": 9
+      },
+      {
+        "id": "b6a01197-a567-4315-8679-bc81aec7f5c9",
+        "slug": "짜파게티",
+        "name": "짜파게티",
+        "rank": 10
+      },
+      {
+        "id": "5e1235d9-c1a6-4876-ba96-5fb9866d87dd",
+        "slug": "세븐일레븐",
+        "name": "세븐일레븐",
+        "rank": 11
+      },
+      {
+        "id": "61005d0b-a8de-464f-aae9-7caca5030709",
+        "slug": "cu",
+        "name": "CU",
+        "rank": 12
+      },
+      {
+        "id": "7c7d0fd0-87b5-41fb-91ea-ae41cc165e31",
+        "slug": "하림-식품-기업",
+        "name": "하림 (식품 기업)",
+        "rank": 13
+      },
+      {
+        "id": "e5a7dd46-573b-4dfb-8810-f93011a29c29",
+        "slug": "농심-신라면-건면",
+        "name": "농심 신라면 건면",
+        "rank": 14
+      },
+      {
+        "id": "a6b0239c-ed19-4ca1-a5c1-88ae60de23a5",
+        "slug": "까르보불닭",
+        "name": "까르보불닭",
+        "rank": 15
+      },
+      {
+        "id": "bac7a4c8-fe3f-4d56-b7ec-c808182c4ab9",
+        "slug": "cj-고메",
+        "name": "CJ 고메",
+        "rank": 16
+      },
+      {
+        "id": "531dbecb-f129-4ffc-97b2-86cd22005302",
+        "slug": "오뚜기-컵누들-매콤한맛",
+        "name": "오뚜기 컵누들 매콤한맛",
+        "rank": 17
+      },
+      {
+        "id": "871ca9b2-0e93-44a0-a11e-4e7bc4fc5eed",
+        "slug": "오뚜기",
+        "name": "오뚜기",
+        "rank": 18
+      },
+      {
+        "id": "771d1714-db0b-4cfe-a2c3-46c91e13d139",
+        "slug": "오뚜기-컵누들",
+        "name": "오뚜기 컵누들",
+        "rank": 19
+      },
+      {
+        "id": "bbcd276a-8359-49fc-bfea-06afa55af50f",
+        "slug": "사세",
+        "name": "사세",
+        "rank": 20
+      },
+      {
+        "id": "c32aa4e6-e624-4b00-84c0-71b2b23f6088",
+        "slug": "혜자로운-집밥-시리즈",
+        "name": "혜자로운 집밥 시리즈",
+        "rank": 21
+      },
+      {
+        "id": "cb2d9777-3a51-4586-a289-a5ef7484ac6a",
+        "slug": "혜자로운-집밥-한상가득-도시락",
+        "name": "혜자로운 집밥 한상가득 도시락",
+        "rank": 22
+      },
+      {
+        "id": "b03d0583-1b3a-4d22-80bc-7bdc45084d50",
+        "slug": "오뚜기-진라면",
+        "name": "오뚜기 진라면",
+        "rank": 23
+      },
+      {
+        "id": "1abbb0bc-8043-4ecf-98d9-f4d0ea14659f",
+        "slug": "쿠팡-곰곰",
+        "name": "쿠팡 곰곰",
+        "rank": 24
+      },
+      {
+        "id": "a6edf507-1134-4d77-9dab-6934d0d579b8",
+        "slug": "진라면-매운맛",
+        "name": "진라면 매운맛",
+        "rank": 25
+      },
+      {
+        "id": "9cb72064-5510-4b72-8957-ade898b7e7a0",
+        "slug": "오뚜기-열라면",
+        "name": "오뚜기 열라면",
+        "rank": 26
+      },
+      {
+        "id": "27afa4bf-d278-4ce2-a7e1-c1c4eb28ec11",
+        "slug": "틈새라면",
+        "name": "틈새라면",
+        "rank": 27
+      },
+      {
+        "id": "57f9c533-9ed7-4a09-835b-37bf2b470839",
+        "slug": "이마트24",
+        "name": "이마트24",
+        "rank": 28
+      },
+      {
+        "id": "7df7fad8-4dc0-45ff-9a84-efe912e2aabe",
+        "slug": "cj-비비고-왕교자",
+        "name": "CJ 비비고 왕교자",
+        "rank": 29
+      },
+      {
+        "id": "842adde0-723d-44b1-9285-98250f924939",
+        "slug": "cj-햇반",
+        "name": "CJ 햇반",
+        "rank": 30
+      }
+    ],
+    "links": [
+      {
+        "domain": "ddolmang.com",
+        "entity_id": "3c641b27-5918-4f6a-8fee-54f319c906d6",
+        "answers": 16
+      },
+      {
+        "domain": "ddolmang.com",
+        "entity_id": "61005d0b-a8de-464f-aae9-7caca5030709",
+        "answers": 16
+      },
+      {
+        "domain": "ddolmang.com",
+        "entity_id": "5e1235d9-c1a6-4876-ba96-5fb9866d87dd",
+        "answers": 16
+      },
+      {
+        "domain": "blog.naver.com",
+        "entity_id": "fa99df3e-1930-4d28-87a3-508a3d054b29",
+        "answers": 14
+      },
+      {
+        "domain": "youtube.com",
+        "entity_id": "c3fad8e1-0f46-46f3-b20e-f41173c7c243",
+        "answers": 13
+      },
+      {
+        "domain": "ddolmang.com",
+        "entity_id": "c32aa4e6-e624-4b00-84c0-71b2b23f6088",
+        "answers": 12
+      },
+      {
+        "domain": "blog.naver.com",
+        "entity_id": "d7327e62-7005-4118-85d0-e511bb8df4b4",
+        "answers": 11
+      },
+      {
+        "domain": "youtube.com",
+        "entity_id": "7c7d0fd0-87b5-41fb-91ea-ae41cc165e31",
+        "answers": 10
+      },
+      {
+        "domain": "blog.naver.com",
+        "entity_id": "2513eb23-c109-4abb-b959-1a336b721d1c",
+        "answers": 10
+      },
+      {
+        "domain": "youtube.com",
+        "entity_id": "1abbb0bc-8043-4ecf-98d9-f4d0ea14659f",
+        "answers": 9
+      },
+      {
+        "domain": "youtube.com",
+        "entity_id": "871ca9b2-0e93-44a0-a11e-4e7bc4fc5eed",
+        "answers": 9
+      },
+      {
+        "domain": "v.daum.net",
+        "entity_id": "fa99df3e-1930-4d28-87a3-508a3d054b29",
+        "answers": 9
+      },
+      {
+        "domain": "youtube.com",
+        "entity_id": "fb23615b-0ffa-4c64-92f0-a4e2890b5804",
+        "answers": 9
+      },
+      {
+        "domain": "youtube.com",
+        "entity_id": "fa99df3e-1930-4d28-87a3-508a3d054b29",
+        "answers": 9
+      },
+      {
+        "domain": "v.daum.net",
+        "entity_id": "3c641b27-5918-4f6a-8fee-54f319c906d6",
+        "answers": 8
+      },
+      {
+        "domain": "blog.naver.com",
+        "entity_id": "fb23615b-0ffa-4c64-92f0-a4e2890b5804",
+        "answers": 8
+      },
+      {
+        "domain": "product.shopping.naver.com",
+        "entity_id": "2513eb23-c109-4abb-b959-1a336b721d1c",
+        "answers": 8
+      },
+      {
+        "domain": "youtube.com",
+        "entity_id": "2513eb23-c109-4abb-b959-1a336b721d1c",
+        "answers": 7
+      },
+      {
+        "domain": "modutier.com",
+        "entity_id": "d7327e62-7005-4118-85d0-e511bb8df4b4",
+        "answers": 7
+      },
+      {
+        "domain": "blog.naver.com",
+        "entity_id": "d1de9c49-c6d0-46ef-9a55-003bc66c473f",
+        "answers": 7
+      },
+      {
+        "domain": "youtube.com",
+        "entity_id": "a6b0239c-ed19-4ca1-a5c1-88ae60de23a5",
+        "answers": 7
+      },
+      {
+        "domain": "ddolmang.com",
+        "entity_id": "57f9c533-9ed7-4a09-835b-37bf2b470839",
+        "answers": 7
+      },
+      {
+        "domain": "youtube.com",
+        "entity_id": "bac7a4c8-fe3f-4d56-b7ec-c808182c4ab9",
+        "answers": 7
+      },
+      {
+        "domain": "youtube.com",
+        "entity_id": "b6a01197-a567-4315-8679-bc81aec7f5c9",
+        "answers": 6
+      },
+      {
+        "domain": "m.blog.naver.com",
+        "entity_id": "fb23615b-0ffa-4c64-92f0-a4e2890b5804",
+        "answers": 6
+      },
+      {
+        "domain": "youtube.com",
+        "entity_id": "5302a7cb-7f3e-491b-ab8d-3a890cbc2adf",
+        "answers": 6
+      },
+      {
+        "domain": "v.daum.net",
+        "entity_id": "7c7d0fd0-87b5-41fb-91ea-ae41cc165e31",
+        "answers": 6
+      },
+      {
+        "domain": "v.daum.net",
+        "entity_id": "61005d0b-a8de-464f-aae9-7caca5030709",
+        "answers": 6
+      },
+      {
+        "domain": "consumer.go.kr",
+        "entity_id": "a6b0239c-ed19-4ca1-a5c1-88ae60de23a5",
+        "answers": 6
+      },
+      {
+        "domain": "v.daum.net",
+        "entity_id": "5e1235d9-c1a6-4876-ba96-5fb9866d87dd",
+        "answers": 6
+      },
+      {
+        "domain": "consumer.go.kr",
+        "entity_id": "7a38800c-36d8-4ec1-8caf-b9da97396d23",
+        "answers": 6
+      },
+      {
+        "domain": "consumer.go.kr",
+        "entity_id": "5302a7cb-7f3e-491b-ab8d-3a890cbc2adf",
+        "answers": 6
+      },
+      {
+        "domain": "youtube.com",
+        "entity_id": "7a38800c-36d8-4ec1-8caf-b9da97396d23",
+        "answers": 6
+      },
+      {
+        "domain": "brikorea.com",
+        "entity_id": "fb23615b-0ffa-4c64-92f0-a4e2890b5804",
+        "answers": 6
+      },
+      {
+        "domain": "youtube.com",
+        "entity_id": "e5a7dd46-573b-4dfb-8810-f93011a29c29",
+        "answers": 6
+      },
+      {
+        "domain": "blog.naver.com",
+        "entity_id": "842adde0-723d-44b1-9285-98250f924939",
+        "answers": 5
+      },
+      {
+        "domain": "v.daum.net",
+        "entity_id": "c3fad8e1-0f46-46f3-b20e-f41173c7c243",
+        "answers": 5
+      },
+      {
+        "domain": "v.daum.net",
+        "entity_id": "c32aa4e6-e624-4b00-84c0-71b2b23f6088",
+        "answers": 5
+      },
+      {
+        "domain": "m.blog.naver.com",
+        "entity_id": "771d1714-db0b-4cfe-a2c3-46c91e13d139",
+        "answers": 5
+      },
+      {
+        "domain": "v.daum.net",
+        "entity_id": "2513eb23-c109-4abb-b959-1a336b721d1c",
+        "answers": 5
+      },
+      {
+        "domain": "blog.naver.com",
+        "entity_id": "61005d0b-a8de-464f-aae9-7caca5030709",
+        "answers": 5
+      },
+      {
+        "domain": "product.shopping.naver.com",
+        "entity_id": "fb23615b-0ffa-4c64-92f0-a4e2890b5804",
+        "answers": 5
+      },
+      {
+        "domain": "brikorea.com",
+        "entity_id": "2513eb23-c109-4abb-b959-1a336b721d1c",
+        "answers": 5
+      },
+      {
+        "domain": "product.shopping.naver.com",
+        "entity_id": "a6edf507-1134-4d77-9dab-6934d0d579b8",
+        "answers": 5
+      },
+      {
+        "domain": "product.shopping.naver.com",
+        "entity_id": "531dbecb-f129-4ffc-97b2-86cd22005302",
+        "answers": 5
+      },
+      {
+        "domain": "blog.naver.com",
+        "entity_id": "3c641b27-5918-4f6a-8fee-54f319c906d6",
+        "answers": 5
+      },
+      {
+        "domain": "youtube.com",
+        "entity_id": "d7327e62-7005-4118-85d0-e511bb8df4b4",
+        "answers": 5
+      },
+      {
+        "domain": "instagram.com",
+        "entity_id": "e5a7dd46-573b-4dfb-8810-f93011a29c29",
+        "answers": 5
+      },
+      {
+        "domain": "modutier.com",
+        "entity_id": "d1de9c49-c6d0-46ef-9a55-003bc66c473f",
+        "answers": 5
+      },
+      {
+        "domain": "instagram.com",
+        "entity_id": "fb23615b-0ffa-4c64-92f0-a4e2890b5804",
+        "answers": 5
+      },
+      {
+        "domain": "juleslog.tistory.com",
+        "entity_id": "7c7d0fd0-87b5-41fb-91ea-ae41cc165e31",
+        "answers": 5
+      },
+      {
+        "domain": "m.blog.naver.com",
+        "entity_id": "fa99df3e-1930-4d28-87a3-508a3d054b29",
+        "answers": 5
+      },
+      {
+        "domain": "consumer.go.kr",
+        "entity_id": "fb23615b-0ffa-4c64-92f0-a4e2890b5804",
+        "answers": 5
+      },
+      {
+        "domain": "ddolmang.com",
+        "entity_id": "cb2d9777-3a51-4586-a289-a5ef7484ac6a",
+        "answers": 5
+      },
+      {
+        "domain": "juleslog.tistory.com",
+        "entity_id": "fa99df3e-1930-4d28-87a3-508a3d054b29",
+        "answers": 5
+      },
+      {
+        "domain": "blog.naver.com",
+        "entity_id": "5e1235d9-c1a6-4876-ba96-5fb9866d87dd",
+        "answers": 5
+      },
+      {
+        "domain": "youtube.com",
+        "entity_id": "d1de9c49-c6d0-46ef-9a55-003bc66c473f",
+        "answers": 5
+      },
+      {
+        "domain": "m.blog.naver.com",
+        "entity_id": "7df7fad8-4dc0-45ff-9a84-efe912e2aabe",
+        "answers": 5
+      },
+      {
+        "domain": "juleslog.tistory.com",
+        "entity_id": "bac7a4c8-fe3f-4d56-b7ec-c808182c4ab9",
+        "answers": 4
+      },
+      {
+        "domain": "juleslog.tistory.com",
+        "entity_id": "c3fad8e1-0f46-46f3-b20e-f41173c7c243",
+        "answers": 4
+      },
+      {
+        "domain": "m.blog.naver.com",
+        "entity_id": "e5a7dd46-573b-4dfb-8810-f93011a29c29",
+        "answers": 4
+      },
+      {
+        "domain": "m.blog.naver.com",
+        "entity_id": "d7327e62-7005-4118-85d0-e511bb8df4b4",
+        "answers": 4
+      },
+      {
+        "domain": "m.blog.naver.com",
+        "entity_id": "3c641b27-5918-4f6a-8fee-54f319c906d6",
+        "answers": 4
+      },
+      {
+        "domain": "m.blog.naver.com",
+        "entity_id": "5302a7cb-7f3e-491b-ab8d-3a890cbc2adf",
+        "answers": 4
+      },
+      {
+        "domain": "m.blog.naver.com",
+        "entity_id": "a6b0239c-ed19-4ca1-a5c1-88ae60de23a5",
+        "answers": 4
+      },
+      {
+        "domain": "blog.naver.com",
+        "entity_id": "7c7d0fd0-87b5-41fb-91ea-ae41cc165e31",
+        "answers": 4
+      },
+      {
+        "domain": "m.blog.naver.com",
+        "entity_id": "7a38800c-36d8-4ec1-8caf-b9da97396d23",
+        "answers": 4
+      },
+      {
+        "domain": "blog.naver.com",
+        "entity_id": "27afa4bf-d278-4ce2-a7e1-c1c4eb28ec11",
+        "answers": 4
+      },
+      {
+        "domain": "blog.naver.com",
+        "entity_id": "9cb72064-5510-4b72-8957-ade898b7e7a0",
+        "answers": 4
+      },
+      {
+        "domain": "blog.naver.com",
+        "entity_id": "b6a01197-a567-4315-8679-bc81aec7f5c9",
+        "answers": 4
+      },
+      {
+        "domain": "blog.naver.com",
+        "entity_id": "c32aa4e6-e624-4b00-84c0-71b2b23f6088",
+        "answers": 4
+      },
+      {
+        "domain": "blog.naver.com",
+        "entity_id": "c3fad8e1-0f46-46f3-b20e-f41173c7c243",
+        "answers": 4
+      },
+      {
+        "domain": "blog.naver.com",
+        "entity_id": "cb2d9777-3a51-4586-a289-a5ef7484ac6a",
+        "answers": 4
+      },
+      {
+        "domain": "blog.naver.com",
+        "entity_id": "e5a7dd46-573b-4dfb-8810-f93011a29c29",
+        "answers": 4
+      },
+      {
+        "domain": "youtube.com",
+        "entity_id": "bbcd276a-8359-49fc-bfea-06afa55af50f",
+        "answers": 4
+      },
+      {
+        "domain": "blog.naver.com",
+        "entity_id": "531dbecb-f129-4ffc-97b2-86cd22005302",
+        "answers": 4
+      },
+      {
+        "domain": "brikorea.com",
+        "entity_id": "a6edf507-1134-4d77-9dab-6934d0d579b8",
+        "answers": 4
+      },
+      {
+        "domain": "dtoday.co.kr",
+        "entity_id": "2513eb23-c109-4abb-b959-1a336b721d1c",
+        "answers": 4
+      },
+      {
+        "domain": "youtube.com",
+        "entity_id": "7df7fad8-4dc0-45ff-9a84-efe912e2aabe",
+        "answers": 4
+      },
+      {
+        "domain": "dtoday.co.kr",
+        "entity_id": "b03d0583-1b3a-4d22-80bc-7bdc45084d50",
+        "answers": 4
+      },
+      {
+        "domain": "dtoday.co.kr",
+        "entity_id": "b6a01197-a567-4315-8679-bc81aec7f5c9",
+        "answers": 4
+      },
+      {
+        "domain": "dtoday.co.kr",
+        "entity_id": "fb23615b-0ffa-4c64-92f0-a4e2890b5804",
+        "answers": 4
+      },
+      {
+        "domain": "genrank.com",
+        "entity_id": "2513eb23-c109-4abb-b959-1a336b721d1c",
+        "answers": 4
+      },
+      {
+        "domain": "youtube.com",
+        "entity_id": "771d1714-db0b-4cfe-a2c3-46c91e13d139",
+        "answers": 4
+      },
+      {
+        "domain": "v.daum.net",
+        "entity_id": "bbcd276a-8359-49fc-bfea-06afa55af50f",
+        "answers": 4
+      },
+      {
+        "domain": "v.daum.net",
+        "entity_id": "bac7a4c8-fe3f-4d56-b7ec-c808182c4ab9",
+        "answers": 4
+      },
+      {
+        "domain": "v.daum.net",
+        "entity_id": "871ca9b2-0e93-44a0-a11e-4e7bc4fc5eed",
+        "answers": 4
+      },
+      {
+        "domain": "product.shopping.naver.com",
+        "entity_id": "d7327e62-7005-4118-85d0-e511bb8df4b4",
+        "answers": 4
+      },
+      {
+        "domain": "instagram.com",
+        "entity_id": "5302a7cb-7f3e-491b-ab8d-3a890cbc2adf",
+        "answers": 4
+      },
+      {
+        "domain": "instagram.com",
+        "entity_id": "771d1714-db0b-4cfe-a2c3-46c91e13d139",
+        "answers": 4
+      },
+      {
+        "domain": "instagram.com",
+        "entity_id": "7a38800c-36d8-4ec1-8caf-b9da97396d23",
+        "answers": 4
+      },
+      {
+        "domain": "blog.naver.com",
+        "entity_id": "771d1714-db0b-4cfe-a2c3-46c91e13d139",
+        "answers": 4
+      },
+      {
+        "domain": "instagram.com",
+        "entity_id": "a6b0239c-ed19-4ca1-a5c1-88ae60de23a5",
+        "answers": 4
+      },
+      {
+        "domain": "news.jkn.co.kr",
+        "entity_id": "fb23615b-0ffa-4c64-92f0-a4e2890b5804",
+        "answers": 4
+      },
+      {
+        "domain": "news.jkn.co.kr",
+        "entity_id": "2513eb23-c109-4abb-b959-1a336b721d1c",
+        "answers": 4
+      },
+      {
+        "domain": "blog.naver.com",
+        "entity_id": "7a38800c-36d8-4ec1-8caf-b9da97396d23",
+        "answers": 4
+      },
+      {
+        "domain": "v.daum.net",
+        "entity_id": "fb23615b-0ffa-4c64-92f0-a4e2890b5804",
+        "answers": 3
+      },
+      {
+        "domain": "blog.naver.com",
+        "entity_id": "5302a7cb-7f3e-491b-ab8d-3a890cbc2adf",
+        "answers": 3
+      },
+      {
+        "domain": "blog.naver.com",
+        "entity_id": "871ca9b2-0e93-44a0-a11e-4e7bc4fc5eed",
+        "answers": 3
+      },
+      {
+        "domain": "blog.naver.com",
+        "entity_id": "a6edf507-1134-4d77-9dab-6934d0d579b8",
+        "answers": 3
+      },
+      {
+        "domain": "blog.naver.com",
+        "entity_id": "bac7a4c8-fe3f-4d56-b7ec-c808182c4ab9",
+        "answers": 3
+      },
+      {
+        "domain": "brikorea.com",
+        "entity_id": "a6b0239c-ed19-4ca1-a5c1-88ae60de23a5",
+        "answers": 3
+      },
+      {
+        "domain": "brikorea.com",
+        "entity_id": "b6a01197-a567-4315-8679-bc81aec7f5c9",
+        "answers": 3
+      },
+      {
+        "domain": "dtoday.co.kr",
+        "entity_id": "27afa4bf-d278-4ce2-a7e1-c1c4eb28ec11",
+        "answers": 3
+      },
+      {
+        "domain": "genrank.com",
+        "entity_id": "fb23615b-0ffa-4c64-92f0-a4e2890b5804",
+        "answers": 3
+      },
+      {
+        "domain": "instagram.com",
+        "entity_id": "9cb72064-5510-4b72-8957-ade898b7e7a0",
+        "answers": 3
+      },
+      {
+        "domain": "juleslog.tistory.com",
+        "entity_id": "bbcd276a-8359-49fc-bfea-06afa55af50f",
+        "answers": 3
+      },
+      {
+        "domain": "m.blog.naver.com",
+        "entity_id": "5e1235d9-c1a6-4876-ba96-5fb9866d87dd",
+        "answers": 3
+      },
+      {
+        "domain": "m.blog.naver.com",
+        "entity_id": "61005d0b-a8de-464f-aae9-7caca5030709",
+        "answers": 3
+      },
+      {
+        "domain": "m.blog.naver.com",
+        "entity_id": "7c7d0fd0-87b5-41fb-91ea-ae41cc165e31",
+        "answers": 3
+      },
+      {
+        "domain": "m.blog.naver.com",
+        "entity_id": "842adde0-723d-44b1-9285-98250f924939",
+        "answers": 3
+      },
+      {
+        "domain": "m.blog.naver.com",
+        "entity_id": "bbcd276a-8359-49fc-bfea-06afa55af50f",
+        "answers": 3
+      },
+      {
+        "domain": "m.blog.naver.com",
+        "entity_id": "c32aa4e6-e624-4b00-84c0-71b2b23f6088",
+        "answers": 3
+      },
+      {
+        "domain": "m.blog.naver.com",
+        "entity_id": "c3fad8e1-0f46-46f3-b20e-f41173c7c243",
+        "answers": 3
+      },
+      {
+        "domain": "modutier.com",
+        "entity_id": "7c7d0fd0-87b5-41fb-91ea-ae41cc165e31",
+        "answers": 3
+      },
+      {
+        "domain": "modutier.com",
+        "entity_id": "871ca9b2-0e93-44a0-a11e-4e7bc4fc5eed",
+        "answers": 3
+      },
+      {
+        "domain": "modutier.com",
+        "entity_id": "c3fad8e1-0f46-46f3-b20e-f41173c7c243",
+        "answers": 3
+      },
+      {
+        "domain": "news.jkn.co.kr",
+        "entity_id": "27afa4bf-d278-4ce2-a7e1-c1c4eb28ec11",
+        "answers": 3
+      },
+      {
+        "domain": "news.jkn.co.kr",
+        "entity_id": "b03d0583-1b3a-4d22-80bc-7bdc45084d50",
+        "answers": 3
+      },
+      {
+        "domain": "news.jkn.co.kr",
+        "entity_id": "b6a01197-a567-4315-8679-bc81aec7f5c9",
+        "answers": 3
+      },
+      {
+        "domain": "news.jkn.co.kr",
+        "entity_id": "d1de9c49-c6d0-46ef-9a55-003bc66c473f",
+        "answers": 3
+      },
+      {
+        "domain": "product.shopping.naver.com",
+        "entity_id": "9cb72064-5510-4b72-8957-ade898b7e7a0",
+        "answers": 3
+      },
+      {
+        "domain": "the-edit.co.kr",
+        "entity_id": "3c641b27-5918-4f6a-8fee-54f319c906d6",
+        "answers": 3
+      },
+      {
+        "domain": "the-edit.co.kr",
+        "entity_id": "5e1235d9-c1a6-4876-ba96-5fb9866d87dd",
+        "answers": 3
+      },
+      {
+        "domain": "the-edit.co.kr",
+        "entity_id": "61005d0b-a8de-464f-aae9-7caca5030709",
+        "answers": 3
+      },
+      {
+        "domain": "the-edit.co.kr",
+        "entity_id": "c32aa4e6-e624-4b00-84c0-71b2b23f6088",
+        "answers": 3
+      },
+      {
+        "domain": "v.daum.net",
+        "entity_id": "1abbb0bc-8043-4ecf-98d9-f4d0ea14659f",
+        "answers": 3
+      },
+      {
+        "domain": "v.daum.net",
+        "entity_id": "57f9c533-9ed7-4a09-835b-37bf2b470839",
+        "answers": 3
+      },
+      {
+        "domain": "v.daum.net",
+        "entity_id": "b6a01197-a567-4315-8679-bc81aec7f5c9",
+        "answers": 3
+      },
+      {
+        "domain": "youtube.com",
+        "entity_id": "a6edf507-1134-4d77-9dab-6934d0d579b8",
+        "answers": 3
+      },
+      {
+        "domain": "youtube.com",
+        "entity_id": "b03d0583-1b3a-4d22-80bc-7bdc45084d50",
+        "answers": 3
+      },
+      {
+        "domain": "consumer.go.kr",
+        "entity_id": "9cb72064-5510-4b72-8957-ade898b7e7a0",
+        "answers": 2
+      },
+      {
+        "domain": "youtube.com",
+        "entity_id": "9cb72064-5510-4b72-8957-ade898b7e7a0",
+        "answers": 2
+      },
+      {
+        "domain": "blog.naver.com",
+        "entity_id": "7df7fad8-4dc0-45ff-9a84-efe912e2aabe",
+        "answers": 2
+      },
+      {
+        "domain": "blog.naver.com",
+        "entity_id": "57f9c533-9ed7-4a09-835b-37bf2b470839",
+        "answers": 2
+      },
+      {
+        "domain": "news.jkn.co.kr",
+        "entity_id": "d7327e62-7005-4118-85d0-e511bb8df4b4",
+        "answers": 2
+      },
+      {
+        "domain": "product.shopping.naver.com",
+        "entity_id": "771d1714-db0b-4cfe-a2c3-46c91e13d139",
+        "answers": 2
+      },
+      {
+        "domain": "product.shopping.naver.com",
+        "entity_id": "7c7d0fd0-87b5-41fb-91ea-ae41cc165e31",
+        "answers": 2
+      },
+      {
+        "domain": "product.shopping.naver.com",
+        "entity_id": "871ca9b2-0e93-44a0-a11e-4e7bc4fc5eed",
+        "answers": 2
+      },
+      {
+        "domain": "instagram.com",
+        "entity_id": "2513eb23-c109-4abb-b959-1a336b721d1c",
+        "answers": 2
+      },
+      {
+        "domain": "brikorea.com",
+        "entity_id": "7a38800c-36d8-4ec1-8caf-b9da97396d23",
+        "answers": 2
+      },
+      {
+        "domain": "the-edit.co.kr",
+        "entity_id": "5302a7cb-7f3e-491b-ab8d-3a890cbc2adf",
+        "answers": 2
+      },
+      {
+        "domain": "brikorea.com",
+        "entity_id": "5302a7cb-7f3e-491b-ab8d-3a890cbc2adf",
+        "answers": 2
+      },
+      {
+        "domain": "youtube.com",
+        "entity_id": "c32aa4e6-e624-4b00-84c0-71b2b23f6088",
+        "answers": 2
+      },
+      {
+        "domain": "the-edit.co.kr",
+        "entity_id": "7a38800c-36d8-4ec1-8caf-b9da97396d23",
+        "answers": 2
+      },
+      {
+        "domain": "the-edit.co.kr",
+        "entity_id": "9cb72064-5510-4b72-8957-ade898b7e7a0",
+        "answers": 2
+      },
+      {
+        "domain": "the-edit.co.kr",
+        "entity_id": "a6b0239c-ed19-4ca1-a5c1-88ae60de23a5",
+        "answers": 2
+      },
+      {
+        "domain": "the-edit.co.kr",
+        "entity_id": "fb23615b-0ffa-4c64-92f0-a4e2890b5804",
+        "answers": 2
+      },
+      {
+        "domain": "blog.naver.com",
+        "entity_id": "bbcd276a-8359-49fc-bfea-06afa55af50f",
+        "answers": 2
+      },
+      {
+        "domain": "v.daum.net",
+        "entity_id": "5302a7cb-7f3e-491b-ab8d-3a890cbc2adf",
+        "answers": 2
+      },
+      {
+        "domain": "v.daum.net",
+        "entity_id": "7a38800c-36d8-4ec1-8caf-b9da97396d23",
+        "answers": 2
+      },
+      {
+        "domain": "genrank.com",
+        "entity_id": "b6a01197-a567-4315-8679-bc81aec7f5c9",
+        "answers": 2
+      },
+      {
+        "domain": "genrank.com",
+        "entity_id": "9cb72064-5510-4b72-8957-ade898b7e7a0",
+        "answers": 2
+      },
+      {
+        "domain": "genrank.com",
+        "entity_id": "7a38800c-36d8-4ec1-8caf-b9da97396d23",
+        "answers": 2
+      },
+      {
+        "domain": "youtube.com",
+        "entity_id": "27afa4bf-d278-4ce2-a7e1-c1c4eb28ec11",
+        "answers": 2
+      },
+      {
+        "domain": "youtube.com",
+        "entity_id": "3c641b27-5918-4f6a-8fee-54f319c906d6",
+        "answers": 2
+      },
+      {
+        "domain": "youtube.com",
+        "entity_id": "5e1235d9-c1a6-4876-ba96-5fb9866d87dd",
+        "answers": 2
+      },
+      {
+        "domain": "youtube.com",
+        "entity_id": "61005d0b-a8de-464f-aae9-7caca5030709",
+        "answers": 2
+      },
+      {
+        "domain": "m.blog.naver.com",
+        "entity_id": "871ca9b2-0e93-44a0-a11e-4e7bc4fc5eed",
+        "answers": 2
+      },
+      {
+        "domain": "m.blog.naver.com",
+        "entity_id": "9cb72064-5510-4b72-8957-ade898b7e7a0",
+        "answers": 2
+      },
+      {
+        "domain": "m.blog.naver.com",
+        "entity_id": "bac7a4c8-fe3f-4d56-b7ec-c808182c4ab9",
+        "answers": 2
+      },
+      {
+        "domain": "dtoday.co.kr",
+        "entity_id": "61005d0b-a8de-464f-aae9-7caca5030709",
+        "answers": 2
+      },
+      {
+        "domain": "dtoday.co.kr",
+        "entity_id": "5e1235d9-c1a6-4876-ba96-5fb9866d87dd",
+        "answers": 2
+      },
+      {
+        "domain": "m.blog.naver.com",
+        "entity_id": "d1de9c49-c6d0-46ef-9a55-003bc66c473f",
+        "answers": 2
+      },
+      {
+        "domain": "m.blog.naver.com",
+        "entity_id": "2513eb23-c109-4abb-b959-1a336b721d1c",
+        "answers": 2
+      },
+      {
+        "domain": "juleslog.tistory.com",
+        "entity_id": "1abbb0bc-8043-4ecf-98d9-f4d0ea14659f",
+        "answers": 2
+      },
+      {
+        "domain": "modutier.com",
+        "entity_id": "842adde0-723d-44b1-9285-98250f924939",
+        "answers": 2
+      },
+      {
+        "domain": "instagram.com",
+        "entity_id": "fa99df3e-1930-4d28-87a3-508a3d054b29",
+        "answers": 2
+      },
+      {
+        "domain": "genrank.com",
+        "entity_id": "3c641b27-5918-4f6a-8fee-54f319c906d6",
+        "answers": 1
+      },
+      {
+        "domain": "youtube.com",
+        "entity_id": "531dbecb-f129-4ffc-97b2-86cd22005302",
+        "answers": 1
+      },
+      {
+        "domain": "juleslog.tistory.com",
+        "entity_id": "871ca9b2-0e93-44a0-a11e-4e7bc4fc5eed",
+        "answers": 1
+      },
+      {
+        "domain": "the-edit.co.kr",
+        "entity_id": "a6edf507-1134-4d77-9dab-6934d0d579b8",
+        "answers": 1
+      },
+      {
+        "domain": "brikorea.com",
+        "entity_id": "27afa4bf-d278-4ce2-a7e1-c1c4eb28ec11",
+        "answers": 1
+      },
+      {
+        "domain": "youtube.com",
+        "entity_id": "842adde0-723d-44b1-9285-98250f924939",
+        "answers": 1
+      },
+      {
+        "domain": "modutier.com",
+        "entity_id": "1abbb0bc-8043-4ecf-98d9-f4d0ea14659f",
+        "answers": 1
+      },
+      {
+        "domain": "genrank.com",
+        "entity_id": "fa99df3e-1930-4d28-87a3-508a3d054b29",
+        "answers": 1
+      },
+      {
+        "domain": "genrank.com",
+        "entity_id": "d1de9c49-c6d0-46ef-9a55-003bc66c473f",
+        "answers": 1
+      },
+      {
+        "domain": "dtoday.co.kr",
+        "entity_id": "3c641b27-5918-4f6a-8fee-54f319c906d6",
+        "answers": 1
+      },
+      {
+        "domain": "blog.naver.com",
+        "entity_id": "b03d0583-1b3a-4d22-80bc-7bdc45084d50",
+        "answers": 1
+      },
+      {
+        "domain": "genrank.com",
+        "entity_id": "cb2d9777-3a51-4586-a289-a5ef7484ac6a",
+        "answers": 1
+      },
+      {
+        "domain": "genrank.com",
+        "entity_id": "c3fad8e1-0f46-46f3-b20e-f41173c7c243",
+        "answers": 1
+      },
+      {
+        "domain": "m.blog.naver.com",
+        "entity_id": "57f9c533-9ed7-4a09-835b-37bf2b470839",
+        "answers": 1
+      },
+      {
+        "domain": "m.blog.naver.com",
+        "entity_id": "a6edf507-1134-4d77-9dab-6934d0d579b8",
+        "answers": 1
+      },
+      {
+        "domain": "v.daum.net",
+        "entity_id": "7df7fad8-4dc0-45ff-9a84-efe912e2aabe",
+        "answers": 1
+      },
+      {
+        "domain": "v.daum.net",
+        "entity_id": "842adde0-723d-44b1-9285-98250f924939",
+        "answers": 1
+      },
+      {
+        "domain": "genrank.com",
+        "entity_id": "a6edf507-1134-4d77-9dab-6934d0d579b8",
+        "answers": 1
+      },
+      {
+        "domain": "v.daum.net",
+        "entity_id": "a6edf507-1134-4d77-9dab-6934d0d579b8",
+        "answers": 1
+      },
+      {
+        "domain": "blog.naver.com",
+        "entity_id": "a6b0239c-ed19-4ca1-a5c1-88ae60de23a5",
+        "answers": 1
+      },
+      {
+        "domain": "instagram.com",
+        "entity_id": "bbcd276a-8359-49fc-bfea-06afa55af50f",
+        "answers": 1
+      },
+      {
+        "domain": "instagram.com",
+        "entity_id": "b6a01197-a567-4315-8679-bc81aec7f5c9",
+        "answers": 1
+      },
+      {
+        "domain": "genrank.com",
+        "entity_id": "a6b0239c-ed19-4ca1-a5c1-88ae60de23a5",
+        "answers": 1
+      },
+      {
+        "domain": "news.jkn.co.kr",
+        "entity_id": "5302a7cb-7f3e-491b-ab8d-3a890cbc2adf",
+        "answers": 1
+      },
+      {
+        "domain": "news.jkn.co.kr",
+        "entity_id": "5e1235d9-c1a6-4876-ba96-5fb9866d87dd",
+        "answers": 1
+      },
+      {
+        "domain": "news.jkn.co.kr",
+        "entity_id": "61005d0b-a8de-464f-aae9-7caca5030709",
+        "answers": 1
+      },
+      {
+        "domain": "news.jkn.co.kr",
+        "entity_id": "7a38800c-36d8-4ec1-8caf-b9da97396d23",
+        "answers": 1
+      },
+      {
+        "domain": "news.jkn.co.kr",
+        "entity_id": "7c7d0fd0-87b5-41fb-91ea-ae41cc165e31",
+        "answers": 1
+      },
+      {
+        "domain": "news.jkn.co.kr",
+        "entity_id": "7df7fad8-4dc0-45ff-9a84-efe912e2aabe",
+        "answers": 1
+      },
+      {
+        "domain": "news.jkn.co.kr",
+        "entity_id": "842adde0-723d-44b1-9285-98250f924939",
+        "answers": 1
+      },
+      {
+        "domain": "news.jkn.co.kr",
+        "entity_id": "9cb72064-5510-4b72-8957-ade898b7e7a0",
+        "answers": 1
+      },
+      {
+        "domain": "brikorea.com",
+        "entity_id": "b03d0583-1b3a-4d22-80bc-7bdc45084d50",
+        "answers": 1
+      },
+      {
+        "domain": "m.blog.naver.com",
+        "entity_id": "b03d0583-1b3a-4d22-80bc-7bdc45084d50",
+        "answers": 1
+      },
+      {
+        "domain": "news.jkn.co.kr",
+        "entity_id": "c3fad8e1-0f46-46f3-b20e-f41173c7c243",
+        "answers": 1
+      },
+      {
+        "domain": "genrank.com",
+        "entity_id": "871ca9b2-0e93-44a0-a11e-4e7bc4fc5eed",
+        "answers": 1
+      },
+      {
+        "domain": "m.blog.naver.com",
+        "entity_id": "b6a01197-a567-4315-8679-bc81aec7f5c9",
+        "answers": 1
+      },
+      {
+        "domain": "instagram.com",
+        "entity_id": "b03d0583-1b3a-4d22-80bc-7bdc45084d50",
+        "answers": 1
+      },
+      {
+        "domain": "instagram.com",
+        "entity_id": "a6edf507-1134-4d77-9dab-6934d0d579b8",
+        "answers": 1
+      },
+      {
+        "domain": "instagram.com",
+        "entity_id": "842adde0-723d-44b1-9285-98250f924939",
+        "answers": 1
+      },
+      {
+        "domain": "v.daum.net",
+        "entity_id": "cb2d9777-3a51-4586-a289-a5ef7484ac6a",
+        "answers": 1
+      },
+      {
+        "domain": "v.daum.net",
+        "entity_id": "d1de9c49-c6d0-46ef-9a55-003bc66c473f",
+        "answers": 1
+      },
+      {
+        "domain": "product.shopping.naver.com",
+        "entity_id": "842adde0-723d-44b1-9285-98250f924939",
+        "answers": 1
+      },
+      {
+        "domain": "genrank.com",
+        "entity_id": "61005d0b-a8de-464f-aae9-7caca5030709",
+        "answers": 1
+      },
+      {
+        "domain": "brikorea.com",
+        "entity_id": "9cb72064-5510-4b72-8957-ade898b7e7a0",
+        "answers": 1
+      },
+      {
+        "domain": "product.shopping.naver.com",
+        "entity_id": "a6b0239c-ed19-4ca1-a5c1-88ae60de23a5",
+        "answers": 1
+      },
+      {
+        "domain": "instagram.com",
+        "entity_id": "531dbecb-f129-4ffc-97b2-86cd22005302",
+        "answers": 1
+      },
+      {
+        "domain": "product.shopping.naver.com",
+        "entity_id": "b03d0583-1b3a-4d22-80bc-7bdc45084d50",
+        "answers": 1
+      },
+      {
+        "domain": "product.shopping.naver.com",
+        "entity_id": "b6a01197-a567-4315-8679-bc81aec7f5c9",
+        "answers": 1
+      },
+      {
+        "domain": "instagram.com",
+        "entity_id": "3c641b27-5918-4f6a-8fee-54f319c906d6",
+        "answers": 1
+      },
+      {
+        "domain": "blog.naver.com",
+        "entity_id": "1abbb0bc-8043-4ecf-98d9-f4d0ea14659f",
+        "answers": 1
+      },
+      {
+        "domain": "the-edit.co.kr",
+        "entity_id": "2513eb23-c109-4abb-b959-1a336b721d1c",
+        "answers": 1
+      },
+      {
+        "domain": "genrank.com",
+        "entity_id": "5e1235d9-c1a6-4876-ba96-5fb9866d87dd",
+        "answers": 1
+      },
+      {
+        "domain": "genrank.com",
+        "entity_id": "5302a7cb-7f3e-491b-ab8d-3a890cbc2adf",
+        "answers": 1
+      },
+      {
+        "domain": "the-edit.co.kr",
+        "entity_id": "57f9c533-9ed7-4a09-835b-37bf2b470839",
+        "answers": 1
+      },
+      {
+        "domain": "m.blog.naver.com",
+        "entity_id": "1abbb0bc-8043-4ecf-98d9-f4d0ea14659f",
+        "answers": 1
+      },
+      {
+        "domain": "genrank.com",
+        "entity_id": "27afa4bf-d278-4ce2-a7e1-c1c4eb28ec11",
+        "answers": 1
+      }
+    ]
+  }
+}
