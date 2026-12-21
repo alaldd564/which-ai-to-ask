@@ -11,9 +11,36 @@
 > AI 답변에 자주 등장하는 정도를 비교한 것이며, 품질이나 판매 순위가 아닙니다.
 > 언급 비중과 "맞는 정도"는 GenRank.com의 공개 데이터로 이 서비스가 직접 계산한 값으로, GenRank.com의 공식 지표가 아닙니다.
 
+## 바로 실행
+
+```bash
+npm install && npm run dev   # http://localhost:3000 — 저장된 data/ 사용, API 키 필요 없음
+npm test                     # 단위 테스트 49개
+npm run build                # 정적 사이트 → out/ (페이지 74개)
+```
+
+Node.js 22 이상. 데이터를 새로 받을 때만 `.env.local`에 `GENRANK_API_KEY`를 넣고 `npm run fetch` ([자세히](#로컬-실행)).
+
+## 심사 조건별 확인 위치
+
+| 조건 | 배포 화면에서 | 코드에서 |
+|---|---|---|
+| 핵심 결과를 GenRank.com API로 만든다 | 아무 카테고리, 예: [/c/products-food-instant](https://which-ai-to-ask.vercel.app/c/products-food-instant/) | 수집 [`scripts/fetch-genrank.mjs`](scripts/fetch-genrank.mjs) → 원본 [`data/raw/`](data/raw) → 가공 [`data/genrank.json`](data/genrank.json) → 계산 [`lib/guide.js` 62행 `categoryGuide`](lib/guide.js#L62) |
+| 고른 브랜드에 따라 결과가 달라진다 | 라면에서 신라면 → "네이버 AI탭", 불닭볶음면 → "ChatGPT" ([스크린샷](docs/screenshots/07-ask.png)) | [`lib/guide.js` 62행](lib/guide.js#L62), 테스트 [`test/guide.test.mjs`](test/guide.test.mjs) |
+| 결과를 보고 바로 할 일을 화면에서 잇는다 (AI에게 질문 넘기기) | 답 아래 **"○○에서 묻기"** 버튼: 질문 복사 + 그 AI를 새 탭으로 열기, 나머지 5개 AI 버튼 ([스크린샷](docs/screenshots/07-ask.png)) | 링크 생성 [`lib/ask.js` 34행 `askLink`](lib/ask.js#L34) (`chatgpt.com/?q=`, `claude.ai/new?q=`, `google.com/search?q=`, `search.naver.com/search.naver?query=`), 버튼 [`components/AskAI.jsx`](components/AskAI.jsx), 테스트 [`test/ask.test.mjs`](test/ask.test.mjs) |
+| 다시 찾아올 이유 | 새 측정 주가 반영되면 [/me](https://which-ai-to-ask.vercel.app/me/)에서 "물어볼 AI가 바뀐 곳 N개" | [`lib/changes.js`](lib/changes.js), 테스트 [`test/changes.test.mjs`](test/changes.test.mjs) |
+| 데이터에서 찾은 사실과 근거 | [/findings](https://which-ai-to-ask.vercel.app/findings/) (예: 지니뮤직을 Claude 19번, ChatGPT 0번) | [`lib/findings.js` 138행 `buildFindings`](lib/findings.js#L138), 테스트 [`test/findings.test.mjs`](test/findings.test.mjs) |
+| **빈 결과·API 오류를 화면에 알린다** | 갱신 실패 시 모든 페이지 맨 위 빨간 안내 ([스크린샷](docs/screenshots/08-update-failed.png)), 언급 없는 브랜드는 "어느 AI도 언급하지 않았어요" | 실패 기록 [`scripts/fetch-genrank.mjs` 149행 `writeStatus`](scripts/fetch-genrank.mjs#L149) → [`data/status.json`](data/status.json) → 판단 [`lib/freshness.js` 48행](lib/freshness.js#L48) → 표시 [`components/DataNotice.jsx`](components/DataNotice.jsx) ([`app/layout.jsx` 30행](app/layout.jsx#L30)에서 모든 페이지에), 빈 결과 [`app/c/%5Bkey%5D/CategoryPicker.jsx` 51행](app/c/%5Bkey%5D/CategoryPicker.jsx#L51), 렌더링 오류 [`app/error.jsx`](app/error.jsx). 전체 목록: [오류와 빈 상태](#화면에서-알려-주는-오류와-빈-상태) |
+| **느린 응답을 화면에 알린다** | 카드 이미지 저장이 12초를 넘으면 중단 안내 | [`app/me/MeClient.jsx` 84행](app/me/MeClient.jsx#L84) |
+| 페이지마다 제목·설명·공유 그림 | 카테고리 26 + AI 6 + 홈·빠른 시작·발견·내 길잡이가 각각 다름 | [`app/c/%5Bkey%5D/page.jsx` 17행 `generateMetadata`](app/c/%5Bkey%5D/page.jsx#L17), [`app/ai/%5Bkey%5D/page.jsx` 28행](app/ai/%5Bkey%5D/page.jsx#L28), 공유 그림 34장 [`app/og/[file]/route.jsx`](app/og/%5Bfile%5D/route.jsx), [`app/sitemap.js`](app/sitemap.js) (주소 35개) |
+| GenRank.com 링크·측정 주 | 데이터 옆마다 카테고리·브랜드 링크와 "2026년 12월 20일 주 측정" | [`components/SourceNote.jsx`](components/SourceNote.jsx) |
+| 매주 갱신 | 매주 월요일 12:00 KST | [`.github/workflows/update-data.yml`](.github/workflows/update-data.yml), 실패해도 기존 데이터 유지 |
+| API 키 비공개 | 브라우저는 API를 부르지 않음 | 키는 `.env.local`(gitignore)과 GitHub Secrets에만, CI가 매번 빌드 결과물에서 `grk_` 패턴 검사 ([`.github/workflows/ci.yml`](.github/workflows/ci.yml)) |
+| 휴대폰 화면 | 아래 [휴대폰 화면](#휴대폰-화면) 8장 (390×844) | [디자인 결정](#디자인-결정) |
+
 ## 휴대폰 화면
 
-배포 사이트(https://which-ai-to-ask.vercel.app)를 390×844 휴대폰 크기로 찍은 실제 화면입니다 (2026년 12월 20일 주 측정 데이터).
+390×844 휴대폰 크기로 찍은 실제 화면입니다 (2026년 12월 20일 주 측정 데이터). 01~06은 배포 사이트, 07~08은 같은 코드를 로컬에서 실행해 찍었습니다.
 
 <table>
 <tr>
@@ -26,7 +53,22 @@
 <td valign="top"><img src="docs/screenshots/05-findings.png" alt="이번 주 발견: 지니뮤직을 Claude는 19번, ChatGPT는 0번 꺼냈다는 사실과 AI별 언급 횟수 막대, GenRank.com 링크" width="260"><br><b>이번 주 발견</b> 데이터에서 자동으로 뽑은 사실과 근거</td>
 <td valign="top"><img src="docs/screenshots/06-ai.png" alt="Claude 프로필: Claude가 유독 자주 꺼내는 브랜드 목록과 비중, 6개 AI 평균 대비 배수" width="260"><br><b>AI 프로필</b> 그 AI가 유독 자주 꺼내는 이름</td>
 </tr>
+<tr>
+<td valign="top"><img src="docs/screenshots/07-ask.png" alt="라면에서 신라면을 고른 뒤 네이버 AI탭에서 묻기 버튼을 누르자 '질문을 복사했어요. 새 탭에서 검색창 옆 AI탭을 누르세요' 안내가 나온 모습" width="260"><br><b>바로 묻기</b> 버튼을 누르면 질문을 복사하고 그 AI를 새 탭으로 엽니다</td>
+<td valign="top"><img src="docs/screenshots/08-update-failed.png" alt="주간 갱신이 503 오류로 실패했을 때 페이지 맨 위에 나오는 빨간 안내: 지난 측정 데이터를 그대로 보여 준다는 설명" width="260"><br><b>갱신 실패 안내</b> API가 실패하면 모든 페이지 맨 위에 알리고 지난 데이터를 유지 (로컬에서 실패 기록을 넣어 찍음)</td>
+<td></td>
+</tr>
 </table>
+
+## 디자인 결정
+
+"형광펜으로 AI마다 다른 답에 줄을 긋는다"는 한 가지 콘셉트로 정했습니다. 흔한 AI 서비스 모양(보라·파랑 그라데이션, 이모지 아이콘, 유리 효과, 숫자 상자 격자)은 쓰지 않았습니다.
+
+- **색**: 차가운 흰 종이 `#f7f8fa` 위에 남색 잉크 `#1b2030`. AI 6곳은 형광펜 6색으로 구분해 막대·강조·버튼 점에 같은 색을 씁니다 — ChatGPT `#6fe3b4`, Claude `#ffb472`, Gemini `#aebbff`, 구글 AI 개요 `#ffe14d`, 네이버 AI 브리핑 `#bdf26b`, 네이버 AI탭 `#ffa3d1` ([`app/globals.css`](app/globals.css))
+- **글꼴**: 제목은 Black Han Sans(굵은 한글 간판체), 본문은 IBM Plex Sans KR. 한국어 줄바꿈은 `word-break: keep-all`
+- **휴대폰 우선**: 본문 폭 30rem 한 단, 선택지는 손가락으로 누르기 쉬운 큰 줄(높이 3.5rem), 비교표는 가로로 밀어 보기. 960px 이상에서만 홈이 두 단으로 바뀝니다
+- **정보 순서**: 답(○○에게 물어보세요) → 근거(AI별 비중 막대) → 할 일(그 AI에서 묻기) → 출처(GenRank.com 링크·측정 주)
+- **접근성**: 키보드 포커스 표시, `prefers-reduced-motion` 존중, 막대마다 숫자를 함께 표시해 색에만 의존하지 않음
 
 ## 왜 만들었나
 
