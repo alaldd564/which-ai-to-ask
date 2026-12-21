@@ -1,5 +1,6 @@
 import { Black_Han_Sans, IBM_Plex_Sans_KR } from 'next/font/google';
 import { SITE } from '@/lib/site';
+import SiteHeader from '@/components/SiteHeader';
 import './globals.css';
 
 const display = Black_Han_Sans({ weight: '400', subsets: ['latin'], preload: false, variable: '--font-display', display: 'swap' });
@@ -20,6 +21,7 @@ export default function RootLayout({ children }) {
     <html lang="ko" className={`${display.variable} ${body.variable}`}>
       <body>
         <a className="skip" href="#main">본문으로 건너뛰기</a>
+        <SiteHeader />
         {children}
       </body>
     </html>

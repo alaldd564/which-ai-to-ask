@@ -1,39 +1,41 @@
 import Link from 'next/link';
 import data from '@/data/genrank.json';
 import SourceNote from '@/components/SourceNote';
-import { TYPES, formatWindow, formatWeek, josa, quickCategories } from '@/lib/site';
-import { categoryShares } from '@/lib/score';
+import HomeStatus from '@/components/HomeStatus';
+import { slimData, surfaceFavorites, leaderSpread } from '@/lib/guide';
+import { TYPES, TYPE_KEYS, formatWindow, formatWeek, josa } from '@/lib/site';
 
-// 히어로 예시: 실제 데이터에서 카페 보기마다 "다른 AI보다 유독 자주" 꺼낸 AI.
-// 각 AI에 대해 (그 AI의 언급 비중 ÷ 6개 AI 평균 비중)이 가장 큰 브랜드를 고른다.
+const slim = slimData(data);
+
+// 히어로 예시: 카페에서 AI마다 "다른 AI보다 유독 자주" 꺼낸 보기 브랜드
 function heroLines() {
-  const cafe = data.categories.find((c) => c.key === 'places-cafes') ?? data.categories[0];
-  const shares = Object.fromEntries(data.surfaces.map((s) => [s.key, categoryShares(cafe, s.key, 1) ?? {}]));
-  const mean = (id) => data.surfaces.reduce((a, s) => a + (shares[s.key][id] ?? 0), 0) / data.surfaces.length;
-  const lines = data.surfaces.map((s) => {
-    const lift = (b) => (shares[s.key][b.id] ?? 0) / (mean(b.id) || 1);
-    const best = cafe.brands.reduce((a, b) => (lift(b) > lift(a) ? b : a), cafe.brands[0]);
-    return { key: s.key, ai: TYPES[s.key]?.name ?? s.name, brand: best };
-  });
-  return { cafe, lines };
+  const cafe = slim.categories.find((c) => c.key === 'places-cafes') ?? slim.categories[0];
+  const one = { ...slim, categories: [cafe] };
+  return {
+    cafe,
+    lines: slim.surfaces.map((s) => ({ key: s, ai: TYPES[s].name, brand: surfaceFavorites(one, s, { choicesOnly: true })[0].brand })),
+  };
 }
 
 export default function Home() {
   const { cafe, lines } = heroLines();
-  const quick = quickCategories(data);
-  const labels = quick.map((c) => c.label);
+  const quick = slim.categories.filter((c) => c.quick);
 
   return (
     <main id="main" className="wrap landing">
       <section className="landing-hero" aria-labelledby="hero-title">
         <div className="landing-lead">
-          <h1 id="hero-title" className="display landing-title">내 취향은<br />어느 AI를 닮았을까</h1>
+          <h1 id="hero-title" className="display landing-title">같은 질문에도<br />AI마다 답이 달라요</h1>
           <p className="landing-intro">
-            같은 질문에도 AI마다 자주 꺼내는 브랜드가 달라요. {labels.slice(0, 3).join(', ')}부터 {labels.at(-1)}까지
-            {' '}{quick.length}가지를 고르면, 내 선택을 가장 자주 언급하는 AI를 찾아 드려요.
+            카페, 라면, 여행지, 선크림까지 {slim.categories.length}개 카테고리. 내가 좋아하는 브랜드를 고르면
+            카테고리마다 어느 AI에게 물어보면 내 취향에 맞는 추천이 나올지 알려 드려요.
           </p>
-          <Link href="/test/" className="btn landing-cta">테스트 시작하기</Link>
-          <p className="small muted landing-cta-note">10문항, 1분이면 끝나요. 로그인 없이 바로 결과가 나와요.</p>
+          <div className="landing-ctas">
+            <Link href="/start/" className="btn">빠른 시작</Link>
+            <Link href="#categories" className="btn btn-ghost">카테고리 둘러보기</Link>
+          </div>
+          <p className="small muted landing-cta-note">빠른 시작은 {quick.length}문항, 1분이면 끝나요. 로그인 없이 이 브라우저에만 저장돼요.</p>
+          <HomeStatus slim={slim} />
         </div>
 
         <figure className="landing-answer">
@@ -54,16 +56,41 @@ export default function Home() {
         </figure>
       </section>
 
-      <section className="landing-block" aria-labelledby="types-title">
-        <h2 id="types-title" className="display section-title">나올 수 있는 결과 6가지</h2>
+      <section id="categories" className="landing-block" aria-labelledby="cat-title">
+        <h2 id="cat-title" className="display section-title">카테고리</h2>
+        <p className="small muted">숫자는 6개 AI가 가장 자주 꺼낸 1위 브랜드가 몇 가지로 갈리는지예요. 클수록 AI마다 답이 달라요.</p>
+        <div className="groups">
+          {slim.groups.map((g) => (
+            <section key={g.key} className="group" aria-labelledby={`grp-${g.key}`}>
+              <h3 id={`grp-${g.key}`} className="group-title">{g.label}</h3>
+              <ul className="cat-list">
+                {slim.categories.filter((c) => c.group === g.key).map((c) => {
+                  const n = leaderSpread(slim, c);
+                  return (
+                    <li key={c.key}>
+                      <Link href={`/c/${c.key}/`} className="cat-row">
+                        <span className="cat-row-name">{c.label}</span>
+                        <span className="cat-row-meta small muted">1위 {n}가지</span>
+                      </Link>
+                    </li>
+                  );
+                })}
+              </ul>
+            </section>
+          ))}
+        </div>
+      </section>
+
+      <section id="ai" className="landing-block" aria-labelledby="ai-title">
+        <h2 id="ai-title" className="display section-title">AI마다 유독 자주 꺼내는 이름</h2>
         <ul className="type-list">
-          {data.surfaces.map((s) => {
-            const t = TYPES[s.key];
+          {TYPE_KEYS.map((k) => {
+            const fav = surfaceFavorites(slim, k, { choicesOnly: true }).slice(0, 2);
             return (
-              <li key={s.key}>
-                <Link href={`/type/${s.key}/`} className="type-row">
-                  <span className="type-row-name"><span className="mark" data-ai={s.key}>{t?.name ?? s.name}</span>형</span>
-                  <span className="type-row-nick muted">{t?.nickname}</span>
+              <li key={k}>
+                <Link href={`/ai/${k}/`} className="type-row">
+                  <span className="type-row-name"><span className="mark" data-ai={k}>{TYPES[k].name}</span></span>
+                  <span className="type-row-nick muted">{fav.map((f) => `${f.category.label} ${f.brand.label}`).join(', ')}</span>
                 </Link>
               </li>
             );
@@ -72,15 +99,13 @@ export default function Home() {
       </section>
 
       <section className="landing-block" aria-labelledby="data-title">
-        <h2 id="data-title" className="display section-title">결과는 실제 AI 답변에서 나와요</h2>
+        <h2 id="data-title" className="display section-title">추천은 실제 AI 답변에서 나와요</h2>
         <p>
           <a href="https://www.genrank.com/ko-kr" target="_blank" rel="noopener">GenRank.com</a>은 매주 ChatGPT, Claude, Gemini,
           구글 AI 개요, 네이버 AI 브리핑, 네이버 AI탭에 같은 질문을 하고 답변에 나온 브랜드를 셉니다.
-          이 테스트는 그 가운데 최근 4주 언급 수를 써서, 내가 고른 브랜드를 어느 AI가 가장 큰 비중으로 언급했는지 계산해요.
+          이 서비스는 최근 4주 언급 수로, 내가 고른 브랜드를 어느 AI가 가장 큰 비중으로 언급했는지 계산해요.
         </p>
-        <p className="small muted">
-          지금 데이터: {formatWeek(data.week)} 측정. 매주 월요일에 새 측정 결과로 바뀌어요.
-        </p>
+        <p className="small muted">지금 데이터: {formatWeek(slim.week)} 측정. 매주 월요일에 새 측정 결과로 바뀌어요.</p>
       </section>
 
       <SourceNote />
