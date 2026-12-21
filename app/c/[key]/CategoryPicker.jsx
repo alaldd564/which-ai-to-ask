@@ -5,6 +5,8 @@ import Link from 'next/link';
 import { usePicks } from '@/lib/usePicks';
 import { categoryGuide } from '@/lib/guide';
 import { TYPES, josa } from '@/lib/site';
+import { askPrompt } from '@/lib/ask';
+import AskAI from '@/components/AskAI';
 
 const pct = (v) => `${Math.round(v * 100)}%`;
 
@@ -57,7 +59,7 @@ export default function CategoryPicker({ category, surfaces }) {
                 ? `가장 많이 언급한 ${TYPES[guide.ask].name}도 6개 AI 평균과 큰 차이가 없어요.`
                 : `${TYPES[guide.ask].name} 답변에서 ${category.label} 언급의 ${pct(guide.shares[guide.ask])}가 ${guide.brand.label}였어요. 6개 AI 평균보다 ${guide.lift.toFixed(1)}배 많아요.`}
             </p>
-            <ol className="bars" aria-label={`${guide.brand.label}을 언급한 비중, AI별`}>
+            <ol className="bars" aria-label={`${josa(guide.brand.label, '을를')} 언급한 비중, AI별`}>
               {guide.order.map((s) => (
                 <li key={s} className="bar" data-top={String(s === guide.ask && !guide.even)}>
                   <span className="bar-name">{TYPES[s].name}</span>
@@ -68,6 +70,7 @@ export default function CategoryPicker({ category, surfaces }) {
                 </li>
               ))}
             </ol>
+            <AskAI prompt={askPrompt(category.label, guide.brand.label)} primary={guide.even ? null : guide.ask} />
             <p className="answer-next small">
               내 길잡이에 저장했어요 ({total}개).{' '}
               <Link href="/me/">내 길잡이 보기</Link>

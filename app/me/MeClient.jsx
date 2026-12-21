@@ -7,6 +7,8 @@ import { usePicks } from '@/lib/usePicks';
 import { summarize, encodeShare, decodeShare, cleanPicks } from '@/lib/guide';
 import { TYPES, SITE, QUALITY_NOTE, CALC_NOTE, formatWeek, josa } from '@/lib/site';
 import SourceFooter from './SourceFooter';
+import { askPrompt } from '@/lib/ask';
+import AskAI from '@/components/AskAI';
 
 const name = (s) => TYPES[s]?.name ?? s;
 
@@ -176,6 +178,7 @@ export default function MeClient({ slim }) {
                       {item.guide.even
                         ? <span className="muted"> · 어느 AI든 비슷</span>
                         : <> · <span className="mark" data-ai={item.guide.ask}>{name(item.guide.ask)}</span>에게</>}
+                      <AskAI compact prompt={askPrompt(c.label, item.guide.brand.label)} primary={item.guide.ask} />
                     </span>
                   ) : (
                     <Link href={`/c/${c.key}/`} className="guide-todo">고르기</Link>
