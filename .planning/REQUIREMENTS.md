@@ -25,9 +25,9 @@
 
 ### 점수 계산 (SCORE)
 
-- [ ] **SCORE-01**: `lib/score.js`가 카테고리별 언급 점유율 `share(s,c)`과 평균 `score(s)`를 계산하고 0~100 일치율로 변환한다
-- [ ] **SCORE-02**: 카테고리별 그 브랜드를 가장 많이 언급한 표면(`argmax_s share`)을 반환한다
-- [ ] **SCORE-03**: 분모 0, 동점, 브랜드·카테고리 누락이 정해진 규칙대로 처리되고 단위 테스트로 검증된다
+- [x] **SCORE-01**: `lib/score.js`가 카테고리별 언급 점유율 `share(s,c)`과 평균 `score(s)`를 계산하고 0~100 일치율로 변환한다
+- [x] **SCORE-02**: 카테고리별 그 브랜드를 가장 많이 언급한 표면(`argmax_s share`)을 반환한다
+- [x] **SCORE-03**: 분모 0, 동점, 브랜드·카테고리 누락이 정해진 규칙대로 처리되고 단위 테스트로 검증된다
 
 ### 랜딩 (LAND)
 
@@ -99,9 +99,9 @@
 | PIPE-02 | Phase 3 | Complete |
 | PIPE-03 | Phase 3 | Complete |
 | PIPE-04 | Phase 3 | Complete |
-| SCORE-01 | Phase 4 | Pending |
-| SCORE-02 | Phase 4 | Pending |
-| SCORE-03 | Phase 4 | Pending |
+| SCORE-01 | Phase 4 | Complete |
+| SCORE-02 | Phase 4 | Complete |
+| SCORE-03 | Phase 4 | Complete |
 | LAND-01 | Phase 5 | Pending |
 | TEST-01 | Phase 5 | Pending |
 | TEST-02 | Phase 5 | Pending |

@@ -13,7 +13,7 @@ GenRank API 응답을 실제로 받아 구조를 확인하는 것에서 시작�
 - [x] **Phase 1: API 탐색** - 실제 API 응답을 `data/raw/`에 저장하고 필드 구조 확인
 - [x] **Phase 2: 카테고리 확정** - 데이터 근거로 친숙한 카테고리 8~10개 선정
 - [x] **Phase 3: 데이터 파이프라인** - fetch 스크립트와 `data/genrank.json` 생성
-- [ ] **Phase 4: 점수 로직** - `lib/score.js`와 단위 테스트
+- [x] **Phase 4: 점수 로직** - `lib/score.js`와 단위 테스트
 - [ ] **Phase 5: 화면** - 랜딩·테스트·결과·유형 페이지와 디자인
 - [ ] **Phase 6: SEO·자동화·배포** - 메타·sitemap·OG, GitHub Actions, Vercel
 - [ ] **Phase 7: 예선 점검·QA** - README, 브라우저 QA, 제출 체크리스트
@@ -107,7 +107,7 @@ GenRank API 응답을 실제로 받아 구조를 확인하는 것에서 시작�
 | 1. API 탐색 | 1/1 | Complete | 2026-12-21 |
 | 2. 카테고리 확정 | 1/1 | Complete | 2026-12-21 |
 | 3. 데이터 파이프라인 | 1/1 | Complete | 2026-12-21 |
-| 4. 점수 로직 | 0/1 | Not started | - |
+| 4. 점수 로직 | 1/1 | Complete | 2026-12-21 |
 | 5. 화면 | 0/3 | Not started | - |
 | 6. SEO·자동화·배포 | 0/2 | Not started | - |
 | 7. 예선 점검·QA | 0/2 | Not started | - |
