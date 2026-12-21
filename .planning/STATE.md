@@ -5,21 +5,21 @@
 See: .planning/PROJECT.md (updated 2026-12-21)
 
 **Core value:** 내 브랜드 취향이 어느 AI의 실제 언급 패턴과 가장 닮았는지, GenRank.com 데이터로 근거를 보여주며 공유하고 싶은 결과로 돌려준다.
-**Current focus:** Phase 4 — 점수 로직
+**Current focus:** Phase 5 — 화면
 
 ## Current Position
 
-Phase: 4 of 7 (점수 로직)
-Plan: 0 of 1 in current phase
+Phase: 5 of 7 (화면)
+Plan: 0 of 3 in current phase
 Status: Ready to plan
-Last activity: 2026-12-21 — Phase 3 complete (fetch 스크립트, data/genrank.json 2026-12-20 주)
+Last activity: 2026-12-21 — Phase 4 complete (lib/score.js, lib/picks.js, 테스트 19개)
 
-Progress: [████░░░░░░] 43%
+Progress: [██████░░░░] 57%
 
 ## Performance Metrics
 
 **Velocity:**
-- Total plans completed: 3
+- Total plans completed: 4
 - Average duration: -
 - Total execution time: 0 hours
 
@@ -40,6 +40,7 @@ Decisions are logged in PROJECT.md Key Decisions table.
 - [Phase 1]: 유형 키는 provider 기반 고정 키, 주차는 일요일 날짜(meta.week_start), 선택지 브랜드는 수동 고정 + pin, 탐색 원본은 미커밋
 - [Phase 2]: 10개 카테고리(카페·OTT·쇼핑앱·라면·과자·탄산·음악앱·여행지·스마트폰·이어폰), share 분모=선택지 합, 스무딩은 Phase 4 결정
 - [Phase 3]: 주차 표기 YYYY-MM-DD(일요일), 실패·무변경 시 파일 보존, 전체 카테고리 목록은 gitignore 경로
+- [Phase 4]: α=1 평활, 유형=평균 share 최고, rate=공통 분모 정규화(0~100), p 형식 "1"+선택지 번호
 
 ### Pending Todos
 
@@ -58,5 +59,5 @@ None yet.
 ## Session Continuity
 
 Last session: 2026-12-21
-Stopped at: Phase 3 complete, ready for Phase 4
+Stopped at: Phase 4 complete, ready for Phase 5
 Resume file: None
