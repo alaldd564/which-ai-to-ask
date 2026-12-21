@@ -51,7 +51,7 @@
 ### 유형 페이지 (TYPE)
 
 - [x] **TYPE-01**: `/type/[key]` 정적 페이지 6개가 재미 위주 유형 설명을 보여주며 특정 AI를 깎아내리지 않는다
-- [ ] **TYPE-02**: 각 유형 페이지에 고유 title/description/OG 메타데이터가 있다
+- [x] **TYPE-02**: 각 유형(AI 프로필) 페이지에 고유 title/description/OG 메타데이터가 있다
 
 ### 서비스 전환 (SVC) — 2026-12-21 추가
 
@@ -65,12 +65,12 @@
 
 ### 검색 노출 (SEO)
 
-- [ ] **SEO-01**: `sitemap.xml`, `robots.txt`가 정적 export에 포함된다
-- [ ] **SEO-02**: 모든 페이지에 고유 title/description과 OG 이미지가 있다
+- [x] **SEO-01**: `sitemap.xml`, `robots.txt`가 정적 export에 포함된다
+- [x] **SEO-02**: 모든 페이지에 고유 title/description과 OG 이미지가 있다
 
 ### 운영 (OPS)
 
-- [ ] **OPS-01**: GitHub Actions가 매주 월요일 03:00 UTC와 수동 실행으로 데이터를 갱신하고, 변경 시 커밋한다 (키는 `secrets.GENRANK_API_KEY`)
+- [x] **OPS-01**: GitHub Actions가 매주 월요일 03:00 UTC와 수동 실행으로 데이터를 갱신하고, 변경 시 커밋한다 (키는 `secrets.GENRANK_API_KEY`)
 - [ ] **OPS-02**: Vercel 배포 주소에서 누구나 사이트를 열 수 있고, 데이터 커밋 시 자동 재배포된다
 
 ### 제출 (SUBM)
@@ -130,10 +130,10 @@
 | SVC-05 | Phase 5.2 | Complete |
 | SVC-06 | Phase 5.2 | Complete |
 | SVC-07 | Phase 5.2 | Complete |
-| TYPE-02 | Phase 6 | Pending |
-| SEO-01 | Phase 6 | Pending |
-| SEO-02 | Phase 6 | Pending |
-| OPS-01 | Phase 6 | Pending |
+| TYPE-02 | Phase 6 | Complete |
+| SEO-01 | Phase 6 | Complete |
+| SEO-02 | Phase 6 | Complete |
+| OPS-01 | Phase 6 | Complete |
 | OPS-02 | Phase 6 | Pending |
 | SUBM-01 | Phase 7 | Pending |
 | SUBM-02 | Phase 7 | Pending |

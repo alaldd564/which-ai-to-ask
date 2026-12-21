@@ -1,0 +1,27 @@
+# PR 과 main 푸시마다 테스트와 정적 빌드를 확인한다 (API 키 불필요: 저장된 data/ 사용)
+name: CI
+
+on:
+  pull_request:
+  push:
+    branches: [main]
+
+permissions:
+  contents: read
+
+jobs:
+  test-build:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 22
+          cache: npm
+      - run: npm ci
+      - run: npm test
+      - run: npm run build
+      - name: 빌드 결과에 API 키가 없는지 확인
+        run: |
+          if grep -rqE 'grk_[A-Za-z0-9]{8,}' out; then echo "빌드 결과에 키 형태 문자열이 있습니다"; exit 1; fi
