@@ -11,7 +11,7 @@ import AskAI from '@/components/AskAI';
 const pct = (v) => `${Math.round(v * 100)}%`;
 
 /** 카테고리에서 내 취향 브랜드 고르기 → "○○에게 물어보세요" */
-export default function CategoryPicker({ category, surfaces }) {
+export default function CategoryPicker({ category, surfaces, brandPaths = {} }) {
   const [picks, { pick }, ready] = usePicks();
   const [showAll, setShowAll] = useState(false);
   const chosen = picks[category.key];
@@ -103,6 +103,7 @@ export default function CategoryPicker({ category, surfaces }) {
             <p className="answer-next small">
               내 길잡이에 저장했어요 ({total}개).{' '}
               <Link href="/me/">내 길잡이 보기</Link>
+              {brandPaths[guide.brand.id] && <> · <Link href={brandPaths[guide.brand.id]}>{guide.brand.label} 페이지</Link></>}
             </p>
           </>
         ) : (

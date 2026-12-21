@@ -1,4 +1,5 @@
 import Link from 'next/link';
+import { listBrands, brandPathMap } from '@/lib/brands';
 import { notFound } from 'next/navigation';
 import data from '@/data/genrank.json';
 import SourceNote from '@/components/SourceNote';
@@ -6,6 +7,7 @@ import { slimData, surfaceFavorites, categoryGuide } from '@/lib/guide';
 import { TYPES, TYPE_KEYS, CALC_NOTE, josa } from '@/lib/site';
 
 const slim = slimData(data);
+const brandPaths = brandPathMap(listBrands(slim));
 const pct = (v) => `${Math.round(v * 100)}%`;
 
 export const dynamicParams = false;
@@ -63,9 +65,9 @@ export default async function AiPage({ params }) {
           {favs.map((f) => (
             <li key={f.category.key} className="fav">
               <Link href={`/c/${f.category.key}/`} className="fav-cat">{f.category.label}</Link>
-              <a href={f.brand.url} target="_blank" rel="noopener" className="fav-brand">{f.brand.label}</a>
+              <Link href={brandPaths[f.brand.id]} className="fav-brand">{f.brand.label}</Link>
               <span className="fav-num small muted">
-                {pct(f.share)} · 평균 {pct(f.mean)} · <strong>{f.lift.toFixed(1)}배</strong>
+                {pct(f.share)} · 평균 {pct(f.mean)} · <strong>{f.lift.toFixed(1)}배</strong> · <a href={f.brand.url} target="_blank" rel="noopener">GenRank</a>
               </span>
             </li>
           ))}
