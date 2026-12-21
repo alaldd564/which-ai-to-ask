@@ -3,7 +3,7 @@ import data from '@/data/genrank.json';
 import SourceNote from '@/components/SourceNote';
 import HomeStatus from '@/components/HomeStatus';
 import { slimData, surfaceFavorites, leaderSpread } from '@/lib/guide';
-import { TYPES, TYPE_KEYS, formatWindow, formatWeek, josa } from '@/lib/site';
+import { SITE, TYPES, TYPE_KEYS, formatWindow, formatWeek, josa } from '@/lib/site';
 
 const slim = slimData(data);
 
@@ -21,8 +21,21 @@ export default function Home() {
   const { cafe, lines } = heroLines();
   const quick = slim.categories.filter((c) => c.quick);
 
+  // 검색엔진용 구조화 데이터: 사이트 소개와 카테고리 목록
+  const jsonLd = {
+    '@context': 'https://schema.org',
+    '@graph': [
+      { '@type': 'WebSite', name: SITE.name, url: SITE.url, description: SITE.description, inLanguage: 'ko-KR' },
+      {
+        '@type': 'ItemList', name: '카테고리별 AI 추천 길잡이',
+        itemListElement: slim.categories.map((c, i) => ({ '@type': 'ListItem', position: i + 1, name: `${c.label} 추천, 어느 AI에게 물어볼까`, url: `${SITE.url}/c/${c.key}/` })),
+      },
+    ],
+  };
+
   return (
     <main id="main" className="wrap landing">
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, '\\u003c') }} />
       <section className="landing-hero" aria-labelledby="hero-title">
         <div className="landing-lead">
           <h1 id="hero-title" className="display landing-title">같은 질문에도<br />AI마다 답이 달라요</h1>
