@@ -15,7 +15,8 @@ export default function SiteHeader() {
     <header className="site-head">
       <Link href="/" className="site-name">{SITE.name}</Link>
       <nav aria-label="주요 메뉴" className="site-nav">
-        <Link href="/#categories">카테고리</Link>
+        <Link href="/#categories" className="nav-cat">카테고리</Link>
+        <Link href="/play/" aria-current={here('/play')}>퀴즈</Link>
         <Link href="/findings/" aria-current={here('/findings')}>발견</Link>
         <Link href="/me/" aria-current={here('/me')}>
           내 길잡이{n > 0 && <span className="site-count" aria-label={`${n}개 고름`}>{n}</span>}

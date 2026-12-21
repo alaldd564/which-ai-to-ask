@@ -15,8 +15,8 @@
 
 ```bash
 npm install && npm run dev   # http://localhost:3000 — 저장된 data/ 사용, API 키 필요 없음
-npm test                     # 단위 테스트 49개
-npm run build                # 정적 사이트 → out/ (페이지 74개)
+npm test                     # 단위 테스트 56개
+npm run build                # 정적 사이트 → out/
 ```
 
 Node.js 22 이상. 데이터를 새로 받을 때만 `.env.local`에 `GENRANK_API_KEY`를 넣고 `npm run fetch` ([자세히](#로컬-실행)).
@@ -30,17 +30,18 @@ Node.js 22 이상. 데이터를 새로 받을 때만 `.env.local`에 `GENRANK_AP
 | 결과를 보고 바로 할 일을 화면에서 잇는다 (AI에게 질문 넘기기) | 답 아래 **"○○에서 묻기"** 버튼: 질문 복사 + 그 AI를 새 탭으로 열기, 나머지 5개 AI 버튼 ([스크린샷](docs/screenshots/07-ask.png)) | 링크 생성 [`lib/ask.js` 34행 `askLink`](lib/ask.js#L34) (`chatgpt.com/?q=`, `claude.ai/new?q=`, `google.com/search?q=`, `search.naver.com/search.naver?query=`), 버튼 [`components/AskAI.jsx`](components/AskAI.jsx), 테스트 [`test/ask.test.mjs`](test/ask.test.mjs) |
 | 다시 찾아올 이유 | 새 측정 주가 반영되면 [/me](https://which-ai-to-ask.vercel.app/me/)에서 "물어볼 AI가 바뀐 곳 N개" | [`lib/changes.js`](lib/changes.js), 테스트 [`test/changes.test.mjs`](test/changes.test.mjs) |
 | 데이터에서 찾은 사실과 근거 | [/findings](https://which-ai-to-ask.vercel.app/findings/) (예: 지니뮤직을 Claude 19번, ChatGPT 0번) | [`lib/findings.js` 138행 `buildFindings`](lib/findings.js#L138), 테스트 [`test/findings.test.mjs`](test/findings.test.mjs) |
+| GenRank.com 데이터 + 게임 | [/play](https://which-ai-to-ask.vercel.app/play/) 주간 퀴즈 "이 답은 어느 AI가 했을까?": 측정 주차를 씨앗으로 매주 새 5문제, 정답마다 언급 횟수 근거와 GenRank.com 링크, 결과를 🟩🟥 칸으로 공유 ([스크린샷](docs/screenshots/09-play.png)) | 문제 생성 [`lib/quiz.js`](lib/quiz.js) (동점·근소한 차이·표본 적은 문제는 내지 않음), 화면 [`app/play/PlayClient.jsx`](app/play/PlayClient.jsx), 테스트 [`test/quiz.test.mjs`](test/quiz.test.mjs) |
 | **빈 결과·API 오류를 화면에 알린다** | 갱신 실패 시 모든 페이지 맨 위 빨간 안내 ([스크린샷](docs/screenshots/08-update-failed.png)), 언급 없는 브랜드는 "어느 AI도 언급하지 않았어요" | 실패 기록 [`scripts/fetch-genrank.mjs` 149행 `writeStatus`](scripts/fetch-genrank.mjs#L149) → [`data/status.json`](data/status.json) → 판단 [`lib/freshness.js` 48행](lib/freshness.js#L48) → 표시 [`components/DataNotice.jsx`](components/DataNotice.jsx) ([`app/layout.jsx` 30행](app/layout.jsx#L30)에서 모든 페이지에), 빈 결과 [`app/c/%5Bkey%5D/CategoryPicker.jsx` 51행](app/c/%5Bkey%5D/CategoryPicker.jsx#L51), 렌더링 오류 [`app/error.jsx`](app/error.jsx). 전체 목록: [오류와 빈 상태](#화면에서-알려-주는-오류와-빈-상태) |
 | **느린 응답을 화면에 알린다** | 카드 이미지 저장이 12초를 넘으면 중단 안내 | [`app/me/MeClient.jsx` 84행](app/me/MeClient.jsx#L84) |
-| 페이지마다 제목·설명·공유 그림 | 카테고리 26 + AI 6 + 홈·빠른 시작·발견·내 길잡이가 각각 다름 | [`app/c/%5Bkey%5D/page.jsx` 17행 `generateMetadata`](app/c/%5Bkey%5D/page.jsx#L17), [`app/ai/%5Bkey%5D/page.jsx` 28행](app/ai/%5Bkey%5D/page.jsx#L28), 공유 그림 34장 [`app/og/[file]/route.jsx`](app/og/%5Bfile%5D/route.jsx), [`app/sitemap.js`](app/sitemap.js) (주소 35개) |
+| 페이지마다 제목·설명·공유 그림 | 카테고리 26 + AI 6 + 홈·빠른 시작·퀴즈·발견·내 길잡이가 각각 다름 | [`app/c/%5Bkey%5D/page.jsx` 17행 `generateMetadata`](app/c/%5Bkey%5D/page.jsx#L17), [`app/ai/%5Bkey%5D/page.jsx` 28행](app/ai/%5Bkey%5D/page.jsx#L28), 공유 그림 35장 [`app/og/[file]/route.jsx`](app/og/%5Bfile%5D/route.jsx), [`app/sitemap.js`](app/sitemap.js) (주소 36개) |
 | GenRank.com 링크·측정 주 | 데이터 옆마다 카테고리·브랜드 링크와 "2026년 12월 20일 주 측정" | [`components/SourceNote.jsx`](components/SourceNote.jsx) |
 | 매주 갱신 | 매주 월요일 12:00 KST | [`.github/workflows/update-data.yml`](.github/workflows/update-data.yml), 실패해도 기존 데이터 유지 |
 | API 키 비공개 | 브라우저는 API를 부르지 않음 | 키는 `.env.local`(gitignore)과 GitHub Secrets에만, CI가 매번 빌드 결과물에서 `grk_` 패턴 검사 ([`.github/workflows/ci.yml`](.github/workflows/ci.yml)) |
-| 휴대폰 화면 | 아래 [휴대폰 화면](#휴대폰-화면) 8장 (390×844) | [디자인 결정](#디자인-결정) |
+| 휴대폰 화면 | 아래 [휴대폰 화면](#휴대폰-화면) 10장 (390×844) | [디자인 결정](#디자인-결정) |
 
 ## 휴대폰 화면
 
-390×844 휴대폰 크기로 찍은 실제 화면입니다 (2026년 12월 20일 주 측정 데이터). 01~06은 배포 사이트, 07~08은 같은 코드를 로컬에서 실행해 찍었습니다.
+390×844 휴대폰 크기로 찍은 실제 화면입니다 (2026년 12월 20일 주 측정 데이터). 01~06은 배포 사이트, 07~10은 같은 코드를 로컬에서 실행해 찍었습니다.
 
 <table>
 <tr>
@@ -56,7 +57,11 @@ Node.js 22 이상. 데이터를 새로 받을 때만 `.env.local`에 `GENRANK_AP
 <tr>
 <td valign="top"><img src="docs/screenshots/07-ask.png" alt="라면에서 신라면을 고른 뒤 네이버 AI탭에서 묻기 버튼을 누르자 '질문을 복사했어요. 새 탭에서 검색창 옆 AI탭을 누르세요' 안내가 나온 모습" width="260"><br><b>바로 묻기</b> 버튼을 누르면 질문을 복사하고 그 AI를 새 탭으로 엽니다</td>
 <td valign="top"><img src="docs/screenshots/08-update-failed.png" alt="주간 갱신이 503 오류로 실패했을 때 페이지 맨 위에 나오는 빨간 안내: 지난 측정 데이터를 그대로 보여 준다는 설명" width="260"><br><b>갱신 실패 안내</b> API가 실패하면 모든 페이지 맨 위에 알리고 지난 데이터를 유지 (로컬에서 실패 기록을 넣어 찍음)</td>
-<td></td>
+<td valign="top"><img src="docs/screenshots/09-play.png" alt="주간 퀴즈: 레드불을 가장 자주 꺼낸 AI를 묻는 문제에 Claude를 골라 틀리고, 정답 Gemini와 AI별 언급 횟수 막대, GenRank.com 링크가 나온 모습" width="260"><br><b>주간 퀴즈</b> "이 답은 어느 AI가 했을까?" 정답마다 언급 횟수 근거</td>
+</tr>
+<tr>
+<td valign="top"><img src="docs/screenshots/10-play-result.png" alt="퀴즈 결과: 5문제 중 3개 맞힘, 맞힘·틀림 칸, 다시 풀기와 결과 공유하기 버튼, 정답과 근거 목록" width="260"><br><b>퀴즈 결과</b> 🟩🟥 칸으로 공유, 문제마다 내가 물어볼 AI 찾기로 이어짐</td>
+<td></td><td></td>
 </tr>
 </table>
 
@@ -84,6 +89,7 @@ GenRank.com은 매주 6개 AI 서비스에 같은 질문을 하고 답변에 나
 | 카테고리 `/c/[key]` | 브랜드별로 물어볼 AI 목록(모든 브랜드, 줄마다 묻기). 브랜드를 고르면 즉시 **"○○에게 물어보세요"** 와 AI별 언급 비중 막대. 차이가 작으면 "어느 AI든 비슷"이라고 안내. **답 아래 "○○에서 묻기" 버튼으로 추천 AI를 새 탭에서 바로 열어 질문을 이어 갑니다**(다른 5개 AI에서도 견줘 보기). AI마다 가장 자주 꺼낸 이름, 브랜드×AI 언급 비교표, GenRank.com 카테고리·브랜드 링크 |
 | 내 길잡이 `/me` | **다시 올 이유**: 볼 때마다 길잡이를 브라우저에 기록해 두고, 매주 새 측정이 반영된 뒤 다시 들어오면 "물어볼 AI가 바뀐 곳"을 알려 줌(같은 브랜드인데 데이터 때문에 바뀐 경우만, [`lib/changes.js`](lib/changes.js)). 홈에도 "새 측정이 나왔어요" 표시. 고른 취향을 모아 카테고리별 "물어볼 AI" 목록(줄마다 **묻기** 버튼)과 나에게 가장 잘 맞는 AI 카드. 링크 공유(같은 결과), 카드 이미지 저장, 친구 링크의 취향 담기 |
 | 이번 주 발견 `/findings` | 같은 측정 숫자를 **AI끼리** 견줘 순위표만으로는 모르는 사실을 자동으로 뽑아 근거와 함께 보여 줌: 가장 닮은·다른 AI 쌍(같은 회사 AI끼리도 비교), 1위가 가장 많이 갈린 카테고리, 같은 브랜드를 두고 AI 사이 차이가 가장 큰 경우, 한 AI만 꺼내는 브랜드, AI별 브랜드 언급량, GenRank 종합 1위와 겹치는 정도. 모든 사실에 언급 수/답변 수와 GenRank.com 링크, 매주 새 데이터로 다시 계산 ([`lib/findings.js`](lib/findings.js)) |
+| 주간 퀴즈 `/play` | **"이 답은 어느 AI가 했을까?"** 그 주 측정 데이터로 자동으로 만든 5문제: "에너지 음료에서 레드불을 가장 자주 꺼낸 AI는?"(보기 AI 6곳), "Claude에게 스킨케어 추천을 물으면 가장 자주 나오는 이름은?"(보기 브랜드 4개). 고르면 바로 정답과 AI별 언급 횟수 막대, GenRank.com 링크. 다 풀면 점수를 🟩🟥 칸으로 공유하고, 문제마다 그 카테고리에서 내가 물어볼 AI 찾기로 이어집니다. 새 측정이 들어오는 매주 월요일 문제가 바뀌고, 정답이 애매한 문제(동점, 1·2등 차이 30% 미만, 언급 4~5번 미만)는 내지 않습니다 ([`lib/quiz.js`](lib/quiz.js)) |
 | 빠른 시작 `/start` | 10문항으로 취향을 한 번에 설정 |
 | AI 프로필 `/ai/[key]` | AI마다 다른 AI보다 유독 자주 꺼내는 이름(비중, 6개 AI 평균, 배수) |
 

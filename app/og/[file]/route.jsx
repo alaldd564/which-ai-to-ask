@@ -1,4 +1,4 @@
-// 공유 미리보기 이미지: /og/home.png, /og/findings.png, /og/c-<카테고리키>.png, /og/ai-<AI키>.png
+// 공유 미리보기 이미지: /og/home.png, /og/play.png, /og/findings.png, /og/c-<카테고리키>.png, /og/ai-<AI키>.png
 // .png 주소로 정적 생성해야 Vercel 이 리다이렉트 없이 image/png 로 내보낸다
 // (확장자 없는 opengraph-image 파일은 trailingSlash 리다이렉트 + application/octet-stream 이 됨)
 import data from '@/data/genrank.json';
@@ -15,6 +15,7 @@ const slim = slimData(data);
 export function generateStaticParams() {
   return [
     { file: 'home.png' },
+    { file: 'play.png' },
     { file: 'findings.png' },
     ...slim.categories.map((c) => ({ file: `c-${c.key}.png` })),
     ...TYPE_KEYS.map((k) => ({ file: `ai-${k}.png` })),
@@ -29,6 +30,13 @@ function spec(file) {
       title: '같은 질문에도 AI마다 답이 달라요',
       rows: slim.surfaces.map((s) => ({ ai: s, left: TYPES[s].name, right: surfaceFavorites(cafe, s, { choicesOnly: true })[0]?.brand.label ?? '' })),
       note: '“카페 어디가 좋아?”',
+    };
+  }
+  if (name === 'play') {
+    return {
+      title: '이 답은 어느 AI가 했을까?',
+      rows: slim.surfaces.map((s) => ({ ai: s, left: TYPES[s].name, right: '?' })),
+      note: '이번 주 5문제',
     };
   }
   if (name === 'findings') {
