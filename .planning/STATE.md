@@ -5,14 +5,14 @@
 See: .planning/PROJECT.md (updated 2026-12-21)
 
 **Core value:** 내 브랜드 취향이 어느 AI의 실제 언급 패턴과 가장 닮았는지, GenRank.com 데이터로 근거를 보여주며 공유하고 싶은 결과로 돌려준다.
-**Current focus:** Phase 6 — SEO·자동화·배포
+**Current focus:** Phase 5.1 — 데이터 확장 (서비스 전환)
 
 ## Current Position
 
-Phase: 6 of 7 (SEO·자동화·배포)
-Plan: 0 of 2 in current phase
+Phase: 5.1 of 7 (데이터 확장, INSERTED)
+Plan: 0 of 1 in current phase
 Status: Ready to plan
-Last activity: 2026-12-21 — Phase 5 complete (랜딩·테스트·결과·유형 화면)
+Last activity: 2026-12-21 — 서비스 방향 전환(AI 추천 길잡이), Phase 5.1·5.2 삽입
 
 Progress: [███████░░░] 71%
 
@@ -42,6 +42,7 @@ Decisions are logged in PROJECT.md Key Decisions table.
 - [Phase 3]: 주차 표기 YYYY-MM-DD(일요일), 실패·무변경 시 파일 보존, 전체 카테고리 목록은 gitignore 경로
 - [Phase 4]: α=1 평활, 유형=평균 share 최고, rate=공통 분모 정규화(0~100), p 형식 "1"+선택지 번호
 - [Phase 5]: 형광펜 콘셉트(Black Han Sans + IBM Plex Sans KR), 결과 페이지 noindex, SITE.url은 Phase 6에서 확정
+- [Pivot]: 1회성 테스트 → AI 추천 길잡이 서비스. 테스트는 빠른 시작(온보딩)으로, 취향은 localStorage + 공유 링크
 
 ### Pending Todos
 
@@ -60,5 +61,5 @@ None yet.
 ## Session Continuity
 
 Last session: 2026-12-21
-Stopped at: Phase 5 complete, ready for Phase 6
+Stopped at: Service pivot planned, ready for Phase 5.1
 Resume file: None
