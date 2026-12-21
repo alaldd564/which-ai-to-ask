@@ -13,6 +13,7 @@ import { askPrompt } from '@/lib/ask';
 import AskAI from '@/components/AskAI';
 import { NearMap } from '@/components/NearResult';
 import osm from '@/data/osm-spots.json';
+import { buildTour, tourSpots } from '@/lib/tour';
 import { buildNear, nearSummary, regionalSummary, spotByKey, NEAR_KINDS, NEAR_RADIUS } from '@/lib/near';
 import { SITE, TYPES, TYPE_KEYS, formatWindow, formatWeek, josa } from '@/lib/site';
 
@@ -41,6 +42,15 @@ function heroLines() {
   };
 }
 
+const tourSurfaces = data.surfaces.map((s) => s.key);
+const tourList = tourSpots(data.regional ?? {});
+const tourCount = tourList.length;
+const homeTour = (() => {
+  const spot = tourList.find((s) => s.key === 'gwanghwamun') ?? tourList[0];
+  const tour = spot ? buildTour(data.regional[spot.key], tourSurfaces, { seed: data.week }) : null;
+  return tour ? { spot, tour } : null;
+})();
+
 export default function Home() {
   const { cafe, lines } = heroLines();
   const quick = slim.categories.filter((c) => c.quick);
@@ -64,16 +74,13 @@ export default function Home() {
         <div className="landing-lead">
           <h1 id="hero-title" className="display landing-title">같은 질문,<br />같은 동네도<br />AI마다 달라요</h1>
           <p className="landing-intro">
-            야식 라면, 새 선크림, 동네 카페를 AI에게 물어보기 직전에 여세요.
-            좋아하는 브랜드 하나만 누르면 그 취향을 가장 자주 꺼내는 AI로 질문을 넘겨 드리고,
-            <Link href="/near/">지금 있는 곳의 실제 카페·은행 지도</Link>에서 AI마다 어느 매장이 보이는지,
-            답을 받은 뒤엔 <Link href="/check/">붙여 넣기만 하면</Link> 다른 AI라면 뭐라고 했을지 알려 드려요.
+            AI에게 묻기 직전, 좋아하는 브랜드 하나만 누르세요. 그 취향을 가장 자주 꺼내는 AI로 질문을 넘겨 드려요.
           </p>
           {rsum.total > 0 && (
             <p className="home-headline">
               <span className="small muted">이번 주 발견 · {rsum.questions}개 동네 질문 · {formatWeek(slim.week)} 측정</span>
-              <Link href="/near/">
-                &ldquo;○○ 카페 추천해 줘&rdquo;에 AI 6곳이 부른 카페 {rsum.total.toLocaleString()}곳 중 {Math.round((rsum.solo / rsum.total) * 100)}%는 한 AI만 불렀어요
+              <Link href="/tour/">
+                &ldquo;○○ 카페 추천해 줘&rdquo;에 AI 6곳이 부른 카페 {rsum.total.toLocaleString()}곳 중 {Math.round((rsum.solo / rsum.total) * 100)}%는 한 AI만 불렀어요. 이름표를 가리고 다녀와 보세요
               </Link>
             </p>
           )}
@@ -92,6 +99,23 @@ export default function Home() {
           </p>
         </div>
       </section>
+
+      {homeTour && (
+        <section className="landing-block home-tour" aria-labelledby="home-tour-title">
+          <h2 id="home-tour-title" className="display section-title">AI 이름표를 가린 카페 투어</h2>
+          <p>
+            AI 6곳에게 &ldquo;{homeTour.tour.question.text}&rdquo;라고 물으면 각자 다른 카페를 골라요. 어느 AI가 골랐는지 가린 채 다녀와서 점수를 매기면,
+            그 동네에서 내 입맛에 맞는 AI가 드러나요. AI 추천을 블라인드 테스트하는 거예요.
+          </p>
+          <ol className="tour-mini" aria-label={`${homeTour.tour.region} 투어 카페`}>
+            {homeTour.tour.stops.map((st) => <li key={st.label}><span className="tour-label" aria-hidden="true">{st.label}</span> {st.shop.name}</li>)}
+          </ol>
+          <div className="landing-ctas">
+            <Link href={`/tour/${homeTour.spot.key}/`} className="btn">{homeTour.tour.region} 투어 시작</Link>
+            <Link href="/tour/" className="btn btn-ghost">다른 동네 {tourCount - 1}곳</Link>
+          </div>
+        </section>
+      )}
 
       {nearCafe && (
         <section className="landing-block home-near" aria-labelledby="home-near-title">

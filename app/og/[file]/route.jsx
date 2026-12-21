@@ -10,6 +10,7 @@ import { buildCheckIndex, checkAnswer, CHECK_EXAMPLE } from '@/lib/check';
 import { soloBrands, biggestGaps } from '@/lib/findings';
 import osm from '@/data/osm-spots.json';
 import { buildNear, SPOTS, spotByKey, NEAR_RADIUS } from '@/lib/near';
+import { buildTour, tourSpots } from '@/lib/tour';
 
 export const dynamic = 'force-static';
 export const dynamicParams = false;
@@ -27,12 +28,25 @@ function nearSpec(spot) {
   };
 }
 
+const tourSpotList = tourSpots(data.regional ?? {});
+function tourSpec(spot) {
+  const tour = buildTour(data.regional[spot.key], data.surfaces.map((s) => s.key), { seed: data.week });
+  if (!tour) return null;
+  return {
+    title: `${tour.region} 카페, AI 이름표 가리고 다녀오기`,
+    rows: tour.stops.map((st) => ({ ai: st.surface, left: st.label, right: st.shop.name })),
+    note: `“${tour.question.text}” AI 6곳이 한 곳씩 고른 카페`,
+  };
+}
+
 export function generateStaticParams() {
   return [
     { file: 'home.png' },
     { file: 'check.png' },
     { file: 'near.png' },
     ...nearSpots.map((s) => ({ file: `near-${s.key}.png` })),
+    { file: 'tour.png' },
+    ...tourSpotList.map((s) => ({ file: `tour-${s.key}.png` })),
     { file: 'play.png' },
     { file: 'findings.png' },
     ...slim.categories.map((c) => ({ file: `c-${c.key}.png` })),
@@ -64,6 +78,11 @@ function spec(file) {
   if (name.startsWith('near-')) {
     const spot = spotByKey(name.slice(5));
     return spot && osm.spots[spot.key] ? nearSpec(spot) : null;
+  }
+  if (name === 'tour') return tourSpec(spotByKey('gwanghwamun'));
+  if (name.startsWith('tour-')) {
+    const spot = spotByKey(name.slice(5));
+    return spot && data.regional?.[spot.key] ? tourSpec(spot) : null;
   }
   if (name === 'play') {
     return {
