@@ -1,0 +1,82 @@
+'use client';
+
+import { useMemo, useState } from 'react';
+import Link from 'next/link';
+import { usePicks } from '@/lib/usePicks';
+import { categoryGuide } from '@/lib/guide';
+import { TYPES, josa } from '@/lib/site';
+
+const pct = (v) => `${Math.round(v * 100)}%`;
+
+/** 카테고리에서 내 취향 브랜드 고르기 → "○○에게 물어보세요" */
+export default function CategoryPicker({ category, surfaces }) {
+  const [picks, { pick }, ready] = usePicks();
+  const [showAll, setShowAll] = useState(false);
+  const chosen = picks[category.key];
+  const slim = useMemo(() => ({ surfaces }), [surfaces]);
+  const guide = chosen ? categoryGuide(slim, category, chosen) : null;
+  const total = Object.keys(picks).length;
+
+  const choices = category.pool.filter((b) => b.choice);
+  const extra = category.pool.filter((b) => !b.choice);
+  const chosenIsExtra = extra.some((b) => b.id === chosen);
+  const visible = showAll || chosenIsExtra ? category.pool : choices;
+
+  return (
+    <section className="picker" aria-labelledby="pick-title">
+      <h2 id="pick-title" className="picker-q">{category.question}</h2>
+      <ul className="choices choices-tight">
+        {visible.map((b) => (
+          <li key={b.id}>
+            <button type="button" className="choice" aria-pressed={chosen === b.id}
+              onClick={() => pick(category.key, chosen === b.id ? null : b.id)}>
+              <span className="label">{b.label}</span>
+            </button>
+          </li>
+        ))}
+      </ul>
+      {!showAll && !chosenIsExtra && extra.length > 0 && (
+        <button type="button" className="link-btn" onClick={() => setShowAll(true)}>
+          다른 브랜드 {extra.length}개 더 보기
+        </button>
+      )}
+
+      <div className="answer" aria-live="polite">
+        {!ready ? null : guide ? (
+          <>
+            <p className="answer-line">
+              {josa(guide.brand.label, '을를')} 좋아한다면{' '}
+              {guide.even ? (
+                <>어느 AI에게 물어도 <strong>비슷하게</strong> 나와요.</>
+              ) : (
+                <><span key={guide.ask} className="mark mark-sweep" data-ai={guide.ask}>{TYPES[guide.ask].name}</span>에게 물어보세요.</>
+              )}
+            </p>
+            <p className="small muted answer-why">
+              {guide.even
+                ? `가장 많이 언급한 ${TYPES[guide.ask].name}도 6개 AI 평균과 큰 차이가 없어요.`
+                : `${TYPES[guide.ask].name} 답변에서 ${category.label} 언급의 ${pct(guide.shares[guide.ask])}가 ${guide.brand.label}였어요. 6개 AI 평균보다 ${guide.lift.toFixed(1)}배 많아요.`}
+            </p>
+            <ol className="bars" aria-label={`${guide.brand.label}을 언급한 비중, AI별`}>
+              {guide.order.map((s) => (
+                <li key={s} className="bar" data-top={String(s === guide.ask && !guide.even)}>
+                  <span className="bar-name">{TYPES[s].name}</span>
+                  <span className="bar-track" aria-hidden="true">
+                    <span className="bar-fill" style={{ width: `${(guide.shares[s] / guide.shares[guide.ask]) * 100}%`, '--hl': TYPES[s].color }} />
+                  </span>
+                  <span className="bar-rate">{pct(guide.shares[s])}</span>
+                </li>
+              ))}
+            </ol>
+            <p className="answer-next small">
+              내 길잡이에 저장했어요 ({total}개).{' '}
+              <Link href="/me/">내 길잡이 보기</Link>
+            </p>
+          </>
+        ) : (
+          <p className="muted small answer-empty">브랜드를 하나 고르면 여기에 답이 나와요. 고른 건 이 브라우저에만 저장돼요.</p>
+        )}
+      </div>
+    </section>
+  );
+}

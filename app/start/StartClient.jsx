@@ -3,12 +3,17 @@
 import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import { useRouter } from 'next/navigation';
-import { encodePicks } from '@/lib/picks';
+import { usePicks } from '@/lib/usePicks';
 
-export default function TestClient({ categories }) {
+export default function StartClient({ categories }) {
   const router = useRouter();
+  const [saved, { merge }] = usePicks();
   const [step, setStep] = useState(0);
   const [picks, setPicks] = useState({});
+  // 이미 저장된 취향이 있으면 미리 선택해 둔다 (다시 할 때 바꾸기 쉽게)
+  useEffect(() => {
+    setPicks((p) => (Object.keys(p).length ? p : Object.fromEntries(categories.filter((c) => c.brands.some((b) => b.id === saved[c.key])).map((c) => [c.key, saved[c.key]]))));
+  }, [saved, categories]);
   const headingRef = useRef(null);
   const n = categories.length;
   const cat = categories[step];
@@ -25,8 +30,8 @@ export default function TestClient({ categories }) {
   function next() {
     if (!chosen) return;
     if (!isLast) { setStep(step + 1); return; }
-    const p = encodePicks({ categories }, picks);
-    if (p) router.push(`/result/?p=${p}`);
+    merge(picks);
+    router.push('/me/');
   }
 
   return (
@@ -57,11 +62,11 @@ export default function TestClient({ categories }) {
       <div className="test-nav">
         <button type="button" className="btn btn-ghost" onClick={() => setStep(step - 1)} disabled={step === 0}>이전</button>
         <button type="button" className="btn" onClick={next} disabled={!chosen}>
-          {isLast ? '결과 보기' : '다음'}
+          {isLast ? '내 길잡이 보기' : '다음'}
         </button>
       </div>
       <p className="small muted" style={{ marginTop: '1rem' }}>
-        딱 맞는 답이 없으면 가장 가까운 것을 골라 주세요.
+        딱 맞는 답이 없으면 가장 가까운 것을 골라 주세요. 다른 브랜드는 카테고리 페이지에서 고를 수 있어요.
       </p>
     </main>
   );

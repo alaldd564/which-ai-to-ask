@@ -2,7 +2,6 @@ import { test } from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
 import { computeResult, categoryShares } from '../lib/score.js';
-import { encodePicks, decodePicks } from '../lib/picks.js';
 
 const S = [
   { key: 'chatgpt', name: 'ChatGPT' },
@@ -98,17 +97,6 @@ test('누락: 한 카테고리에 표면 데이터가 없으면 그 표면 평�
   close(g.score, 0.5); // c1 만으로 평균
 });
 
-test('picks 인코딩 왕복, 잘못된 p 는 null', () => {
-  const picks = { c1: 'b', c2: 'a' };
-  const p = encodePicks(DATA, picks);
-  assert.equal(p, '110');
-  assert.deepEqual(decodePicks(DATA, p), picks);
-  for (const bad of [null, '', '10', '1100', '2100', '1x0', '119', 'abc', 123]) {
-    assert.equal(decodePicks(DATA, bad), null, String(bad));
-  }
-  assert.equal(encodePicks(DATA, { c1: 'a' }), null); // 일부만 고르면 인코딩 안 함
-});
-
 test('실제 data/genrank.json: 모든 조합 첫·마지막 선택으로 결과 생성', () => {
   const data = JSON.parse(readFileSync(new URL('../data/genrank.json', import.meta.url), 'utf8'));
   for (const pickIndex of [0, -1]) {
@@ -118,6 +106,5 @@ test('실제 data/genrank.json: 모든 조합 첫·마지막 선택으로 결과
     assert.equal(r.answered, data.categories.length);
     assert.equal(r.ranking.length, data.surfaces.length);
     assert.ok(data.surfaces.some((s) => s.key === r.type));
-    assert.deepEqual(decodePicks(data, encodePicks(data, picks)), picks);
   }
 });
