@@ -1,0 +1,278 @@
+{
+  "meta": {
+    "api_version": "v2",
+    "language": "ko",
+    "scope": "national",
+    "region_id": null,
+    "methodology_version": "7.2",
+    "week_start": "2026-12-20",
+    "measured_at": null,
+    "generated_at": "2026-12-21T07:13:17.985Z"
+  },
+  "category": {
+    "key": "software-entertainment-videostreaming",
+    "name_ko": "영상 스트리밍 앱",
+    "name_en": "Video Streaming Apps",
+    "level": 3,
+    "geo_mode": null
+  },
+  "window": {
+    "from_week": "2026-11-29",
+    "to_week": "2026-12-20"
+  },
+  "surfaces": [
+    {
+      "model_id": "openai/gpt-6-luna",
+      "name": "GPT-6 Luna",
+      "role": "scored",
+      "weight": 25
+    },
+    {
+      "model_id": "serpapi/naver-ai-overview",
+      "name": "Naver AI Briefing",
+      "role": "scored",
+      "weight": 23
+    },
+    {
+      "model_id": "anthropic/claude-haiku-5.5",
+      "name": "Claude Haiku 5.5",
+      "role": "scored",
+      "weight": 19
+    },
+    {
+      "model_id": "google/gemini-3.5-flash-lite",
+      "name": "Gemini 3.5 Flash-Lite",
+      "role": "scored",
+      "weight": 16
+    },
+    {
+      "model_id": "serpapi/google-ai-overview",
+      "name": "Google AI Overviews",
+      "role": "scored",
+      "weight": 9
+    },
+    {
+      "model_id": "serpapi/naver-ai-mode",
+      "name": "Naver AI Tab",
+      "role": "scored",
+      "weight": 8
+    }
+  ],
+  "rows": [
+    {
+      "id": "fb3ee194-cfd7-4ee9-8d6a-b197198f992b",
+      "slug": "넷플릭스",
+      "name": "넷플릭스",
+      "rank": 1,
+      "pinned": true,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 28,
+          "mentions": 19
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 28,
+          "mentions": 23
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 28,
+          "mentions": 22
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 28,
+          "mentions": 23
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 28,
+          "mentions": 24
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 28,
+          "mentions": 20
+        }
+      ],
+      "total": {
+        "trials": 168,
+        "mentions": 131
+      }
+    },
+    {
+      "id": "0fa0035e-fed2-4857-91a9-d897e7a8c03e",
+      "slug": "tving",
+      "name": "TVING",
+      "rank": 2,
+      "pinned": true,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 28,
+          "mentions": 14
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 28,
+          "mentions": 19
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 28,
+          "mentions": 25
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 28,
+          "mentions": 22
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 28,
+          "mentions": 26
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 28,
+          "mentions": 22
+        }
+      ],
+      "total": {
+        "trials": 168,
+        "mentions": 128
+      }
+    },
+    {
+      "id": "d94ac39e-b1c1-47ed-8f6c-61e274665ae0",
+      "slug": "쿠팡플레이",
+      "name": "쿠팡플레이",
+      "rank": 3,
+      "pinned": true,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 28,
+          "mentions": 21
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 28,
+          "mentions": 14
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 28,
+          "mentions": 20
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 28,
+          "mentions": 21
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 28,
+          "mentions": 18
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 28,
+          "mentions": 19
+        }
+      ],
+      "total": {
+        "trials": 168,
+        "mentions": 113
+      }
+    },
+    {
+      "id": "09e94ade-d4dd-403d-b14f-9a73150765f4",
+      "slug": "디즈니",
+      "name": "디즈니+",
+      "rank": 4,
+      "pinned": true,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 28,
+          "mentions": 10
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 28,
+          "mentions": 18
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 28,
+          "mentions": 18
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 28,
+          "mentions": 13
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 28,
+          "mentions": 16
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 28,
+          "mentions": 15
+        }
+      ],
+      "total": {
+        "trials": 168,
+        "mentions": 90
+      }
+    },
+    {
+      "id": "a642e42d-42a2-41d0-b4fa-03b6c6458e8a",
+      "slug": "wavve",
+      "name": "Wavve",
+      "rank": 5,
+      "pinned": true,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 28,
+          "mentions": 10
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 28,
+          "mentions": 7
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 28,
+          "mentions": 21
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 28,
+          "mentions": 14
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 28,
+          "mentions": 19
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 28,
+          "mentions": 11
+        }
+      ],
+      "total": {
+        "trials": 168,
+        "mentions": 82
+      }
+    }
+  ]
+}

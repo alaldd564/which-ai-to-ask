@@ -1,0 +1,1846 @@
+{
+  "source": "GenRank.com",
+  "sourceUrl": "https://www.genrank.com",
+  "week": "2026-12-20",
+  "fetchedAt": "2026-12-21T07:13:38.008Z",
+  "methodologyVersion": "7.2",
+  "methodology": "GenRank.com API v2의 카테고리별 AI 서비스(표면) 브랜드 언급 수(최근 4주)를 사용합니다. 일치율은 이 서비스가 GenRank.com 데이터로 직접 계산한 값이며 GenRank.com의 공식 지표가 아닙니다. AI 답변에 자주 등장하는 정도이며 품질·판매 순위가 아닙니다.",
+  "surfaces": [
+    {
+      "key": "chatgpt",
+      "name": "ChatGPT",
+      "modelId": "openai/gpt-6-luna",
+      "modelName": "GPT-6 Luna",
+      "weight": 0.25
+    },
+    {
+      "key": "claude",
+      "name": "Claude",
+      "modelId": "anthropic/claude-haiku-5.5",
+      "modelName": "Claude Haiku 5.5",
+      "weight": 0.19
+    },
+    {
+      "key": "gemini",
+      "name": "Gemini",
+      "modelId": "google/gemini-3.5-flash-lite",
+      "modelName": "Gemini 3.5 Flash-Lite",
+      "weight": 0.16
+    },
+    {
+      "key": "google-aio",
+      "name": "구글 AI 개요",
+      "modelId": "serpapi/google-ai-overview",
+      "modelName": "Google AI Overviews",
+      "weight": 0.09
+    },
+    {
+      "key": "naver-briefing",
+      "name": "네이버 AI 브리핑",
+      "modelId": "serpapi/naver-ai-overview",
+      "modelName": "Naver AI Briefing",
+      "weight": 0.23
+    },
+    {
+      "key": "naver-aitab",
+      "name": "네이버 AI탭",
+      "modelId": "serpapi/naver-ai-mode",
+      "modelName": "Naver AI Tab",
+      "weight": 0.08
+    }
+  ],
+  "categories": [
+    {
+      "key": "places-cafes",
+      "label": "카페",
+      "question": "카페 갈 때 제일 먼저 떠오르는 곳은?",
+      "name": "카페 및 베이커리",
+      "url": "https://www.genrank.com/ko-kr/c/places-cafes",
+      "week": "2026-12-20",
+      "window": {
+        "from": "2026-11-29",
+        "to": "2026-12-20"
+      },
+      "brands": [
+        {
+          "id": "0dcec988-af33-4d25-aca3-f1f2023c14c5",
+          "slug": "스타벅스",
+          "name": "스타벅스",
+          "label": "스타벅스",
+          "url": "https://www.genrank.com/ko-kr/e/%EC%8A%A4%ED%83%80%EB%B2%85%EC%8A%A4",
+          "rank": 7
+        },
+        {
+          "id": "2c441e63-29f9-4098-ad0e-30a228c02e07",
+          "slug": "컴포즈커피",
+          "name": "컴포즈커피",
+          "label": "컴포즈커피",
+          "url": "https://www.genrank.com/ko-kr/e/%EC%BB%B4%ED%8F%AC%EC%A6%88%EC%BB%A4%ED%94%BC",
+          "rank": 1
+        },
+        {
+          "id": "b557293f-367b-434c-88a3-cf06f963bd3d",
+          "slug": "메가커피",
+          "name": "메가커피",
+          "label": "메가커피",
+          "url": "https://www.genrank.com/ko-kr/e/%EB%A9%94%EA%B0%80%EC%BB%A4%ED%94%BC",
+          "rank": 3
+        },
+        {
+          "id": "8c70ec1f-7452-4020-bce1-5a6d659dd5f2",
+          "slug": "투썸",
+          "name": "투썸",
+          "label": "투썸플레이스",
+          "url": "https://www.genrank.com/ko-kr/e/%ED%88%AC%EC%8D%B8",
+          "rank": 2
+        },
+        {
+          "id": "d27bd428-334c-4d40-87cb-c22df97a8647",
+          "slug": "빽다방",
+          "name": "빽다방",
+          "label": "빽다방",
+          "url": "https://www.genrank.com/ko-kr/e/%EB%B9%BD%EB%8B%A4%EB%B0%A9",
+          "rank": 4
+        }
+      ],
+      "matrix": {
+        "0dcec988-af33-4d25-aca3-f1f2023c14c5": {
+          "chatgpt": {
+            "mentions": 0,
+            "attempts": 32
+          },
+          "naver-briefing": {
+            "mentions": 5,
+            "attempts": 32
+          },
+          "claude": {
+            "mentions": 10,
+            "attempts": 32
+          },
+          "gemini": {
+            "mentions": 5,
+            "attempts": 32
+          },
+          "google-aio": {
+            "mentions": 5,
+            "attempts": 32
+          },
+          "naver-aitab": {
+            "mentions": 5,
+            "attempts": 32
+          }
+        },
+        "2c441e63-29f9-4098-ad0e-30a228c02e07": {
+          "chatgpt": {
+            "mentions": 8,
+            "attempts": 32
+          },
+          "naver-briefing": {
+            "mentions": 13,
+            "attempts": 32
+          },
+          "claude": {
+            "mentions": 10,
+            "attempts": 32
+          },
+          "gemini": {
+            "mentions": 11,
+            "attempts": 32
+          },
+          "google-aio": {
+            "mentions": 10,
+            "attempts": 32
+          },
+          "naver-aitab": {
+            "mentions": 5,
+            "attempts": 32
+          }
+        },
+        "b557293f-367b-434c-88a3-cf06f963bd3d": {
+          "chatgpt": {
+            "mentions": 4,
+            "attempts": 32
+          },
+          "naver-briefing": {
+            "mentions": 8,
+            "attempts": 32
+          },
+          "claude": {
+            "mentions": 8,
+            "attempts": 32
+          },
+          "gemini": {
+            "mentions": 8,
+            "attempts": 32
+          },
+          "google-aio": {
+            "mentions": 7,
+            "attempts": 32
+          },
+          "naver-aitab": {
+            "mentions": 5,
+            "attempts": 32
+          }
+        },
+        "8c70ec1f-7452-4020-bce1-5a6d659dd5f2": {
+          "chatgpt": {
+            "mentions": 8,
+            "attempts": 32
+          },
+          "naver-briefing": {
+            "mentions": 10,
+            "attempts": 32
+          },
+          "claude": {
+            "mentions": 12,
+            "attempts": 32
+          },
+          "gemini": {
+            "mentions": 7,
+            "attempts": 32
+          },
+          "google-aio": {
+            "mentions": 9,
+            "attempts": 32
+          },
+          "naver-aitab": {
+            "mentions": 6,
+            "attempts": 32
+          }
+        },
+        "d27bd428-334c-4d40-87cb-c22df97a8647": {
+          "chatgpt": {
+            "mentions": 5,
+            "attempts": 32
+          },
+          "naver-briefing": {
+            "mentions": 11,
+            "attempts": 32
+          },
+          "claude": {
+            "mentions": 10,
+            "attempts": 32
+          },
+          "gemini": {
+            "mentions": 8,
+            "attempts": 32
+          },
+          "google-aio": {
+            "mentions": 9,
+            "attempts": 32
+          },
+          "naver-aitab": {
+            "mentions": 4,
+            "attempts": 32
+          }
+        }
+      }
+    },
+    {
+      "key": "software-entertainment-videostreaming",
+      "label": "OTT",
+      "question": "오늘 밤 정주행은 어디서?",
+      "name": "영상 스트리밍 앱",
+      "url": "https://www.genrank.com/ko-kr/c/software-entertainment-videostreaming",
+      "week": "2026-12-20",
+      "window": {
+        "from": "2026-11-29",
+        "to": "2026-12-20"
+      },
+      "brands": [
+        {
+          "id": "fb3ee194-cfd7-4ee9-8d6a-b197198f992b",
+          "slug": "넷플릭스",
+          "name": "넷플릭스",
+          "label": "넷플릭스",
+          "url": "https://www.genrank.com/ko-kr/e/%EB%84%B7%ED%94%8C%EB%A6%AD%EC%8A%A4",
+          "rank": 1
+        },
+        {
+          "id": "0fa0035e-fed2-4857-91a9-d897e7a8c03e",
+          "slug": "tving",
+          "name": "TVING",
+          "label": "티빙",
+          "url": "https://www.genrank.com/ko-kr/e/tving",
+          "rank": 2
+        },
+        {
+          "id": "d94ac39e-b1c1-47ed-8f6c-61e274665ae0",
+          "slug": "쿠팡플레이",
+          "name": "쿠팡플레이",
+          "label": "쿠팡플레이",
+          "url": "https://www.genrank.com/ko-kr/e/%EC%BF%A0%ED%8C%A1%ED%94%8C%EB%A0%88%EC%9D%B4",
+          "rank": 3
+        },
+        {
+          "id": "09e94ade-d4dd-403d-b14f-9a73150765f4",
+          "slug": "디즈니",
+          "name": "디즈니+",
+          "label": "디즈니+",
+          "url": "https://www.genrank.com/ko-kr/e/%EB%94%94%EC%A6%88%EB%8B%88",
+          "rank": 4
+        },
+        {
+          "id": "a642e42d-42a2-41d0-b4fa-03b6c6458e8a",
+          "slug": "wavve",
+          "name": "Wavve",
+          "label": "웨이브",
+          "url": "https://www.genrank.com/ko-kr/e/wavve",
+          "rank": 5
+        }
+      ],
+      "matrix": {
+        "fb3ee194-cfd7-4ee9-8d6a-b197198f992b": {
+          "chatgpt": {
+            "mentions": 19,
+            "attempts": 28
+          },
+          "naver-briefing": {
+            "mentions": 23,
+            "attempts": 28
+          },
+          "claude": {
+            "mentions": 22,
+            "attempts": 28
+          },
+          "gemini": {
+            "mentions": 23,
+            "attempts": 28
+          },
+          "google-aio": {
+            "mentions": 24,
+            "attempts": 28
+          },
+          "naver-aitab": {
+            "mentions": 20,
+            "attempts": 28
+          }
+        },
+        "0fa0035e-fed2-4857-91a9-d897e7a8c03e": {
+          "chatgpt": {
+            "mentions": 14,
+            "attempts": 28
+          },
+          "naver-briefing": {
+            "mentions": 19,
+            "attempts": 28
+          },
+          "claude": {
+            "mentions": 25,
+            "attempts": 28
+          },
+          "gemini": {
+            "mentions": 22,
+            "attempts": 28
+          },
+          "google-aio": {
+            "mentions": 26,
+            "attempts": 28
+          },
+          "naver-aitab": {
+            "mentions": 22,
+            "attempts": 28
+          }
+        },
+        "d94ac39e-b1c1-47ed-8f6c-61e274665ae0": {
+          "chatgpt": {
+            "mentions": 21,
+            "attempts": 28
+          },
+          "naver-briefing": {
+            "mentions": 14,
+            "attempts": 28
+          },
+          "claude": {
+            "mentions": 20,
+            "attempts": 28
+          },
+          "gemini": {
+            "mentions": 21,
+            "attempts": 28
+          },
+          "google-aio": {
+            "mentions": 18,
+            "attempts": 28
+          },
+          "naver-aitab": {
+            "mentions": 19,
+            "attempts": 28
+          }
+        },
+        "09e94ade-d4dd-403d-b14f-9a73150765f4": {
+          "chatgpt": {
+            "mentions": 10,
+            "attempts": 28
+          },
+          "naver-briefing": {
+            "mentions": 18,
+            "attempts": 28
+          },
+          "claude": {
+            "mentions": 18,
+            "attempts": 28
+          },
+          "gemini": {
+            "mentions": 13,
+            "attempts": 28
+          },
+          "google-aio": {
+            "mentions": 16,
+            "attempts": 28
+          },
+          "naver-aitab": {
+            "mentions": 15,
+            "attempts": 28
+          }
+        },
+        "a642e42d-42a2-41d0-b4fa-03b6c6458e8a": {
+          "chatgpt": {
+            "mentions": 10,
+            "attempts": 28
+          },
+          "naver-briefing": {
+            "mentions": 7,
+            "attempts": 28
+          },
+          "claude": {
+            "mentions": 21,
+            "attempts": 28
+          },
+          "gemini": {
+            "mentions": 14,
+            "attempts": 28
+          },
+          "google-aio": {
+            "mentions": 19,
+            "attempts": 28
+          },
+          "naver-aitab": {
+            "mentions": 11,
+            "attempts": 28
+          }
+        }
+      }
+    },
+    {
+      "key": "software-ecommerce-shopping",
+      "label": "쇼핑 앱",
+      "question": "장바구니가 가장 꽉 찬 앱은?",
+      "name": "쇼핑 앱 및 오픈마켓",
+      "url": "https://www.genrank.com/ko-kr/c/software-ecommerce-shopping",
+      "week": "2026-12-20",
+      "window": {
+        "from": "2026-11-29",
+        "to": "2026-12-20"
+      },
+      "brands": [
+        {
+          "id": "a312e8a9-4880-4b92-a68d-1a26cd068ac4",
+          "slug": "쿠팡",
+          "name": "쿠팡",
+          "label": "쿠팡",
+          "url": "https://www.genrank.com/ko-kr/e/%EC%BF%A0%ED%8C%A1",
+          "rank": 1
+        },
+        {
+          "id": "6f12f975-a464-4a94-b039-18c464664e76",
+          "slug": "무신사",
+          "name": "무신사",
+          "label": "무신사",
+          "url": "https://www.genrank.com/ko-kr/e/%EB%AC%B4%EC%8B%A0%EC%82%AC",
+          "rank": 2
+        },
+        {
+          "id": "56f43fa5-ebc4-4499-99c2-15cd70b98839",
+          "slug": "알리익스프레스",
+          "name": "알리익스프레스",
+          "label": "알리익스프레스",
+          "url": "https://www.genrank.com/ko-kr/e/%EC%95%8C%EB%A6%AC%EC%9D%B5%EC%8A%A4%ED%94%84%EB%A0%88%EC%8A%A4",
+          "rank": 3
+        },
+        {
+          "id": "7d207fbb-e9c1-4157-8288-421ef582e1bf",
+          "slug": "네이버-쇼핑",
+          "name": "네이버 쇼핑",
+          "label": "네이버 쇼핑",
+          "url": "https://www.genrank.com/ko-kr/e/%EB%84%A4%EC%9D%B4%EB%B2%84-%EC%87%BC%ED%95%91",
+          "rank": 4
+        },
+        {
+          "id": "171a69c2-fe6d-450d-9535-0f499c81ea4a",
+          "slug": "테무",
+          "name": "테무",
+          "label": "테무",
+          "url": "https://www.genrank.com/ko-kr/e/%ED%85%8C%EB%AC%B4",
+          "rank": 9
+        }
+      ],
+      "matrix": {
+        "a312e8a9-4880-4b92-a68d-1a26cd068ac4": {
+          "chatgpt": {
+            "mentions": 9,
+            "attempts": 28
+          },
+          "naver-briefing": {
+            "mentions": 12,
+            "attempts": 28
+          },
+          "claude": {
+            "mentions": 12,
+            "attempts": 28
+          },
+          "gemini": {
+            "mentions": 8,
+            "attempts": 28
+          },
+          "google-aio": {
+            "mentions": 8,
+            "attempts": 28
+          },
+          "naver-aitab": {
+            "mentions": 9,
+            "attempts": 28
+          }
+        },
+        "6f12f975-a464-4a94-b039-18c464664e76": {
+          "chatgpt": {
+            "mentions": 6,
+            "attempts": 28
+          },
+          "naver-briefing": {
+            "mentions": 11,
+            "attempts": 28
+          },
+          "claude": {
+            "mentions": 8,
+            "attempts": 28
+          },
+          "gemini": {
+            "mentions": 8,
+            "attempts": 28
+          },
+          "google-aio": {
+            "mentions": 9,
+            "attempts": 28
+          },
+          "naver-aitab": {
+            "mentions": 4,
+            "attempts": 28
+          }
+        },
+        "56f43fa5-ebc4-4499-99c2-15cd70b98839": {
+          "chatgpt": {
+            "mentions": 7,
+            "attempts": 28
+          },
+          "naver-briefing": {
+            "mentions": 6,
+            "attempts": 28
+          },
+          "claude": {
+            "mentions": 6,
+            "attempts": 28
+          },
+          "gemini": {
+            "mentions": 13,
+            "attempts": 28
+          },
+          "google-aio": {
+            "mentions": 11,
+            "attempts": 28
+          },
+          "naver-aitab": {
+            "mentions": 3,
+            "attempts": 28
+          }
+        },
+        "7d207fbb-e9c1-4157-8288-421ef582e1bf": {
+          "chatgpt": {
+            "mentions": 1,
+            "attempts": 28
+          },
+          "naver-briefing": {
+            "mentions": 12,
+            "attempts": 28
+          },
+          "claude": {
+            "mentions": 10,
+            "attempts": 28
+          },
+          "gemini": {
+            "mentions": 9,
+            "attempts": 28
+          },
+          "google-aio": {
+            "mentions": 6,
+            "attempts": 28
+          },
+          "naver-aitab": {
+            "mentions": 6,
+            "attempts": 28
+          }
+        },
+        "171a69c2-fe6d-450d-9535-0f499c81ea4a": {
+          "chatgpt": {
+            "mentions": 5,
+            "attempts": 28
+          },
+          "naver-briefing": {
+            "mentions": 6,
+            "attempts": 28
+          },
+          "claude": {
+            "mentions": 3,
+            "attempts": 28
+          },
+          "gemini": {
+            "mentions": 12,
+            "attempts": 28
+          },
+          "google-aio": {
+            "mentions": 11,
+            "attempts": 28
+          },
+          "naver-aitab": {
+            "mentions": 5,
+            "attempts": 28
+          }
+        }
+      }
+    },
+    {
+      "key": "products-food-instant",
+      "label": "라면",
+      "question": "야식 라면 하나만 고른다면?",
+      "name": "라면 및 간편식",
+      "url": "https://www.genrank.com/ko-kr/c/products-food-instant",
+      "week": "2026-12-20",
+      "window": {
+        "from": "2026-11-29",
+        "to": "2026-12-20"
+      },
+      "brands": [
+        {
+          "id": "2513eb23-c109-4abb-b959-1a336b721d1c",
+          "slug": "농심-신라면",
+          "name": "농심 신라면",
+          "label": "신라면",
+          "url": "https://www.genrank.com/ko-kr/e/%EB%86%8D%EC%8B%AC-%EC%8B%A0%EB%9D%BC%EB%A9%B4",
+          "rank": 1
+        },
+        {
+          "id": "fb23615b-0ffa-4c64-92f0-a4e2890b5804",
+          "slug": "불닭볶음면",
+          "name": "불닭볶음면",
+          "label": "불닭볶음면",
+          "url": "https://www.genrank.com/ko-kr/e/%EB%B6%88%EB%8B%AD%EB%B3%B6%EC%9D%8C%EB%A9%B4",
+          "rank": 2
+        },
+        {
+          "id": "b6a01197-a567-4315-8679-bc81aec7f5c9",
+          "slug": "짜파게티",
+          "name": "짜파게티",
+          "label": "짜파게티",
+          "url": "https://www.genrank.com/ko-kr/e/%EC%A7%9C%ED%8C%8C%EA%B2%8C%ED%8B%B0",
+          "rank": 10
+        },
+        {
+          "id": "5302a7cb-7f3e-491b-ab8d-3a890cbc2adf",
+          "slug": "팔도-틈새라면-빨계떡",
+          "name": "팔도 틈새라면 빨계떡",
+          "label": "틈새라면",
+          "url": "https://www.genrank.com/ko-kr/e/%ED%8C%94%EB%8F%84-%ED%8B%88%EC%83%88%EB%9D%BC%EB%A9%B4-%EB%B9%A8%EA%B3%84%EB%96%A1",
+          "rank": 8
+        }
+      ],
+      "matrix": {
+        "2513eb23-c109-4abb-b959-1a336b721d1c": {
+          "chatgpt": {
+            "mentions": 4,
+            "attempts": 32
+          },
+          "naver-briefing": {
+            "mentions": 7,
+            "attempts": 32
+          },
+          "claude": {
+            "mentions": 7,
+            "attempts": 32
+          },
+          "gemini": {
+            "mentions": 4,
+            "attempts": 32
+          },
+          "google-aio": {
+            "mentions": 5,
+            "attempts": 32
+          },
+          "naver-aitab": {
+            "mentions": 8,
+            "attempts": 32
+          }
+        },
+        "fb23615b-0ffa-4c64-92f0-a4e2890b5804": {
+          "chatgpt": {
+            "mentions": 7,
+            "attempts": 32
+          },
+          "naver-briefing": {
+            "mentions": 4,
+            "attempts": 32
+          },
+          "claude": {
+            "mentions": 8,
+            "attempts": 32
+          },
+          "gemini": {
+            "mentions": 6,
+            "attempts": 32
+          },
+          "google-aio": {
+            "mentions": 8,
+            "attempts": 32
+          },
+          "naver-aitab": {
+            "mentions": 5,
+            "attempts": 32
+          }
+        },
+        "b6a01197-a567-4315-8679-bc81aec7f5c9": {
+          "chatgpt": {
+            "mentions": 3,
+            "attempts": 32
+          },
+          "naver-briefing": {
+            "mentions": 3,
+            "attempts": 32
+          },
+          "claude": {
+            "mentions": 4,
+            "attempts": 32
+          },
+          "gemini": {
+            "mentions": 4,
+            "attempts": 32
+          },
+          "google-aio": {
+            "mentions": 3,
+            "attempts": 32
+          },
+          "naver-aitab": {
+            "mentions": 1,
+            "attempts": 32
+          }
+        },
+        "5302a7cb-7f3e-491b-ab8d-3a890cbc2adf": {
+          "chatgpt": {
+            "mentions": 4,
+            "attempts": 32
+          },
+          "naver-briefing": {
+            "mentions": 2,
+            "attempts": 32
+          },
+          "claude": {
+            "mentions": 4,
+            "attempts": 32
+          },
+          "gemini": {
+            "mentions": 4,
+            "attempts": 32
+          },
+          "google-aio": {
+            "mentions": 4,
+            "attempts": 32
+          },
+          "naver-aitab": {
+            "mentions": 0,
+            "attempts": 32
+          }
+        }
+      }
+    },
+    {
+      "key": "products-food-snacks",
+      "label": "과자",
+      "question": "편의점 과자 코너에서 손이 가는 건?",
+      "name": "스낵 및 과자",
+      "url": "https://www.genrank.com/ko-kr/c/products-food-snacks",
+      "week": "2026-12-20",
+      "window": {
+        "from": "2026-11-29",
+        "to": "2026-12-20"
+      },
+      "brands": [
+        {
+          "id": "b2544c49-4515-498d-b358-749a41aed5ff",
+          "slug": "새우깡",
+          "name": "새우깡",
+          "label": "새우깡",
+          "url": "https://www.genrank.com/ko-kr/e/%EC%83%88%EC%9A%B0%EA%B9%A1",
+          "rank": 2
+        },
+        {
+          "id": "108f28ed-859f-49e7-a5e8-83dc79cb96db",
+          "slug": "포카칩",
+          "name": "포카칩",
+          "label": "포카칩",
+          "url": "https://www.genrank.com/ko-kr/e/%ED%8F%AC%EC%B9%B4%EC%B9%A9",
+          "rank": 3
+        },
+        {
+          "id": "2ebfa288-ea06-4640-95c1-22bd0b4cb837",
+          "slug": "허니버터칩",
+          "name": "허니버터칩",
+          "label": "허니버터칩",
+          "url": "https://www.genrank.com/ko-kr/e/%ED%97%88%EB%8B%88%EB%B2%84%ED%84%B0%EC%B9%A9",
+          "rank": 7
+        },
+        {
+          "id": "2ac37776-be31-4919-aa2d-7e3e24fc78b2",
+          "slug": "빈츠",
+          "name": "빈츠",
+          "label": "빈츠",
+          "url": "https://www.genrank.com/ko-kr/e/%EB%B9%88%EC%B8%A0",
+          "rank": 1
+        },
+        {
+          "id": "21d62bc7-85f8-4f28-a685-a35fdbbc23be",
+          "slug": "오징어땅콩",
+          "name": "오징어땅콩",
+          "label": "오징어땅콩",
+          "url": "https://www.genrank.com/ko-kr/e/%EC%98%A4%EC%A7%95%EC%96%B4%EB%95%85%EC%BD%A9",
+          "rank": 10
+        }
+      ],
+      "matrix": {
+        "b2544c49-4515-498d-b358-749a41aed5ff": {
+          "chatgpt": {
+            "mentions": 7,
+            "attempts": 32
+          },
+          "naver-briefing": {
+            "mentions": 1,
+            "attempts": 32
+          },
+          "claude": {
+            "mentions": 7,
+            "attempts": 32
+          },
+          "gemini": {
+            "mentions": 2,
+            "attempts": 32
+          },
+          "google-aio": {
+            "mentions": 2,
+            "attempts": 32
+          },
+          "naver-aitab": {
+            "mentions": 2,
+            "attempts": 32
+          }
+        },
+        "108f28ed-859f-49e7-a5e8-83dc79cb96db": {
+          "chatgpt": {
+            "mentions": 3,
+            "attempts": 32
+          },
+          "naver-briefing": {
+            "mentions": 0,
+            "attempts": 32
+          },
+          "claude": {
+            "mentions": 7,
+            "attempts": 32
+          },
+          "gemini": {
+            "mentions": 3,
+            "attempts": 32
+          },
+          "google-aio": {
+            "mentions": 1,
+            "attempts": 32
+          },
+          "naver-aitab": {
+            "mentions": 2,
+            "attempts": 32
+          }
+        },
+        "2ebfa288-ea06-4640-95c1-22bd0b4cb837": {
+          "chatgpt": {
+            "mentions": 3,
+            "attempts": 32
+          },
+          "naver-briefing": {
+            "mentions": 0,
+            "attempts": 32
+          },
+          "claude": {
+            "mentions": 8,
+            "attempts": 32
+          },
+          "gemini": {
+            "mentions": 4,
+            "attempts": 32
+          },
+          "google-aio": {
+            "mentions": 1,
+            "attempts": 32
+          },
+          "naver-aitab": {
+            "mentions": 1,
+            "attempts": 32
+          }
+        },
+        "2ac37776-be31-4919-aa2d-7e3e24fc78b2": {
+          "chatgpt": {
+            "mentions": 4,
+            "attempts": 32
+          },
+          "naver-briefing": {
+            "mentions": 4,
+            "attempts": 32
+          },
+          "claude": {
+            "mentions": 5,
+            "attempts": 32
+          },
+          "gemini": {
+            "mentions": 5,
+            "attempts": 32
+          },
+          "google-aio": {
+            "mentions": 2,
+            "attempts": 32
+          },
+          "naver-aitab": {
+            "mentions": 3,
+            "attempts": 32
+          }
+        },
+        "21d62bc7-85f8-4f28-a685-a35fdbbc23be": {
+          "chatgpt": {
+            "mentions": 2,
+            "attempts": 32
+          },
+          "naver-briefing": {
+            "mentions": 0,
+            "attempts": 32
+          },
+          "claude": {
+            "mentions": 4,
+            "attempts": 32
+          },
+          "gemini": {
+            "mentions": 5,
+            "attempts": 32
+          },
+          "google-aio": {
+            "mentions": 2,
+            "attempts": 32
+          },
+          "naver-aitab": {
+            "mentions": 2,
+            "attempts": 32
+          }
+        }
+      }
+    },
+    {
+      "key": "products-food-softdrinks",
+      "label": "탄산음료",
+      "question": "목마를 때 집어 드는 제로 음료는?",
+      "name": "탄산음료 및 주스",
+      "url": "https://www.genrank.com/ko-kr/c/products-food-softdrinks",
+      "week": "2026-12-20",
+      "window": {
+        "from": "2026-11-29",
+        "to": "2026-12-20"
+      },
+      "brands": [
+        {
+          "id": "30619b62-6205-45a1-864a-7289fa75837b",
+          "slug": "코카콜라-제로슈거",
+          "name": "코카콜라 제로슈거",
+          "label": "코카콜라 제로",
+          "url": "https://www.genrank.com/ko-kr/e/%EC%BD%94%EC%B9%B4%EC%BD%9C%EB%9D%BC-%EC%A0%9C%EB%A1%9C%EC%8A%88%EA%B1%B0",
+          "rank": 7
+        },
+        {
+          "id": "19b94014-1e7b-4db9-8fe6-8018bde4cfbd",
+          "slug": "펩시-제로슈거-라임향",
+          "name": "펩시 제로슈거 라임향",
+          "label": "펩시 제로 라임",
+          "url": "https://www.genrank.com/ko-kr/e/%ED%8E%A9%EC%8B%9C-%EC%A0%9C%EB%A1%9C%EC%8A%88%EA%B1%B0-%EB%9D%BC%EC%9E%84%ED%96%A5",
+          "rank": 2
+        },
+        {
+          "id": "fe370102-c261-4228-aee5-deb474f98648",
+          "slug": "칠성사이다-제로",
+          "name": "칠성사이다 제로",
+          "label": "칠성사이다 제로",
+          "url": "https://www.genrank.com/ko-kr/e/%EC%B9%A0%EC%84%B1%EC%82%AC%EC%9D%B4%EB%8B%A4-%EC%A0%9C%EB%A1%9C",
+          "rank": 8
+        },
+        {
+          "id": "9db8922c-de31-485c-a9fb-f6f58c32d119",
+          "slug": "밀키스-제로",
+          "name": "밀키스 제로",
+          "label": "밀키스 제로",
+          "url": "https://www.genrank.com/ko-kr/e/%EB%B0%80%ED%82%A4%EC%8A%A4-%EC%A0%9C%EB%A1%9C",
+          "rank": 11
+        },
+        {
+          "id": "91c6c9b9-b700-4ebf-926a-b5cd872d9379",
+          "slug": "나랑드-사이다-제로",
+          "name": "나랑드 사이다 제로",
+          "label": "나랑드사이다 제로",
+          "url": "https://www.genrank.com/ko-kr/e/%EB%82%98%EB%9E%91%EB%93%9C-%EC%82%AC%EC%9D%B4%EB%8B%A4-%EC%A0%9C%EB%A1%9C",
+          "rank": 1
+        }
+      ],
+      "matrix": {
+        "30619b62-6205-45a1-864a-7289fa75837b": {
+          "chatgpt": {
+            "mentions": 1,
+            "attempts": 32
+          },
+          "naver-briefing": {
+            "mentions": 4,
+            "attempts": 32
+          },
+          "claude": {
+            "mentions": 6,
+            "attempts": 32
+          },
+          "gemini": {
+            "mentions": 4,
+            "attempts": 32
+          },
+          "google-aio": {
+            "mentions": 2,
+            "attempts": 32
+          },
+          "naver-aitab": {
+            "mentions": 9,
+            "attempts": 32
+          }
+        },
+        "19b94014-1e7b-4db9-8fe6-8018bde4cfbd": {
+          "chatgpt": {
+            "mentions": 4,
+            "attempts": 32
+          },
+          "naver-briefing": {
+            "mentions": 5,
+            "attempts": 32
+          },
+          "claude": {
+            "mentions": 5,
+            "attempts": 32
+          },
+          "gemini": {
+            "mentions": 9,
+            "attempts": 32
+          },
+          "google-aio": {
+            "mentions": 5,
+            "attempts": 32
+          },
+          "naver-aitab": {
+            "mentions": 8,
+            "attempts": 32
+          }
+        },
+        "fe370102-c261-4228-aee5-deb474f98648": {
+          "chatgpt": {
+            "mentions": 1,
+            "attempts": 32
+          },
+          "naver-briefing": {
+            "mentions": 4,
+            "attempts": 32
+          },
+          "claude": {
+            "mentions": 2,
+            "attempts": 32
+          },
+          "gemini": {
+            "mentions": 3,
+            "attempts": 32
+          },
+          "google-aio": {
+            "mentions": 1,
+            "attempts": 32
+          },
+          "naver-aitab": {
+            "mentions": 7,
+            "attempts": 32
+          }
+        },
+        "9db8922c-de31-485c-a9fb-f6f58c32d119": {
+          "chatgpt": {
+            "mentions": 0,
+            "attempts": 32
+          },
+          "naver-briefing": {
+            "mentions": 1,
+            "attempts": 32
+          },
+          "claude": {
+            "mentions": 8,
+            "attempts": 32
+          },
+          "gemini": {
+            "mentions": 5,
+            "attempts": 32
+          },
+          "google-aio": {
+            "mentions": 0,
+            "attempts": 32
+          },
+          "naver-aitab": {
+            "mentions": 0,
+            "attempts": 32
+          }
+        },
+        "91c6c9b9-b700-4ebf-926a-b5cd872d9379": {
+          "chatgpt": {
+            "mentions": 2,
+            "attempts": 32
+          },
+          "naver-briefing": {
+            "mentions": 5,
+            "attempts": 32
+          },
+          "claude": {
+            "mentions": 5,
+            "attempts": 32
+          },
+          "gemini": {
+            "mentions": 7,
+            "attempts": 32
+          },
+          "google-aio": {
+            "mentions": 5,
+            "attempts": 32
+          },
+          "naver-aitab": {
+            "mentions": 9,
+            "attempts": 32
+          }
+        }
+      }
+    },
+    {
+      "key": "software-entertainment-musicstreaming",
+      "label": "음악 앱",
+      "question": "출근길 플레이리스트는 어디서?",
+      "name": "음악 스트리밍 앱",
+      "url": "https://www.genrank.com/ko-kr/c/software-entertainment-musicstreaming",
+      "week": "2026-12-20",
+      "window": {
+        "from": "2026-11-29",
+        "to": "2026-12-20"
+      },
+      "brands": [
+        {
+          "id": "f18dceea-43f1-48df-aff2-41f1554c3a9c",
+          "slug": "youtube-music-2",
+          "name": "YouTube Music",
+          "label": "유튜브 뮤직",
+          "url": "https://www.genrank.com/ko-kr/e/youtube-music-2",
+          "rank": 1
+        },
+        {
+          "id": "395e1508-d680-405f-aa3f-be52e5bef04c",
+          "slug": "spotify-2",
+          "name": "Spotify",
+          "label": "스포티파이",
+          "url": "https://www.genrank.com/ko-kr/e/spotify-2",
+          "rank": 2
+        },
+        {
+          "id": "bc91afb6-1d5f-4bbb-b1d6-2e3391d8ce8f",
+          "slug": "melon",
+          "name": "Melon",
+          "label": "멜론",
+          "url": "https://www.genrank.com/ko-kr/e/melon",
+          "rank": 3
+        },
+        {
+          "id": "7d175677-76e6-4a08-87cf-0a12aac9ecfe",
+          "slug": "애플뮤직",
+          "name": "애플뮤직",
+          "label": "애플뮤직",
+          "url": "https://www.genrank.com/ko-kr/e/%EC%95%A0%ED%94%8C%EB%AE%A4%EC%A7%81",
+          "rank": 4
+        },
+        {
+          "id": "fd47bf91-02e7-400f-a6bc-c3c496a93910",
+          "slug": "지니뮤직",
+          "name": "지니뮤직",
+          "label": "지니뮤직",
+          "url": "https://www.genrank.com/ko-kr/e/%EC%A7%80%EB%8B%88%EB%AE%A4%EC%A7%81",
+          "rank": 5
+        }
+      ],
+      "matrix": {
+        "f18dceea-43f1-48df-aff2-41f1554c3a9c": {
+          "chatgpt": {
+            "mentions": 17,
+            "attempts": 24
+          },
+          "naver-briefing": {
+            "mentions": 23,
+            "attempts": 24
+          },
+          "claude": {
+            "mentions": 24,
+            "attempts": 24
+          },
+          "gemini": {
+            "mentions": 20,
+            "attempts": 24
+          },
+          "google-aio": {
+            "mentions": 22,
+            "attempts": 24
+          },
+          "naver-aitab": {
+            "mentions": 17,
+            "attempts": 24
+          }
+        },
+        "395e1508-d680-405f-aa3f-be52e5bef04c": {
+          "chatgpt": {
+            "mentions": 16,
+            "attempts": 24
+          },
+          "naver-briefing": {
+            "mentions": 22,
+            "attempts": 24
+          },
+          "claude": {
+            "mentions": 20,
+            "attempts": 24
+          },
+          "gemini": {
+            "mentions": 17,
+            "attempts": 24
+          },
+          "google-aio": {
+            "mentions": 20,
+            "attempts": 24
+          },
+          "naver-aitab": {
+            "mentions": 18,
+            "attempts": 24
+          }
+        },
+        "bc91afb6-1d5f-4bbb-b1d6-2e3391d8ce8f": {
+          "chatgpt": {
+            "mentions": 13,
+            "attempts": 24
+          },
+          "naver-briefing": {
+            "mentions": 20,
+            "attempts": 24
+          },
+          "claude": {
+            "mentions": 17,
+            "attempts": 24
+          },
+          "gemini": {
+            "mentions": 18,
+            "attempts": 24
+          },
+          "google-aio": {
+            "mentions": 16,
+            "attempts": 24
+          },
+          "naver-aitab": {
+            "mentions": 16,
+            "attempts": 24
+          }
+        },
+        "7d175677-76e6-4a08-87cf-0a12aac9ecfe": {
+          "chatgpt": {
+            "mentions": 8,
+            "attempts": 24
+          },
+          "naver-briefing": {
+            "mentions": 16,
+            "attempts": 24
+          },
+          "claude": {
+            "mentions": 14,
+            "attempts": 24
+          },
+          "gemini": {
+            "mentions": 17,
+            "attempts": 24
+          },
+          "google-aio": {
+            "mentions": 15,
+            "attempts": 24
+          },
+          "naver-aitab": {
+            "mentions": 10,
+            "attempts": 24
+          }
+        },
+        "fd47bf91-02e7-400f-a6bc-c3c496a93910": {
+          "chatgpt": {
+            "mentions": 0,
+            "attempts": 24
+          },
+          "naver-briefing": {
+            "mentions": 10,
+            "attempts": 24
+          },
+          "claude": {
+            "mentions": 19,
+            "attempts": 24
+          },
+          "gemini": {
+            "mentions": 11,
+            "attempts": 24
+          },
+          "google-aio": {
+            "mentions": 8,
+            "attempts": 24
+          },
+          "naver-aitab": {
+            "mentions": 3,
+            "attempts": 24
+          }
+        }
+      }
+    },
+    {
+      "key": "places-travel",
+      "label": "여행지",
+      "question": "이번 휴가, 떠나고 싶은 곳은?",
+      "name": "여행지 및 관광",
+      "url": "https://www.genrank.com/ko-kr/c/places-travel",
+      "week": "2026-12-20",
+      "window": {
+        "from": "2026-11-29",
+        "to": "2026-12-20"
+      },
+      "brands": [
+        {
+          "id": "be239a1b-395a-43d6-b4bd-45a69209da7b",
+          "slug": "일본",
+          "name": "일본",
+          "label": "일본",
+          "url": "https://www.genrank.com/ko-kr/e/%EC%9D%BC%EB%B3%B8",
+          "rank": 1
+        },
+        {
+          "id": "73721fd0-5804-4b1a-a840-008ae82800cd",
+          "slug": "베트남",
+          "name": "베트남",
+          "label": "베트남",
+          "url": "https://www.genrank.com/ko-kr/e/%EB%B2%A0%ED%8A%B8%EB%82%A8",
+          "rank": 2
+        },
+        {
+          "id": "7a2778f5-1d30-436a-b991-551b03d49503",
+          "slug": "태국",
+          "name": "태국",
+          "label": "태국",
+          "url": "https://www.genrank.com/ko-kr/e/%ED%83%9C%EA%B5%AD",
+          "rank": 3
+        },
+        {
+          "id": "3ac3ce7a-c3e8-4344-9567-30ee1b39bea9",
+          "slug": "제주",
+          "name": "제주",
+          "label": "제주",
+          "url": "https://www.genrank.com/ko-kr/e/%EC%A0%9C%EC%A3%BC",
+          "rank": 5
+        },
+        {
+          "id": "23b10a4d-d961-478f-88af-7896235b27f8",
+          "slug": "대만",
+          "name": "대만",
+          "label": "대만",
+          "url": "https://www.genrank.com/ko-kr/e/%EB%8C%80%EB%A7%8C",
+          "rank": 7
+        }
+      ],
+      "matrix": {
+        "be239a1b-395a-43d6-b4bd-45a69209da7b": {
+          "chatgpt": {
+            "mentions": 21,
+            "attempts": 136
+          },
+          "naver-briefing": {
+            "mentions": 19,
+            "attempts": 136
+          },
+          "claude": {
+            "mentions": 22,
+            "attempts": 136
+          },
+          "gemini": {
+            "mentions": 20,
+            "attempts": 136
+          },
+          "google-aio": {
+            "mentions": 21,
+            "attempts": 136
+          },
+          "naver-aitab": {
+            "mentions": 15,
+            "attempts": 136
+          }
+        },
+        "73721fd0-5804-4b1a-a840-008ae82800cd": {
+          "chatgpt": {
+            "mentions": 11,
+            "attempts": 136
+          },
+          "naver-briefing": {
+            "mentions": 24,
+            "attempts": 136
+          },
+          "claude": {
+            "mentions": 22,
+            "attempts": 136
+          },
+          "gemini": {
+            "mentions": 21,
+            "attempts": 136
+          },
+          "google-aio": {
+            "mentions": 21,
+            "attempts": 136
+          },
+          "naver-aitab": {
+            "mentions": 18,
+            "attempts": 136
+          }
+        },
+        "7a2778f5-1d30-436a-b991-551b03d49503": {
+          "chatgpt": {
+            "mentions": 9,
+            "attempts": 136
+          },
+          "naver-briefing": {
+            "mentions": 20,
+            "attempts": 136
+          },
+          "claude": {
+            "mentions": 19,
+            "attempts": 136
+          },
+          "gemini": {
+            "mentions": 13,
+            "attempts": 136
+          },
+          "google-aio": {
+            "mentions": 15,
+            "attempts": 136
+          },
+          "naver-aitab": {
+            "mentions": 16,
+            "attempts": 136
+          }
+        },
+        "3ac3ce7a-c3e8-4344-9567-30ee1b39bea9": {
+          "chatgpt": {
+            "mentions": 19,
+            "attempts": 136
+          },
+          "naver-briefing": {
+            "mentions": 10,
+            "attempts": 136
+          },
+          "claude": {
+            "mentions": 8,
+            "attempts": 136
+          },
+          "gemini": {
+            "mentions": 9,
+            "attempts": 136
+          },
+          "google-aio": {
+            "mentions": 14,
+            "attempts": 136
+          },
+          "naver-aitab": {
+            "mentions": 13,
+            "attempts": 136
+          }
+        },
+        "23b10a4d-d961-478f-88af-7896235b27f8": {
+          "chatgpt": {
+            "mentions": 9,
+            "attempts": 136
+          },
+          "naver-briefing": {
+            "mentions": 14,
+            "attempts": 136
+          },
+          "claude": {
+            "mentions": 10,
+            "attempts": 136
+          },
+          "gemini": {
+            "mentions": 18,
+            "attempts": 136
+          },
+          "google-aio": {
+            "mentions": 15,
+            "attempts": 136
+          },
+          "naver-aitab": {
+            "mentions": 11,
+            "attempts": 136
+          }
+        }
+      }
+    },
+    {
+      "key": "products-electronics-phones",
+      "label": "스마트폰",
+      "question": "다음 폰으로 찜해 둔 건?",
+      "name": "스마트폰 및 태블릿",
+      "url": "https://www.genrank.com/ko-kr/c/products-electronics-phones",
+      "week": "2026-12-20",
+      "window": {
+        "from": "2026-11-29",
+        "to": "2026-12-20"
+      },
+      "brands": [
+        {
+          "id": "d211c2ab-a7e0-4e22-8234-240383b218a0",
+          "slug": "삼성-갤럭시-s26-울트라",
+          "name": "삼성 갤럭시 S26 울트라",
+          "label": "갤럭시 S26 울트라",
+          "url": "https://www.genrank.com/ko-kr/e/%EC%82%BC%EC%84%B1-%EA%B0%A4%EB%9F%AD%EC%8B%9C-s26-%EC%9A%B8%ED%8A%B8%EB%9D%BC",
+          "rank": 1
+        },
+        {
+          "id": "98cfb8cc-b804-4a85-9057-b45eba297461",
+          "slug": "애플-아이폰-18-프로-맥스",
+          "name": "애플 아이폰 18 프로 맥스",
+          "label": "아이폰 18 프로 맥스",
+          "url": "https://www.genrank.com/ko-kr/e/%EC%95%A0%ED%94%8C-%EC%95%84%EC%9D%B4%ED%8F%B0-18-%ED%94%84%EB%A1%9C-%EB%A7%A5%EC%8A%A4",
+          "rank": 2
+        },
+        {
+          "id": "16b3704e-e29d-4e12-9783-cb62316dcc7b",
+          "slug": "갤럭시-z플립8",
+          "name": "갤럭시 Z플립8",
+          "label": "갤럭시 Z플립8",
+          "url": "https://www.genrank.com/ko-kr/e/%EA%B0%A4%EB%9F%AD%EC%8B%9C-z%ED%94%8C%EB%A6%BD8",
+          "rank": 8
+        },
+        {
+          "id": "5cd0333a-7b60-4bb3-9dd3-302ab262959d",
+          "slug": "google-pixel-10a-2",
+          "name": "Google Pixel 10a",
+          "label": "픽셀 10a",
+          "url": "https://www.genrank.com/ko-kr/e/google-pixel-10a-2",
+          "rank": 12
+        }
+      ],
+      "matrix": {
+        "d211c2ab-a7e0-4e22-8234-240383b218a0": {
+          "chatgpt": {
+            "mentions": 8,
+            "attempts": 28
+          },
+          "naver-briefing": {
+            "mentions": 8,
+            "attempts": 28
+          },
+          "claude": {
+            "mentions": 8,
+            "attempts": 28
+          },
+          "gemini": {
+            "mentions": 8,
+            "attempts": 28
+          },
+          "google-aio": {
+            "mentions": 8,
+            "attempts": 28
+          },
+          "naver-aitab": {
+            "mentions": 7,
+            "attempts": 28
+          }
+        },
+        "98cfb8cc-b804-4a85-9057-b45eba297461": {
+          "chatgpt": {
+            "mentions": 6,
+            "attempts": 28
+          },
+          "naver-briefing": {
+            "mentions": 7,
+            "attempts": 28
+          },
+          "claude": {
+            "mentions": 7,
+            "attempts": 28
+          },
+          "gemini": {
+            "mentions": 3,
+            "attempts": 28
+          },
+          "google-aio": {
+            "mentions": 2,
+            "attempts": 28
+          },
+          "naver-aitab": {
+            "mentions": 4,
+            "attempts": 28
+          }
+        },
+        "16b3704e-e29d-4e12-9783-cb62316dcc7b": {
+          "chatgpt": {
+            "mentions": 4,
+            "attempts": 28
+          },
+          "naver-briefing": {
+            "mentions": 0,
+            "attempts": 28
+          },
+          "claude": {
+            "mentions": 4,
+            "attempts": 28
+          },
+          "gemini": {
+            "mentions": 1,
+            "attempts": 28
+          },
+          "google-aio": {
+            "mentions": 4,
+            "attempts": 28
+          },
+          "naver-aitab": {
+            "mentions": 4,
+            "attempts": 28
+          }
+        },
+        "5cd0333a-7b60-4bb3-9dd3-302ab262959d": {
+          "chatgpt": {
+            "mentions": 0,
+            "attempts": 28
+          },
+          "naver-briefing": {
+            "mentions": 1,
+            "attempts": 28
+          },
+          "claude": {
+            "mentions": 12,
+            "attempts": 28
+          },
+          "gemini": {
+            "mentions": 0,
+            "attempts": 28
+          },
+          "google-aio": {
+            "mentions": 0,
+            "attempts": 28
+          },
+          "naver-aitab": {
+            "mentions": 0,
+            "attempts": 28
+          }
+        }
+      }
+    },
+    {
+      "key": "products-electronics-audio",
+      "label": "이어폰",
+      "question": "귀에 꽂고 다니고 싶은 건?",
+      "name": "오디오 및 헤드폰",
+      "url": "https://www.genrank.com/ko-kr/c/products-electronics-audio",
+      "week": "2026-12-20",
+      "window": {
+        "from": "2026-11-29",
+        "to": "2026-12-20"
+      },
+      "brands": [
+        {
+          "id": "34f2c3df-b23c-4e5e-887f-d5d8c45401ba",
+          "slug": "apple-airpods-pro-3-2",
+          "name": "Apple AirPods Pro 3",
+          "label": "에어팟 프로 3",
+          "url": "https://www.genrank.com/ko-kr/e/apple-airpods-pro-3-2",
+          "rank": 1
+        },
+        {
+          "id": "704ad0eb-e443-42f2-8102-b62ccc6e1527",
+          "slug": "samsung-galaxy-buds-4-pro-2",
+          "name": "Samsung Galaxy Buds 4 Pro",
+          "label": "갤럭시 버즈4 프로",
+          "url": "https://www.genrank.com/ko-kr/e/samsung-galaxy-buds-4-pro-2",
+          "rank": 2
+        },
+        {
+          "id": "28be2d3c-fa21-4db2-9608-7d94ad90fc5d",
+          "slug": "sony-wf-1000xm6-2",
+          "name": "Sony WF-1000XM6",
+          "label": "소니 WF-1000XM6",
+          "url": "https://www.genrank.com/ko-kr/e/sony-wf-1000xm6-2",
+          "rank": 4
+        },
+        {
+          "id": "a54e0b90-c72b-4aca-aa23-1977dffb9233",
+          "slug": "bose-quietcomfort-ultra-earbuds-2nd-gen-2",
+          "name": "Bose QuietComfort Ultra Earbuds (2nd Gen)",
+          "label": "보스 QC 울트라 이어버드",
+          "url": "https://www.genrank.com/ko-kr/e/bose-quietcomfort-ultra-earbuds-2nd-gen-2",
+          "rank": 7
+        },
+        {
+          "id": "7ab4a3f3-bfc8-4dd5-9cfc-a694e519b582",
+          "slug": "샥즈-오픈런-프로-2",
+          "name": "샥즈 오픈런 프로 2",
+          "label": "샥즈 오픈런 프로 2",
+          "url": "https://www.genrank.com/ko-kr/e/%EC%83%A5%EC%A6%88-%EC%98%A4%ED%94%88%EB%9F%B0-%ED%94%84%EB%A1%9C-2",
+          "rank": 6
+        }
+      ],
+      "matrix": {
+        "34f2c3df-b23c-4e5e-887f-d5d8c45401ba": {
+          "chatgpt": {
+            "mentions": 8,
+            "attempts": 24
+          },
+          "naver-briefing": {
+            "mentions": 9,
+            "attempts": 24
+          },
+          "claude": {
+            "mentions": 11,
+            "attempts": 24
+          },
+          "gemini": {
+            "mentions": 4,
+            "attempts": 24
+          },
+          "google-aio": {
+            "mentions": 8,
+            "attempts": 24
+          },
+          "naver-aitab": {
+            "mentions": 2,
+            "attempts": 24
+          }
+        },
+        "704ad0eb-e443-42f2-8102-b62ccc6e1527": {
+          "chatgpt": {
+            "mentions": 10,
+            "attempts": 24
+          },
+          "naver-briefing": {
+            "mentions": 8,
+            "attempts": 24
+          },
+          "claude": {
+            "mentions": 8,
+            "attempts": 24
+          },
+          "gemini": {
+            "mentions": 4,
+            "attempts": 24
+          },
+          "google-aio": {
+            "mentions": 7,
+            "attempts": 24
+          },
+          "naver-aitab": {
+            "mentions": 5,
+            "attempts": 24
+          }
+        },
+        "28be2d3c-fa21-4db2-9608-7d94ad90fc5d": {
+          "chatgpt": {
+            "mentions": 8,
+            "attempts": 24
+          },
+          "naver-briefing": {
+            "mentions": 7,
+            "attempts": 24
+          },
+          "claude": {
+            "mentions": 8,
+            "attempts": 24
+          },
+          "gemini": {
+            "mentions": 5,
+            "attempts": 24
+          },
+          "google-aio": {
+            "mentions": 5,
+            "attempts": 24
+          },
+          "naver-aitab": {
+            "mentions": 0,
+            "attempts": 24
+          }
+        },
+        "a54e0b90-c72b-4aca-aa23-1977dffb9233": {
+          "chatgpt": {
+            "mentions": 5,
+            "attempts": 24
+          },
+          "naver-briefing": {
+            "mentions": 4,
+            "attempts": 24
+          },
+          "claude": {
+            "mentions": 4,
+            "attempts": 24
+          },
+          "gemini": {
+            "mentions": 2,
+            "attempts": 24
+          },
+          "google-aio": {
+            "mentions": 4,
+            "attempts": 24
+          },
+          "naver-aitab": {
+            "mentions": 0,
+            "attempts": 24
+          }
+        },
+        "7ab4a3f3-bfc8-4dd5-9cfc-a694e519b582": {
+          "chatgpt": {
+            "mentions": 3,
+            "attempts": 24
+          },
+          "naver-briefing": {
+            "mentions": 4,
+            "attempts": 24
+          },
+          "claude": {
+            "mentions": 3,
+            "attempts": 24
+          },
+          "gemini": {
+            "mentions": 4,
+            "attempts": 24
+          },
+          "google-aio": {
+            "mentions": 4,
+            "attempts": 24
+          },
+          "naver-aitab": {
+            "mentions": 0,
+            "attempts": 24
+          }
+        }
+      }
+    }
+  ]
+}

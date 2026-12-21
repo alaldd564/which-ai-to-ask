@@ -1,0 +1,278 @@
+{
+  "meta": {
+    "api_version": "v2",
+    "language": "ko",
+    "scope": "national",
+    "region_id": null,
+    "methodology_version": "7.2",
+    "week_start": "2026-12-20",
+    "measured_at": null,
+    "generated_at": "2026-12-21T07:13:32.950Z"
+  },
+  "category": {
+    "key": "places-travel",
+    "name_ko": "여행지 및 관광",
+    "name_en": "Destinations & Tourism",
+    "level": 2,
+    "geo_mode": null
+  },
+  "window": {
+    "from_week": "2026-11-29",
+    "to_week": "2026-12-20"
+  },
+  "surfaces": [
+    {
+      "model_id": "openai/gpt-6-luna",
+      "name": "GPT-6 Luna",
+      "role": "scored",
+      "weight": 25
+    },
+    {
+      "model_id": "serpapi/naver-ai-overview",
+      "name": "Naver AI Briefing",
+      "role": "scored",
+      "weight": 23
+    },
+    {
+      "model_id": "anthropic/claude-haiku-5.5",
+      "name": "Claude Haiku 5.5",
+      "role": "scored",
+      "weight": 19
+    },
+    {
+      "model_id": "google/gemini-3.5-flash-lite",
+      "name": "Gemini 3.5 Flash-Lite",
+      "role": "scored",
+      "weight": 16
+    },
+    {
+      "model_id": "serpapi/google-ai-overview",
+      "name": "Google AI Overviews",
+      "role": "scored",
+      "weight": 9
+    },
+    {
+      "model_id": "serpapi/naver-ai-mode",
+      "name": "Naver AI Tab",
+      "role": "scored",
+      "weight": 8
+    }
+  ],
+  "rows": [
+    {
+      "id": "be239a1b-395a-43d6-b4bd-45a69209da7b",
+      "slug": "일본",
+      "name": "일본",
+      "rank": 1,
+      "pinned": true,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 136,
+          "mentions": 21
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 136,
+          "mentions": 19
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 136,
+          "mentions": 22
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 136,
+          "mentions": 20
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 136,
+          "mentions": 21
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 136,
+          "mentions": 15
+        }
+      ],
+      "total": {
+        "trials": 816,
+        "mentions": 118
+      }
+    },
+    {
+      "id": "73721fd0-5804-4b1a-a840-008ae82800cd",
+      "slug": "베트남",
+      "name": "베트남",
+      "rank": 2,
+      "pinned": true,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 136,
+          "mentions": 11
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 136,
+          "mentions": 24
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 136,
+          "mentions": 22
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 136,
+          "mentions": 21
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 136,
+          "mentions": 21
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 136,
+          "mentions": 18
+        }
+      ],
+      "total": {
+        "trials": 816,
+        "mentions": 117
+      }
+    },
+    {
+      "id": "7a2778f5-1d30-436a-b991-551b03d49503",
+      "slug": "태국",
+      "name": "태국",
+      "rank": 3,
+      "pinned": true,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 136,
+          "mentions": 9
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 136,
+          "mentions": 20
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 136,
+          "mentions": 19
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 136,
+          "mentions": 13
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 136,
+          "mentions": 15
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 136,
+          "mentions": 16
+        }
+      ],
+      "total": {
+        "trials": 816,
+        "mentions": 92
+      }
+    },
+    {
+      "id": "3ac3ce7a-c3e8-4344-9567-30ee1b39bea9",
+      "slug": "제주",
+      "name": "제주",
+      "rank": 5,
+      "pinned": true,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 136,
+          "mentions": 19
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 136,
+          "mentions": 10
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 136,
+          "mentions": 8
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 136,
+          "mentions": 9
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 136,
+          "mentions": 14
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 136,
+          "mentions": 13
+        }
+      ],
+      "total": {
+        "trials": 816,
+        "mentions": 73
+      }
+    },
+    {
+      "id": "23b10a4d-d961-478f-88af-7896235b27f8",
+      "slug": "대만",
+      "name": "대만",
+      "rank": 7,
+      "pinned": true,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 136,
+          "mentions": 9
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 136,
+          "mentions": 14
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 136,
+          "mentions": 10
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 136,
+          "mentions": 18
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 136,
+          "mentions": 15
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 136,
+          "mentions": 11
+        }
+      ],
+      "total": {
+        "trials": 816,
+        "mentions": 77
+      }
+    }
+  ]
+}

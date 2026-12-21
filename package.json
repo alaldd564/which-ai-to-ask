@@ -1,0 +1,13 @@
+{
+  "name": "genrank-ai-type-test",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "GenRank AI 성향 테스트 — 내 브랜드 취향과 가장 닮은 AI 찾기 (데이터: GenRank.com API)",
+  "license": "MIT",
+  "engines": { "node": ">=22" },
+  "scripts": {
+    "fetch": "node scripts/fetch-genrank.mjs",
+    "test": "node --test \"test/**/*.test.mjs\""
+  }
+}
