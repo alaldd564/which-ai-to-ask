@@ -1,6 +1,9 @@
 import { Black_Han_Sans, IBM_Plex_Sans_KR } from 'next/font/google';
 import { SITE } from '@/lib/site';
 import SiteHeader from '@/components/SiteHeader';
+import DataNotice from '@/components/DataNotice';
+import data from '@/data/genrank.json';
+import status from '@/data/status.json';
 import './globals.css';
 
 const display = Black_Han_Sans({ weight: '400', subsets: ['latin'], preload: false, variable: '--font-display', display: 'swap' });
@@ -24,6 +27,7 @@ export default function RootLayout({ children }) {
       <body>
         <a className="skip" href="#main">본문으로 건너뛰기</a>
         <SiteHeader />
+        <DataNotice week={data.week} status={status} />
         {children}
       </body>
     </html>

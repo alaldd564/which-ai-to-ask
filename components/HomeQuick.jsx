@@ -62,7 +62,9 @@ export default function HomeQuick({ categories, surfaces }) {
         {guide ? (
           <>
             <p className="hq-line">
-              {guide.even ? (
+              {guide.noData ? (
+                <>이번 기간에는 어느 AI도 {josa(guide.brand.label, '을를')} 언급하지 않았어요. 다른 브랜드를 골라 보세요.</>
+              ) : guide.even ? (
                 <>{josa(guide.brand.label, '을를')} 좋아한다면 어느 AI에게 물어도 <strong>비슷하게</strong> 나와요.</>
               ) : (
                 <>{josa(guide.brand.label, '을를')} 좋아한다면{' '}
@@ -75,7 +77,7 @@ export default function HomeQuick({ categories, surfaces }) {
                 6개 AI 평균의 {guide.lift.toFixed(1)}배예요. <Link href={`/c/${c.key}/`}>자세히</Link>
               </p>
             )}
-            <AskAI minimal prompt={askPrompt(c.label, guide.brand.label)} primary={guide.even ? null : guide.ask} />
+            {!guide.noData && <AskAI minimal prompt={askPrompt(c.label, guide.brand.label)} primary={guide.even ? null : guide.ask} />}
           </>
         ) : (
           <p className="small muted hq-empty">하나를 누르면 바로 답이 나와요. 로그인 없이 이 브라우저에만 저장돼요.</p>

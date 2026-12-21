@@ -401,3 +401,12 @@ button { font: inherit; color: inherit; }
 .weekly-quiet { border-style: dashed; border-color: var(--line); color: var(--ink-2); }
 .weekly-title { font-size: var(--step-0); margin: 0 0 .5rem; line-height: 1.45; }
 .weekly-list { margin: 0; padding-left: 1.1rem; line-height: 1.9; }
+
+/* ── 데이터 상태 안내 (갱신 실패·지연) ── */
+.data-notice { max-width: 64rem; margin: 0 auto; padding: 0 var(--gap); }
+.data-notice p {
+  margin: .25rem 0 0; padding: .7rem 1rem; border-radius: 12px; font-size: var(--step--1); line-height: 1.55;
+  background: var(--white); border: 1.5px solid var(--ink);
+}
+.data-notice[data-level='error'] p { border-left: 6px solid #d64545; }
+.data-notice[data-level='warn'] p { border-left: 6px solid var(--hl-google-aio); }

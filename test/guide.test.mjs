@@ -90,3 +90,14 @@ test('surfaceFavorites·leaderSpread', async () => {
   assert.equal(leaderSpread(SLIM, SLIM.categories[0]), 2);
   assert.equal(leaderSpread(SLIM, SLIM.categories[1]), 1);
 });
+
+test('categoryGuide: 어느 AI도 언급 안 한 브랜드는 noData + even', async () => {
+  const { hasData } = await import('../lib/guide.js');
+  const g = categoryGuide(SLIM, SLIM.categories[0], 'c');
+  assert.equal(g.noData, true);
+  assert.equal(g.even, true);
+  assert.equal(categoryGuide(SLIM, SLIM.categories[0], 'a').noData, false);
+  assert.equal(hasData({ attempts: 10, pool: [b('a', [0, 1, 0])] }), true);
+  assert.equal(hasData({ attempts: 0, pool: [b('a', [3, 1, 0])] }), false);
+  assert.equal(hasData({ attempts: 10, pool: [b('a', [0, 0, 0])] }), false);
+});
