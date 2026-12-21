@@ -5,10 +5,13 @@ import HomeStatus from '@/components/HomeStatus';
 import HomeQuick from '@/components/HomeQuick';
 import { slimData, surfaceFavorites, leaderSpread } from '@/lib/guide';
 import { buildFindings, rankOneMap } from '@/lib/findings';
+import { buildQuiz } from '@/lib/quiz';
 import { SITE, TYPES, TYPE_KEYS, formatWindow, formatWeek, josa } from '@/lib/site';
 
 const slim = slimData(data);
 const findings = buildFindings(slim, rankOneMap(data));
+const quiz = buildQuiz(slim, data.week);
+const quizFirst = quiz[0]?.type === 'who' ? `${josa(quiz[0].brand.label, '을를')} 가장 자주 꺼낸 AI는?` : null;
 
 // 히어로 예시: 카페에서 AI마다 "다른 AI보다 유독 자주" 꺼낸 보기 브랜드
 function heroLines() {
@@ -80,6 +83,18 @@ export default function Home() {
           </figcaption>
         </figure>
       </section>
+
+      {quiz.length > 0 && (
+        <section className="landing-block" aria-labelledby="quiz-home-title">
+          <h2 id="quiz-home-title" className="display section-title">이 답은 어느 AI가 했을까?</h2>
+          <Link href="/play/" className="home-quiz">
+            {quizFirst && <span className="small muted">{quiz[0].category.label} · 1번 문제</span>}
+            {quizFirst && <span className="home-quiz-q">{quizFirst}</span>}
+            <span className="home-quiz-go">이번 주 {quiz.length}문제 풀기</span>
+          </Link>
+          <p className="small muted">실제 측정 데이터로 매주 월요일 새 문제. 다 풀면 결과를 🟩🟥 칸으로 공유할 수 있어요.</p>
+        </section>
+      )}
 
       {findings.length > 0 && (
         <section className="landing-block" aria-labelledby="fx-home-title">
