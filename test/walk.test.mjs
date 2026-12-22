@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { arrived, bearing, dirName, matchPlaces, nearestCafe, pickWalk, walkable, walkCafes, walkMinutes, reachMeters } from '../lib/walk.js';
+import { arrived, bearing, dirName, matchPlaces, nearestCafe, pickWalk, walkable, walkCafes, walkMinutes, reachMeters, openedWalks, unopenedFirst, wallRows } from '../lib/walk.js';
 
 const here = { lat: 37.5, lon: 127 };
 const at = (dLat, dLon, id = 'x') => ({ id, lat: 37.5 + dLat, lon: 127 + dLon });
@@ -50,4 +50,18 @@ test('walkCafes: 이번 주에 안 나온 가게는 빠지고, 같은 자리는 
   const c = walkCafes(reg, places, S);
   assert.deepEqual(c.map((x) => [x.id, x.ais, x.times, x.trials]), [['1', ['claude', 'chatgpt'], 3, 4]]);
   assert.deepEqual(walkCafes({}, undefined, S), []);
+});
+
+test('카페 벽: 점수를 매긴 걷기만 열리고, 많은 동네부터, 연 곳이 앞', () => {
+  const opened = openedWalks({ 'walk:b': {}, '20261220:jongno': {}, 'walk:gone': {} });
+  assert.deepEqual(opened, ['b', 'gone']);
+  const cafes = [{ id: 'z', region: '성수', qurl: 'q1' }, { id: 'a', region: '종로', qurl: 'q2' }, { id: 'b', region: '종로', qurl: 'q2' }];
+  assert.deepEqual(wallRows(cafes, opened).map((r) => [r.region, r.open, r.cafes.map((c) => c.id).join('')]), [['종로', 1, 'ba'], ['성수', 0, 'z']]);
+  assert.deepEqual(openedWalks(null), []);
+});
+
+test('뽑기 후보: 안 연 곳부터, 다 열었으면 전부', () => {
+  const l = [{ id: 'a' }, { id: 'b' }];
+  assert.deepEqual(unopenedFirst(l, ['a']).map((c) => c.id), ['b']);
+  assert.equal(unopenedFirst(l, ['a', 'b']).length, 2);
 });
