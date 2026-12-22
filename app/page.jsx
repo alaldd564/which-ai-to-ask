@@ -2,27 +2,19 @@ import Link from 'next/link';
 import data from '@/data/genrank.json';
 import SourceNote from '@/components/SourceNote';
 import HomeStatus from '@/components/HomeStatus';
-import HomeQuick from '@/components/HomeQuick';
-import { slimData, surfaceFavorites, leaderSpread } from '@/lib/guide';
-import { buildFindings, rankOneMap } from '@/lib/findings';
-import { buildQuiz } from '@/lib/quiz';
-import { buildMoments } from '@/lib/moments';
+import { slimData, leaderSpread } from '@/lib/guide';
 import { buildCheckIndex, checkAnswer, CHECK_EXAMPLE } from '@/lib/check';
 import { listBrands, brandPathMap } from '@/lib/brands';
-import { askPrompt } from '@/lib/ask';
-import AskAI from '@/components/AskAI';
 import { NearMap } from '@/components/NearResult';
 import osm from '@/data/osm-spots.json';
 import { buildTour, tourSpots, regionalFacts } from '@/lib/tour';
 import HomeTour from '@/components/HomeTour';
 import TourFacts from '@/components/TourFacts';
+import SampleResult from '@/components/SampleResult';
 import { buildNear, nearSummary, regionalSummary, spotByKey, NEAR_KINDS, NEAR_RADIUS } from '@/lib/near';
-import { SITE, TYPES, TYPE_KEYS, formatWindow, formatWeek, josa } from '@/lib/site';
+import { SITE, TYPES, TYPE_KEYS, formatWeek, josa } from '@/lib/site';
 
 const slim = slimData(data);
-const findings = buildFindings(slim, rankOneMap(data));
-const quiz = buildQuiz(slim, data.week);
-const moments = buildMoments(slim);
 const brandPaths = brandPathMap(listBrands(slim));
 const checkIndex = buildCheckIndex(data, brandPaths);
 const checkEx = checkAnswer(checkIndex, CHECK_EXAMPLE, { from: 'chatgpt' });
@@ -32,17 +24,6 @@ const nearSpot = spotByKey('gwanghwamun');
 const nearCafe = osm.spots[nearSpot.key] ? buildNear(nearIndex, osm.spots[nearSpot.key], nearSpot).kinds.find((k) => k.kind.key === 'cafe') : null;
 const nearSum = nearSummary(nearIndex, osm.spots);
 const rsum = regionalSummary(data.regional ?? {}, slim.surfaces);
-const quizFirst = quiz[0]?.type === 'who' ? `${josa(quiz[0].brand.label, '을를')} 가장 자주 꺼낸 AI는?` : null;
-
-// 히어로 예시: 카페에서 AI마다 "다른 AI보다 유독 자주" 꺼낸 보기 브랜드
-function heroLines() {
-  const cafe = slim.categories.find((c) => c.key === 'places-cafes') ?? slim.categories[0];
-  const one = { ...slim, categories: [cafe] };
-  return {
-    cafe,
-    lines: slim.surfaces.map((s) => ({ key: s, ai: TYPES[s].name, brand: surfaceFavorites(one, s, { choicesOnly: true })[0].brand })),
-  };
-}
 
 const tourSurfaces = data.surfaces.map((s) => s.key);
 const tourList = tourSpots(data.regional ?? {});
@@ -51,10 +32,12 @@ const facts = regionalFacts(data.regional ?? {}, tourSurfaces);
 const homeTours = tourList.map((spot) => ({ spot, tour: buildTour(data.regional[spot.key], tourSurfaces, { seed: data.week }) })).filter((x) => x.tour)
   .map(({ spot, tour }) => ({ key: spot.key, name: spot.name, region: tour.region, lat: spot.lat, lon: spot.lon, question: tour.question.text, url: tour.question.url, stops: tour.stops.map((st) => ({ label: st.label, name: st.shop.name })) }));
 
-export default function Home() {
-  const { cafe, lines } = heroLines();
-  const quick = slim.categories.filter((c) => c.quick);
+// 끝 화면 예시: 이번 주 제주 투어에 예시 점수를 넣은 결과
+const sampleSpot = tourList.find((x) => x.key === 'jeju-city-hall') ?? tourList.at(-1);
+const sampleTour = sampleSpot ? buildTour(data.regional[sampleSpot.key], tourSurfaces, { seed: data.week }) : null;
+const sample = sampleTour ? { spot: sampleSpot, tour: sampleTour, ratings: [2, 3, 1, 2, 0, 0].slice(0, sampleTour.stops.length) } : null;
 
+export default function Home() {
   // 검색엔진용 구조화 데이터: 사이트 소개와 카테고리 목록
   const jsonLd = {
     '@context': 'https://schema.org',
@@ -74,7 +57,7 @@ export default function Home() {
         <div className="landing-lead">
           <h1 id="hero-title" className="display landing-title">AI가 고른 카페,<br />이름표 가리고<br />다녀와요</h1>
           <p className="landing-intro">
-            AI 6곳이 한 곳씩 고른 카페예요. 누가 골랐는지 모른 채 점수를 매기면, 내 입맛에 맞는 AI가 드러나요.
+            AI 6곳이 한 곳씩 고른 카페예요. 누가 골랐는지 모른 채 다녀와 점수를 매기면, 내 입맛에 맞는 AI가 드러나요.
           </p>
           <HomeStatus slim={slim} />
         </div>
@@ -82,7 +65,7 @@ export default function Home() {
         <HomeTour tours={homeTours} week={data.week} initial="gwanghwamun" />
 
         <p className="landing-more small muted">
-          {formatWeek(slim.week)} 측정 · 매주 월요일 카페 6곳이 새로 뽑혀요
+          매주 월요일 새 측정으로 카페 6곳이 다시 뽑혀요. 로그인 없이 이 기기에만 저장돼요.
         </p>
       </section>
 
@@ -91,15 +74,12 @@ export default function Home() {
         <TourFacts facts={facts} questions={rsum.questions} soloTotal={rsum.solo} week={data.week} />
       </section>
 
-      <section className="landing-block home-ask" aria-labelledby="home-ask-title">
-        <h2 id="home-ask-title" className="display section-title">카페 말고 다른 것도 물어볼 거라면</h2>
-        <p>좋아하는 브랜드를 누르면, 그 이름을 가장 자주 꺼내는 AI로 질문을 넘겨 드려요.</p>
-        <HomeQuick categories={quick} surfaces={slim.surfaces} />
-        <div className="landing-ctas">
-          <Link href="/start/" className="btn btn-ghost">{quick.length}문항 한 번에</Link>
-          <Link href="#categories" className="btn btn-ghost">카테고리 {slim.categories.length}개</Link>
-        </div>
-      </section>
+      {sample && (
+        <section className="landing-block" aria-labelledby="home-sample-title">
+          <h2 id="home-sample-title" className="display section-title">다녀오면 이렇게 열려요</h2>
+          <SampleResult {...sample} weekLabel={formatWeek(data.week)} />
+        </section>
+      )}
 
       {nearCafe && (
         <section className="landing-block home-near" aria-labelledby="home-near-title">
@@ -144,80 +124,9 @@ export default function Home() {
         </section>
       )}
 
-      {moments.length > 0 && (
-        <section className="landing-block" aria-labelledby="moments-title">
-          <h2 id="moments-title" className="display section-title">이럴 때 열어 보세요</h2>
-          <ul className="moments">
-            {moments.map((m) => (
-              <li key={m.category.key} className="moment">
-                <p className="moment-who">{m.who}</p>
-                <p className="moment-ask">&ldquo;{m.ask}&rdquo;</p>
-                <p className="moment-answer">
-                  {m.like}{' '}
-                  <Link href={brandPaths[m.brand.id]} className="mark" data-ai={m.guide.ask}>{TYPES[m.guide.ask].name}</Link>에게
-                </p>
-                <p className="small muted moment-why">
-                  {TYPES[m.guide.ask].name} 답변의 {m.category.label} 언급 중 {Math.round(m.guide.shares[m.guide.ask] * 100)}%가 {m.brand.label}, 6개 AI 평균의 {m.guide.lift.toFixed(1)}배.{' '}
-                  <a href={m.category.url} target="_blank" rel="noopener">GenRank.com {m.category.label}</a>
-                </p>
-                <AskAI compact prompt={askPrompt(m.category.label, m.brand.label)} primary={m.guide.ask} />
-              </li>
-            ))}
-          </ul>
-          <p className="small muted">결과는 {formatWeek(slim.week)} 측정 데이터로 매주 다시 계산해요.</p>
-        </section>
-      )}
-
-      <section className="landing-block" aria-label="카페 예시">
-          <figure className="landing-answer">
-          <p className="landing-q">&ldquo;{cafe.label} 어디가 좋아?&rdquo;라고 물으면</p>
-          <p className="landing-lines">
-            {lines.map((l, i) => (
-              <span key={l.key}>
-                {josa(l.ai, '은는')}{' '}
-                <a href={l.brand.url} target="_blank" rel="noopener" className="mark" data-ai={l.key}>{l.brand.label}</a>
-                {i < lines.length - 1 ? ', ' : `${josa(l.brand.label, '을를').slice(l.brand.label.length)} 유독 자주 꺼내요.`}
-              </span>
-            ))}
-          </p>
-          <figcaption className="small muted">
-            다른 AI보다 언급 비중이 큰 보기 기준.{' '}
-            <a href={cafe.url} target="_blank" rel="noopener">GenRank.com {cafe.name}</a>, {formatWindow(cafe.window)}
-          </figcaption>
-        </figure>
-      </section>
-
-      {quiz.length > 0 && (
-        <section className="landing-block" aria-labelledby="quiz-home-title">
-          <h2 id="quiz-home-title" className="display section-title">이 답은 어느 AI가 했을까?</h2>
-          <Link href="/play/" className="home-quiz">
-            {quizFirst && <span className="small muted">{quiz[0].category.label} · 1번 문제</span>}
-            {quizFirst && <span className="home-quiz-q">{quizFirst}</span>}
-            <span className="home-quiz-go">이번 주 {quiz.length}문제 풀기</span>
-          </Link>
-          {quiz[0] && <p className="small muted">1번 문제 데이터: <a href={quiz[0].category.url} target="_blank" rel="noopener">GenRank.com {quiz[0].category.label} 순위</a></p>}
-          <p className="small muted">실제 측정 데이터로 매주 월요일 새 문제. 다 풀면 결과를 🟩🟥 칸으로 공유할 수 있어요.</p>
-        </section>
-      )}
-
-      {findings.length > 0 && (
-        <section className="landing-block" aria-labelledby="fx-home-title">
-          <h2 id="fx-home-title" className="display section-title">이번 주 발견</h2>
-          <ul className="home-fx">
-            {findings.slice(0, 3).map((f) => (
-              <li key={f.id}>
-                <Link href={`/findings/#${f.id}`} className="home-fx-title">{f.title}</Link>
-                {(() => { const l = f.links.find((x) => x.external) ?? { href: 'https://www.genrank.com/ko-kr', label: 'GenRank.com 전체 카테고리' }; return <a href={l.href} target="_blank" rel="noopener" className="home-fx-src small">근거: {l.label}</a>; })()}
-              </li>
-            ))}
-          </ul>
-          <p className="small muted"><Link href="/findings/">발견 {findings.length}개 전체 보기</Link> · {formatWeek(data.week)} 측정, 매주 다시 계산</p>
-        </section>
-      )}
-
       <section id="categories" className="landing-block" aria-labelledby="cat-title">
-        <h2 id="cat-title" className="display section-title">카테고리</h2>
-        <p className="small muted">숫자는 6개 AI가 가장 자주 꺼낸 1위 브랜드가 몇 가지로 갈리는지예요. 클수록 AI마다 답이 달라요.</p>
+        <h2 id="cat-title" className="display section-title">카페 말고 다른 것도 물어볼 거라면</h2>
+        <p className="small muted">숫자는 6개 AI가 가장 자주 꺼낸 1위 브랜드가 몇 가지로 갈리는지예요. 클수록 AI마다 답이 달라요. <Link href="/start/">10문항으로 내 길잡이 만들기</Link>, <Link href="/play/">이번 주 퀴즈</Link></p>
         <div className="groups">
           {slim.groups.map((g) => (
             <section key={g.key} className="group" aria-labelledby={`grp-${g.key}`}>
@@ -241,25 +150,6 @@ export default function Home() {
         </div>
       </section>
 
-      <section id="ai" className="landing-block" aria-labelledby="ai-title">
-        <h2 id="ai-title" className="display section-title">AI마다 유독 자주 꺼내는 이름</h2>
-        <ul className="type-list">
-          {TYPE_KEYS.map((k) => {
-            const fav = surfaceFavorites(slim, k, { choicesOnly: true }).slice(0, 2);
-            return (
-              <li key={k}>
-                <Link href={`/ai/${k}/`} className="type-row">
-                  <span className="type-row-name"><span className="mark" data-ai={k}>{TYPES[k].name}</span></span>
-                </Link>
-                <p className="type-row-nick muted">
-                  {fav.map((f, i) => <span key={f.brand.id}>{i ? ', ' : ''}{f.category.label} <a href={f.brand.url} target="_blank" rel="noopener">{f.brand.label}</a></span>)}
-                </p>
-              </li>
-            );
-          })}
-        </ul>
-      </section>
-
       <section className="landing-block" aria-labelledby="data-title">
         <h2 id="data-title" className="display section-title">추천은 실제 AI 답변에서 나와요</h2>
         <p>
@@ -267,7 +157,7 @@ export default function Home() {
           구글 AI 개요, 네이버 AI 브리핑, 네이버 AI탭에 같은 질문을 하고 답변에 나온 브랜드를 셉니다.
           이 서비스는 최근 4주 언급 수로, 내가 고른 브랜드를 어느 AI가 가장 큰 비중으로 언급했는지 계산해요.
         </p>
-        <p className="small muted">지금 데이터: {formatWeek(slim.week)} 측정. 매주 월요일에 새 측정 결과로 바뀌어요.</p>
+        <p className="small muted">지금 데이터: {formatWeek(slim.week)} 측정. 매주 월요일에 새 측정 결과로 바뀌어요. AI별로 보기: {TYPE_KEYS.map((k, i) => <span key={k}>{i ? ", " : ""}<Link href={`/ai/${k}/`}>{TYPES[k].name}</Link></span>)}</p>
       </section>
 
       <SourceNote />

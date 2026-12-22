@@ -73,3 +73,20 @@ test('regionalFacts: 모두 부른 곳, 같은 회사 AI 겹침, 혼자 부른 �
   assert.equal(f.allTopsDiffer.length, 0); // 나머지 AI 1순위가 모두 '다같이'
   assert.equal(regionalFacts({}, S).total, 0);
 });
+
+test('regionalFacts.always: 물을 때마다 부르는데 다른 AI는 한 번도 안 부른 곳', async () => {
+  const { regionalFacts } = await import('../lib/tour.js');
+  const f = regionalFacts({ gangnam: { ...regional, shops: [...regional.shops, { id: 'e', name: '늘다방', url: 'u', m: { claude: 4 } }] } }, surfaces);
+  assert.deepEqual(f.always.map((x) => [x.name, x.surface, x.times]), [['늘다방', 'claude', 4]]);
+});
+
+test('compareTours: 둘 다 다녀온 곳만 견주고, 한쪽이 한 곳뿐이면 맞는 AI는 비움', async () => {
+  const { compareTours, weekToken } = await import('../lib/tour.js');
+  const t = buildTour(regional, surfaces, { seed: 'w1' });
+  const c = compareTours(t, [3, 1, 2], [3, 2, 0]);
+  assert.deepEqual([c.both, c.same], [2, 1]);
+  assert.equal(c.agree, c.mineBest.some((k) => c.friendBest.includes(k)));
+  const one = compareTours(t, [3, 1, 2], [3, 0, 0]);
+  assert.deepEqual([one.both, one.friendBest, one.agree], [1, [], false]);
+  assert.equal(weekToken('2026-12-20'), '20261220');
+});
