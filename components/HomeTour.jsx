@@ -3,6 +3,7 @@
 import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import { distance } from '@/lib/near';
+import { formatWeek } from '@/lib/site';
 import { kakaoSearchLink, parseRatings } from '@/lib/tour';
 
 /**
@@ -61,18 +62,19 @@ export default function HomeTour({ tours, week, initial }) {
         ))}
       </div>
       <p className="ht-msg small muted" aria-live="polite">{msg}</p>
+      <p className="ht-src small"><a href={t.url} target="_blank" rel="noopener">GenRank.com 질문 &ldquo;{t.question}&rdquo;</a> · {formatWeek(week)} 측정</p>
       <ol className="ht-stops" aria-label={`${t.region}에서 AI 6곳이 한 곳씩 고른 카페`}>
         {t.stops.map((s) => (
           <li key={s.label}>
             <a href={kakaoSearchLink(t.region, s.name)} target="_blank" rel="noopener" aria-label={`${s.name}, 카카오맵에서 찾기`}>
               <span className="ht-label" aria-hidden="true">{s.label}</span>
               <span className="ht-name">{s.name}</span>
+              <span className="tape" role="img" aria-label="고른 AI는 가려 뒀어요" />
             </a>
           </li>
         ))}
       </ol>
       <Link href={`/tour/${t.key}/`} className="btn ht-go">{n > 0 ? `${t.region} 투어 이어서 하기 (${n}곳 다녀옴)` : `${t.region} 카페에 점수 매기기`}</Link>
-      <p className="ht-src small muted">출처: <a href={t.url} target="_blank" rel="noopener">GenRank.com 질문 &ldquo;{t.question}&rdquo;</a></p>
     </section>
   );
 }

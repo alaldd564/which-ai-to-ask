@@ -643,3 +643,22 @@ button { font: inherit; color: inherit; }
   .landing > #categories > .section-title { margin-top: 0; }
   .landing .source { max-width: none; }
 }
+
+/* 검은 펜으로 가린 AI 이름 → 열면 그 AI의 형광펜으로 */
+.tape { flex: none; display: inline-block; width: 4.6rem; height: 1.15em; vertical-align: -.2em; background: var(--ink); clip-path: polygon(0 12%, 3% 0, 40% 5%, 97% 0, 100% 20%, 98% 88%, 100% 100%, 55% 95%, 2% 100%, 1% 60%); }
+.tour-hidden { display: inline-flex; flex-wrap: wrap; align-items: center; gap: .3rem .55rem; }
+.ht-stops .tape { margin-left: auto; }
+.tour-q { margin: 1rem 0 0; }
+.tour-friend { margin: 1rem 0 0; padding: .9rem 1rem; border: 2px dashed var(--ink); border-radius: 14px; background: var(--white); }
+.tour-compare { margin: 1.5rem 0; padding-top: 1.2rem; border-top: 2px solid var(--ink); }
+.tour-compare h3 { margin: 0 0 .5rem; font-size: var(--step-1); }
+.tour-compare table { width: 100%; border-collapse: collapse; font-size: var(--step--1); }
+.tour-compare th, .tour-compare td { text-align: left; padding: .55rem .3rem; border-bottom: 1px solid var(--line); vertical-align: top; }
+.tour-compare td { white-space: nowrap; }
+.tour-compare tr[data-same='true'] td { font-weight: 700; }
+.sample-top { font-weight: 700; font-size: var(--step-1); line-height: 1.5; margin: 0 0 .6rem; }
+.sample-list { list-style: none; margin: 0 0 1rem; padding: 0; border-top: 2px solid var(--ink); }
+.sample-list li { display: grid; grid-template-columns: minmax(0, 1fr) auto; gap: .15rem .8rem; padding: .75rem 0; border-bottom: 1px solid var(--line); }
+.sample-shop a { font-weight: 700; }
+.sample-score { font-size: var(--step--1); font-weight: 700; }
+.sample-ai { grid-column: 1 / -1; }
