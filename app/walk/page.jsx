@@ -1,6 +1,7 @@
 import data from '@/data/genrank.json';
 import SourceNote from '@/components/SourceNote';
 import WalkClient from '@/components/WalkClient';
+import CafeWall from '@/components/CafeWall';
 import { cafes, starts, walkSpots } from '@/lib/walk-data';
 import { formatWeek } from '@/lib/site';
 
@@ -19,6 +20,8 @@ export default function WalkPage() {
       <h1 className="display cat-title">어딘지 모르는<br />카페로 걷기</h1>
       <p className="cat-lede">걷고 싶은 만큼 시간을 고르면 화살표와 남은 거리만 나와요. 카페 이름은 <strong>40m 앞에 도착하면</strong>, 그곳을 부른 AI는 <strong>점수를 매기면</strong> 열려요.</p>
       <WalkClient cafes={cafes} starts={starts} week={data.week} />
+      <h2 className="display section-title">가려진 카페 {cafes.length}곳, 하나씩 열어요</h2>
+      <CafeWall cafes={cafes} />
       <h2 className="display section-title">걸어갈 수 있는 동네</h2>
       <p>역에서 걸어서 30분 안에 있는 카페 수예요. 지도에서 이름이 정확히 맞은 {cafes.length}곳만 써요.</p>
       <ul className="tour-list wk-list">

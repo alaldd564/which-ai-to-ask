@@ -4,8 +4,8 @@ import { useEffect, useMemo, useRef, useState } from 'react';
 import TourRecord from '@/components/TourRecord';
 import { TYPES, SITE, formatWeek, josa } from '@/lib/site';
 import { distance } from '@/lib/near';
-import { TOUR_SCALE, writeTourLog } from '@/lib/tour';
-import { WALK_MINUTES, arrived, bearing, dirName, nearestCafe, pickWalk, walkable, walkMinutes } from '@/lib/walk';
+import { TOUR_SCALE, readTourLog, writeTourLog } from '@/lib/tour';
+import { WALK_MINUTES, arrived, bearing, dirName, nearestCafe, openedWalks, pickWalk, unopenedFirst, walkable, walkMinutes } from '@/lib/walk';
 
 const SAVE = 'walk-now';
 const KEEP_MS = 3 * 3600 * 1000;
@@ -32,6 +32,7 @@ export default function WalkClient({ cafes, starts, week }) {
   const [rating, setRating] = useState(0);
   const [msg, setMsg] = useState('');
   const [logged, setLogged] = useState(0);
+  const [slow, setSlow] = useState(false);
   const watch = useRef(null);
   const timer = useRef(null);
   const box = useRef(null);
@@ -50,6 +51,14 @@ export default function WalkClient({ cafes, starts, week }) {
     return stop;
     // eslint-disable-next-line react-hooks/exhaustive-deps
   }, []);
+
+  // 위치 확인이 4초를 넘기면 늦어진다고 알린다
+  useEffect(() => {
+    setSlow(false);
+    if (phase !== 'locating') return undefined;
+    const t = setTimeout(() => setSlow(true), 4000);
+    return () => clearTimeout(t);
+  }, [phase]);
 
   // 나침반: 안드로이드는 바로, 아이폰은 출발 버튼을 누를 때 권한을 묻는다
   useEffect(() => {
@@ -74,7 +83,7 @@ export default function WalkClient({ cafes, starts, week }) {
   }
 
   function begin(at, lastId) {
-    const t = pickWalk(walkable(cafes, at, minutes), lastId);
+    const t = pickWalk(unopenedFirst(walkable(cafes, at, minutes), openedWalks(readTourLog())), lastId);
     if (!t) {
       const n = nearestCafe(cafes, at);
       setPhase('idle');
@@ -122,6 +131,7 @@ export default function WalkClient({ cafes, starts, week }) {
     if (demo) return;
     writeTourLog(`walk:${target.id}`, { region: target.region, stops: [{ ais: target.ais }] }, [v]);
     setLogged((x) => x + 1);
+    window.dispatchEvent(new Event('walk-rated'));
   }
 
   function quit() { stop(); store.set(null); setPhase('idle'); setTarget(null); setDemo(null); setMsg(''); }
@@ -201,6 +211,7 @@ export default function WalkClient({ cafes, starts, week }) {
         {WALK_MINUTES.map((m) => <button key={m} type="button" className="ht-spot" aria-pressed={m === minutes} onClick={() => { setMinutes(m); setMsg(''); }}>{m}분</button>)}
       </div>
       <button type="button" className="btn ht-go" onClick={start} disabled={phase === 'locating'}>{phase === 'locating' ? '위치를 확인하고 있어요' : '지금 여기서 출발'}</button>
+      {slow && <p className="small wk-msg" role="status">위치 신호를 찾는 데 평소보다 오래 걸려요. 건물 안이라면 창가나 밖에서 더 빨라요.</p>}
       <p className="small wk-msg" role="status">{msg}</p>
       <p className="small muted">밖이 아니라면 역을 골라 미리 걸어 보세요. 8초면 도착해요.</p>
       <div className="ht-spots" role="group" aria-label="미리 걸어 볼 역">

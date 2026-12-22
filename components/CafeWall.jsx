@@ -1,0 +1,38 @@
+'use client';
+
+import { useEffect, useState } from 'react';
+import { readTourLog } from '@/lib/tour';
+import { openedWalks, wallRows } from '@/lib/walk';
+
+/**
+ * 가려진 카페 벽: 동네마다 카페 수만큼 검은 펜 자국을 긋고, 걸어가 점수를 매긴 곳만 이름과 AI 색으로 연다.
+ * 첫 HTML에는 전부 가려진 상태가 들어 있고, 기록은 이 기기에서만 읽는다.
+ */
+export default function CafeWall({ cafes }) {
+  const [opened, setOpened] = useState([]);
+  useEffect(() => {
+    const read = () => setOpened(openedWalks(readTourLog()));
+    read();
+    window.addEventListener('walk-rated', read);
+    return () => window.removeEventListener('walk-rated', read);
+  }, []);
+  const rows = wallRows(cafes, opened);
+  const n = rows.reduce((s, r) => s + r.open, 0);
+  return (
+    <div className="wall">
+      <p className="wall-sum"><strong className="display">{n}</strong> / {cafes.length}곳 열었어요. {n ? '다음에는 아직 안 연 카페부터 골라 드려요.' : '걸어가 점수를 매길 때마다 검은 펜이 하나씩 걷혀요.'}</p>
+      <ul className="wall-rows">
+        {rows.map((r) => (
+          <li key={r.region}>
+            <p className="wall-h"><strong>{r.region}</strong> <span className="small">{r.cafes.length}곳 중 {r.open}곳</span> <a className="small" href={r.qurl} target="_blank" rel="noopener">GenRank.com 질문</a></p>
+            <p className="wall-bars">
+              {r.cafes.map((c) => (c.open
+                ? <a key={c.id} className="mark" data-ai={c.ais[0]} href={c.url} target="_blank" rel="noopener">{c.name}</a>
+                : <span key={c.id} className="tape" aria-hidden="true" />))}
+            </p>
+          </li>
+        ))}
+      </ul>
+    </div>
+  );
+}

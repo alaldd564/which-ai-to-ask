@@ -712,3 +712,26 @@ button { font: inherit; color: inherit; }
 .wk-list li { display: flex; flex-wrap: wrap; align-items: baseline; gap: .2rem .8rem; padding: .8rem 0; }
 @media (prefers-reduced-motion: reduce) { .wk-open { animation: none; } .wk-arrow { transition: none; } }
 @media (min-width: 60rem) { .landing-hero .landing-lead { align-self: start; padding-top: 2.5rem; } }
+
+/* 가려진 카페 벽: 연 곳만 이름과 AI 색 */
+.wall-sum { margin: 0 0 1rem; }
+.wall-sum .display { font-size: var(--step-3, 2.2rem); line-height: 1; }
+.wall-rows { list-style: none; margin: 0; padding: 0; }
+.wall-rows li { padding: .8rem 0 .9rem; border-top: 1px solid var(--line); }
+.wall-h { display: flex; flex-wrap: wrap; align-items: baseline; gap: .1rem .7rem; margin: 0 0 .45rem; }
+.wall-h a { margin-left: auto; }
+.wall-bars { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; margin: 0; line-height: 1.5; }
+.wall-bars .tape { width: 2.9rem; height: 1.05em; }
+.wall-bars .tape:nth-child(3n) { width: 4.1rem; }
+.wall-bars .tape:nth-child(4n) { width: 3.4rem; }
+.wall-bars .mark { font-weight: 700; color: inherit; text-decoration: none; animation: sweep .45s cubic-bezier(.3,.7,.4,1); }
+.home-help { margin: 0; }
+.home-help div { padding: .75rem 0; border-top: 1px solid var(--line); }
+.home-help dt { font-weight: 700; }
+.home-help dd { margin: .1rem 0 0; color: var(--ink-2); }
+.home-more { list-style: none; margin: 0; padding: 0; }
+.home-more li { padding: .8rem 0; border-top: 1px solid var(--line); }
+.home-more li > a { display: block; font-weight: 700; font-size: var(--step-1); }
+.home-more span { color: var(--ink-2); }
+.home-cats { display: flex; flex-wrap: wrap; gap: 0 1rem; margin: 0 0 .6rem; line-height: 2.75rem; border-top: 1px solid var(--line); }
+.home-cats strong { flex-basis: 100%; font-size: var(--step--1); line-height: 1; margin-top: .9rem; color: var(--ink-2); }

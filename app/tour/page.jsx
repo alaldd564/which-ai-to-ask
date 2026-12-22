@@ -1,7 +1,7 @@
 import Link from 'next/link';
 import data from '@/data/genrank.json';
 import SourceNote from '@/components/SourceNote';
-import TourFinder from '@/components/TourFinder';
+import HomeTour from '@/components/HomeTour';
 import TourFacts from '@/components/TourFacts';
 import { buildTour, tourSpots, regionalFacts } from '@/lib/tour';
 import { regionalSummary } from '@/lib/near';
@@ -11,6 +11,8 @@ const surfaces = data.surfaces.map((s) => s.key);
 const regionals = data.regional ?? {};
 const tours = tourSpots(regionals).map((s) => ({ spot: s, tour: buildTour(regionals[s.key], surfaces, { seed: data.week }) })).filter((x) => x.tour);
 
+// 어느 AI가 골랐는지는 화면으로 넘기지 않는다
+const pickTours = tours.map(({ spot, tour }) => ({ key: spot.key, name: spot.name, region: tour.region, lat: spot.lat, lon: spot.lon, question: tour.question.text, url: tour.question.url, stops: tour.stops.map((st) => ({ label: st.label, name: st.shop.name })) }));
 const facts = regionalFacts(regionals, surfaces);
 const rsum = regionalSummary(regionals, surfaces);
 
@@ -31,7 +33,8 @@ export default function TourIndex() {
         <strong> 어느 AI가 골랐는지 모른 채</strong> 다녀오고 점수를 매기면, 그 동네에서 <strong>내 입맛에 맞는 AI</strong>가 드러나요.
         블라인드 테스트를 AI 추천에 해 보는 거예요.
       </p>
-      <TourFinder spots={tours.map((t) => ({ key: t.spot.key, name: t.spot.name, lat: t.spot.lat, lon: t.spot.lon }))} />
+      <HomeTour tours={pickTours} week={data.week} initial="gwanghwamun" />
+      <h2 className="display section-title">동네별 투어</h2>
       <ul className="tour-list">
         {tours.map(({ spot, tour }) => (
           <li key={spot.key}>
