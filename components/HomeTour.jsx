@@ -8,7 +8,7 @@ import { kakaoSearchLink, parseRatings } from '@/lib/tour';
 /**
  * 홈 첫 화면: 동네를 누르면 AI 6곳이 한 곳씩 고른 카페가 이름표 없이 바로 나온다.
  * 점수를 매기던 동네가 이 기기에 남아 있으면 그 동네부터 열어 이어서 하게 한다.
- * @param tours [{ key, name, region, lat, lon, stops:[{label, name}] }] 어느 AI가 골랐는지는 넘기지 않는다
+ * @param tours [{ key, name, region, lat, lon, question, url, stops:[{label, name}] }] 어느 AI가 골랐는지는 넘기지 않는다
  */
 export default function HomeTour({ tours, week, initial }) {
   const [key, setKey] = useState(initial);
@@ -72,6 +72,7 @@ export default function HomeTour({ tours, week, initial }) {
         ))}
       </ol>
       <Link href={`/tour/${t.key}/`} className="btn ht-go">{n > 0 ? `${t.region} 투어 이어서 하기 (${n}곳 다녀옴)` : `${t.region} 카페에 점수 매기기`}</Link>
+      <p className="ht-src small muted">출처: <a href={t.url} target="_blank" rel="noopener">GenRank.com 질문 &ldquo;{t.question}&rdquo;</a></p>
     </section>
   );
 }
