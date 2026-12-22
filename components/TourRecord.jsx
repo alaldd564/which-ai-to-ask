@@ -12,7 +12,7 @@ export default function TourRecord({ version = 0, min = 1, as: H = 'h2' }) {
   return (
     <section className="trec" aria-label="내 카페 기록">
       <H className="trec-h">내 카페 기록</H>
-      <p>동네 {t.regions}곳에서 카페 {t.cafes}곳. 지금까지는 <span className="mark" data-ai={t.order[0].surface}>{TYPES[t.order[0].surface].name}</span>의 고르는 눈이 가장 잘 맞아요.</p>
+      <p>동네 {t.regions}곳에서 카페 {t.cafes}곳. {t.order[0].avg >= 2 ? <>지금까지는 <span className="mark" data-ai={t.order[0].surface}>{TYPES[t.order[0].surface].name}</span>의 고르는 눈이 가장 잘 맞아요.</> : '아직 마음에 든 곳이 없었네요. 다른 카페로 더 걸어 보세요.'}</p>
       <ol className="bars" aria-label="AI별 누적 평균 점수 (3점 만점)">
         {t.order.map((x) => (
           <li key={x.surface} className="bar" data-top={String(x.surface === t.order[0].surface)}>

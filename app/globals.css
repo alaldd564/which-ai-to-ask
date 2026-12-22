@@ -486,7 +486,7 @@ button { font: inherit; color: inherit; }
 .ck-text { width: 100%; font: inherit; font-size: 16px; line-height: 1.55; padding: .7rem .8rem; border: 1px solid var(--line); border-radius: 12px; background: var(--paper); color: var(--ink); resize: vertical; }
 .ck-text:focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; }
 .ck-tools { display: flex; flex-wrap: wrap; align-items: center; gap: .5rem .9rem; }
-.btn-sm { min-height: 2.5rem; padding: .35rem .9rem; font-size: var(--step--1); }
+.btn-sm { min-height: 2.75rem; padding: .35rem .9rem; font-size: var(--step--1); }
 .ck-opts { display: grid; grid-template-columns: 1fr 1fr; gap: .6rem; }
 .ck-opts label { display: grid; gap: .25rem; color: var(--ink-2); }
 .ck-opts select { font: inherit; font-size: 16px; min-height: 2.75rem; padding: 0 .6rem; border: 1px solid var(--line); border-radius: 10px; background: var(--white); color: var(--ink); }
@@ -679,3 +679,36 @@ button { font: inherit; color: inherit; }
 .trec { margin-top: 1.4rem; padding-top: 1.1rem; border-top: 2px solid var(--ink); }
 .trec-h { margin: 0 0 .4rem; font-size: var(--step-1); }
 .trec p { margin: 0 0 .8rem; }
+
+/* 어딘지 모르는 카페로 걷기 */
+.wk { margin: 0 0 1.25rem; padding: 1.1rem; background: var(--white); border: 2px solid var(--ink); border-radius: 20px; outline: none; }
+.wk-min { display: grid; grid-template-columns: repeat(3, 1fr); gap: .4rem; margin-bottom: .8rem; }
+.wk-min .ht-spot { font-size: var(--step-1); min-height: 3.4rem; }
+.wk-msg:empty { display: none; }
+.wk .ht-spots { margin-top: .5rem; }
+.wk-on { background: var(--ink); color: var(--white); text-align: center; }
+.wk-on p { margin: 0; }
+.wk-demo { opacity: .85; }
+.wk-dial { width: min(15rem, 68%); margin: .6rem auto 0; }
+.wk-dial svg { display: block; width: 100%; height: auto; }
+.wk-ring, .wk-done { fill: none; stroke-width: 7; stroke: #3b4360; }
+.wk-done { stroke: var(--white); }
+.wk-n { fill: var(--white); font-size: 15px; font-weight: 700; }
+.wk-arrow { fill: var(--white); transform-box: view-box; transform-origin: 100px 100px; transition: transform .25s linear; }
+.wk-left { font-size: clamp(3.2rem, 17vw, 4.6rem); line-height: 1.05; margin-top: .5rem !important; font-variant-numeric: tabular-nums; }
+.wk-dir { font-size: var(--step-1); font-weight: 700; }
+.wk-secret { display: flex; align-items: center; gap: .6rem; margin: 1rem 0 0; }
+.wk-on .wk-secret { justify-content: center; margin: 1rem 0; }
+.wk-on .tape { background: var(--white); width: 7rem; }
+.wk-tip { opacity: .85; }
+.wk-acts { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 1.1rem; }
+.wk-on .wk-acts { justify-content: center; }
+.wk-on .btn-ghost { color: var(--white); border-color: var(--white); background: transparent; }
+.wk-name { font-size: clamp(2rem, 9vw, 2.8rem); line-height: 1.2; margin: .2rem 0 .3rem; }
+.wk-open { box-decoration-break: clone; -webkit-box-decoration-break: clone; background: linear-gradient(var(--ink), var(--ink)) right / 0% 100% no-repeat; animation: unpen .7s cubic-bezier(.3,.7,.4,1); }
+@keyframes unpen { from { background-size: 100% 100%; } to { background-size: 0% 100%; } }
+.wk-ask { font-weight: 700; margin: 1.1rem 0 0; }
+.wk-ais { margin: 1rem 0 0; font-size: var(--step-1); line-height: 1.6; }
+.wk-list li { display: flex; flex-wrap: wrap; align-items: baseline; gap: .2rem .8rem; padding: .8rem 0; }
+@media (prefers-reduced-motion: reduce) { .wk-open { animation: none; } .wk-arrow { transition: none; } }
+@media (min-width: 60rem) { .landing-hero .landing-lead { align-self: start; padding-top: 2.5rem; } }

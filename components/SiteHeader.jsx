@@ -15,6 +15,7 @@ export default function SiteHeader() {
     <header className="site-head">
       <Link href="/" className="site-name">{SITE.name}</Link>
       <nav aria-label="주요 메뉴" className="site-nav">
+        <Link href="/walk/" aria-current={here('/walk')}>걷기</Link>
         <Link href="/tour/" aria-current={here('/tour')}>투어</Link>
         <Link href="/near/" aria-current={here('/near')}>내 주변</Link>
         <Link href="/check/" aria-current={here('/check')}>답 점검</Link>

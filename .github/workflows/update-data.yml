@@ -45,6 +45,12 @@ jobs:
           GENRANK_API_KEY: ${{ secrets.GENRANK_API_KEY }}
         run: npm run fetch
 
+      - name: 카페 위치 다시 맞추기 (OpenStreetMap, 실패하면 이전 위치 유지)
+        if: steps.fetch.outcome == 'success'
+        continue-on-error: true
+        timeout-minutes: 8
+        run: node scripts/fetch-cafe-places.mjs
+
       - name: 바뀐 데이터 확인
         id: diff
         run: |
