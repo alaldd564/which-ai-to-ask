@@ -3,7 +3,7 @@
 **AI 추천을 블라인드 테스트하는 동네 카페 투어.** "종로 카페 추천해 줘"에 AI 6곳이 각자 한 곳씩 고른 카페를 **어느 AI가 골랐는지 가린 채** 다녀오고 점수를 매기면, 그 동네에서 **내 입맛에 맞는 AI**가 드러납니다. 묻기 전에는 좋아하는 브랜드로 물어볼 AI를 고르고, 받은 답은 붙여 넣어 빠진 이름을 점검합니다. 데이터는 [GenRank.com](https://www.genrank.com/ko-kr) API.
 
 - 배포 주소: **https://which-ai-to-ask.vercel.app** · 투어: **[https://which-ai-to-ask.vercel.app/tour/](https://which-ai-to-ask.vercel.app/tour/)** (13개 동네)
-- 시연 영상: **https://www.youtube.com/watch?v=chtj5S40clY**
+- 시연 영상: **https://www.youtube.com/watch?v=MD160okdQEU** (7분 54초, 실제 배포 사이트 녹화: 블라인드 카페 투어·내 주변 지도·답 점검)
 - GenRank.com 개발·영상 공모전 2027 개발 트랙 출품작 (1인) · MIT 라이선스
 
 ![휴대폰 화면: 홈, 투어(이름표 가린 카페 6곳에 점수 매기기), 어느 AI였는지 열어 보기, 이 동네에서 물어볼 AI](docs/screenshots/01-tour-phones.png)
