@@ -624,7 +624,7 @@ button { font: inherit; color: inherit; }
 .tour-facts { list-style: none; margin: .8rem 0 0; padding: 0; display: grid; gap: .9rem; }
 .home-ask .hq { margin: 1rem 0; }
 @media (min-width: 60rem) {
-  .landing-hero .ht { grid-area: quick; margin: 0; min-width: 0; }
+  .landing-hero .wk { grid-area: quick; align-self: start; margin: 0; min-width: 0; }
   .ht-spots { flex-wrap: wrap; }
   .home-ask .hq { grid-area: auto; }
 }
