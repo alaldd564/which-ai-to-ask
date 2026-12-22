@@ -2,12 +2,17 @@ import Link from 'next/link';
 import data from '@/data/genrank.json';
 import SourceNote from '@/components/SourceNote';
 import TourFinder from '@/components/TourFinder';
-import { buildTour, tourSpots } from '@/lib/tour';
+import TourFacts from '@/components/TourFacts';
+import { buildTour, tourSpots, regionalFacts } from '@/lib/tour';
+import { regionalSummary } from '@/lib/near';
 import { formatWeek } from '@/lib/site';
 
 const surfaces = data.surfaces.map((s) => s.key);
 const regionals = data.regional ?? {};
 const tours = tourSpots(regionals).map((s) => ({ spot: s, tour: buildTour(regionals[s.key], surfaces, { seed: data.week }) })).filter((x) => x.tour);
+
+const facts = regionalFacts(regionals, surfaces);
+const rsum = regionalSummary(regionals, surfaces);
 
 export const metadata = {
   title: 'AI 블라인드 카페 투어: 어느 AI가 고른 카페인지 가리고 다녀오기',
@@ -37,6 +42,8 @@ export default function TourIndex() {
           </li>
         ))}
       </ul>
+      <h2 className="display section-title">AI끼리 이렇게 안 겹쳐요</h2>
+      <TourFacts facts={facts} questions={rsum.questions} soloTotal={rsum.solo} week={data.week} />
       <p className="small muted">{formatWeek(data.week)} 측정 · 가게는 GenRank.com 지역 질문에서 AI가 최근 4주 이름을 부른 곳이에요. 매주 새 측정으로 바뀌어요.</p>
       <SourceNote />
     </main>

@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { parseOverpass, buildNear, distance, overpassQuery, project, kakaoMapLink, nearSummary, regionalNear, regionalSummary, nearestRegional } from '../lib/near.js';
-import { buildRegional } from '../lib/genrank-transform.mjs';
+import { buildRegional, mergeShops, shopKeys } from '../lib/genrank-transform.mjs';
 
 const surfaces = ['chatgpt', 'claude'];
 const index = {
@@ -130,4 +130,18 @@ test('regionalSummary / nearestRegional', () => {
   assert.deepEqual([sum.questions, sum.total, sum.shared, sum.solo], [1, 2, 1, 1]);
   assert.equal(nearestRegional({ gangnam: r }, { lat: 37.50, lon: 127.03 }), r);
   assert.equal(nearestRegional({ gangnam: r }, { lat: 35.1, lon: 129.0 }), null);
+});
+
+test('mergeShops: 이름만 다른 같은 상호는 한 곳, 괄호 속 위치로는 합치지 않음', () => {
+  const S = (id, name, m) => ({ id, name, m });
+  const r = mergeShops([
+    S(1, '블랙번즈', { chatgpt: 3 }), S(2, '카페 블랙번즈 신촌점', { claude: 2, chatgpt: 1 }),
+    S(3, '제이바웃(Jbout)', { claude: 1 }), S(4, 'JBOUT Coffee', { gemini: 1 }),
+    S(5, '오버리프 (동명동)', { claude: 1 }), S(6, '리리커피로스터리 (동명동)', { gemini: 1 }),
+  ]);
+  assert.equal(r.length, 4);
+  const b = r.find((x) => x.name.includes('블랙번즈'));
+  assert.deepEqual(b.m, { claude: 2, chatgpt: 3 }); // 더하지 않고 큰 값
+  assert.deepEqual(b.aka.length, 1);
+  assert.deepEqual(shopKeys('카페'), []);
 });

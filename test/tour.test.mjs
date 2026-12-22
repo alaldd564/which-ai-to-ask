@@ -52,3 +52,24 @@ test('parseRatings / encodeRatings / 링크', () => {
   assert.equal(regionWord('신촌 카페 추천해 줘'), '신촌');
   assert.equal(kakaoSearchLink('신촌', '파이홀'), 'https://map.kakao.com/link/search/%EC%8B%A0%EC%B4%8C%20%ED%8C%8C%EC%9D%B4%ED%99%80');
 });
+
+test('regionalFacts: 모두 부른 곳, 같은 회사 AI 겹침, 혼자 부른 비율, 1순위가 전부 다른 동네', async () => {
+  const { regionalFacts } = await import('../lib/tour.js');
+  const S = ['chatgpt', 'claude', 'gemini', 'google-aio', 'naver-briefing', 'naver-aitab'];
+  const r = {
+    slug: 'q', text: '강남 카페 추천해 줘', url: 'u',
+    shops: [
+      { id: 'all', name: '다같이', url: 'ua', m: { chatgpt: 1, claude: 1, gemini: 1, 'google-aio': 1, 'naver-briefing': 1, 'naver-aitab': 1 } },
+      { id: 'n1', name: '브리핑만', url: 'u', m: { 'naver-briefing': 4 } },
+      { id: 'n2', name: '탭만', url: 'u', m: { 'naver-aitab': 4 } },
+    ],
+  };
+  const f = regionalFacts({ gangnam: r }, S);
+  assert.equal(f.total, 3);
+  assert.deepEqual(f.all.map((x) => x.name), ['다같이']);
+  const naver = f.pairs.find((p) => p.a === 'naver-briefing');
+  assert.deepEqual([naver.both, naver.either], [1, 3]);
+  assert.equal(f.soloShare.find((x) => x.surface === 'naver-aitab').share, 0.5);
+  assert.equal(f.allTopsDiffer.length, 0); // 나머지 AI 1순위가 모두 '다같이'
+  assert.equal(regionalFacts({}, S).total, 0);
+});

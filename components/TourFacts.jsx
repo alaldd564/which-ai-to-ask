@@ -1,0 +1,32 @@
+import { TYPES, formatWeek, josa } from '@/lib/site';
+
+/** 동네 질문을 합쳐 이 서비스가 계산한 사실. 문장마다 근거가 되는 GenRank.com 페이지를 붙인다 */
+export default function TourFacts({ facts, questions, week, soloTotal }) {
+  const naver = facts.pairs.find((p) => p.a === 'naver-briefing');
+  const top = facts.soloShare[0];
+  return (
+    <ul className="tour-facts">
+      <li>
+        <strong>AI 6곳이 모두 부른 카페는 {facts.total.toLocaleString()}곳 중 {facts.all.length}곳뿐이에요.</strong>{' '}
+        {facts.all.map((x, i) => <span key={x.url}>{i ? ', ' : ''}<a href={x.url} target="_blank" rel="noopener">{x.name}</a></span>)}. {soloTotal.toLocaleString()}곳({Math.round((soloTotal / facts.total) * 100)}%)은 한 AI만 불렀어요.
+      </li>
+      {naver && (
+        <li>
+          <strong>같은 네이버인데 AI 브리핑과 AI탭이 함께 부른 카페는 {Math.round(naver.share * 100)}%예요.</strong>{' '}
+          둘 중 하나라도 부른 {naver.either}곳 가운데 {naver.both}곳만 겹쳤어요.
+        </li>
+      )}
+      {facts.allTopsDiffer.length > 0 && (
+        <li>
+          <strong>{facts.allTopsDiffer.map((x) => x.region).join('과 ')}에서는 AI 6곳이 가장 자주 부른 카페가 전부 달랐어요.</strong>{' '}
+          {facts.allTopsDiffer.map((x, i) => <span key={x.url}>{i ? ', ' : ''}<a href={x.url} target="_blank" rel="noopener">GenRank.com {x.region} 질문</a></span>)}
+        </li>
+      )}
+      <li>
+        <strong>{josa(TYPES[top.surface].name, '이가')} 부른 카페의 {Math.round(top.share * 100)}%는 다른 AI가 한 번도 부르지 않았어요.</strong>{' '}
+        {top.named}곳 중 {top.solo}곳이에요.
+      </li>
+      <li className="small muted">{questions}개 동네의 &ldquo;○○ 카페 추천해 줘&rdquo; 답변, {formatWeek(week)} 측정까지 최근 4주. 이름만 다른 같은 상호는 한 곳으로 셌어요.</li>
+    </ul>
+  );
+}
