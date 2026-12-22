@@ -85,9 +85,10 @@ test('compareTours: 둘 다 다녀온 곳만 견주고, 한쪽이 한 곳뿐이�
   const t = buildTour(regional, surfaces, { seed: 'w1' });
   const c = compareTours(t, [3, 1, 2], [3, 2, 0]);
   assert.deepEqual([c.both, c.same], [2, 1]);
-  assert.equal(c.agree, c.mineBest.some((k) => c.friendBest.includes(k)));
+  const both = compareTours(t, [3, 1, 2], [3, 3, 1]);
+  assert.ok(both.common.length > 0 && both.common.every((k) => both.mineBest.includes(k) && both.friendBest.includes(k)));
   const one = compareTours(t, [3, 1, 2], [3, 0, 0]);
-  assert.deepEqual([one.both, one.friendBest, one.agree], [1, [], false]);
+  assert.deepEqual([one.both, one.friendBest, one.common], [1, [], []]);
   assert.equal(weekToken('2026-12-20'), '20261220');
 });
 
