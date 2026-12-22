@@ -4,7 +4,8 @@ import { useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
 import AskAI from '@/components/AskAI';
 import { TYPES, SITE, formatWindow, formatWeek, josa } from '@/lib/site';
-import { TOUR_SCALE, tourResult, compareTours, parseRatings, encodeRatings, weekToken, kakaoSearchLink } from '@/lib/tour';
+import TourRecord from '@/components/TourRecord';
+import { writeTourLog, nextDrawDate, TOUR_SCALE, tourResult, compareTours, parseRatings, encodeRatings, weekToken, kakaoSearchLink } from '@/lib/tour';
 
 /**
  * AI 블라인드 카페 투어. 어느 AI가 고른 가게인지 가린 채 다녀오고 점수를 매기면,
@@ -17,6 +18,7 @@ export default function TourClient({ spot, tour, week }) {
   const [open, setOpen] = useState(false);
   const [notice, setNotice] = useState('');
   const [toast, setToast] = useState('');
+  const [logged, setLogged] = useState(0); // 내 기록이 바뀌면 다시 읽게 하는 번호
   const [friend, setFriend] = useState(null); // 친구가 보낸 점수(?f=): 내가 두 곳을 매길 때까지 가려 둔다
 
   // 공유 주소(?r=) → 저장된 점수 순서로 불러오기
@@ -80,11 +82,13 @@ export default function TourClient({ spot, tour, week }) {
     const z = Array(n).fill(0);
     setRatings(z); setOpen(false); setToast('');
     try { localStorage.removeItem(storeKey); } catch { /* 무시 */ }
+    writeTourLog(`${week}:${spot.key}`, null); setLogged((x) => x + 1);
     window.history.replaceState(null, '', `/tour/${spot.key}/`);
   }
 
   function reveal() {
     setOpen(true);
+    writeTourLog(`${week}:${spot.key}`, tour, ratings); setLogged((x) => x + 1);
     window.history.replaceState(null, '', `/tour/${spot.key}/?r=${encodeRatings(ratings)}&${stamp}${friend ? `&f=${encodeRatings(friend)}` : ''}`);
   }
 
@@ -164,6 +168,8 @@ export default function TourClient({ spot, tour, week }) {
               )}
             </div>
           )}
+          <TourRecord version={logged} min={2} as="h3" />
+          <p className="small">{nextDrawDate(week)} 월요일에 카페 6곳이 새로 뽑혀요. 다른 동네나 다음 주에 또 다녀오면 기록에 이어서 쌓여요.</p>
           <AskAI prompt={tour.question.text} primary={result.best[0]} />
           <div className="tour-actions">
             <button type="button" className="btn btn-sm" onClick={invite}>친구에게 같은 카페 보내기</button>

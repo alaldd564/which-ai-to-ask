@@ -662,3 +662,20 @@ button { font: inherit; color: inherit; }
 .sample-shop a { font-weight: 700; }
 .sample-score { font-size: var(--step--1); font-weight: 700; }
 .sample-ai { grid-column: 1 / -1; }
+
+/* 오늘 갈 한 곳 */
+.ht-pick { margin: 1rem -1.1rem; padding: 1.1rem; background: var(--ink); color: var(--white); }
+.ht-pick p { margin: 0; }
+.ht-pick-name { font-size: var(--step-2, 1.6rem); line-height: 1.25; margin: .15rem 0 .8rem !important; }
+.ht-pick-go { display: flex; flex-wrap: wrap; gap: .5rem; margin-bottom: 1.1rem !important; }
+.ht-pick .btn { background: var(--white); color: var(--ink); border-color: var(--white); }
+.ht-pick .btn-ghost { background: transparent; color: var(--white); }
+.ht-pick .tour-rate-btn { background: transparent; color: var(--white); border-color: var(--white); }
+.ht-pick .tour-rate-btn[aria-pressed='true'] { background: var(--white); color: var(--ink); }
+.ht-pick-next { margin-top: .8rem !important; }
+.ht-pick a:not(.btn) { color: inherit; }
+.ht-stops li[data-on='true'] .ht-name { text-decoration: underline; text-decoration-thickness: 3px; text-underline-offset: 4px; }
+.ht-draw { margin-top: .8rem; }
+.trec { margin-top: 1.4rem; padding-top: 1.1rem; border-top: 2px solid var(--ink); }
+.trec-h { margin: 0 0 .4rem; font-size: var(--step-1); }
+.trec p { margin: 0 0 .8rem; }

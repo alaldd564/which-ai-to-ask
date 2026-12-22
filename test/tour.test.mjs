@@ -90,3 +90,32 @@ test('compareTours: 둘 다 다녀온 곳만 견주고, 한쪽이 한 곳뿐이�
   assert.deepEqual([one.both, one.friendBest, one.agree], [1, [], false]);
   assert.equal(weekToken('2026-12-20'), '20261220');
 });
+
+test('drawStop: 안 간 곳만, 방금 뽑은 곳은 피하고, 다 갔으면 -1', async () => {
+  const { drawStop, nextDrawDate } = await import('../lib/tour.js');
+  assert.equal(drawStop([3, 0, 0], 1, () => 0), 2);
+  assert.equal(drawStop([3, 0, 2], 1, () => 0), 1);
+  assert.equal(drawStop([3, 1, 2]), -1);
+  assert.equal(nextDrawDate('2026-12-20'), '12월 28일');
+  assert.equal(nextDrawDate('2026-12-27'), '1월 4일');
+  assert.equal(nextDrawDate('x'), '');
+});
+
+test('투어 기록: 동네와 주를 넘어 쌓이고, 지우기·깨진 값·모르는 AI를 견딤', async () => {
+  const { writeTourLog, readTourLog, tallyTourLog } = await import('../lib/tour.js');
+  const m = new Map();
+  const store = { getItem: (k) => m.get(k) ?? null, setItem: (k, v) => m.set(k, v) };
+  const t = buildTour(regional, surfaces, { seed: 'w1' });
+  const at = (k, v) => t.stops.map((s) => (s.surface === k ? v : 0));
+  writeTourLog('w1:a', t, at('claude', 3), store);
+  writeTourLog('w2:a', t, at('claude', 1), store);
+  writeTourLog('w2:b', { ...t, region: '강남' }, at('gemini', 3), store);
+  const r = tallyTourLog(readTourLog(store));
+  assert.deepEqual([r.regions, r.cafes, r.order[0].surface], [2, 3, 'gemini']);
+  assert.equal(r.order.find((x) => x.surface === 'claude').avg, 2);
+  writeTourLog('w2:b', null, null, store);
+  assert.equal(tallyTourLog(readTourLog(store)).cafes, 2);
+  m.set('tour-log', '{broken');
+  assert.deepEqual(readTourLog(store), {});
+  assert.equal(tallyTourLog({ x: { region: 'a', cafes: [{ ais: ['nope'], r: 3 }] }, y: null }).cafes, 0);
+});

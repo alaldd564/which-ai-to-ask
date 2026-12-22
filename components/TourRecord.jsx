@@ -1,0 +1,27 @@
+'use client';
+
+import { useEffect, useState } from 'react';
+import { TYPES } from '@/lib/site';
+import { readTourLog, tallyTourLog } from '@/lib/tour';
+
+/** 내 카페 기록: 이름표를 연 투어의 점수를 동네와 주를 넘어 모아 AI별 평균으로 보여 준다. 기록이 없으면 아무것도 그리지 않는다 */
+export default function TourRecord({ version = 0, min = 1, as: H = 'h2' }) {
+  const [t, setT] = useState(null);
+  useEffect(() => { setT(tallyTourLog(readTourLog())); }, [version]);
+  if (!t || !t.cafes || t.tours < min) return null;
+  return (
+    <section className="trec" aria-label="내 카페 기록">
+      <H className="trec-h">내 카페 기록</H>
+      <p>동네 {t.regions}곳에서 카페 {t.cafes}곳. 지금까지는 <span className="mark" data-ai={t.order[0].surface}>{TYPES[t.order[0].surface].name}</span>의 고르는 눈이 가장 잘 맞아요.</p>
+      <ol className="bars" aria-label="AI별 누적 평균 점수 (3점 만점)">
+        {t.order.map((x) => (
+          <li key={x.surface} className="bar" data-top={String(x.surface === t.order[0].surface)}>
+            <span className="bar-name">{TYPES[x.surface].name}</span>
+            <span className="bar-track" aria-hidden="true"><span className="bar-fill" style={{ width: `${(x.avg / 3) * 100}%`, '--hl': TYPES[x.surface].color }} /></span>
+            <span className="bar-rate">{x.avg.toFixed(1)}점</span>
+          </li>
+        ))}
+      </ol>
+    </section>
+  );
+}
