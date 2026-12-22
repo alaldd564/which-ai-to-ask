@@ -9,6 +9,8 @@ import { NearMap } from '@/components/NearResult';
 import osm from '@/data/osm-spots.json';
 import { buildTour, tourSpots, regionalFacts, nextDrawDate } from '@/lib/tour';
 import HomeTour from '@/components/HomeTour';
+import WalkClient from '@/components/WalkClient';
+import { cafes as walkCafeList, starts, walkSpots } from '@/lib/walk-data';
 import TourFacts from '@/components/TourFacts';
 import SampleResult from '@/components/SampleResult';
 import { buildNear, nearSummary, regionalSummary, spotByKey, NEAR_KINDS, NEAR_RADIUS } from '@/lib/near';
@@ -55,18 +57,26 @@ export default function Home() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, '\\u003c') }} />
       <section className="landing-hero" aria-labelledby="hero-title">
         <div className="landing-lead">
-          <h1 id="hero-title" className="display landing-title">AI가 고른 카페,<br />이름표 가리고<br />다녀와요</h1>
+          <h1 id="hero-title" className="display landing-title">어딘지 모르는<br />카페까지<br />걸어가요</h1>
           <p className="landing-intro">
-            약속까지 30분, 처음 온 동네. AI 6곳이 고른 카페 중 하나를 뽑아 가 보세요. 어느 AI가 골랐는지는 다녀와서 점수를 매기면 열려요.
+            약속까지 30분, 처음 온 동네. AI가 부른 카페 하나를 이름을 가린 채 골라 화살표와 거리만 보여 드려요. 이름은 도착하면, 어느 AI가 불렀는지는 점수를 매기면 열려요.
           </p>
           <HomeStatus slim={slim} />
         </div>
 
-        <HomeTour tours={homeTours} week={data.week} initial="gwanghwamun" />
+        <WalkClient cafes={walkCafeList} starts={starts} week={data.week} />
 
         <p className="landing-more small muted">
-          {nextDrawDate(data.week)} 월요일에 카페 6곳이 새로 뽑혀요. 점수는 로그인 없이 이 기기에 쌓여서, 다닐수록 내 입맛에 맞는 AI가 또렷해져요.
+          {walkSpots.length}개 동네 카페 {walkCafeList.length}곳, {formatWeek(data.week)} 측정. {walkSpots.slice(0, 3).map((s, i) => <span key={s.key}>{i ? ', ' : ''}<a href={s.url} target="_blank" rel="noopener">GenRank.com &ldquo;{s.question}&rdquo;</a> {s.n}곳</span>)}. {nextDrawDate(data.week)} 월요일에 새 측정으로 바뀌어요.
         </p>
+      </section>
+
+      <section className="landing-block" aria-labelledby="home-tour-title">
+        <h2 id="home-tour-title" className="display section-title">어디로 갈지는 알고 싶다면</h2>
+        <div>
+          <p>카페 이름은 보여 주고 어느 AI가 골랐는지만 가려 둔 투어예요. 두 곳 넘게 점수를 매기면 AI를 열고, 같은 카페를 친구에게 보내 점수를 견줄 수 있어요.</p>
+          <HomeTour tours={homeTours} week={data.week} initial="gwanghwamun" />
+        </div>
       </section>
 
       <section className="landing-block" aria-labelledby="home-facts-title">

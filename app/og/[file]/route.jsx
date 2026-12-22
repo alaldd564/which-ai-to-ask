@@ -11,6 +11,7 @@ import { soloBrands, biggestGaps } from '@/lib/findings';
 import osm from '@/data/osm-spots.json';
 import { buildNear, SPOTS, spotByKey, NEAR_RADIUS } from '@/lib/near';
 import { buildTour, tourSpots } from '@/lib/tour';
+import { walkSpots } from '@/lib/walk-data';
 
 export const dynamic = 'force-static';
 export const dynamicParams = false;
@@ -46,6 +47,7 @@ export function generateStaticParams() {
     { file: 'near.png' },
     ...nearSpots.map((s) => ({ file: `near-${s.key}.png` })),
     { file: 'tour.png' },
+    { file: 'walk.png' },
     ...tourSpotList.map((s) => ({ file: `tour-${s.key}.png` })),
     { file: 'play.png' },
     { file: 'findings.png' },
@@ -57,12 +59,11 @@ export function generateStaticParams() {
 
 function spec(file) {
   const name = file.replace(/\.png$/, '');
-  if (name === 'home') {
-    const cafe = { ...slim, categories: slim.categories.filter((c) => c.key === 'places-cafes') };
+  if (name === 'home' || name === 'walk') {
     return {
-      title: '같은 질문에도 AI마다 답이 달라요',
-      rows: slim.surfaces.map((s) => ({ ai: s, left: TYPES[s].name, right: surfaceFavorites(cafe, s, { choicesOnly: true })[0]?.brand.label ?? '' })),
-      note: '“카페 어디가 좋아?”',
+      title: '어딘지 모르는 카페까지, 화살표만 따라',
+      rows: walkSpots.slice(0, 6).map((s, i) => ({ ai: TYPE_KEYS[i], left: s.name, right: `가려진 카페 ${s.n}곳` })),
+      note: '이름은 도착하면, 부른 AI는 점수를 매기면 열려요',
     };
   }
   if (name === 'check') {

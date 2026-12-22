@@ -4,7 +4,6 @@ import { useEffect, useRef, useState } from 'react';
 import Link from 'next/link';
 import { distance } from '@/lib/near';
 import { formatWeek } from '@/lib/site';
-import TourRecord from '@/components/TourRecord';
 import { TOUR_SCALE, kakaoSearchLink, parseRatings, encodeRatings, drawStop } from '@/lib/tour';
 
 /**
@@ -99,7 +98,6 @@ export default function HomeTour({ tours, week, initial }) {
         ))}
       </ol>
       <Link href={`/tour/${t.key}/`} className="btn btn-ghost ht-go">{n > 0 ? `${t.region} 투어 이어서 하기 (${n}곳 다녀옴)` : `이미 가 본 곳에 점수 매기기`}</Link>
-      <TourRecord />
     </section>
   );
 }
