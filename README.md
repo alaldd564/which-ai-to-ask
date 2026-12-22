@@ -3,7 +3,7 @@
 **AI가 고른 동네 카페를, 어느 AI가 골랐는지 가린 채 다녀와서 점수 매기는 블라인드 투어.** 낯선 동네에서 카페를 찾는 사람이 씁니다. AI 6곳이 한 곳씩 고른 카페를 가·나·다로만 보고 다녀와 "또 갈래요 / 괜찮았어요 / 아쉬웠어요"를 누르면, 그 동네에서 내 입맛에 맞는 AI가 드러나고 그 AI에게 바로 물어볼 수 있습니다.
 
 - 배포 주소: **https://which-ai-to-ask.vercel.app** (첫 화면이 바로 투어, 13개 동네)
-- 시연 영상: **https://www.youtube.com/watch?v=MD160okdQEU** (7분 54초, 실제 배포 사이트 녹화. 녹화 뒤 이름만 다른 같은 상호를 합쳐서, 영상 속 "1,176곳 중 82%"는 지금 "1,107곳 중 80%"입니다)
+- 시연 영상: **https://www.youtube.com/watch?v=KnEr7bMQAs4** (5분 5초, 실제 배포 사이트 녹화: 동네 고르기 → 이름표 가린 카페에 점수 → 어느 AI였는지 열어 보기)
 - 데이터: [GenRank.com](https://www.genrank.com/ko-kr) API v2 `GET /runs`, `/models`, `/categories/{key}/matrix`, `/categories/{key}/graph`, `/questions/places-cafes--{지역}/results` ([전체 표](#호출하는-genrankcom-api), 호출 코드 [`scripts/fetch-genrank.mjs`](scripts/fetch-genrank.mjs))
 - 갱신: 매주 월요일 12:00 KST, GitHub Actions `cron: '0 3 * * 1'` ([`.github/workflows/update-data.yml`](.github/workflows/update-data.yml)) → `data/` 커밋 → 자동 재배포. 지금 화면은 2026년 12월 20일 주 측정
 - GenRank.com 개발·영상 공모전 2027 개발 트랙 출품작 (1인) · MIT 라이선스
