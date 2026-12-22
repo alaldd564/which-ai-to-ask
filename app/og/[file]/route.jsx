@@ -35,7 +35,7 @@ function tourSpec(spot) {
   if (!tour) return null;
   return {
     title: `${tour.region} 카페, AI 이름표 가리고 다녀오기`,
-    rows: tour.stops.map((st) => ({ ai: st.surface, left: st.label, right: st.shop.name })),
+    rows: tour.stops.map((st) => ({ left: st.label, right: st.shop.name })), // AI 색을 칠하면 누가 골랐는지 드러나므로 색 없이
     note: `“${tour.question.text}” AI 6곳이 한 곳씩 고른 카페`,
   };
 }
@@ -62,8 +62,8 @@ function spec(file) {
   if (name === 'home' || name === 'walk') {
     return {
       title: '어딘지 모르는 카페까지, 화살표만 따라',
-      rows: walkSpots.slice(0, 6).map((s, i) => ({ ai: TYPE_KEYS[i], left: s.name, right: `가려진 카페 ${s.n}곳` })),
-      note: '이름은 도착하면, 부른 AI는 점수를 매기면 열려요',
+      rows: walkSpots.slice(0, 6).map((s) => ({ left: s.name, right: `${s.n}곳`, hide: 300 })),
+      note: '이름은 도착하면 열려요',
     };
   }
   if (name === 'check') {
