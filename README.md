@@ -98,7 +98,7 @@ body { word-break: keep-all; overflow-wrap: anywhere; }                         
 .near-map { width: 100%; max-width: 380px; aspect-ratio: 1; }                 /* 지도는 화면 폭 정사각 SVG (536행) */
 .tour-rate { display: grid; grid-template-columns: repeat(3, 1fr); }          /* 점수 버튼 3개를 한 줄에 (577행~) */
 .tour-cta { position: sticky; bottom: 0; }                                      /* 엄지 닿는 곳에 "열어 보기" 고정 */
-@media (min-width: 48rem) { .tour-stops { grid-template-columns: 1fr 1fr; } }  /* 태블릿부터 카페 두 줄 */
+@media (min-width: 60rem) { .tour-stops { grid-template-columns: repeat(2, minmax(0, 1fr)); } } /* 960px부터 카페 두 줄 */
 @media (prefers-reduced-motion: reduce) { *, *::before, *::after { transition: none !important; animation: none !important; } }
 ```
 
