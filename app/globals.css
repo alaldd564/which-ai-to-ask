@@ -596,7 +596,12 @@ button { font: inherit; color: inherit; }
 .tour-list-link { display: grid; gap: .1rem; padding: .8rem 1rem; background: var(--white); border: 1.5px solid var(--line); border-radius: 14px; text-decoration: none; color: inherit; }
 .tour-list-link:hover { border-color: var(--ink); }
 .tour-list-name { font-family: var(--font-display), sans-serif; font-size: var(--step-1); }
-@media (min-width: 48rem) { .tour-stops { grid-template-columns: 1fr 1fr; } }
+/* 카드 두 줄은 본문을 넓힌 PC에서만: 좁은 폭에서 나누면 점수 버튼 3개가 카드 밖으로 나간다 */
+@media (min-width: 60rem) {
+  .tour-page { max-width: 54rem; }
+  .tour-page > p, .tour-page > header, .tour-result { max-width: 38rem; }
+  .tour-stops, .tour-list { grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
 
 /* 홈 첫 화면: 동네를 누르면 이름표 가린 카페 6곳 */
 .ht { margin: 0 0 1.25rem; padding: 1.1rem; background: var(--white); border: 2px solid var(--ink); border-radius: 20px; }
@@ -621,4 +626,19 @@ button { font: inherit; color: inherit; }
   .landing-hero .ht { grid-area: quick; margin: 0; min-width: 0; }
   .ht-spots { flex-wrap: wrap; }
   .home-ask .hq { grid-area: auto; }
+}
+
+/* PC 홈: 첫 화면 아래는 왼쪽에 제목, 오른쪽에 내용. 오른쪽 절반이 비지 않게 한다 */
+@media (min-width: 60rem) {
+  .landing > .landing-block:not(#categories) {
+    max-width: none; margin-top: 3rem; padding-top: 2rem; border-top: 1px solid var(--line);
+    display: grid; grid-template-columns: 18rem minmax(0, 1fr); column-gap: 3rem; justify-items: start;
+  }
+  .landing > .landing-block:not(#categories) > * { grid-column: 2; width: 100%; max-width: 40rem; }
+  .landing > .landing-block:not(#categories) > .section-title { grid-column: 1; grid-row: 1 / span 9; margin: 0; }
+  .landing > .landing-block:not(#categories) > .btn { width: auto; }
+  .landing > .landing-block > .section-title + * { margin-top: 0; }
+  .landing > #categories { margin-top: 3rem; padding-top: 2rem; border-top: 1px solid var(--line); }
+  .landing > #categories > .section-title { margin-top: 0; }
+  .landing .source { max-width: none; }
 }
