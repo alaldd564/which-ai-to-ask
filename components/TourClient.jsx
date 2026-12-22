@@ -164,7 +164,7 @@ export default function TourClient({ spot, tour, week }) {
                 </>
               ) : <p>아직 둘 다 다녀온 카페가 없어요. 친구가 간 곳: {tour.stops.filter((_, i) => friend[i] > 0).map((x) => x.shop.name).join(', ')}</p>}
               {compare.friendBest.length > 0 && (
-                <p>친구 입맛에 맞는 AI는 {compare.friendBest.map((k, j) => <span key={k}>{j ? '·' : ''}<span className="mark" data-ai={k}>{TYPES[k].name}</span></span>)}. {compare.agree ? '둘이 같이 갈 카페는 이 AI에게 물어보면 돼요.' : '둘의 입맛이 갈렸으니, 같이 갈 땐 두 AI에게 모두 물어보세요.'}</p>
+                <p>친구 입맛에 맞는 AI는 {compare.friendBest.map((k, j) => <span key={k}>{j ? '·' : ''}<span className="mark" data-ai={k}>{TYPES[k].name}</span></span>)}. {compare.common.length > 0 ? `둘 다 잘 맞는 AI는 ${compare.common.map((k) => TYPES[k].name).join('·')} 쪽이니, 같이 갈 카페는 거기에 물어보세요.` : '둘의 입맛이 갈렸으니, 같이 갈 땐 두 AI에게 모두 물어보세요.'}</p>
               )}
             </div>
           )}
