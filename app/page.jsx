@@ -7,7 +7,7 @@ import { buildCheckIndex, checkAnswer, CHECK_EXAMPLE } from '@/lib/check';
 import { listBrands, brandPathMap } from '@/lib/brands';
 import { NearMap } from '@/components/NearResult';
 import osm from '@/data/osm-spots.json';
-import { buildTour, tourSpots, regionalFacts } from '@/lib/tour';
+import { buildTour, tourSpots, regionalFacts, nextDrawDate } from '@/lib/tour';
 import HomeTour from '@/components/HomeTour';
 import TourFacts from '@/components/TourFacts';
 import SampleResult from '@/components/SampleResult';
@@ -57,7 +57,7 @@ export default function Home() {
         <div className="landing-lead">
           <h1 id="hero-title" className="display landing-title">AI가 고른 카페,<br />이름표 가리고<br />다녀와요</h1>
           <p className="landing-intro">
-            AI 6곳이 한 곳씩 고른 카페예요. 누가 골랐는지 모른 채 다녀와 점수를 매기면, 내 입맛에 맞는 AI가 드러나요.
+            약속까지 30분, 처음 온 동네. AI 6곳이 고른 카페 중 하나를 뽑아 가 보세요. 어느 AI가 골랐는지는 다녀와서 점수를 매기면 열려요.
           </p>
           <HomeStatus slim={slim} />
         </div>
@@ -65,7 +65,7 @@ export default function Home() {
         <HomeTour tours={homeTours} week={data.week} initial="gwanghwamun" />
 
         <p className="landing-more small muted">
-          매주 월요일 새 측정으로 카페 6곳이 다시 뽑혀요. 로그인 없이 이 기기에만 저장돼요.
+          {nextDrawDate(data.week)} 월요일에 카페 6곳이 새로 뽑혀요. 점수는 로그인 없이 이 기기에 쌓여서, 다닐수록 내 입맛에 맞는 AI가 또렷해져요.
         </p>
       </section>
 
