@@ -2,7 +2,7 @@
 
 **약속까지 30분, 처음 온 동네. AI 6곳이 고른 카페 중 하나를 뽑아 가고, 다녀와서 점수를 매기면 어느 AI가 골랐는지 열리는 블라인드 투어.** 점수는 동네와 주를 넘어 쌓여서, 내 입맛에 맞는 AI가 또렷해집니다.
 
-- 배포: **https://which-ai-to-ask.vercel.app** · 시연 영상: **https://www.youtube.com/watch?v=KnEr7bMQAs4** (뽑기, 검은 펜 표시, 친구 비교, 기록은 녹화 뒤에 추가)
+- 배포: **https://which-ai-to-ask.vercel.app** · 시연 영상: **https://www.youtube.com/watch?v=wLoWHLHBUnw** (5분 37초, 실제 배포 사이트 녹화)
 - 데이터: [GenRank.com](https://www.genrank.com/ko-kr) API v2, 2026년 12월 20일 주 측정, 매주 월요일 자동 갱신
 - GenRank.com 개발·영상 공모전 2027 개발 트랙 (1인)
 
