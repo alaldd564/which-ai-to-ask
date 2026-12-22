@@ -49,8 +49,7 @@ const tourList = tourSpots(data.regional ?? {});
 const facts = regionalFacts(data.regional ?? {}, tourSurfaces);
 // 어느 AI가 골랐는지는 첫 화면으로 넘기지 않는다
 const homeTours = tourList.map((spot) => ({ spot, tour: buildTour(data.regional[spot.key], tourSurfaces, { seed: data.week }) })).filter((x) => x.tour)
-  .map(({ spot, tour }) => ({ key: spot.key, name: spot.name, region: tour.region, lat: spot.lat, lon: spot.lon, stops: tour.stops.map((st) => ({ label: st.label, name: st.shop.name })) }));
-const homeQuestion = data.regional.gwanghwamun;
+  .map(({ spot, tour }) => ({ key: spot.key, name: spot.name, region: tour.region, lat: spot.lat, lon: spot.lon, question: tour.question.text, url: tour.question.url, stops: tour.stops.map((st) => ({ label: st.label, name: st.shop.name })) }));
 
 export default function Home() {
   const { cafe, lines } = heroLines();
@@ -83,7 +82,7 @@ export default function Home() {
         <HomeTour tours={homeTours} week={data.week} initial="gwanghwamun" />
 
         <p className="landing-more small muted">
-          {formatWeek(slim.week)} 측정 · 매주 월요일 카페 6곳이 새로 뽑혀요 · <a href={homeQuestion.url} target="_blank" rel="noopener">GenRank.com 질문 &ldquo;{homeQuestion.text}&rdquo;</a>
+          {formatWeek(slim.week)} 측정 · 매주 월요일 카페 6곳이 새로 뽑혀요
         </p>
       </section>
 
