@@ -13,7 +13,9 @@ import { askPrompt } from '@/lib/ask';
 import AskAI from '@/components/AskAI';
 import { NearMap } from '@/components/NearResult';
 import osm from '@/data/osm-spots.json';
-import { buildTour, tourSpots } from '@/lib/tour';
+import { buildTour, tourSpots, regionalFacts } from '@/lib/tour';
+import HomeTour from '@/components/HomeTour';
+import TourFacts from '@/components/TourFacts';
 import { buildNear, nearSummary, regionalSummary, spotByKey, NEAR_KINDS, NEAR_RADIUS } from '@/lib/near';
 import { SITE, TYPES, TYPE_KEYS, formatWindow, formatWeek, josa } from '@/lib/site';
 
@@ -44,12 +46,11 @@ function heroLines() {
 
 const tourSurfaces = data.surfaces.map((s) => s.key);
 const tourList = tourSpots(data.regional ?? {});
-const tourCount = tourList.length;
-const homeTour = (() => {
-  const spot = tourList.find((s) => s.key === 'gwanghwamun') ?? tourList[0];
-  const tour = spot ? buildTour(data.regional[spot.key], tourSurfaces, { seed: data.week }) : null;
-  return tour ? { spot, tour } : null;
-})();
+const facts = regionalFacts(data.regional ?? {}, tourSurfaces);
+// 어느 AI가 골랐는지는 첫 화면으로 넘기지 않는다
+const homeTours = tourList.map((spot) => ({ spot, tour: buildTour(data.regional[spot.key], tourSurfaces, { seed: data.week }) })).filter((x) => x.tour)
+  .map(({ spot, tour }) => ({ key: spot.key, name: spot.name, region: tour.region, lat: spot.lat, lon: spot.lon, stops: tour.stops.map((st) => ({ label: st.label, name: st.shop.name })) }));
+const homeQuestion = data.regional.gwanghwamun;
 
 export default function Home() {
   const { cafe, lines } = heroLines();
@@ -72,50 +73,34 @@ export default function Home() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, '\\u003c') }} />
       <section className="landing-hero" aria-labelledby="hero-title">
         <div className="landing-lead">
-          <h1 id="hero-title" className="display landing-title">같은 질문,<br />같은 동네도<br />AI마다 달라요</h1>
+          <h1 id="hero-title" className="display landing-title">AI가 고른 카페,<br />이름표 가리고<br />다녀와요</h1>
           <p className="landing-intro">
-            AI에게 묻기 직전, 좋아하는 브랜드 하나만 누르세요. 그 취향을 가장 자주 꺼내는 AI로 질문을 넘겨 드려요.
+            AI 6곳이 한 곳씩 고른 카페예요. 누가 골랐는지 모른 채 점수를 매기면, 내 입맛에 맞는 AI가 드러나요.
           </p>
-          {rsum.total > 0 && (
-            <p className="home-headline">
-              <span className="small muted">이번 주 발견 · {rsum.questions}개 동네 질문 · {formatWeek(slim.week)} 측정</span>
-              <Link href="/tour/">
-                &ldquo;○○ 카페 추천해 줘&rdquo;에 AI 6곳이 부른 카페 {rsum.total.toLocaleString()}곳 중 {Math.round((rsum.solo / rsum.total) * 100)}%는 한 AI만 불렀어요. 이름표를 가리고 다녀와 보세요
-              </Link>
-            </p>
-          )}
           <HomeStatus slim={slim} />
         </div>
 
-        <HomeQuick categories={quick} surfaces={slim.surfaces} />
+        <HomeTour tours={homeTours} week={data.week} initial="gwanghwamun" />
 
-        <div className="landing-more">
-          <div className="landing-ctas">
-            <Link href="/start/" className="btn btn-ghost">{quick.length}문항 한 번에</Link>
-            <Link href="#categories" className="btn btn-ghost">카테고리 {slim.categories.length}개</Link>
-          </div>
-          <p className="small muted landing-cta-note">
-            매주 월요일 새 측정이 반영돼요. 다시 들어오면 내 길잡이에서 바뀐 곳을 알려 드려요.
-          </p>
-        </div>
+        <p className="landing-more small muted">
+          {formatWeek(slim.week)} 측정 · 매주 월요일 카페 6곳이 새로 뽑혀요 · <a href={homeQuestion.url} target="_blank" rel="noopener">GenRank.com 질문 &ldquo;{homeQuestion.text}&rdquo;</a>
+        </p>
       </section>
 
-      {homeTour && (
-        <section className="landing-block home-tour" aria-labelledby="home-tour-title">
-          <h2 id="home-tour-title" className="display section-title">AI 이름표를 가린 카페 투어</h2>
-          <p>
-            AI 6곳에게 &ldquo;{homeTour.tour.question.text}&rdquo;라고 물으면 각자 다른 카페를 골라요. 어느 AI가 골랐는지 가린 채 다녀와서 점수를 매기면,
-            그 동네에서 내 입맛에 맞는 AI가 드러나요. AI 추천을 블라인드 테스트하는 거예요.
-          </p>
-          <ol className="tour-mini" aria-label={`${homeTour.tour.region} 투어 카페`}>
-            {homeTour.tour.stops.map((st) => <li key={st.label}><span className="tour-label" aria-hidden="true">{st.label}</span> {st.shop.name}</li>)}
-          </ol>
-          <div className="landing-ctas">
-            <Link href={`/tour/${homeTour.spot.key}/`} className="btn">{homeTour.tour.region} 투어 시작</Link>
-            <Link href="/tour/" className="btn btn-ghost">다른 동네 {tourCount - 1}곳</Link>
-          </div>
-        </section>
-      )}
+      <section className="landing-block" aria-labelledby="home-facts-title">
+        <h2 id="home-facts-title" className="display section-title">AI끼리 이렇게 안 겹쳐요</h2>
+        <TourFacts facts={facts} questions={rsum.questions} soloTotal={rsum.solo} week={data.week} />
+      </section>
+
+      <section className="landing-block home-ask" aria-labelledby="home-ask-title">
+        <h2 id="home-ask-title" className="display section-title">카페 말고 다른 것도 물어볼 거라면</h2>
+        <p>좋아하는 브랜드를 누르면, 그 이름을 가장 자주 꺼내는 AI로 질문을 넘겨 드려요.</p>
+        <HomeQuick categories={quick} surfaces={slim.surfaces} />
+        <div className="landing-ctas">
+          <Link href="/start/" className="btn btn-ghost">{quick.length}문항 한 번에</Link>
+          <Link href="#categories" className="btn btn-ghost">카테고리 {slim.categories.length}개</Link>
+        </div>
+      </section>
 
       {nearCafe && (
         <section className="landing-block home-near" aria-labelledby="home-near-title">

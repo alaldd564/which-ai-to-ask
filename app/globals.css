@@ -596,7 +596,29 @@ button { font: inherit; color: inherit; }
 .tour-list-link { display: grid; gap: .1rem; padding: .8rem 1rem; background: var(--white); border: 1.5px solid var(--line); border-radius: 14px; text-decoration: none; color: inherit; }
 .tour-list-link:hover { border-color: var(--ink); }
 .tour-list-name { font-family: var(--font-display), sans-serif; font-size: var(--step-1); }
-.tour-mini { list-style: none; margin: 1rem 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(13rem, 1fr)); gap: .5rem; }
-.tour-mini li { display: flex; align-items: center; gap: .6rem; font-weight: 700; }
-.tour-mini .tour-label { width: 2.4rem; height: 2.4rem; font-size: 1.15rem; flex: none; }
 @media (min-width: 48rem) { .tour-stops { grid-template-columns: 1fr 1fr; } }
+
+/* 홈 첫 화면: 동네를 누르면 이름표 가린 카페 6곳 */
+.ht { margin: 0 0 1.25rem; padding: 1.1rem; background: var(--white); border: 2px solid var(--ink); border-radius: 20px; }
+.ht-q { margin: 0 0 .7rem; font-size: var(--step-1); line-height: 1.35; }
+.ht-spots { display: flex; gap: .4rem; overflow-x: auto; margin: 0 -1.1rem; padding: 0 1.1rem .3rem; scrollbar-width: none; }
+.ht-spots::-webkit-scrollbar { display: none; }
+.ht-spot { flex: none; font: inherit; font-size: var(--step--1); min-height: 2.75rem; min-width: 2.75rem; padding: .3rem .85rem; border-radius: 999px; border: 1.5px solid var(--line); background: var(--white); color: var(--ink); cursor: pointer; }
+.ht-spot[aria-pressed='true'] { background: var(--ink); border-color: var(--ink); color: var(--white); font-weight: 700; }
+.ht-near { border-color: var(--ink); }
+.ht-msg { margin: .2rem 0 0; }
+.ht-msg:empty { display: none; }
+.ht-stops { list-style: none; margin: .5rem 0 1rem; padding: 0; }
+.ht-stops li + li { border-top: 1px solid var(--line); }
+.ht-stops a { display: flex; align-items: center; gap: .7rem; min-height: 3rem; text-decoration: none; color: inherit; }
+.ht-stops a:hover .ht-name { text-decoration: underline; }
+.ht-label { flex: none; width: 2.1rem; height: 2.1rem; display: grid; place-items: center; font-family: var(--font-display), sans-serif; background: var(--ink); color: var(--white); border-radius: 6px; }
+.ht-name { min-width: 0; font-weight: 700; }
+.ht-go { width: 100%; }
+.tour-facts { list-style: none; margin: .8rem 0 0; padding: 0; display: grid; gap: .9rem; }
+.home-ask .hq { margin: 1rem 0; }
+@media (min-width: 60rem) {
+  .landing-hero .ht { grid-area: quick; margin: 0; min-width: 0; }
+  .ht-spots { flex-wrap: wrap; }
+  .home-ask .hq { grid-area: auto; }
+}

@@ -67,7 +67,7 @@ function RegionalBlock({ r, surface, setSurface }) {
         ))}
       </ol>
       <p className="near-pick-h">
-        <span className="mark" data-ai={surface}>{TYPES[surface].name}</span>가 부른 카페 {s.named}곳 · 혼자만 부른 곳 {s.solo}곳 · 이 반경 지도에 있는 곳 {s.near}곳
+        <span className="mark" data-ai={surface}>{TYPES[surface].name}</span>{josa(TYPES[surface].name, '이가').slice(TYPES[surface].name.length)} 부른 카페 {s.named}곳 · 혼자만 부른 곳 {s.solo}곳 · 이 반경 지도에 있는 곳 {s.near}곳
       </p>
       <ul className="near-qlist">
         {s.shops.slice(0, 8).map((x) => (
@@ -96,7 +96,7 @@ function KindBlock({ k, center, spotLabel, week }) {
   const max = Math.max(1, sorted[0].regular);
   const c = k.category;
   if (k.total === 0) {
-    return <p className="notice-inline" role="status">반경 {NEAR_RADIUS}m 안에 지도(OpenStreetMap)에 등록된 {k.kind.label}가 없어요.</p>;
+    return <p className="notice-inline" role="status">반경 {NEAR_RADIUS}m 안에 지도(OpenStreetMap)에 등록된 {josa(k.kind.label, '이가')} 없어요.</p>;
   }
   const differ = k.best.regular !== k.worst.regular;
   const names = (top) => top.map((b, j) => <span key={b.id}>{j ? '·' : ''}<BrandLink b={b} /></span>);
@@ -123,7 +123,7 @@ function KindBlock({ k, center, spotLabel, week }) {
         <span className="lg lg-on" style={{ '--hl': TYPES[surface].color }} /> {TYPES[surface].name} 단골 브랜드(3위까지) 매장
         {' '}<span className="lg lg-some" style={{ '--hl': TYPES[surface].color }} /> 꺼낸 적 있는 브랜드
         {' '}<span className="lg lg-off" /> 꺼낸 적 없는 브랜드 <span className="lg lg-local" /> 자주 나오는 10개 브랜드 밖의 가게
-        {k.regional && <>{' '}<span className="lg lg-named" style={{ '--hl': TYPES[surface].color }} /> 동네 질문에서 {TYPES[surface].name}가 이름을 부른 가게</>}
+        {k.regional && <>{' '}<span className="lg lg-named" style={{ '--hl': TYPES[surface].color }} /> 동네 질문에서 {josa(TYPES[surface].name, '이가')} 이름을 부른 가게</>}
       </p>
 
       <div className="near-pick" aria-live="polite">
@@ -134,7 +134,7 @@ function KindBlock({ k, center, spotLabel, week }) {
         {s.favorite ? (
           <p className="small">
             가장 가까운 곳은 <a href={kakaoMapLink(s.favorite.place)} target="_blank" rel="noopener">{s.favorite.place.n}</a>, {m(s.favorite.dist)}
-            ({TYPES[surface].name}가 {c.attempts}번 중 {s.favorite.n}번 꺼낸 <BrandLink b={s.favorite.brand} />).
+            ({josa(TYPES[surface].name, '이가')} {c.attempts}번 중 {s.favorite.n}번 꺼낸 <BrandLink b={s.favorite.brand} />).
             {' '}단골 밖 브랜드까지 치면 이름이 나올 수 있는 매장은 {s.visible}곳이에요.
           </p>
         ) : <p className="small">{TYPES[surface].name} 단골 브랜드의 매장이 이 반경 지도에 없어요. 꺼낸 적 있는 브랜드까지 치면 {s.visible}곳이에요.</p>}

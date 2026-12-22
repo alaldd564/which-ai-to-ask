@@ -1,0 +1,77 @@
+'use client';
+
+import { useEffect, useRef, useState } from 'react';
+import Link from 'next/link';
+import { distance } from '@/lib/near';
+import { kakaoSearchLink, parseRatings } from '@/lib/tour';
+
+/**
+ * 홈 첫 화면: 동네를 누르면 AI 6곳이 한 곳씩 고른 카페가 이름표 없이 바로 나온다.
+ * 점수를 매기던 동네가 이 기기에 남아 있으면 그 동네부터 열어 이어서 하게 한다.
+ * @param tours [{ key, name, region, lat, lon, stops:[{label, name}] }] 어느 AI가 골랐는지는 넘기지 않는다
+ */
+export default function HomeTour({ tours, week, initial }) {
+  const [key, setKey] = useState(initial);
+  const [visited, setVisited] = useState({});
+  const [msg, setMsg] = useState('');
+  const row = useRef(null);
+
+  // 고른 동네 버튼이 가로 줄 밖에 있으면 보이는 자리로 (세로 화면은 움직이지 않음)
+  useEffect(() => {
+    const el = row.current;
+    const on = el?.querySelector('[aria-pressed="true"]');
+    if (on) el.scrollLeft = on.offsetLeft - el.offsetLeft - (el.clientWidth - on.offsetWidth) / 2;
+  }, [key]);
+
+  useEffect(() => {
+    const seen = {};
+    try {
+      for (const t of tours) {
+        const r = parseRatings(localStorage.getItem(`tour:${t.key}:${week}`), t.stops.length);
+        const n = r ? r.filter((x) => x > 0).length : 0;
+        if (n) seen[t.key] = n;
+      }
+    } catch { /* 저장소를 못 쓰면 처음 상태로 */ }
+    setVisited(seen);
+    const last = Object.keys(seen)[0];
+    if (last) setKey(last);
+  }, [tours, week]);
+
+  function nearest() {
+    if (!('geolocation' in navigator)) { setMsg('이 브라우저는 위치를 알려 주지 않아요. 동네를 골라 주세요.'); return; }
+    setMsg('위치를 확인하고 있어요.');
+    navigator.geolocation.getCurrentPosition((p) => {
+      const here = { lat: p.coords.latitude, lon: p.coords.longitude };
+      const best = tours.map((x) => ({ x, d: distance(here, x) })).sort((a, b) => a.d - b.d)[0];
+      if (best.d > 15000) { setMsg(`15km 안에 투어 동네가 없어요. 가장 가까운 곳은 ${best.x.region}이에요.`); return; }
+      setKey(best.x.key);
+      setMsg(`${best.x.region} 투어를 골랐어요.`);
+    }, (e) => setMsg(e.code === 1 ? '위치 권한이 꺼져 있어요. 동네를 골라 주세요.' : '위치를 확인하지 못했어요. 동네를 골라 주세요.'), { timeout: 10000, maximumAge: 600000 });
+  }
+
+  const t = tours.find((x) => x.key === key) ?? tours[0];
+  const n = visited[t.key] ?? 0;
+  return (
+    <section className="ht" aria-labelledby="ht-q">
+      <h2 id="ht-q" className="ht-q">어느 동네에서 카페를 찾아요?</h2>
+      <div ref={row} className="ht-spots" role="group" aria-label="동네">
+        <button type="button" className="ht-spot ht-near" onClick={nearest}>내 위치로</button>
+        {tours.map((x) => (
+          <button key={x.key} type="button" className="ht-spot" aria-pressed={x.key === t.key} onClick={() => { setKey(x.key); setMsg(''); }}>{x.region}</button>
+        ))}
+      </div>
+      <p className="ht-msg small muted" aria-live="polite">{msg}</p>
+      <ol className="ht-stops" aria-label={`${t.region}에서 AI 6곳이 한 곳씩 고른 카페`}>
+        {t.stops.map((s) => (
+          <li key={s.label}>
+            <a href={kakaoSearchLink(t.region, s.name)} target="_blank" rel="noopener" aria-label={`${s.name}, 카카오맵에서 찾기`}>
+              <span className="ht-label" aria-hidden="true">{s.label}</span>
+              <span className="ht-name">{s.name}</span>
+            </a>
+          </li>
+        ))}
+      </ol>
+      <Link href={`/tour/${t.key}/`} className="btn ht-go">{n > 0 ? `${t.region} 투어 이어서 하기 (${n}곳 다녀옴)` : `${t.region} 카페에 점수 매기기`}</Link>
+    </section>
+  );
+}

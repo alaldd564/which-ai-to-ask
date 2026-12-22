@@ -3,7 +3,7 @@
 import { useEffect, useMemo, useState } from 'react';
 import Link from 'next/link';
 import AskAI from '@/components/AskAI';
-import { TYPES, SITE, formatWindow } from '@/lib/site';
+import { TYPES, SITE, formatWindow, josa } from '@/lib/site';
 import { TOUR_SCALE, tourResult, parseRatings, encodeRatings, kakaoSearchLink } from '@/lib/tour';
 
 /**
@@ -82,7 +82,7 @@ export default function TourClient({ spot, tour, week }) {
               <p className="tour-name">{st.shop.name}</p>
               <p className="small muted">
                 {open && result.status === 'ok'
-                  ? <><span className="mark" data-ai={st.surface}>{TYPES[st.surface].name}</span>가 {st.trials ? `${st.trials}번 중 ${st.mentions}번` : `${st.mentions}번`} 부른 곳{st.ais.length === 1 ? ` · ${TYPES[st.surface].name}만 불렀어요` : ` · AI ${st.ais.length}곳이 불렀어요`} · <a href={st.shop.url} target="_blank" rel="noopener">GenRank.com 가게 페이지</a></>
+                  ? <><span className="mark" data-ai={st.surface}>{TYPES[st.surface].name}</span>{josa(TYPES[st.surface].name, '이가').slice(TYPES[st.surface].name.length)} {st.trials ? `${st.trials}번 중 ${st.mentions}번` : `${st.mentions}번`} 부른 곳{st.ais.length === 1 ? ` · ${TYPES[st.surface].name}만 불렀어요` : ` · AI ${st.ais.length}곳이 불렀어요`} · <a href={st.shop.url} target="_blank" rel="noopener">GenRank.com 가게 페이지</a></>
                   : <a href={kakaoSearchLink(tour.region, st.shop.name)} target="_blank" rel="noopener">카카오맵에서 찾기</a>}
               </p>
               <div className="tour-rate" role="group" aria-label={`${st.label} ${st.shop.name} 점수`}>
