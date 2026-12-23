@@ -2,7 +2,7 @@
 
 **어딘지 모르는 카페까지 화살표만 따라 걷는 길 안내.** 약속까지 30분, 처음 온 동네. "20분"을 고르면 AI가 부른 카페 하나를 **이름을 가린 채** 골라 방향과 남은 거리만 보여 줍니다. 도착하면 카페 이름이, 점수를 매기면 어느 AI가 불렀는지 열립니다.
 
-- 배포: **https://which-ai-to-ask.vercel.app** · 시연 영상: **https://www.youtube.com/watch?v=FseFEiGxY8A** (5분 12초)
+- 배포: **https://which-ai-to-ask.vercel.app** · 시연 영상: **https://www.youtube.com/watch?v=UUU1nYVQ3bA** (5분 40초)
 - **다시 여는 이유**: 가려진 카페 99곳이 검은 펜 벽으로 남아 있고, 걸어갈 때마다 한 칸이 이름과 AI 색으로 바뀝니다. 다음에는 안 연 카페부터 고릅니다
 - **데이터에서 찾은 것**: 한 AI는 4번 중 4번 부르는데 다른 AI 5곳은 4주 내내 한 번도 안 부른 카페가 **39곳**. 예: 종로 [관훈 갤러리 카페](https://www.genrank.com/ko-kr/e/%EA%B4%80%ED%9B%88-%EA%B0%A4%EB%9F%AC%EB%A6%AC-%EC%B9%B4%ED%8E%98-seoul-jongno)(Claude)
 
