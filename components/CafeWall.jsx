@@ -20,7 +20,7 @@ export default function CafeWall({ cafes }) {
   const n = rows.reduce((s, r) => s + r.open, 0);
   return (
     <div className="wall">
-      <p className="wall-sum"><strong className="display">{n}</strong> / {cafes.length}곳 열었어요. {n ? '다음에는 아직 안 연 카페부터 골라 드려요.' : '걸어가 점수를 매길 때마다 검은 펜이 하나씩 걷혀요.'}</p>
+      <p className="wall-sum"><strong className="display">{n}</strong> / {cafes.length}곳 열었어요. {n ? '다음에는 아직 안 연 카페부터 골라 드려요.' : '만나거나 혼자 걸어가 점수를 매길 때마다 검은 펜이 하나씩 걷혀요.'}</p>
       <ul className="wall-rows">
         {rows.map((r) => (
           <li key={r.region}>

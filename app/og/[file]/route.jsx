@@ -11,7 +11,7 @@ import { soloBrands, biggestGaps } from '@/lib/findings';
 import osm from '@/data/osm-spots.json';
 import { buildNear, SPOTS, spotByKey, NEAR_RADIUS } from '@/lib/near';
 import { buildTour, tourSpots } from '@/lib/tour';
-import { walkSpots } from '@/lib/walk-data';
+import { walkSpots, meetPlaces } from '@/lib/walk-data';
 
 export const dynamic = 'force-static';
 export const dynamicParams = false;
@@ -48,6 +48,7 @@ export function generateStaticParams() {
     ...nearSpots.map((s) => ({ file: `near-${s.key}.png` })),
     { file: 'tour.png' },
     { file: 'walk.png' },
+    ...meetPlaces.map((s) => ({ file: `meet-${s.key}.png` })),
     ...tourSpotList.map((s) => ({ file: `tour-${s.key}.png` })),
     { file: 'play.png' },
     { file: 'findings.png' },
@@ -59,7 +60,16 @@ export function generateStaticParams() {
 
 function spec(file) {
   const name = file.replace(/\.png$/, '');
-  if (name === 'home' || name === 'walk') {
+  if (name === 'home' || name.startsWith('meet-')) {
+    const s = meetPlaces.find((x) => x.key === name.slice(5));
+    if (name !== 'home' && !s) return null;
+    return {
+      title: s ? `${s.region} 어딘가에서 만나요` : '둘 다 모르는 카페에서 만나요',
+      rows: [{ left: '나', right: '화살표만 보고' }, { left: '친구', right: '화살표만 보고' }, { left: '만날 카페', right: s ? `${s.n}곳 중 한 곳` : '도착하면 열려요', hide: 340 }],
+      note: s ? `${s.name}에서 걸어서 20분 안` : '같은 문 앞에서',
+    };
+  }
+  if (name === 'walk') {
     return {
       title: '어딘지 모르는 카페까지, 화살표만 따라',
       rows: walkSpots.slice(0, 6).map((s) => ({ left: s.name, right: `${s.n}곳`, hide: 300 })),
