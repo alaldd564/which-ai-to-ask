@@ -9,7 +9,7 @@ import './globals.css';
 const display = Black_Han_Sans({ weight: '400', subsets: ['latin'], preload: false, variable: '--font-display', display: 'swap' });
 const body = IBM_Plex_Sans_KR({ weight: ['400', '500', '700'], subsets: ['latin'], preload: false, variable: '--font-body', display: 'swap' });
 
-const OG_HOME = [{ url: '/og/home.png', width: 1200, height: 630, alt: '같은 질문에도 AI마다 답이 달라요' }];
+const OG_HOME = [{ url: '/og/home.png', width: 1200, height: 630, alt: '둘 다 모르는 카페에서 만나요' }];
 
 export const metadata = {
   metadataBase: new URL(SITE.url),

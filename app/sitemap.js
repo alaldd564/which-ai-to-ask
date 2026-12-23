@@ -4,6 +4,7 @@ import { slimData } from '@/lib/guide';
 import { listBrands } from '@/lib/brands';
 import osm from '@/data/osm-spots.json';
 import { SPOTS } from '@/lib/near';
+import { meetPlaces } from '@/lib/walk-data';
 
 export const dynamic = 'force-static';
 
@@ -18,6 +19,7 @@ export default function sitemap() {
     { url: u('/check/'), lastModified, changeFrequency: 'weekly', priority: 0.95 },
     { url: u('/near/'), lastModified, changeFrequency: 'weekly', priority: 0.95 },
     ...SPOTS.filter((s) => osm.spots[s.key]).map((s) => ({ url: u(`/near/${s.key}/`), lastModified, changeFrequency: 'monthly', priority: 0.7 })),
+    ...meetPlaces.map((s) => ({ url: u(`/meet/${s.key}/`), lastModified, changeFrequency: 'weekly', priority: 0.9 })),
     { url: u('/walk/'), lastModified, changeFrequency: 'weekly', priority: 0.95 },
     { url: u('/tour/'), lastModified, changeFrequency: 'weekly', priority: 0.95 },
     ...SPOTS.filter((s) => data.regional?.[s.key]).map((s) => ({ url: u(`/tour/${s.key}/`), lastModified, changeFrequency: 'weekly', priority: 0.75 })),

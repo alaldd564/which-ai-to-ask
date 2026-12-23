@@ -1,10 +1,12 @@
 'use client';
 
 import { useEffect, useMemo, useRef, useState } from 'react';
+import Dial from '@/components/Dial';
 import TourRecord from '@/components/TourRecord';
 import { TYPES, SITE, formatWeek, josa } from '@/lib/site';
 import { distance } from '@/lib/near';
 import { TOUR_SCALE, readTourLog, writeTourLog } from '@/lib/tour';
+import { tooFar } from '@/lib/meet';
 import { WALK_MINUTES, arrived, bearing, dirName, nearestCafe, openedWalks, pickWalk, unopenedFirst, walkable, walkMinutes } from '@/lib/walk';
 
 const SAVE = 'walk-now';
@@ -20,8 +22,10 @@ const store = {
  * 도착(40m 안)하면 이름이, 점수를 매기면 어느 AI가 불렀는지 열린다. 위치는 이 휴대폰 안에서만 계산한다.
  * @param cafes walkCafes() 결과 + region, question, qurl
  * @param starts 미리 보기 출발역 [{ key, name, lat, lon }]
+ * @param fixed 친구와 만나기: 이미 숨겨 둔 카페(+ station). 새로 뽑지 않고 여기로만 간다
+ * @param idle 친구와 만나기의 출발 전 화면 ({ start, busy, slow, msg }) => JSX
  */
-export default function WalkClient({ cafes, starts, week }) {
+export default function WalkClient({ cafes, starts, week, fixed = null, idle = null, onAgain, onTell }) {
   const [minutes, setMinutes] = useState(20);
   const [phase, setPhase] = useState('idle'); // idle | locating | walking | arrived
   const [target, setTarget] = useState(null);
@@ -45,6 +49,7 @@ export default function WalkClient({ cafes, starts, week }) {
   // 걷는 동안 화면이 꺼지거나 새로 열려도 가던 카페를 이어 간다
   useEffect(() => {
     const s = store.get();
+    if (Boolean(s?.meet) !== Boolean(fixed) || (fixed && s && s.id !== fixed.id)) return stop; // 다른 화면에서 걷던 기록은 건드리지 않는다
     const t = s && Date.now() - s.at < KEEP_MS ? cafes.find((c) => c.id === s.id) : null;
     if (t) { setMinutes(s.minutes); setTarget(t); setFrom(s.from); setHere(s.from); setPhase('walking'); follow(t); }
     else store.set(null);
@@ -83,7 +88,12 @@ export default function WalkClient({ cafes, starts, week }) {
   }
 
   function begin(at, lastId) {
-    const t = pickWalk(unopenedFirst(walkable(cafes, at, minutes), openedWalks(readTourLog())), lastId);
+    if (fixed && tooFar(at, fixed)) {
+      setPhase('idle');
+      setMsg(`아직 ${round(distance(at, fixed))} 떨어져 있어요. 먼저 ${fixed.station}까지 와서 화살표를 켜 주세요.`);
+      return null;
+    }
+    const t = fixed ?? pickWalk(unopenedFirst(walkable(cafes, at, minutes), openedWalks(readTourLog())), lastId);
     if (!t) {
       const n = nearestCafe(cafes, at);
       setPhase('idle');
@@ -96,17 +106,17 @@ export default function WalkClient({ cafes, starts, week }) {
 
   async function start() {
     stop(); setDemo(null); setHeading(null);
-    if (!('geolocation' in navigator)) { setMsg('이 브라우저는 위치를 알려 주지 않아요. 아래 역에서 미리 걸어 볼 수 있어요.'); return; }
+    if (!('geolocation' in navigator)) { setMsg(fixed ? `이 브라우저는 위치를 알려 주지 않아요. ${fixed.station}까지 온 뒤 다른 브라우저로 열어 주세요.` : '이 브라우저는 위치를 알려 주지 않아요. 아래 역에서 미리 걸어 볼 수 있어요.'); return; }
     try { await window.DeviceOrientationEvent?.requestPermission?.(); } catch { /* 거부하면 북쪽 기준 화살표 */ }
     const last = target?.id ?? null;
     setPhase('locating'); setMsg('');
     navigator.geolocation.getCurrentPosition((p) => {
       const at = { lat: p.coords.latitude, lon: p.coords.longitude };
       const t = begin(at, last);
-      if (t) { store.set({ id: t.id, from: at, minutes, at: Date.now() }); follow(t); }
+      if (t) { store.set({ id: t.id, from: at, minutes, at: Date.now(), meet: Boolean(fixed) }); follow(t); }
     }, (e) => {
       setPhase('idle');
-      setMsg(e.code === 1 ? '위치 권한이 꺼져 있어요. 주소창의 자물쇠에서 위치를 허용하거나, 아래 역에서 미리 걸어 보세요.' : '위치를 확인하지 못했어요. 잠시 뒤 다시 누르거나, 아래 역에서 미리 걸어 보세요.');
+      setMsg(e.code === 1 ? `위치 권한이 꺼져 있어요. 주소창의 자물쇠에서 위치를 허용하${fixed ? '고 다시 눌러 주세요.' : '거나, 아래 역에서 미리 걸어 보세요.'}` : `위치를 확인하지 못했어요. 잠시 뒤 다시 누르${fixed ? '세요.' : '거나, 아래 역에서 미리 걸어 보세요.'}`);
     }, { enableHighAccuracy: true, timeout: 12000, maximumAge: 30000 });
   }
 
@@ -154,14 +164,7 @@ export default function WalkClient({ cafes, starts, week }) {
     return (
       <section className="wk wk-on" aria-labelledby="wk-left">
         {demo && <p className="wk-demo small">미리 보기예요. {demo.name}에서 걷는 척하고 있어요.</p>}
-        <div className="wk-dial" aria-hidden="true">
-          <svg viewBox="0 0 200 200">
-            <circle cx="100" cy="100" r="92" className="wk-ring" />
-            <circle cx="100" cy="100" r="92" className="wk-done" pathLength="100" strokeDasharray={`${Math.max(0, Math.min(100, (1 - left / total) * 100))} 100`} transform="rotate(-90 100 100)" />
-            {heading === null && <text x="100" y="32" textAnchor="middle" className="wk-n">북</text>}
-            <path className="wk-arrow" d="M100 38 L138 112 L112 104 L114 160 L87 161 L89 104 L62 113 Z" style={{ transform: `rotate(${dir - (heading ?? 0)}deg)` }} />
-          </svg>
-        </div>
+        <Dial deg={dir - (heading ?? 0)} done={1 - left / total} north={heading === null} />
         <p id="wk-left" className="display wk-left">{round(left)}</p>
         <p className="wk-dir">{dirName(dir)}쪽, 걸어서 약 {walkMinutes(left)}분</p>
         <p className="wk-secret">도착할 카페 <span className="tape" role="img" aria-label="도착하면 열려요" /></p>
@@ -179,7 +182,7 @@ export default function WalkClient({ cafes, starts, week }) {
   if (phase === 'arrived' && target) {
     return (
       <section className="wk" aria-labelledby="wk-name" ref={box} tabIndex={-1}>
-        <p className="small">{demo ? `미리 보기 끝. ${demo.name}에서 걸었다면` : '도착!'} 가려진 카페는</p>
+        <p className="small">{demo ? `미리 보기 끝. ${demo.name}에서 걸었다면` : '도착!'} {fixed ? '둘이 만나는 카페는' : '가려진 카페는'}</p>
         <h2 id="wk-name" className="display wk-name"><span className="wk-open">{target.name}</span></h2>
         <p className="small"><a href={target.url} target="_blank" rel="noopener">GenRank.com 가게 페이지</a></p>
         <p className="wk-ask">{demo ? '다녀왔다고 치고, 어땠어요?' : '어땠어요?'}</p>
@@ -194,8 +197,8 @@ export default function WalkClient({ cafes, starts, week }) {
           </p>
         ) : <p className="wk-secret">부른 AI <span className="tape" role="img" aria-label="점수를 매기면 열려요" /></p>}
         <div className="wk-acts">
-          <button type="button" className="btn btn-sm" onClick={() => (demo ? preview(demo) : start())}>다음 카페로 걷기</button>
-          <button type="button" className="btn btn-ghost btn-sm" onClick={share}>친구에게 알리기</button>
+          <button type="button" className="btn btn-sm" onClick={() => (fixed ? onAgain() : demo ? preview(demo) : start())}>{fixed ? '다음 약속 숨기기' : '다음 카페로 걷기'}</button>
+          <button type="button" className="btn btn-ghost btn-sm" onClick={fixed ? onTell : share}>{fixed ? '먼저 왔다고 알리기' : '친구에게 알리기'}</button>
           <button type="button" className="btn btn-ghost btn-sm" onClick={quit}>처음으로</button>
         </div>
         <p className="small" aria-live="polite">{msg}</p>
@@ -203,6 +206,8 @@ export default function WalkClient({ cafes, starts, week }) {
       </section>
     );
   }
+
+  if (idle) return idle({ start, busy: phase === 'locating', slow, msg });
 
   return (
     <section className="wk" aria-labelledby="wk-q">

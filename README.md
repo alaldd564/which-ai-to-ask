@@ -1,76 +1,77 @@
 # 어느 AI에게 물어볼까
 
-**어딘지 모르는 카페까지 화살표만 따라 걷는 길 안내.** 약속까지 30분, 처음 온 동네. "20분"을 고르면 AI가 부른 카페 하나를 **이름을 가린 채** 골라 방향과 남은 거리만 보여 줍니다. 도착하면 카페 이름이, 점수를 매기면 어느 AI가 불렀는지 열립니다.
+**둘 다 모르는 카페에서 만나는 약속.** 친구와 "종로에서 보자"까지만 정했을 때 엽니다. 동네와 시각을 고르면 AI가 부른 카페 하나를 **두 사람에게 똑같이 숨기고**, 각자 자기 자리에서 화살표와 남은 거리만 봅니다. 따라오면 같은 문 앞에서 만나고, 그때 카페 이름이 열립니다.
 
-- 배포: **https://which-ai-to-ask.vercel.app** · 시연 영상: **https://www.youtube.com/watch?v=UUU1nYVQ3bA** (5분 40초)
-- **다시 여는 이유**: 가려진 카페 99곳이 검은 펜 벽으로 남아 있고, 걸어갈 때마다 한 칸이 이름과 AI 색으로 바뀝니다. 다음에는 안 연 카페부터 고릅니다
-- **데이터에서 찾은 것**: 한 AI는 4번 중 4번 부르는데 다른 AI 5곳은 4주 내내 한 번도 안 부른 카페가 **39곳**. 예: 종로 [관훈 갤러리 카페](https://www.genrank.com/ko-kr/e/%EA%B4%80%ED%9B%88-%EA%B0%A4%EB%9F%AC%EB%A6%AC-%EC%B9%B4%ED%8E%98-seoul-jongno)(Claude)
+- 배포: **https://which-ai-to-ask.vercel.app** · 시연 영상: **https://www.youtube.com/watch?v=UUU1nYVQ3bA** (5분 40초, "혼자 걷기" 중심)
+- **결과 예**: 광화문역에서 북동쪽 740m, 걸어서 14분 → [관훈 갤러리 카페](https://www.genrank.com/ko-kr/e/%EA%B4%80%ED%9B%88-%EA%B0%A4%EB%9F%AC%EB%A6%AC-%EC%B9%B4%ED%8E%98-seoul-jongno). [종로 카페 추천해 줘](https://www.genrank.com/ko-kr/q/places-cafes--seoul-jongno)에 Claude만 4번 중 4번, 다른 AI 5곳은 0번 (2026년 12월 20일 주 측정). 이런 카페가 13개 동네에 39곳
+- **서버 없이 둘이 만나는 법**: 링크 `/meet/gwanghwamun/?m=943b5854-hub0h`에는 카페 번호와 시각만 있습니다. 이름도, 서로의 위치도 보내지 않습니다
+- **다시 여는 이유**: 약속마다 안 가 본 카페부터 숨기고, 다녀온 곳은 검은 펜으로 가린 카페 99곳 벽에서 한 칸씩 열립니다
+
+![휴대폰 화면 4장: 동네와 시각 고르기, 숨긴 약속, 화살표와 740m, 도착해서 열린 카페 이름과 AI](docs/screenshots/01-meet-phones.png)
 
 ## 실행 방법
 
 ```bash
 git clone https://github.com/alaldd564/which-ai-to-ask.git && cd which-ai-to-ask
 npm install
-npm run dev    # http://localhost:3000, 저장된 데이터로 바로 실행 (키 없이)
-npm test       # 단위 테스트 104개
+npm run dev    # http://localhost:3000 (저장된 데이터로 바로, 키 없이)
+npm test       # 단위 테스트 109개
 ```
-
-새로 받을 때만 `.env.local`에 `GENRANK_API_KEY=`를 넣고 `npm run fetch`.
 
 ## 쓴 GenRank.com API
 
-`https://www.genrank.com/api/v2`, 모두 `GET`. 데이터 옆에 측정 주(2026년 12월 20일 주)와 원본 링크를 붙입니다.
+`https://www.genrank.com/api/v2`, 모두 `GET`. 화면의 데이터 옆마다 측정 주와 원본 링크를 답니다.
 
 | 경로 | 쓰임 | 옆에 붙는 링크 |
 |---|---|---|
-| `/questions/places-cafes--{지역}/results` | AI 6곳이 부른 동네 카페 → 걷기 | 질문 [종로 카페 추천해 줘](https://www.genrank.com/ko-kr/q/places-cafes--seoul-jongno), 가게 |
-| `/categories/{key}/matrix`, `/graph` | AI별 브랜드 언급 수 | 분야 [카페](https://www.genrank.com/ko-kr/c/places-cafes), 브랜드 |
+| `/questions/places-cafes--{지역}/results` | AI가 부른 카페 → 만나기·걷기 | 질문 [genrank.com/ko-kr/q/places-cafes--seoul-jongno](https://www.genrank.com/ko-kr/q/places-cafes--seoul-jongno), 가게 |
+| `/categories/{key}/matrix`, `/graph` | AI별 브랜드 언급 수 | 분야 [genrank.com/ko-kr/c/places-cafes](https://www.genrank.com/ko-kr/c/places-cafes), 브랜드 |
 | `/runs`, `/models` | 최신 측정 주, AI 6곳 | |
+
+**매주 갱신**: 월요일 낮 12시 [update-data.yml](.github/workflows/update-data.yml)(`cron: '0 3 * * 1'`)이 새 주 응답을 `data/`에 저장하고 테스트를 거쳐 다시 배포합니다.
 
 ## 느린 응답·오류·빈 결과
 
 ```jsx
-// components/WalkClient.jsx 발췌 (문구 일부 줄임)
-{slow && <p role="status">위치 신호를 찾는 데 평소보다 오래 걸려요.</p>}              // 느림
-setMsg(e.code === 1 ? '위치 권한이 꺼져 있어요. …' : '위치를 확인하지 못했어요. …')   // 오류
-setMsg(`${minutes}분 안에 걸어갈 카페를 찾지 못했어요. 가장 가까운 곳은 ${n.region}…`) // 빈 결과
-// lib/freshness.js: GenRank.com API 오류로 갱신이 실패하면 모든 화면 맨 위에
-'주간 갱신에 실패했어요. 지난 측정 데이터를 그대로 보여 드려요'
+{slow && <p role="status">위치 신호를 찾는 데 평소보다 오래 걸려요.</p>}         // components/WalkClient.jsx:219
+'위치 권한이 꺼져 있어요. …' : '위치를 확인하지 못했어요. …'                // :119
+`아직 8.6km 떨어져 있어요. 먼저 광화문역까지 와서 화살표를 켜 주세요.`      // :93
+`20분 안에 걸어갈 카페를 찾지 못했어요. 가장 가까운 곳은 …`               // 빈 결과 :100
+'약속 링크가 잘려서 읽지 못했어요.' / '이미 지난 약속이에요.'               // components/MeetClient.jsx:14
+'주간 갱신에 실패했어요. 지난 측정 데이터를 그대로 보여 드려요'             // API 오류, lib/freshness.js
 ```
-
-줄 위치: [느림](components/WalkClient.jsx#L214), [오류](components/WalkClient.jsx#L109), [빈 결과](components/WalkClient.jsx#L90), [API 오류](lib/freshness.js). 홈 "걷다가 막히면"에도 적어 두었습니다.
 
 ## 휴대폰 화면과 디자인
 
-**가릴 때는 검은 펜, 열 때는 형광펜.** 390px에서 위에서 아래로:
+**가릴 때는 검은 펜, 열 때는 형광펜.** 위 그림이 390px 화면입니다.
 
-```
-어딘지 모르는 / 카페까지 / 걸어가요     ← 간판 글씨 Black Han Sans 45px, 왼쪽 정렬
-┌ 몇 분 걸을까요? ─────────────┐ ← 첫 화면의 유일한 테두리 상자
-│ [ 10분 ][ 20분 ][ 30분 ]      │ ← 높이 54px, 엄지로 누름
-│ [     지금 여기서 출발      ] │ ← 가장 큰 버튼, 폭 전체
-└──────────────────────────┘    누르면 상자가 남색으로 바뀌고 화살표와 460m(66px)만 남음
-가려진 카페 99곳, 하나씩 열어요
-종로 23곳 중 2곳   ▒어니언 안국점▒ ▒카페 수달▒ ▇▇▇ ▇▇▇▇ ▇▇ ▇▇▇ …
-```
-
+- **글꼴**: 간판 글씨 Black Han Sans(제목 43px, 거리 66px) + 본문 IBM Plex Sans KR 16px
 - **색**: 종이 `#f7f8fa`, 잉크 `#1b2030`. 다른 색은 AI를 뜻할 때만 (Claude `#ffb472`, ChatGPT `#6fe3b4` …)
+- **순서**: 걷는 동안에는 화살표, 거리, 방향만. 만나기 화면의 버튼은 모두 높이 44px 이상, 가장 큰 버튼은 폭 전체 54px
 - **쓰지 않은 것**: 그라데이션 배경, 이모지 아이콘, 색 띠 카드, 숫자 상자 격자, 유리 효과, 그림자
-- **폭마다**: 960px 아래는 한 단, 위는 제목 왼쪽·걷기 상자 오른쪽. 16개 화면 × 360·800·1000·1440px 넘침·겹침 0건
+- **폭마다**: 960px 아래 한 단, 위는 두 단. 18개 주소 × 360·800·1000·1440px에서 넘침·겹침 0건
 
 ## 페이지마다 다른 제목·설명·공유 그림
 
-```jsx
-// app/tour/[spot]/page.jsx 의 generateMetadata 발췌. /b/(261쪽), /c/(26쪽), /near/(13쪽)도 같은 방식
-const title = `${r.tour.region} 카페 블라인드 투어: AI 6곳이 한 곳씩 고른 카페`;
-return { title, description, openGraph: { title, description, images: [{ url: `/og/tour-${key}.png` }] } };
-```
+| 주소 | `<title>` | `og:image` |
+|---|---|---|
+| [/meet/gwanghwamun/](https://which-ai-to-ask.vercel.app/meet/gwanghwamun/) (9곳) | 종로 어딘가에서 만나요: 둘 다 모르는 카페 약속 | `/og/meet-gwanghwamun.png` |
+| [/tour/gwanghwamun/](https://which-ai-to-ask.vercel.app/tour/gwanghwamun/) (13곳) | 종로 카페 블라인드 투어: AI 6곳이 한 곳씩 고른 카페 | `/og/tour-gwanghwamun.png` |
+| [/b/0dcec988/](https://which-ai-to-ask.vercel.app/b/0dcec988/) (261개) | 스타벅스를 좋아한다면 어느 AI에게 물어볼까 | `/og/b-0dcec988.png` |
+| [/c/places-cafes/](https://which-ai-to-ask.vercel.app/c/places-cafes/) (26개) | 카페 추천, 어느 AI에게 물어볼까 | `/og/c-places-cafes.png` |
 
-예: [종로](https://which-ai-to-ask.vercel.app/tour/gwanghwamun/), [스타벅스](https://which-ai-to-ask.vercel.app/b/0dcec988/), [카페](https://which-ai-to-ask.vercel.app/c/places-cafes/). 공유 그림 326장, sitemap 328개 주소.
-
-![출발, 걷는 중, 도착, AI 공개 화면](docs/screenshots/01-walk-phones.png)
+설명문도 페이지의 데이터로 만듭니다 ([generateMetadata](app/meet/%5Bspot%5D/page.jsx#L16)). 공유 그림 335장, sitemap 337개 주소.
 
 > AI 답변에 자주 등장하는 정도이며, 품질이나 판매 순위가 아닙니다. 점수와 비중은 이 서비스가 계산한 값입니다. GenRank.com 개발·영상 공모전 2027 개발 트랙 (1인)
+
+## 만나기가 하는 일
+
+1. **숨기기**: 고른 역에서 걸어서 20분 안, AI가 부른 카페 가운데 안 가 본 곳을 하나 뽑습니다. 후보가 두 곳 이상인 동네 9곳에서만 엽니다 ([meet.js:32](lib/meet.js#L32) `hideCafe`)
+2. **같은 약속 보내기**: 카페 번호 앞 8자리와 시각을 코드로 만듭니다. 두 휴대폰이 같은 코드에서 같은 카페를 찾습니다 ([meet.js:22](lib/meet.js#L22) `readMeet`)
+3. **각자 화살표**: 방향과 거리는 자기 위치로 자기 휴대폰에서만 계산합니다. 3km보다 멀면 먼저 역까지 안내합니다
+4. **도착**: 이름이 열리고, 점수를 매기면 부른 AI가 열립니다. 먼저 온 사람은 이름을 숨긴 채 도착을 알릴 수 있습니다
+
+확인한 것: 브라우저 두 개를 1.1km 동쪽 방향과 910m 남쪽 방향에 두고(위치는 흉내) 같은 링크로 같은 카페에 도착했습니다. 실제 거리에서 둘이 걸어 본 시험은 아직 하지 않았습니다.
 
 ## 걷기가 하는 일
 
@@ -135,7 +136,7 @@ GenRank.com API 갱신이 실패하면 모든 페이지 위에 "주간 갱신에
 
 ## GenRank.com 링크와 측정 주
 
-데이터마다 바로 옆에 그 데이터가 나온 GenRank.com 페이지를 답니다. 배포 HTML 332쪽에 2,187개(서로 다른 주소 544개), 홈 첫 HTML에만 29개입니다.
+데이터마다 바로 옆에 그 데이터가 나온 GenRank.com 페이지를 답니다. 배포 HTML 341쪽에 2,229개(서로 다른 주소 550개), 홈 첫 HTML에만 35개입니다.
 
 | 화면의 데이터 | 옆에 붙는 링크 | 코드 |
 |---|---|---|
@@ -183,7 +184,7 @@ GenRank.com API v2 ──(GitHub Actions, 매주)──▶ scripts/fetch-genrank
 - 브라우저는 GenRank.com API를 부르지 않습니다. 키는 `.env.local`(gitignore)과 GitHub Secrets에만 있고, CI가 매번 빌드 결과에서 `grk_`를 검사합니다
 - 이름만 다르게 적은 같은 상호("블랙번즈" = "카페 블랙번즈 신촌점")는 한 곳으로 합쳐 셉니다 ([`lib/genrank-transform.mjs` 181행](lib/genrank-transform.mjs#L181) `mergeShops`)
 - 걷기·투어 점수는 이 기기(localStorage)와 직접 보낸 주소에만 남습니다. 위치는 가까운 동네를 고르거나 지도 서버에 반경을 물을 때만 쓰고(소수 넷째 자리), 걷는 동안에는 이어 걷기용 출발 위치만 이 기기에 두었다가 도착하면 지웁니다
-- 테스트 104개: 걷기 방향·도착·지도 맞추기·카페 벽, 투어 뽑기·점수·친구 비교·뽑기·기록, 상호 합치기, 지도 겹치기, 답 점검, 갱신 실패 ([`test/`](test))
+- 테스트 109개: 약속 코드·숨기기, 걷기 방향·도착·지도 맞추기·카페 벽, 투어 뽑기·점수·친구 비교·뽑기·기록, 상호 합치기, 지도 겹치기, 답 점검, 갱신 실패 ([`test/`](test))
 
 ## 사용한 AI 도구와 범위
 
