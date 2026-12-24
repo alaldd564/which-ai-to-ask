@@ -37,7 +37,7 @@ export default async function MeetSpotPage({ params }) {
       <h1 className="display cat-title">{s.region} 어딘가에서<br />만나요</h1>
       <p className="cat-lede">어느 카페인지는 둘 다 몰라요. {s.name} 근처에서 <strong>각자 화살표만 따라오면</strong> 같은 문 앞에 도착하고, 그때 카페 이름이 열려요.</p>
       <MeetClient cafes={cafes} spots={meetPlaces} week={data.week} initial={s.key} />
-      {samples.length > 0 && <><h2 className="display section-title">도착하면 이렇게 열려요</h2><MeetSamples samples={samples} week={data.week} /></>}
+      {samples.length > 0 && <div className="meet-spoil"><h2 className="display section-title">도착하면 이렇게 열려요</h2><MeetSamples samples={samples} week={data.week} /></div>}
       <h2 className="display section-title">다른 동네에서 만나기</h2>
       <p className="home-cats">{meetPlaces.filter((x) => x.key !== s.key).map((x) => <Link key={x.key} href={`/meet/${x.key}/`}>{x.region} {x.n}곳</Link>)}</p>
       <p className="small muted">카페 후보는 GenRank.com 질문 <a href={s.url} target="_blank" rel="noopener">&ldquo;{s.question}&rdquo;</a>에 AI가 부른 곳이에요. {formatWeek(data.week)} 측정. 서로의 위치는 보내지 않고, 링크에는 카페 번호와 시각만 들어가요. 영업 여부는 확인하지 못해요. 지도 데이터 © <a href="https://www.openstreetmap.org/copyright" target="_blank" rel="noopener">OpenStreetMap 기여자</a></p>

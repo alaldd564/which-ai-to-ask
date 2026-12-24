@@ -32,6 +32,14 @@ export default function MeetClient({ cafes, spots, week, initial }) {
   const spot = spots.find((s) => s.key === spotKey) ?? spots[0];
   const sample = useMemo(() => sampleMeets([spot], cafes, 1)[0] ?? null, [spot, cafes]);
 
+  // 예시로 이름을 보여 준 카페들. 숨길 때 뒤로 미룬다
+  const shownIds = useMemo(() => sampleMeets(spots, cafes, spots.length).map((c) => c.id), [spots, cafes]);
+  // 약속이 있는 동안에는 같은 화면의 예시 카페 이름을 감춘다: 숨긴 카페와 겹칠 수 있다
+  useEffect(() => {
+    document.documentElement.toggleAttribute('data-meeting', Boolean(meet));
+    return () => document.documentElement.removeAttribute('data-meeting');
+  }, [meet]);
+
   useEffect(() => {
     const code = new URLSearchParams(window.location.search).get('m');
     let saved = null;
@@ -50,7 +58,7 @@ export default function MeetClient({ cafes, spots, week, initial }) {
     const at = min ? meetAt(now, min) : new Date(when).getTime();
     const until = meetUntil(week, now);
     if (!(at > now - 60000 && at <= until)) { setNote(`지금부터 ${dayClock(until, now)} 사이로 골라 주세요. 그 뒤에는 새 측정으로 카페가 바뀌어요.`); return; }
-    const cafe = hideCafe(cafes, spot, openedWalks(readTourLog()), seen);
+    const cafe = hideCafe(cafes, spot, [...openedWalks(readTourLog()), ...shownIds], seen);
     setMeet({ cafe, at, spot, mine: true }); setNote('');
     save({ code: meetCode(cafe.id, at), spot: spot.key, mine: true });
   }
@@ -114,7 +122,7 @@ export default function MeetClient({ cafes, spots, week, initial }) {
       </div>
       {min === 0 && <label className="mt-when-in"><span className="small">만날 날짜와 시각</span><input type="datetime-local" value={when} step="300" onChange={(e) => { setWhen(e.target.value); setNote(''); }} /></label>}
       <button type="button" className="btn ht-go" onClick={hide}>만날 카페 숨기기</button>
-      <p className="small muted mt-n">{spot.name}에서 걸어서 20분 안, AI가 부른 카페 {spot.n}곳 가운데 하나를 숨겨요.</p>
+      <p className="small muted mt-n">{spot.name}에서 걸어서 20분 안, AI가 부른 카페 {spot.n}곳 가운데 이름이 아직 안 보인 곳을 숨겨요.</p>
       <p className="small wk-msg" role="alert">{note}</p>
     </section>
   );

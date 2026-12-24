@@ -73,3 +73,8 @@ test('지금 걸으면: 일찍, 딱 맞게, 늦게', () => {
   assert.deepEqual(onTime(now, now, 700), { late: true, text: '지금 걸으면 약 13분 늦어요.' });
   assert.match(onTime(now + 5 * 3600000, now, 700).text, /넉넉/);
 });
+
+test('화면에 예시로 이름이 보인 카페는 숨길 카페로 고르지 않는다', () => {
+  const spots = meetSpots(SPOTS, cafes); const shown = sampleMeets(spots, cafes, spots.length).map((c) => c.id);
+  for (const s of spots) for (let i = 0; i < 20; i++) assert.ok(!shown.includes(hideCafe(cafes, s, shown, null, () => i / 20).id));
+});

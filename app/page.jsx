@@ -65,7 +65,8 @@ export default function Home() {
 
       <section className="landing-block" aria-labelledby="home-sample-title">
         <h2 id="home-sample-title" className="display section-title">도착하면 이런 곳이 열려요</h2>
-        <MeetSamples samples={samples} week={data.week} />
+        <div className="meet-spoil"><MeetSamples samples={samples} week={data.week} /></div>
+        <p className="meet-wait">약속이 끝날 때까지 예시 카페 이름은 가려 둘게요.</p>
         <p className="home-cats"><strong>동네마다 약속 숨기기</strong> {meetPlaces.map((s) => <Link key={s.key} href={`/meet/${s.key}/`}>{s.region} {s.n}곳</Link>)}</p>
       </section>
 
