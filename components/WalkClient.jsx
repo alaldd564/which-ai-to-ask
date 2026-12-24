@@ -6,7 +6,7 @@ import TourRecord from '@/components/TourRecord';
 import { TYPES, SITE, formatWeek, josa } from '@/lib/site';
 import { distance } from '@/lib/near';
 import { TOUR_SCALE, readTourLog, writeTourLog } from '@/lib/tour';
-import { tooFar } from '@/lib/meet';
+import { onTime, tooFar } from '@/lib/meet';
 import { WALK_MINUTES, arrived, bearing, dirName, nearestCafe, openedWalks, pickWalk, unopenedFirst, walkable, walkMinutes } from '@/lib/walk';
 
 const SAVE = 'walk-now';
@@ -22,10 +22,10 @@ const store = {
  * 도착(40m 안)하면 이름이, 점수를 매기면 어느 AI가 불렀는지 열린다. 위치는 이 휴대폰 안에서만 계산한다.
  * @param cafes walkCafes() 결과 + region, question, qurl
  * @param starts 미리 보기 출발역 [{ key, name, lat, lon }]
- * @param fixed 친구와 만나기: 이미 숨겨 둔 카페(+ station). 새로 뽑지 않고 여기로만 간다
+ * @param fixed 친구와 만나기: 이미 숨겨 둔 카페(+ station, at). 새로 뽑지 않고 여기로만 간다
  * @param idle 친구와 만나기의 출발 전 화면 ({ start, busy, slow, msg }) => JSX
  */
-export default function WalkClient({ cafes, starts, week, fixed = null, idle = null, onAgain, onTell }) {
+export default function WalkClient({ cafes, starts, week, fixed = null, idle = null, onAgain, onTell, onLate }) {
   const [minutes, setMinutes] = useState(20);
   const [phase, setPhase] = useState('idle'); // idle | locating | walking | arrived
   const [target, setTarget] = useState(null);
@@ -77,7 +77,7 @@ export default function WalkClient({ cafes, starts, week, fixed = null, idle = n
     return () => window.removeEventListener(type, on);
   }, [phase, demo]);
 
-  function arrive() { stop(); store.set(null); setMsg(''); setPhase('arrived'); requestAnimationFrame(() => box.current?.focus()); }
+  function arrive() { stop(); try { navigator.vibrate?.([80, 60, 160]); } catch { /* 진동이 없는 휴대폰 */ } store.set(null); setMsg(''); setPhase('arrived'); requestAnimationFrame(() => box.current?.focus()); }
 
   function follow(t) {
     watch.current = navigator.geolocation.watchPosition((p) => {
@@ -161,12 +161,14 @@ export default function WalkClient({ cafes, starts, week, fixed = null, idle = n
   const reach = useMemo(() => starts.map((s) => ({ ...s, n: walkable(cafes, s, minutes).length })).filter((s) => s.n > 0), [starts, cafes, minutes]);
 
   if (phase === 'walking' && target) {
+    const pace = fixed ? onTime(fixed.at, Date.now(), left) : null;
     return (
       <section className="wk wk-on" aria-labelledby="wk-left">
         {demo && <p className="wk-demo small">미리 보기예요. {demo.name}에서 걷는 척하고 있어요.</p>}
         <Dial deg={dir - (heading ?? 0)} done={1 - left / total} north={heading === null} />
         <p id="wk-left" className="display wk-left">{round(left)}</p>
         <p className="wk-dir">{dirName(dir)}쪽, 걸어서 약 {walkMinutes(left)}분</p>
+        {pace && <p className="wk-pace">{pace.text}{pace.late && <> <button type="button" onClick={() => onLate(walkMinutes(left))}>늦는다고 알리기</button></>}</p>}
         <p className="wk-secret">도착할 카페 <span className="tape" role="img" aria-label="도착하면 열려요" /></p>
         {msg && <p className="small" role="alert">{msg}</p>}
         <p className="small wk-tip">직선 방향이에요. 길과 신호를 먼저 보고, 막히면 돌아가세요.{heading === null && !demo ? ' 화살표는 위쪽이 북쪽이에요.' : ''}</p>

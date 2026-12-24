@@ -4,7 +4,7 @@
 import data from '@/data/genrank.json';
 import { slimData, surfaceFavorites, topBrandBySurface } from '@/lib/guide';
 import { TYPES, TYPE_KEYS, josa } from '@/lib/site';
-import { ogImage } from '@/lib/og';
+import { ogImage, ogMeet } from '@/lib/og';
 import { listBrands } from '@/lib/brands';
 import { buildCheckIndex, checkAnswer, CHECK_EXAMPLE } from '@/lib/check';
 import { soloBrands, biggestGaps } from '@/lib/findings';
@@ -63,11 +63,7 @@ function spec(file) {
   if (name === 'home' || name.startsWith('meet-')) {
     const s = meetPlaces.find((x) => x.key === name.slice(5));
     if (name !== 'home' && !s) return null;
-    return {
-      title: s ? `${s.region} 어딘가에서 만나요` : '둘 다 모르는 카페에서 만나요',
-      rows: [{ left: '나', right: '화살표만 보고' }, { left: '친구', right: '화살표만 보고' }, { left: '만날 카페', right: s ? `${s.n}곳 중 한 곳` : '도착하면 열려요', hide: 340 }],
-      note: s ? `${s.name}에서 걸어서 20분 안` : '같은 문 앞에서',
-    };
+    return { meet: true, title: s ? `${s.region} 어딘가에서 만나요` : '둘 다 모르는 카페에서 만나요', sub: s ? `${s.name}에서 걸어서 20분 안, 카페 ${s.n}곳 중 한 곳. 이름은 도착하면 열려요` : '화살표만 따라오면 같은 문 앞에서 이름이 열려요' };
   }
   if (name === 'walk') {
     return {
@@ -147,5 +143,5 @@ export async function GET(_req, { params }) {
   const { file } = await params;
   const s = spec(file);
   if (!s) return new Response('Not found', { status: 404 });
-  return ogImage({ ...s, week: data.week });
+  return s.meet ? ogMeet({ ...s, week: data.week }) : ogImage({ ...s, week: data.week });
 }

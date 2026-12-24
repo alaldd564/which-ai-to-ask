@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { clock, hideCafe, meetAt, meetCode, meetSpots, otherSide, readMeet, sampleMeets, tooFar, MEET_KEEP_MS } from '../lib/meet.js';
+import { clock, dayClock, hideCafe, localInput, meetAt, meetUntil, onTime, meetCode, meetSpots, otherSide, readMeet, sampleMeets, tooFar, MEET_KEEP_MS } from '../lib/meet.js';
 import { walkCafes } from '../lib/walk.js';
 import { SPOTS, distance } from '../lib/near.js';
 
@@ -55,4 +55,21 @@ test('미리 보기 친구는 다른 방향에서, 먼 곳은 역까지 먼저',
   assert.ok(distance(f, me) > distance(me, c));
   assert.equal(tooFar(me, c), false);
   assert.equal(tooFar({ lat: 37.5, lon: 126.98 }, c), true);
+});
+
+test('약속 시각: 오늘·내일·그 뒤, 월요일 새 측정 전까지', () => {
+  assert.equal(dayClock(now, now), '오후 2:02');
+  assert.equal(dayClock(now + 86400000, now), '내일 오후 2:02');
+  assert.equal(dayClock(now + 2 * 86400000, now), '12월 26일 오후 2:02');
+  assert.equal(new Date(meetUntil('2026-12-20', now)).toISOString(), '2026-12-28T03:00:00.000Z');
+  assert.equal(meetUntil('2026-12-06', now), now + 86400000);
+  assert.equal(new Date(localInput(now)).getTime(), now);
+});
+
+test('지금 걸으면: 일찍, 딱 맞게, 늦게', () => {
+  const at = now + 30 * 60000;
+  assert.match(onTime(at, now, 700).text, /17분 일찍/);
+  assert.match(onTime(now + 13 * 60000, now, 700).text, /딱 맞게/);
+  assert.deepEqual(onTime(now, now, 700), { late: true, text: '지금 걸으면 약 13분 늦어요.' });
+  assert.match(onTime(now + 5 * 3600000, now, 700).text, /넉넉/);
 });

@@ -61,3 +61,27 @@ export async function ogImage({ title, rows, week, note = '' }) {
     { ...OG_SIZE, fonts },
   );
 }
+
+/** 약속 공유 그림: 두 화살표가 가운데 검은 펜 자국(카페)을 가리킨다. 카페 이름도 방향도 드러내지 않는다 */
+export async function ogMeet({ title, sub, week }) {
+  const foot = `${SITE.name} · 데이터: GenRank.com · ${formatWeek(week)}`;
+  const [display, body] = await Promise.all([googleFont('Black Han Sans', 400, title), googleFont('IBM Plex Sans KR', 700, `${sub}${foot}나친구`)]);
+  const fonts = [display && { name: 'Display', data: display, weight: 400, style: 'normal' }, body && { name: 'Body', data: body, weight: 700, style: 'normal' }].filter(Boolean);
+  const arrow = (deg) => <svg width="120" height="120" viewBox="-30 -30 60 60"><path d="M0 -24 L19 18 L0 8 L-19 18 Z" fill="#fff" transform={`rotate(${deg})`} /></svg>;
+  const who = (name, deg) => <div style={{ display: 'flex', flexDirection: 'column', alignItems: 'center', fontSize: 34 }}>{arrow(deg)}<span>{name}</span></div>;
+  return new ImageResponse(
+    (
+      <div style={{ width: '100%', height: '100%', display: 'flex', flexDirection: 'column', background: '#1B2030', color: '#fff', padding: '60px 72px', fontFamily: 'Body' }}>
+        <div style={{ display: 'flex', fontFamily: 'Display', fontSize: title.length > 14 ? 82 : 96, lineHeight: 1.1, letterSpacing: -1 }}>{title}</div>
+        <div style={{ display: 'flex', fontSize: 34, marginTop: 14, color: '#C9CFDE' }}>{sub}</div>
+        <div style={{ display: 'flex', flex: 1, alignItems: 'center', justifyContent: 'space-between', padding: '0 40px' }}>
+          {who('나', 90)}
+          <svg width="560" height="110" viewBox="0 0 560 110"><path d="M10 34 C120 18 300 46 548 26 M14 74 C200 58 380 88 544 68" stroke="#fff" strokeWidth="44" fill="none" /></svg>
+          {who('친구', -90)}
+        </div>
+        <div style={{ display: 'flex', fontSize: 24, color: '#C9CFDE' }}>{foot}</div>
+      </div>
+    ),
+    { ...OG_SIZE, fonts },
+  );
+}
