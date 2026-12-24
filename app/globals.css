@@ -785,3 +785,7 @@ button { font: inherit; color: inherit; }
 .sm-name { font-size: var(--step-2); line-height: 1.35; }
 .sm-way { color: var(--ink-2); }
 .sm-src { display: flex; flex-wrap: wrap; gap: .1rem 1rem; margin-top: .35rem !important; overflow-wrap: anywhere; }
+/* 약속이 있는 동안 예시 카페 이름 감추기 */
+.meet-wait { display: none; }
+[data-meeting] .meet-spoil { display: none; }
+[data-meeting] .meet-wait { display: block; }

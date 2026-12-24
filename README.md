@@ -15,7 +15,7 @@
 git clone https://github.com/alaldd564/which-ai-to-ask.git && cd which-ai-to-ask
 npm install
 npm run dev    # http://localhost:3000 (저장된 데이터로 바로, 키 없이)
-npm test       # 단위 테스트 111개
+npm test       # 단위 테스트 112개
 ```
 
 ## 쓴 GenRank.com API
@@ -185,7 +185,7 @@ GenRank.com API v2 ──(GitHub Actions, 매주)──▶ scripts/fetch-genrank
 - 브라우저는 GenRank.com API를 부르지 않습니다. 키는 `.env.local`(gitignore)과 GitHub Secrets에만 있고, CI가 매번 빌드 결과에서 `grk_`를 검사합니다
 - 이름만 다르게 적은 같은 상호("블랙번즈" = "카페 블랙번즈 신촌점")는 한 곳으로 합쳐 셉니다 ([`lib/genrank-transform.mjs` 181행](lib/genrank-transform.mjs#L181) `mergeShops`)
 - 걷기·투어 점수는 이 기기(localStorage)와 직접 보낸 주소에만 남습니다. 위치는 가까운 동네를 고르거나 지도 서버에 반경을 물을 때만 쓰고(소수 넷째 자리), 걷는 동안에는 이어 걷기용 출발 위치만 이 기기에 두었다가 도착하면 지웁니다
-- 테스트 111개: 약속 코드·시각·숨기기, 걷기 방향·도착·지도 맞추기·카페 벽, 투어 뽑기·점수·친구 비교·뽑기·기록, 상호 합치기, 지도 겹치기, 답 점검, 갱신 실패 ([`test/`](test))
+- 테스트 112개: 약속 코드·시각·숨기기, 걷기 방향·도착·지도 맞추기·카페 벽, 투어 뽑기·점수·친구 비교·뽑기·기록, 상호 합치기, 지도 겹치기, 답 점검, 갱신 실패 ([`test/`](test))
 
 ## 사용한 AI 도구와 범위
 
