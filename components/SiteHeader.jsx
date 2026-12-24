@@ -17,8 +17,8 @@ export default function SiteHeader() {
       <nav aria-label="주요 메뉴" className="site-nav">
         <Link href="/walk/" aria-current={here('/walk')}>걷기</Link>
         <Link href="/tour/" aria-current={here('/tour')}>투어</Link>
-        <Link href="/near/" aria-current={here('/near')}>내 주변</Link>
-        <Link href="/check/" aria-current={here('/check')}>답 점검</Link>
+        <Link href="/near/" aria-current={here('/near')} className="nav-wide">내 주변</Link>
+        <Link href="/check/" aria-current={here('/check')} className="nav-wide">답 점검</Link>
         <Link href="/findings/" aria-current={here('/findings')}>발견</Link>
         {n > 0 && <Link href="/me/" aria-current={here('/me')} className="nav-extra">내 길잡이<span className="site-count" aria-label={`${n}개 고름`}>{n}</span></Link>}
       </nav>

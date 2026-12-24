@@ -9,7 +9,6 @@ import status from '@/data/status.json';
 import osm from '@/data/osm-spots.json';
 import { regionalFacts, nextDrawDate } from '@/lib/tour';
 import HomeMeet from '@/components/HomeMeet';
-import MeetScene from '@/components/MeetScene';
 import MeetSamples from '@/components/MeetSamples';
 import { sampleMeets } from '@/lib/meet';
 import CafeWall from '@/components/CafeWall';
@@ -50,7 +49,7 @@ export default function Home() {
       <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(jsonLd).replace(/</g, '\\u003c') }} />
       <section className="landing-hero" aria-labelledby="hero-title">
         <div className="landing-lead">
-          <h1 id="hero-title" className="display landing-title">둘 다 모르는<br />카페에서<br />만나요</h1>
+          <h1 id="hero-title" className="display landing-title">둘 다 모르는<br />카페에서 만나요</h1>
           <p className="landing-intro">
             친구와 &ldquo;종로에서 보자&rdquo;까지만 정했다면. AI가 부른 카페 하나를 둘에게 똑같이 숨겨 드려요. 각자 화살표만 따라오면 같은 문 앞에서 만나고, 그때 이름이 열려요.
           </p>
@@ -62,11 +61,6 @@ export default function Home() {
         <p className="landing-more small muted">
           카페 {walkCafeList.length}곳, {formatWeek(data.week)} 측정. 데이터는 GenRank.com 질문 {meetPlaces.slice(0, 3).map((s, i) => <span key={s.key}>{i ? ', ' : ''}<a href={s.url} target="_blank" rel="noopener">&ldquo;{s.question}&rdquo;</a></span>)} 등 동네 {Object.keys(data.regional).length}곳. {nextDrawDate(data.week)} 월요일에 새 측정으로 바뀌어요.
         </p>
-      </section>
-
-      <section className="landing-block" aria-labelledby="home-scene-title">
-        <h2 id="home-scene-title" className="display section-title">화살표는 둘, 도착하는 곳은 하나</h2>
-        <MeetScene cafe={samples[0]} week={data.week} />
       </section>
 
       <section className="landing-block" aria-labelledby="home-sample-title">
@@ -85,6 +79,7 @@ export default function Home() {
         <dl className="home-help">
           <div><dt>위치 권한이 꺼져 있어요</dt><dd>주소창의 자물쇠에서 위치를 허용하고 다시 눌러 주세요.</dd></div>
           <div><dt>위치 신호가 약해요</dt><dd>걷던 카페는 그대로 두고 다시 잡아요. 화면을 닫아도 3시간 안에는 이어져요.</dd></div>
+          <div><dt>약속에 늦을 것 같아요</dt><dd>걷는 동안 몇 분 일찍 또는 늦게 도착하는지 보여 드려요. 늦으면 그 자리에서 친구에게 알릴 수 있어요.</dd></div>
           <div><dt>아직 멀리 있어요</dt><dd>3km보다 멀면 화살표 대신, 먼저 어느 역까지 오면 되는지 알려 드려요.</dd></div>
           <div><dt>친구가 보낸 약속이 안 열려요</dt><dd>링크가 잘렸는지, 지난 약속인지, 새 측정에서 빠진 카페인지 알려 드리고 그 자리에서 새로 숨길 수 있어요.</dd></div>
           <div><dt>길이 막혔거나 문을 닫았을까 걱정돼요</dt><dd>카카오맵 길찾기로 이어 가거나, 언제든 멈추고 카페 이름을 볼 수 있어요. 새 약속을 숨겨 다시 보내도 돼요.</dd></div>
