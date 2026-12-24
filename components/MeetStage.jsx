@@ -4,7 +4,7 @@ import { useEffect, useRef, useState } from 'react';
 import { TYPES, formatWeek } from '@/lib/site';
 import { distance } from '@/lib/near';
 import { bearing } from '@/lib/walk';
-import { otherSide } from '@/lib/meet';
+import { halves, otherSide } from '@/lib/meet';
 
 const PLAY_MS = 6000;
 const CX = 180; const CY = 106; const RX = 136; const RY = 66;
@@ -37,14 +37,15 @@ export default function MeetStage({ sample = null, week, onSeen }) {
   const from = sample ? [sample.station, otherSide(sample, sample.station)] : null;
   const people = ['나', '친구'].map((who, i) => ({ who, ...place(from ? bearing(sample, from[i]) : [285, 75][i], 1 - k), d: from ? distance(from[i], sample) * (1 - k) : null }));
   const done = k >= 1; const moving = k > 0 && !done;
+  const parts = sample ? halves(sample.name) : null;
   const ai = sample ? TYPES[sample.ais[0]].name : '';
 
   return (
     <div className={`st${done ? ' st-done' : ''}${moving ? ' st-moving' : ''}`}>
       {done ? (
         <div className="st-open" role="status">
-          <p className="small">{sample.station.name} 근처, 같은 문 앞</p>
-          <p className="display st-name"><a href={sample.url} target="_blank" rel="noopener">{sample.name}</a></p>
+          <p className="small">같은 문 앞, 이름은 휴대폰마다 반쪽씩</p>
+          <p className="display st-pair" style={{ '--n': [...sample.name].length }}><a href={sample.url} target="_blank" rel="noopener" aria-label={sample.name}><span className="st-ph st-l">{parts[0]}</span><span className="st-ph st-r">{parts[1]}</span></a></p>
           <p className="small"><span className="mark mark-sweep" data-ai={sample.ais[0]}>{ai}</span>만 {sample.trials ? `${sample.trials}번 중 ` : ''}{sample.times}번 불렀어요. <a href={sample.qurl} target="_blank" rel="noopener">GenRank.com &ldquo;{sample.question}&rdquo;</a> {formatWeek(week)} 측정</p>
         </div>
       ) : (

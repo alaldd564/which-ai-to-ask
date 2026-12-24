@@ -765,8 +765,6 @@ button { font: inherit; color: inherit; }
 .st-play[disabled] { opacity: .75; }
 .st-open { display: grid; align-content: center; gap: .35rem; aspect-ratio: 360 / 212; padding: 0 1.1rem; }
 .st-open p { margin: 0; }
-.st-name { font-size: clamp(1.7rem, 8vw, 2.3rem); }
-.st-name a { text-decoration: none; background: linear-gradient(var(--white), var(--white)) right / 0% 100% no-repeat; animation: unpen .7s cubic-bezier(.3,.7,.4,1); }
 .st-open .mark { color: var(--ink); background: var(--hl); padding: 0 .25em; font-weight: 700; animation: none; }
 .mt-when-in { display: grid; gap: .2rem; margin: 0 0 .8rem; }
 .mt-when-in input { font: inherit; width: 100%; min-height: 3.1rem; padding: 0 .9rem; border: 2px solid var(--ink); border-radius: 14px; background: var(--white); color: var(--ink); }
@@ -778,7 +776,7 @@ button { font: inherit; color: inherit; }
 @media (max-width: 59.99rem) { .landing-title { margin-top: .5rem; } }
 @media (min-width: 60rem) { .landing-hero { grid-template-rows: auto 1fr; } .landing-hero .mt { grid-area: quick; } }
 @media (max-width: 40rem) { .site-nav .nav-wide { display: none; } }
-@media (prefers-reduced-motion: reduce) { .st-pen, .st-name a { animation: none; } .st-who, .st-arrow { transition: none; } }
+@media (prefers-reduced-motion: reduce) { .st-pen, .st-ph { animation: none; } .st-who, .st-arrow { transition: none; } }
 .sm { list-style: none; margin: 0 0 1.5rem; padding: 0; }
 .sm li { padding: 1rem 0; border-top: 1px solid var(--line); }
 .sm p { margin: 0; }
@@ -789,3 +787,18 @@ button { font: inherit; color: inherit; }
 .meet-wait { display: none; }
 [data-meeting] .meet-spoil { display: none; }
 [data-meeting] .meet-wait { display: block; }
+
+/* 반쪽 이름: 두 휴대폰을 나란히 대면 한 이름이 된다. 글자를 화면 끝까지 붙인다 */
+.hf { overflow: hidden; }
+.hf-name { margin: .4rem -1.1rem 1rem; padding: 1.4rem 0; background: var(--ink); color: var(--white); font-size: clamp(3rem, 17vw, 4.6rem); line-height: 1.1; white-space: nowrap; }
+.hf-left { text-align: right; }
+.hf-right { text-align: left; }
+.hf-how { margin: 0 0 1rem; }
+.mt-clue { margin: .7rem 0 .5rem; }
+.st-pair { font-size: min(2.3rem, calc(17.5rem / var(--n))); line-height: 1.15; }
+.st-pair a { display: flex; justify-content: center; text-decoration: none; }
+.st-ph { display: flex; align-items: center; min-height: 5.2rem; flex: 1 1 0; border: 2px solid var(--white); white-space: pre; }
+.st-l { justify-content: flex-end; border-right-width: 1px; border-radius: 14px 0 0 14px; animation: pair-l .9s .1s cubic-bezier(.3,.7,.3,1) both; }
+.st-r { justify-content: flex-start; border-left-width: 1px; border-radius: 0 14px 14px 0; animation: pair-r .9s .1s cubic-bezier(.3,.7,.3,1) both; }
+@keyframes pair-l { from { transform: translateX(-2.2rem) rotate(-5deg); } to { transform: none; } }
+@keyframes pair-r { from { transform: translateX(2.2rem) rotate(5deg); } to { transform: none; } }

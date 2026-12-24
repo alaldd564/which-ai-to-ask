@@ -1,7 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
 import { readFileSync } from 'node:fs';
-import { clock, dayClock, hideCafe, localInput, meetAt, meetUntil, onTime, meetCode, meetSpots, otherSide, readMeet, sampleMeets, tooFar, MEET_KEEP_MS } from '../lib/meet.js';
+import { clock, dayClock, halves, meetHint, hideCafe, localInput, meetAt, meetUntil, onTime, meetCode, meetSpots, otherSide, readMeet, sampleMeets, tooFar, MEET_KEEP_MS } from '../lib/meet.js';
 import { walkCafes } from '../lib/walk.js';
 import { SPOTS, distance } from '../lib/near.js';
 
@@ -77,4 +77,15 @@ test('지금 걸으면: 일찍, 딱 맞게, 늦게', () => {
 test('화면에 예시로 이름이 보인 카페는 숨길 카페로 고르지 않는다', () => {
   const spots = meetSpots(SPOTS, cafes); const shown = sampleMeets(spots, cafes, spots.length).map((c) => c.id);
   for (const s of spots) for (let i = 0; i < 20; i++) assert.ok(!shown.includes(hideCafe(cafes, s, shown, null, () => i / 20).id));
+});
+
+test('반쪽 이름: 두 쪽을 이으면 원래 이름, 어느 쪽도 비지 않는다', () => {
+  assert.deepEqual(halves('공공재 커피클럽'), ['공공재 ', '커피클럽']);
+  for (const c of cafes) { const [a, b] = halves(c.name); assert.equal(a + b, c.name.trim()); assert.ok(a.trim() && b.trim(), c.name); }
+});
+
+test('힌트: 몇 곳이 불렀는지만 알려 주고 AI 이름과 카페 이름은 말하지 않는다', () => {
+  for (const c of cafes) { const h = meetHint(c); assert.ok(!h.includes(c.name)); assert.ok(!/ChatGPT|Claude|Gemini|구글|네이버/.test(h)); }
+  assert.match(meetHint({ ais: ['claude'] }), /한 곳만/);
+  assert.match(meetHint({ ais: ['claude', 'gemini'] }), /6곳 중 2곳/);
 });

@@ -5,9 +5,9 @@ import MeetStage from '@/components/MeetStage';
 import WalkClient from '@/components/WalkClient';
 import { SITE } from '@/lib/site';
 import { readTourLog } from '@/lib/tour';
-import { openedWalks, walkMinutes } from '@/lib/walk';
+import { openedWalks, walkMinutes, walkable } from '@/lib/walk';
 import { distance } from '@/lib/near';
-import { MEET_IN, dayClock, hideCafe, localInput, meetAt, meetCode, meetUntil, readMeet, sampleMeets } from '@/lib/meet';
+import { MEET_IN, MEET_MINUTES, dayClock, hideCafe, localInput, meetAt, meetCode, meetHint, meetUntil, readMeet, sampleMeets } from '@/lib/meet';
 
 const SAVE = 'meet-now';
 const IN_LABEL = { 30: '30분 뒤', 60: '1시간 뒤', 120: '2시간 뒤' };
@@ -32,6 +32,7 @@ export default function MeetClient({ cafes, spots, week, initial }) {
   const spot = spots.find((s) => s.key === spotKey) ?? spots[0];
   const sample = useMemo(() => sampleMeets([spot], cafes, 1)[0] ?? null, [spot, cafes]);
 
+  const solo = useMemo(() => walkable(cafes, spot, MEET_MINUTES).filter((c) => c.ais.length === 1).length, [cafes, spot]);
   // 예시로 이름을 보여 준 카페들. 숨길 때 뒤로 미룬다
   const shownIds = useMemo(() => sampleMeets(spots, cafes, spots.length).map((c) => c.id), [spots, cafes]);
   // 약속이 있는 동안에는 같은 화면의 예시 카페 이름을 감춘다: 숨긴 카페와 겹칠 수 있다
@@ -85,14 +86,15 @@ export default function MeetClient({ cafes, spots, week, initial }) {
     return (
       <WalkClient
         key={cafe.id} cafes={cafes} starts={[]} week={week}
-        fixed={{ ...cafe, station: meet.spot.name, at }} onAgain={reset}
-        onTell={() => send(`${meet.spot.name} 근처 가려진 카페에 먼저 도착했어요. 화살표만 따라오세요.`)}
+        fixed={{ ...cafe, station: meet.spot.name, at, side: mine ? 0 : 1 }} onAgain={reset}
+        onTell={() => send(`${meet.spot.name} 근처 가려진 카페에 먼저 도착했어요. 이름 반쪽은 내 휴대폰에 열렸고, 나머지 반쪽은 네 휴대폰에 있어요.`)}
         onLate={(m) => send(`미안, 걸어서 ${m}분쯤 남았어요. 화살표 따라가는 중이에요.`)}
         idle={({ start, busy, slow, msg }) => (
           <section className="wk" aria-labelledby="mt-at">
             <MeetStage />
             <p className="small">{mine ? '약속을 숨겼어요' : '친구가 보낸 약속이에요'}</p>
             <h2 id="mt-at" className="display mt-at">{cafe.region} 어딘가,<br />{dayClock(at, Date.now())}</h2>
+            <p className="mt-clue"><strong>힌트</strong> {meetHint(cafe)}</p>
             <p className="mt-hint">{meet.spot.name}에서 걸어서 약 {walkMinutes(distance(meet.spot, cafe))}분. 어느 카페인지는 둘 다 몰라요. 근처에 와서 화살표를 켜면 각자 있는 자리에서 같은 카페를 가리켜요.</p>
             {mine && <button type="button" className="btn ht-go" onClick={() => send(`${cafe.region} 어딘가에서 ${dayClock(at, Date.now())}에 만나요. 어느 카페인지는 나도 몰라요. 화살표만 따라오세요.`)}>친구에게 같은 약속 보내기</button>}
             <button type="button" className={`btn ht-go ${mine ? 'btn-ghost mt-second' : ''}`} onClick={start} disabled={busy}>{busy ? '위치를 확인하고 있어요' : '내 화살표 켜기'}</button>
@@ -122,7 +124,7 @@ export default function MeetClient({ cafes, spots, week, initial }) {
       </div>
       {min === 0 && <label className="mt-when-in"><span className="small">만날 날짜와 시각</span><input type="datetime-local" value={when} step="300" onChange={(e) => { setWhen(e.target.value); setNote(''); }} /></label>}
       <button type="button" className="btn ht-go" onClick={hide}>만날 카페 숨기기</button>
-      <p className="small muted mt-n">{spot.name}에서 걸어서 20분 안, AI가 부른 카페 {spot.n}곳 가운데 이름이 아직 안 보인 곳을 숨겨요.</p>
+      <p className="small muted mt-n">{spot.name}에서 걸어서 20분 안, AI가 부른 카페 {spot.n}곳 가운데 이름이 아직 안 보인 곳을 숨겨요. {solo}곳은 AI 6곳 중 한 곳만 불렀어요.</p>
       <p className="small wk-msg" role="alert">{note}</p>
     </section>
   );
