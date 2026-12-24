@@ -6,7 +6,7 @@ import TourRecord from '@/components/TourRecord';
 import { TYPES, SITE, formatWeek, josa } from '@/lib/site';
 import { distance } from '@/lib/near';
 import { TOUR_SCALE, readTourLog, writeTourLog } from '@/lib/tour';
-import { onTime, tooFar } from '@/lib/meet';
+import { halves, onTime, tooFar } from '@/lib/meet';
 import { WALK_MINUTES, arrived, bearing, dirName, nearestCafe, openedWalks, pickWalk, unopenedFirst, walkable, walkMinutes } from '@/lib/walk';
 
 const SAVE = 'walk-now';
@@ -22,7 +22,7 @@ const store = {
  * 도착(40m 안)하면 이름이, 점수를 매기면 어느 AI가 불렀는지 열린다. 위치는 이 휴대폰 안에서만 계산한다.
  * @param cafes walkCafes() 결과 + region, question, qurl
  * @param starts 미리 보기 출발역 [{ key, name, lat, lon }]
- * @param fixed 친구와 만나기: 이미 숨겨 둔 카페(+ station, at). 새로 뽑지 않고 여기로만 간다
+ * @param fixed 친구와 만나기: 이미 숨겨 둔 카페(+ station, at, side: 0 만든 쪽 / 1 친구). 새로 뽑지 않고 여기로만 간다
  * @param idle 친구와 만나기의 출발 전 화면 ({ start, busy, slow, msg }) => JSX
  */
 export default function WalkClient({ cafes, starts, week, fixed = null, idle = null, onAgain, onTell, onLate }) {
@@ -37,6 +37,7 @@ export default function WalkClient({ cafes, starts, week, fixed = null, idle = n
   const [msg, setMsg] = useState('');
   const [logged, setLogged] = useState(0);
   const [slow, setSlow] = useState(false);
+  const [whole, setWhole] = useState(false); // 친구와 만나기: 반쪽 이름을 맞춰 전체를 열었는지
   const watch = useRef(null);
   const timer = useRef(null);
   const box = useRef(null);
@@ -100,7 +101,7 @@ export default function WalkClient({ cafes, starts, week, fixed = null, idle = n
       setMsg(`여기서 ${minutes}분 안에 걸어갈 카페를 찾지 못했어요. 가장 가까운 곳은 ${n.region}에 있고 직선으로 ${round(n.d)}예요. 시간을 늘리거나, 아래 역에서 미리 걸어 보세요.`);
       return null;
     }
-    setTarget(t); setFrom(at); setHere(at); setRating(0); setMsg(''); setPhase('walking');
+    setTarget(t); setFrom(at); setHere(at); setRating(0); setWhole(false); setMsg(''); setPhase('walking');
     return t;
   }
 
@@ -174,9 +175,24 @@ export default function WalkClient({ cafes, starts, week, fixed = null, idle = n
         <p className="small wk-tip">직선 방향이에요. 길과 신호를 먼저 보고, 막히면 돌아가세요.{heading === null && !demo ? ' 화살표는 위쪽이 북쪽이에요.' : ''}</p>
         <div className="wk-acts">
           <a className="btn btn-ghost btn-sm" href={`https://map.kakao.com/link/to/${encodeURIComponent('가려진 카페')},${target.lat},${target.lon}`} target="_blank" rel="noopener">카카오맵 길찾기</a>
-          <button type="button" className="btn btn-ghost btn-sm" onClick={arrive}>그만 걷고 이름 보기</button>
+          <button type="button" className="btn btn-ghost btn-sm" onClick={() => { setWhole(true); arrive(); }}>그만 걷고 이름 보기</button>
           <button type="button" className="btn btn-ghost btn-sm" onClick={quit}>처음으로</button>
         </div>
+      </section>
+    );
+  }
+
+  // 친구와 만나기: 이름은 두 휴대폰에 반쪽씩. 나란히 대야 다 읽힌다
+  if (phase === 'arrived' && target && fixed && !whole) {
+    const mine = fixed.side === 0; const half = halves(target.name)[fixed.side];
+    return (
+      <section className="wk hf" aria-labelledby="hf-name" ref={box} tabIndex={-1}>
+        <p className="small">도착! 카페 이름의 {mine ? '왼쪽' : '오른쪽'} 반이에요</p>
+        <h2 id="hf-name" className={`display hf-name ${mine ? 'hf-left' : 'hf-right'}`}><span className="wk-open">{half}</span></h2>
+        <p className="hf-how">나머지 반은 친구 휴대폰에 있어요. 두 휴대폰을 <strong>나란히 대면</strong> 이름이 완성돼요.</p>
+        <button type="button" className="btn ht-go" onClick={() => { setWhole(true); requestAnimationFrame(() => box.current?.focus()); }}>맞춰 봤어요, 이름 열기</button>
+        <button type="button" className="btn btn-ghost ht-go mt-second" onClick={onTell}>친구에게 먼저 왔다고 알리기</button>
+        <p className="small" aria-live="polite">{msg}</p>
       </section>
     );
   }
@@ -194,7 +210,7 @@ export default function WalkClient({ cafes, starts, week, fixed = null, idle = n
         {rating > 0 ? (
           <p className="wk-ais" role="status">
             이곳을 부른 AI는 {target.ais.map((k, i) => <span key={k}>{i ? ', ' : ''}<span className="mark mark-sweep" data-ai={k}>{TYPES[k].name}</span></span>)}
-            {target.ais.length === 1 ? ' 한 곳뿐이에요.' : '예요.'}{' '}
+            {target.ais.length === 1 ? ' 한 곳뿐이에요. 다른 AI 5곳은 최근 4주 동안 한 번도 부르지 않았어요.' : '예요.'}{' '}
             <span className="small"><a href={target.qurl} target="_blank" rel="noopener">GenRank.com 질문 &ldquo;{target.question}&rdquo;</a>에서 {TYPES[target.ais[0]].name}{josa(TYPES[target.ais[0]].name, '이가').slice(TYPES[target.ais[0]].name.length)} {target.trials ? `${target.trials}번 중 ` : ''}{target.times}번 불렀어요. {formatWeek(week)} 측정{demo ? '. 미리 보기 점수는 기록에 남기지 않아요.' : ''}</span>
           </p>
         ) : <p className="wk-secret">부른 AI <span className="tape" role="img" aria-label="점수를 매기면 열려요" /></p>}

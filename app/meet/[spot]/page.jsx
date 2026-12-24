@@ -18,7 +18,7 @@ export async function generateMetadata({ params }) {
   const s = find(spot);
   if (!s) return {};
   const title = `${s.region} 어딘가에서 만나요: 둘 다 모르는 카페 약속`;
-  const description = `${s.name}에서 걸어서 20분 안, AI가 부른 카페 ${s.n}곳 중 하나를 둘에게 똑같이 숨겨요. 각자 화살표만 따라오면 같은 문 앞에서 이름이 열려요. GenRank.com “${s.question}” 측정.`;
+  const description = `${s.name}에서 걸어서 20분 안, AI가 부른 카페 ${s.n}곳 중 하나를 둘에게 똑같이 숨겨요. 각자 화살표만 따라오면 같은 문 앞에서 이름이 반쪽씩 열려요. GenRank.com “${s.question}” 측정.`;
   return {
     title, description,
     alternates: { canonical: `/meet/${s.key}/` },
@@ -35,7 +35,7 @@ export default async function MeetSpotPage({ params }) {
   return (
     <main id="main" className="wrap tour-page">
       <h1 className="display cat-title">{s.region} 어딘가에서<br />만나요</h1>
-      <p className="cat-lede">어느 카페인지는 둘 다 몰라요. {s.name} 근처에서 <strong>각자 화살표만 따라오면</strong> 같은 문 앞에 도착하고, 그때 카페 이름이 열려요.</p>
+      <p className="cat-lede">어느 카페인지는 둘 다 몰라요. {s.name} 근처에서 <strong>각자 화살표만 따라오면</strong> 같은 문 앞에 도착해요. 카페 이름은 휴대폰마다 반쪽씩 열려서, 나란히 대야 완성돼요.</p>
       <MeetClient cafes={cafes} spots={meetPlaces} week={data.week} initial={s.key} />
       {samples.length > 0 && <div className="meet-spoil"><h2 className="display section-title">도착하면 이렇게 열려요</h2><MeetSamples samples={samples} week={data.week} /></div>}
       <h2 className="display section-title">다른 동네에서 만나기</h2>
