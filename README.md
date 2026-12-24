@@ -2,7 +2,7 @@
 
 **둘 다 모르는 카페에서 만나는 약속.** 친구와 "종로에서 보자"까지만 정했을 때 엽니다. 동네와 시각을 고르면 AI가 부른 카페 하나를 **두 사람에게 똑같이 숨기고**, 각자 자기 자리에서 화살표와 남은 거리만 봅니다. 따라오면 같은 문 앞에서 만나고, 그때 카페 이름이 열립니다.
 
-- 배포: **https://which-ai-to-ask.vercel.app** · 시연 영상: **https://www.youtube.com/watch?v=UUU1nYVQ3bA** (5분 40초, "혼자 걷기" 중심)
+- 배포: **https://which-ai-to-ask.vercel.app** · 시연 영상: **https://www.youtube.com/watch?v=uaeuXSr1wYE** (5분 3초, 두 휴대폰이 같은 카페에 도착하는 장면은 1분 11초부터)
 - **결과 예**: 광화문역에서 북동쪽 740m, 걸어서 14분 → [관훈 갤러리 카페](https://www.genrank.com/ko-kr/e/%EA%B4%80%ED%9B%88-%EA%B0%A4%EB%9F%AC%EB%A6%AC-%EC%B9%B4%ED%8E%98-seoul-jongno). [종로 카페 추천해 줘](https://www.genrank.com/ko-kr/q/places-cafes--seoul-jongno)에 Claude만 4번 중 4번, 다른 AI 5곳은 0번 (2026년 12월 20일 주 측정). 이런 카페가 13개 동네에 39곳
 - **서버 없이 둘이 만나는 법**: 링크 `/meet/gwanghwamun/?m=943b5854-hub0h`에는 카페 번호와 시각만 있습니다. 이름도, 서로의 위치도 보내지 않습니다
 - **다시 여는 이유**: 약속마다 안 가 본 카페부터 숨기고, 다녀온 곳은 검은 펜으로 가린 카페 99곳 벽에서 한 칸씩 열립니다
@@ -148,7 +148,7 @@ GenRank.com API 갱신이 실패하면 모든 페이지 위에 "주간 갱신에
 
 ## 호출하는 GenRank.com API
 
-모두 `GET https://www.genrank.com/api/v2…`, 헤더 `Authorization: Bearer $GENRANK_API_KEY`, 쿼리에 항상 `language=ko`. 호출 코드는 [`scripts/fetch-genrank.mjs` 40행 `get`](scripts/fetch-genrank.mjs#L40)입니다.
+모두 `GET https://www.genrank.com/api/v2…`, 헤더 `Authorization: Bearer $GENRANK_API_KEY`, 쿼리에 항상 `language=ko`. 호출 코드는 [`scripts/fetch-genrank.mjs` 41행 `get`](scripts/fetch-genrank.mjs#L41)입니다.
 
 | 호출 (실제 경로와 파라미터) | 무엇에 쓰나 | 저장 위치 |
 |---|---|---|
