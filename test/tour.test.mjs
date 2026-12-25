@@ -120,3 +120,16 @@ test('투어 기록: 동네와 주를 넘어 쌓이고, 지우기·깨진 값·�
   assert.deepEqual(readTourLog(store), {});
   assert.equal(tallyTourLog({ x: { region: 'a', cafes: [{ ais: ['nope'], r: 3 }] }, y: null }).cafes, 0);
 });
+
+test('samePick: 서로 다른 AI에게 물어 하나씩 골랐을 때 같은 카페일 확률', async () => {
+  const { samePick, pct1 } = await import('../lib/tour.js');
+  const S = ['claude', 'gemini', 'chatgpt'];
+  const r = (shops) => ({ text: '종로 카페 추천해 줘', url: 'u', shops });
+  // 두 곳을 똑같이 부르면 1/2, 겹치지 않으면 0. 아무것도 부르지 않은 AI는 짝에서 뺀다
+  const same = samePick({ a: r([{ m: { claude: 2, gemini: 1 } }, { m: { claude: 2, gemini: 1 } }]), b: r([{ m: { claude: 4 } }, { m: { gemini: 4 } }]) }, S);
+  assert.deepEqual(same.rows.map((x) => [x.spot, x.p]), [['b', 0], ['a', 0.5]]);
+  assert.equal(same.mean, 0.25);
+  assert.deepEqual(samePick({}, S), { mean: null, rows: [] });
+  assert.equal(samePick({ a: r([]) }, S).rows.length, 0);
+  assert.equal(pct1(0.0157), '1.6%');
+});

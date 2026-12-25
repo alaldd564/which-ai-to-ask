@@ -819,3 +819,4 @@ button { font: inherit; color: inherit; }
 .bk-fact { margin-bottom: .3rem !important; }
 .landing-find { margin: 0 0 .7rem; }
 .landing-intro, .cat-lede { text-wrap: pretty; }
+.find-n { display: block; font-size: var(--step-4); line-height: 1; margin: 0 0 .35rem; }

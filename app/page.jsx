@@ -7,7 +7,7 @@ import { buildCheckIndex } from '@/lib/check';
 import { listBrands, brandPathMap } from '@/lib/brands';
 import status from '@/data/status.json';
 import osm from '@/data/osm-spots.json';
-import { regionalFacts, nextDrawDate } from '@/lib/tour';
+import { regionalFacts, nextDrawDate, pct1, samePick } from '@/lib/tour';
 import HomeMeet from '@/components/HomeMeet';
 import MeetSamples from '@/components/MeetSamples';
 import { sampleMeets } from '@/lib/meet';
@@ -29,6 +29,9 @@ const rsum = regionalSummary(data.regional ?? {}, slim.surfaces);
 
 const tourSurfaces = data.surfaces.map((s) => s.key);
 const facts = regionalFacts(data.regional ?? {}, tourSurfaces);
+
+const same = samePick(data.regional, tourSurfaces);
+const sameJongno = same.rows.find((x) => x.spot === 'gwanghwamun');
 
 const samples = sampleMeets(meetPlaces, walkCafeList);
 
@@ -63,7 +66,8 @@ export default function Home() {
 
         <div className="landing-more">
         <p className="landing-find">
-          <strong>AI가 부른 카페 {facts.total.toLocaleString()}곳 중 {rsum.solo.toLocaleString()}곳({Math.round((rsum.solo / facts.total) * 100)}%)은 한 AI만 불렀어요.</strong> 6곳이 모두 부른 카페는 {facts.all.length}곳뿐이에요. 그래서 둘 다 모를 만한 카페를 숨길 수 있어요. <a href="#home-facts-title">근거 보기</a>
+          <strong className="display find-n">{pct1(same.mean)}</strong>
+          <strong>친구와 서로 다른 AI에게 물어 카페를 하나씩 고르면, 같은 곳일 확률이에요.</strong> {sameJongno && <><a href={sameJongno.url} target="_blank" rel="noopener">{sameJongno.region}</a>는 {pct1(sameJongno.p)}. </>}AI가 부른 카페 {facts.total.toLocaleString()}곳 중 {rsum.solo.toLocaleString()}곳({Math.round((rsum.solo / facts.total) * 100)}%)은 한 AI만 불렀거든요. 그래서 하나를 정해 둘에게 똑같이 숨겨요. <a href="#home-facts-title">근거 보기</a>
         </p>
         <p className="small muted">
           카페 {walkCafeList.length}곳, {formatWeek(data.week)} 측정. 데이터는 GenRank.com 질문 {meetPlaces.slice(0, 3).map((s, i) => <span key={s.key}>{i ? ', ' : ''}<a href={s.url} target="_blank" rel="noopener">&ldquo;{s.question}&rdquo;</a></span>)} 등 동네 {Object.keys(data.regional).length}곳. {nextDrawDate(data.week)} 월요일에 새 측정으로 바뀌어요.
@@ -101,7 +105,7 @@ export default function Home() {
 
       <section className="landing-block" aria-labelledby="home-facts-title">
         <h2 id="home-facts-title" className="display section-title">AI끼리 이렇게 안 겹쳐요</h2>
-        <TourFacts facts={facts} questions={rsum.questions} soloTotal={rsum.solo} week={data.week} />
+        <TourFacts same={same} facts={facts} questions={rsum.questions} soloTotal={rsum.solo} week={data.week} />
       </section>
 
       <section className="landing-block" aria-labelledby="home-more-title">

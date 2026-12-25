@@ -1,7 +1,8 @@
 import { TYPES, formatWeek, josa } from '@/lib/site';
+import { pct1 } from '@/lib/tour';
 
 /** 동네 질문을 합쳐 이 서비스가 계산한 사실. 문장마다 근거가 되는 GenRank.com 페이지를 붙인다 */
-export default function TourFacts({ facts, questions, week, soloTotal }) {
+export default function TourFacts({ same = null, facts, questions, week, soloTotal }) {
   const naver = facts.pairs.find((p) => p.a === 'naver-briefing');
   const top = facts.soloShare[0];
   const surfaces = facts.soloShare.map((x) => x.surface);
@@ -15,6 +16,12 @@ export default function TourFacts({ facts, questions, week, soloTotal }) {
   const cafe = <a href="https://www.genrank.com/ko-kr/c/places-cafes" target="_blank" rel="noopener">GenRank.com 카페</a>;
   return (
     <ul className="tour-facts">
+      {same?.mean != null && (
+        <li>
+          <strong>둘이 서로 다른 AI에게 물어 카페를 하나씩 고르면, 같은 곳일 확률은 {pct1(same.mean)}예요.</strong>{' '}
+          {same.rows.map((x, i) => <span key={x.spot}>{i ? ', ' : ''}<a href={x.url} target="_blank" rel="noopener">{x.region}</a> {pct1(x.p)}</span>)}. AI 두 곳씩 15짝을 모두 견줘 평균 냈고, 자주 부른 카페일수록 고를 가능성이 크다고 봤어요.
+        </li>
+      )}
       {facts.always.length > 0 && (
         <li>
           <strong>한 AI는 물을 때마다 부르는데 다른 AI 5곳은 4주 내내 한 번도 부르지 않은 카페가 {facts.always.length}곳 있어요.</strong>{' '}
