@@ -34,7 +34,6 @@ export default function MeetClient({ cafes, spots, week, initial, resume = false
   const sample = useMemo(() => sampleMeets([spot], cafes, 1)[0] ?? null, [spot, cafes]);
 
   const list = useMemo(() => walkable(cafes, spot, MEET_MINUTES), [cafes, spot]);
-  const solo = list.filter((c) => c.ais.length === 1).length;
   const [log, setLog] = useState([]); // 이 휴대폰에서 연 카페. 첫 HTML에는 아직 없다
   // 예시로 이름을 보여 준 카페들. 숨길 때 뒤로 미룬다
   const shownIds = useMemo(() => sampleMeets(spots, cafes, spots.length).map((c) => c.id), [spots, cafes]);
@@ -129,7 +128,7 @@ export default function MeetClient({ cafes, spots, week, initial, resume = false
       </div>
       {min === 0 && <label className="mt-when-in"><span className="small">만날 날짜와 시각</span><input type="datetime-local" value={when} step="300" onChange={(e) => { setWhen(e.target.value); setNote(''); }} /></label>}
       <button type="button" className="btn ht-go" onClick={hide}>만날 카페 숨기기</button>
-      <p className="small muted mt-n">{spot.name}에서 걸어서 20분 안이에요. {spot.n}곳 중 {solo}곳은 AI 6곳 가운데 한 곳만 불렀어요.</p>
+      <p className="small muted mt-n">{spot.name}에서 걸어서 20분 안이에요.</p>
       <p className="small wk-msg" role="alert">{note}</p>
     </section>
   );
