@@ -54,7 +54,7 @@ export default function Home() {
         <div className="landing-lead">
           <h1 id="hero-title" className="display landing-title">둘 다 모르는<br />카페에서 만나요</h1>
           <p className="landing-intro">
-            친구와 &ldquo;종로에서 보자&rdquo;까지만 정했다면. AI가 부른 카페 하나를 둘에게 똑같이 숨겨 드려요. 각자 화살표만 따라오면 같은 문 앞. 카페 이름은 휴대폰마다 반쪽씩 열려서, 나란히 대야 완성돼요. <strong>연 카페는 이 휴대폰에 쌓이고, 다음 약속엔 안 가 본 곳만 숨겨요.</strong>
+            친구와 &ldquo;종로에서 보자&rdquo;까지만 정했다면, AI가 부른 카페 하나를 둘에게 똑같이 숨겨요. 각자 화살표만 따라오면 같은 문 앞에서 이름이 반쪽씩 열려요.
           </p>
           <HomeStatus slim={slim} />
         </div>
