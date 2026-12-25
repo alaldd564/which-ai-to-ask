@@ -19,7 +19,7 @@ npm test                      # 단위 테스트 116개
 
 ## 쓴 GenRank.com API와 매주 갱신
 
-`https://www.genrank.com/api/v2`, 모두 `GET`. 데이터 옆마다 측정 주와 누를 수 있는 원본 링크를 답니다(배포 페이지 전체 2,239개).
+`https://www.genrank.com/api/v2`, 모두 `GET`. 데이터 옆마다 측정 주와 누를 수 있는 원본 링크를 답니다(배포 페이지 전체 2,241개).
 
 ```jsx
 // components/MeetBook.jsx (첫 화면)
@@ -55,7 +55,7 @@ on:
 ## 페이지마다 다른 제목·설명·공유 그림
 
 ```jsx
-// 질문마다 app/meet/[spot] 9개, 브랜드마다 app/b/[id] 261개, 카테고리마다 app/c/[key] 26개
+// 질문마다 app/meet/[spot] 9개, 브랜드마다 app/b/[key] 261개, 카테고리마다 app/c/[key] 26개
 export async function generateMetadata({ params }) {
   const title = `${s.region} 어딘가에서 만나요: 둘 다 모르는 카페 약속`;
   return { title, description, openGraph: { images: [{ url: `/og/meet-${s.key}.png` }] } };
@@ -147,7 +147,7 @@ GenRank.com API 갱신이 실패하면 모든 페이지 위에 "주간 갱신에
 
 ## GenRank.com 링크와 측정 주
 
-데이터마다 바로 옆에 그 데이터가 나온 GenRank.com 페이지를 답니다. 배포 HTML 341쪽에 2,239개(서로 다른 주소 550개), 홈 첫 HTML에만 36개입니다.
+데이터마다 바로 옆에 그 데이터가 나온 GenRank.com 페이지를 답니다. 배포 HTML 341쪽에 2,241개(서로 다른 주소 550개), 홈 첫 HTML에만 36개입니다.
 
 | 화면의 데이터 | 옆에 붙는 링크 | 코드 |
 |---|---|---|

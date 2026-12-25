@@ -1,6 +1,6 @@
 import Link from 'next/link';
 
-export const metadata = { title: '페이지를 찾을 수 없어요', robots: { index: false } };
+export const metadata = { title: '페이지를 찾을 수 없어요', description: '주소가 바뀌었거나 없어진 페이지예요. 홈에서 카페 약속을 숨기거나 카테고리를 둘러보세요.', robots: { index: false } };
 
 export default function NotFound() {
   return (
