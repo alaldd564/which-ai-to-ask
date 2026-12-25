@@ -4,7 +4,7 @@
 
 - 배포: **https://which-ai-to-ask.vercel.app** · 시연 영상: **https://www.youtube.com/watch?v=D6qMafAQ8KI**
 - **결과 예**: 광화문역에서 북동쪽 740m, 걸어서 14분. 내 휴대폰 `관훈 갤러` + 친구 휴대폰 `리 카페` → [관훈 갤러리 카페](https://www.genrank.com/ko-kr/e/%EA%B4%80%ED%9B%88-%EA%B0%A4%EB%9F%AC%EB%A6%AC-%EC%B9%B4%ED%8E%98-seoul-jongno). [종로 카페 추천해 줘](https://www.genrank.com/ko-kr/q/places-cafes--seoul-jongno)에 Claude만 4번 중 4번, 다른 AI 5곳은 0번 (2026년 12월 20일 주 측정)
-- **데이터에서 찾은 사실이 곧 힌트**: AI가 부른 카페 1,107곳 중 884곳(80%)은 한 AI만 불렀고, 6곳이 모두 부른 곳은 3곳뿐입니다. 약속 카드는 "AI 6곳 중 딱 한 곳만 부른 카페예요"까지만 알려 줍니다
+- **데이터에서 찾은 사실**: 친구와 서로 다른 AI에게 물어 카페를 하나씩 고르면, **같은 곳일 확률은 1.6%**입니다(종로 0.4%, 가장 높은 둔산도 4.8%). AI가 부른 카페 1,107곳 중 884곳(80%)은 한 AI만 불렀기 때문입니다. 그래서 하나를 정해 둘에게 똑같이 숨깁니다
 - **다시 열 이유**: 첫 화면에 그 동네의 숨은 카페가 펜 자국으로 모두 깔립니다(종로 10곳). 만날 때마다 **이름과 날짜가 이 휴대폰에 저장**되고, 다시 열면 "다음 약속은 안 가 본 9곳 가운데 하나예요"라고 이어집니다. 숨은 카페는 매주 월요일 새 측정으로 바뀝니다
 
 ![휴대폰 화면 6장: 첫 화면, 숨긴 약속, 화살표와 950m, 두 휴대폰에 반쪽씩 열린 이름, 다시 연 화면의 종로 기록(예시)](docs/screenshots/01-meet-phones.png)
@@ -12,13 +12,13 @@
 ## 실행 방법
 
 ```bash
-npm install && npm run dev    # http://localhost:3000 (저장된 데이터로 바로, 키 없이)
-npm test                      # 단위 테스트 116개
+npm install && npm run dev    # http://localhost:3000 (키 없이 바로)
+npm test                      # 단위 테스트 117개
 ```
 
 ## 쓴 GenRank.com API와 매주 갱신
 
-`https://www.genrank.com/api/v2`, 모두 `GET`. 데이터 옆마다 측정 주와 누를 수 있는 원본 링크를 답니다(배포 페이지 전체 2,241개).
+`https://www.genrank.com/api/v2`, 모두 `GET`. 데이터 옆마다 측정 주와 누를 수 있는 원본 링크를 답니다(배포 페이지 전체 2,264개).
 
 ```jsx
 // components/MeetBook.jsx (첫 화면)
@@ -104,6 +104,7 @@ export async function generateMetadata({ params }) {
 
 13개 동네 "○○ 카페 추천해 줘" 답변(최근 4주, 동네마다 AI별 4번)을 합쳐 이 서비스가 계산했습니다. GenRank.com 순위 화면 하나만 봐서는 나오지 않는 값입니다 ([tour.js:161](lib/tour.js#L161) `regionalFacts`).
 
+- **둘이 서로 다른 AI에게 물으면 같은 카페를 고를 확률 1.6%.** 동네마다 AI 두 곳씩 15짝에서, 각자 부른 횟수에 비례해 하나씩 고를 때 같은 카페일 확률을 구해 13개 동네를 평균 냈습니다. 제주·종로 0.4%, 둔산 4.8% ([tour.js:191](lib/tour.js#L191) `samePick`)
 - **한 AI는 물을 때마다(4번 중 4번) 부르는데, 다른 AI 5곳은 4주 내내 한 번도 부르지 않은 카페가 39곳 있습니다.** 20곳이 Claude, 13곳이 네이버 AI탭의 단골이고 Gemini는 0곳입니다. 예: 강남 [아임뮤트 로스터리](https://www.genrank.com/ko-kr/e/%EC%95%84%EC%9E%84%EB%AE%A4%ED%8A%B8-%EB%A1%9C%EC%8A%A4%ED%84%B0%EB%A6%AC-seoul-gangnam)(Claude), 마포 [더블유오앤](https://www.genrank.com/ko-kr/e/%EB%8D%94%EB%B8%94%EC%9C%A0%EC%98%A4%EC%95%A4-seoul-mapo)(네이버 AI탭), 종로 [카페 하이웨스트 익선점](https://www.genrank.com/ko-kr/e/%EC%B9%B4%ED%8E%98-%ED%95%98%EC%9D%B4%EC%9B%A8%EC%8A%A4%ED%8A%B8-%EC%9D%B5%EC%84%A0%EC%A0%90-seoul-jongno)(ChatGPT)
 - **AI 6곳이 모두 부른 카페는 1,107곳 중 3곳뿐**: 신촌 [파이홀](https://www.genrank.com/ko-kr/e/%ED%8C%8C%EC%9D%B4%ED%99%80-seoul-seodaemun), 서면 [블랙업커피](https://www.genrank.com/ko-kr/e/%EB%B8%94%EB%9E%99%EC%97%85%EC%BB%A4%ED%94%BC-%EC%84%9C%EB%A9%B4%EB%B3%B8%EC%A0%90-busan-seomyeon), 둔산 [프랭크커핀바](https://www.genrank.com/ko-kr/e/%ED%94%84%EB%9E%AD%ED%81%AC%EC%BB%A4%ED%95%80%EB%B0%94-%EB%8C%80%EC%A0%84%EB%91%94%EC%82%B0%EC%A0%90-daejeon-dunsan). 884곳(80%)은 한 AI만 불렀습니다
 - **같은 네이버인데 AI 브리핑과 AI탭이 함께 부른 카페는 6%** (491곳 중 30곳)
@@ -153,7 +154,7 @@ GenRank.com API 갱신이 실패하면 모든 페이지 위에 "주간 갱신에
 
 ## GenRank.com 링크와 측정 주
 
-데이터마다 바로 옆에 그 데이터가 나온 GenRank.com 페이지를 답니다. 배포 HTML 341쪽에 2,241개(서로 다른 주소 550개), 홈 첫 HTML에만 36개입니다.
+데이터마다 바로 옆에 그 데이터가 나온 GenRank.com 페이지를 답니다. 배포 HTML 341쪽에 2,264개(서로 다른 주소 550개), 홈 첫 HTML에만 50개입니다.
 
 | 화면의 데이터 | 옆에 붙는 링크 | 코드 |
 |---|---|---|
@@ -201,7 +202,7 @@ GenRank.com API v2 ──(GitHub Actions, 매주)──▶ scripts/fetch-genrank
 - 브라우저는 GenRank.com API를 부르지 않습니다. 키는 `.env.local`(gitignore)과 GitHub Secrets에만 있고, CI가 매번 빌드 결과에서 `grk_`를 검사합니다
 - 이름만 다르게 적은 같은 상호("블랙번즈" = "카페 블랙번즈 신촌점")는 한 곳으로 합쳐 셉니다 ([`lib/genrank-transform.mjs` 181행](lib/genrank-transform.mjs#L181) `mergeShops`)
 - 걷기·투어 점수는 이 기기(localStorage)와 직접 보낸 주소에만 남습니다. 위치는 가까운 동네를 고르거나 지도 서버에 반경을 물을 때만 쓰고(소수 넷째 자리), 걷는 동안에는 이어 걷기용 출발 위치만 이 기기에 두었다가 도착하면 지웁니다
-- 테스트 116개: 약속 코드·시각·숨기기, 걷기 방향·도착·지도 맞추기·카페 벽·방문 기록, 투어 뽑기·점수·친구 비교·뽑기·기록, 상호 합치기, 지도 겹치기, 답 점검, 갱신 실패 ([`test/`](test))
+- 테스트 117개: 약속 코드·시각·숨기기, 걷기 방향·도착·지도 맞추기·카페 벽·방문 기록, 투어 뽑기·점수·친구 비교·뽑기·기록, 상호 합치기, 지도 겹치기, 답 점검, 갱신 실패 ([`test/`](test))
 
 ## 사용한 AI 도구와 범위
 
