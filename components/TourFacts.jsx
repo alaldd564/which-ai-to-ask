@@ -35,7 +35,7 @@ export default function TourFacts({ facts, questions, week, soloTotal }) {
       )}
       {facts.allTopsDiffer.length > 0 && (
         <li>
-          <strong>{facts.allTopsDiffer.map((x) => x.region).join('과 ')}에서는 AI 6곳이 가장 자주 부른 카페가 전부 달랐어요.</strong>{' '}
+          <strong>{facts.allTopsDiffer.map((x, i, a) => (i < a.length - 1 ? josa(x.region, '과와') : x.region)).join(' ')}에서는 AI 6곳이 가장 자주 부른 카페가 전부 달랐어요.</strong>{' '}
           {facts.allTopsDiffer.map((x, i) => <span key={x.url}>{i ? ', ' : ''}<a href={x.url} target="_blank" rel="noopener">GenRank.com {x.region} 질문</a></span>)}
         </li>
       )}

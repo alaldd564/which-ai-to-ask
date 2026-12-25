@@ -7,7 +7,7 @@ import { TYPES, SITE, formatWeek, josa } from '@/lib/site';
 import { distance } from '@/lib/near';
 import { TOUR_SCALE, readTourLog, writeTourLog } from '@/lib/tour';
 import { halves, onTime, tooFar } from '@/lib/meet';
-import { WALK_MINUTES, arrived, bearing, dirName, nearestCafe, openedWalks, pickWalk, unopenedFirst, walkable, walkMinutes } from '@/lib/walk';
+import { WALK_MINUTES, arrived, bearing, dirName, nearestCafe, openedWalks, pickWalk, unopenedFirst, visitDay, walkable, walkMinutes } from '@/lib/walk';
 
 const SAVE = 'walk-now';
 const KEEP_MS = 3 * 3600 * 1000;
@@ -22,7 +22,7 @@ const store = {
  * 도착(40m 안)하면 이름이, 점수를 매기면 어느 AI가 불렀는지 열린다. 위치는 이 휴대폰 안에서만 계산한다.
  * @param cafes walkCafes() 결과 + region, question, qurl
  * @param starts 미리 보기 출발역 [{ key, name, lat, lon }]
- * @param fixed 친구와 만나기: 이미 숨겨 둔 카페(+ station, at, side: 0 만든 쪽 / 1 친구). 새로 뽑지 않고 여기로만 간다
+ * @param fixed 친구와 만나기: 이미 숨겨 둔 카페(+ station, at, side: 0 만든 쪽 / 1 친구, pool: 그 역에서 걸어 닿는 카페). 새로 뽑지 않고 여기로만 간다
  * @param idle 친구와 만나기의 출발 전 화면 ({ start, busy, slow, msg }) => JSX
  */
 export default function WalkClient({ cafes, starts, week, fixed = null, idle = null, onAgain, onTell, onLate }) {
@@ -140,7 +140,7 @@ export default function WalkClient({ cafes, starts, week, fixed = null, idle = n
   function rate(v) {
     setRating(v);
     if (demo) return;
-    writeTourLog(`walk:${target.id}`, { region: target.region, stops: [{ ais: target.ais }] }, [v]);
+    writeTourLog(`walk:${target.id}`, { region: target.region, stops: [{ ais: target.ais }], visit: { name: target.name, url: target.url, spot: target.spot, at: Date.now(), meet: Boolean(fixed) } }, [v]);
     setLogged((x) => x + 1);
     window.dispatchEvent(new Event('walk-rated'));
   }
@@ -198,6 +198,8 @@ export default function WalkClient({ cafes, starts, week, fixed = null, idle = n
   }
 
   if (phase === 'arrived' && target) {
+    const had = rating > 0 ? openedWalks(readTourLog()) : [];
+    const fresh = (fixed?.pool ?? cafes.filter((c) => c.region === target.region)).filter((c) => !had.includes(c.id)).length;
     return (
       <section className="wk" aria-labelledby="wk-name" ref={box} tabIndex={-1}>
         <p className="small">{demo ? `미리 보기 끝. ${demo.name}에서 걸었다면` : '도착!'} {fixed ? '둘이 만나는 카페는' : '가려진 카페는'}</p>
@@ -214,6 +216,7 @@ export default function WalkClient({ cafes, starts, week, fixed = null, idle = n
             <span className="small"><a href={target.qurl} target="_blank" rel="noopener">GenRank.com 질문 &ldquo;{target.question}&rdquo;</a>에서 {TYPES[target.ais[0]].name}{josa(TYPES[target.ais[0]].name, '이가').slice(TYPES[target.ais[0]].name.length)} {target.trials ? `${target.trials}번 중 ` : ''}{target.times}번 불렀어요. {formatWeek(week)} 측정{demo ? '. 미리 보기 점수는 기록에 남기지 않아요.' : ''}</span>
           </p>
         ) : <p className="wk-secret">부른 AI <span className="tape" role="img" aria-label="점수를 매기면 열려요" /></p>}
+        {rating > 0 && !demo && <p className="wk-kept">{target.name}, {visitDay(Date.now())}. 이 휴대폰에 남겼어요. {fresh > 0 ? `${target.region}에는 아직 안 연 카페가 ${fresh}곳 있어요.` : `${josa(target.region, '은는')} 다 열었어요.`}</p>}
         <div className="wk-acts">
           <button type="button" className="btn btn-sm" onClick={() => (fixed ? onAgain() : demo ? preview(demo) : start())}>{fixed ? '다음 약속 숨기기' : '다음 카페로 걷기'}</button>
           <button type="button" className="btn btn-ghost btn-sm" onClick={fixed ? onTell : share}>{fixed ? '먼저 왔다고 알리기' : '친구에게 알리기'}</button>

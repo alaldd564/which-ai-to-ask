@@ -1,6 +1,7 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { arrived, bearing, dirName, matchPlaces, nearestCafe, pickWalk, walkable, walkCafes, walkMinutes, reachMeters, openedWalks, unopenedFirst, wallRows } from '../lib/walk.js';
+import { readTourLog, writeTourLog } from '../lib/tour.js';
+import { arrived, bearing, dirName, matchPlaces, nearestCafe, pickWalk, walkable, walkCafes, walkMinutes, reachMeters, openedWalks, unopenedFirst, visits, wallRows } from '../lib/walk.js';
 
 const here = { lat: 37.5, lon: 127 };
 const at = (dLat, dLon, id = 'x') => ({ id, lat: 37.5 + dLat, lon: 127 + dLon });
@@ -64,4 +65,19 @@ test('뽑기 후보: 안 연 곳부터, 다 열었으면 전부', () => {
   const l = [{ id: 'a' }, { id: 'b' }];
   assert.deepEqual(unopenedFirst(l, ['a']).map((c) => c.id), ['b']);
   assert.equal(unopenedFirst(l, ['a', 'b']).length, 2);
+});
+
+test('방문 기록: 이름과 날짜를 저장해 최근 순으로, 새 측정에서 빠진 카페도 남는다', () => {
+  const m = {}; const store = { getItem: (k) => m[k] ?? null, setItem: (k, v) => { m[k] = v; } };
+  const save = (id, at, meet) => writeTourLog(`walk:${id}`, { region: '종로', stops: [{ ais: ['claude'] }], visit: { name: `카페 ${id}`, url: `https://www.genrank.com/ko-kr/e/${id}`, spot: 'gwanghwamun', at, meet } }, [3], store);
+  save('a', 1000, true); save('b', 2000, false);
+  const v = visits(readTourLog(store), []);
+  assert.deepEqual(v.map((x) => [x.id, x.name, x.meet, x.r, x.ai]), [['b', '카페 b', false, 3, 'claude'], ['a', '카페 a', true, 3, 'claude']]);
+});
+
+test('방문 기록: 이름 없는 옛 기록은 이번 주 카페에서 찾고, 모르는 곳과 투어 기록은 뺀다. 다른 사이트 주소는 달지 않는다', () => {
+  const log = { 'walk:a': { region: '종로', cafes: [{ ais: ['claude'], r: 2 }] }, 'walk:gone': { region: '종로', cafes: [] }, '20261220:jongno': {}, 'walk:x': { region: '마포', visit: { name: 'x', url: 'javascript:alert(1)' } } };
+  const v = visits(log, [{ id: 'a', name: '가', url: 'https://www.genrank.com/ko-kr/e/a', spot: 's' }]);
+  assert.deepEqual(v.map((x) => [x.id, x.name, x.url]), [['a', '가', 'https://www.genrank.com/ko-kr/e/a'], ['x', 'x', null]]);
+  assert.deepEqual(visits(null), []);
 });

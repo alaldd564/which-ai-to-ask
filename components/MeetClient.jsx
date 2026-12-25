@@ -1,11 +1,12 @@
 'use client';
 
 import { useEffect, useMemo, useState } from 'react';
+import MeetBook from '@/components/MeetBook';
 import MeetStage from '@/components/MeetStage';
 import WalkClient from '@/components/WalkClient';
 import { SITE } from '@/lib/site';
 import { readTourLog } from '@/lib/tour';
-import { openedWalks, walkMinutes, walkable } from '@/lib/walk';
+import { openedWalks, visits, walkMinutes, walkable } from '@/lib/walk';
 import { distance } from '@/lib/near';
 import { MEET_IN, MEET_MINUTES, dayClock, hideCafe, localInput, meetAt, meetCode, meetHint, meetUntil, readMeet, sampleMeets } from '@/lib/meet';
 
@@ -22,7 +23,7 @@ const save = (v) => { try { if (v) localStorage.setItem(SAVE, JSON.stringify(v))
  * 둘 다 모르는 카페에서 만나기. 동네와 시각만 고르면 카페 하나를 숨기고, 친구에게 같은 약속을 보낸다.
  * 주소의 ?m=<코드>로 열면 친구가 받은 약속이다. 코드에는 카페 번호와 시각만 있고 서로의 위치는 보내지 않는다.
  */
-export default function MeetClient({ cafes, spots, week, initial }) {
+export default function MeetClient({ cafes, spots, week, initial, resume = false }) {
   const [spotKey, setSpotKey] = useState(initial ?? spots[0].key);
   const [min, setMin] = useState(60);
   const [meet, setMeet] = useState(null); // { cafe, at, spot, mine }
@@ -32,7 +33,9 @@ export default function MeetClient({ cafes, spots, week, initial }) {
   const spot = spots.find((s) => s.key === spotKey) ?? spots[0];
   const sample = useMemo(() => sampleMeets([spot], cafes, 1)[0] ?? null, [spot, cafes]);
 
-  const solo = useMemo(() => walkable(cafes, spot, MEET_MINUTES).filter((c) => c.ais.length === 1).length, [cafes, spot]);
+  const list = useMemo(() => walkable(cafes, spot, MEET_MINUTES), [cafes, spot]);
+  const solo = list.filter((c) => c.ais.length === 1).length;
+  const [log, setLog] = useState([]); // 이 휴대폰에서 연 카페. 첫 HTML에는 아직 없다
   // 예시로 이름을 보여 준 카페들. 숨길 때 뒤로 미룬다
   const shownIds = useMemo(() => sampleMeets(spots, cafes, spots.length).map((c) => c.id), [spots, cafes]);
   // 약속이 있는 동안에는 같은 화면의 예시 카페 이름을 감춘다: 숨긴 카페와 겹칠 수 있다
@@ -46,7 +49,8 @@ export default function MeetClient({ cafes, spots, week, initial }) {
     let saved = null;
     try { saved = JSON.parse(localStorage.getItem(SAVE) ?? 'null'); } catch { /* 깨진 기록은 무시 */ }
     const use = code !== null ? { code, spot: initial, mine: saved?.code === code && saved.mine } : saved;
-    if (!use) return;
+    const past = visits(readTourLog(), cafes); setLog(past);
+    if (!use) { const s = resume && past[0]?.spot; if (s && spots.some((x) => x.key === s)) setSpotKey(s); return; } // 다시 온 사람은 지난번 동네부터
     const r = readMeet(use.code, cafes, Date.now());
     const at = spots.find((s) => s.key === use.spot);
     if (r.status === 'ok' && at) { setSpotKey(at.key); setMeet({ cafe: r.cafe, at: r.at, spot: at, mine: Boolean(use.mine) }); save({ ...use, mine: Boolean(use.mine) }); }
@@ -69,7 +73,7 @@ export default function MeetClient({ cafes, spots, week, initial }) {
     if (!when) setWhen(localInput(Math.min(meetAt(now, 180), meetUntil(week, now))));
   }
   function reset() {
-    setMeet(null); setNote(''); save(null);
+    setMeet(null); setNote(''); save(null); setLog(visits(readTourLog(), cafes));
     if (window.location.search) window.history.replaceState(null, '', window.location.pathname);
   }
   async function send(text) {
@@ -86,7 +90,7 @@ export default function MeetClient({ cafes, spots, week, initial }) {
     return (
       <WalkClient
         key={cafe.id} cafes={cafes} starts={[]} week={week}
-        fixed={{ ...cafe, station: meet.spot.name, at, side: mine ? 0 : 1 }} onAgain={reset}
+        fixed={{ ...cafe, station: meet.spot.name, at, side: mine ? 0 : 1, pool: walkable(cafes, meet.spot, MEET_MINUTES) }} onAgain={reset}
         onTell={() => send(`${meet.spot.name} 근처 가려진 카페에 먼저 도착했어요. 이름 반쪽은 내 휴대폰에 열렸고, 나머지 반쪽은 네 휴대폰에 있어요.`)}
         onLate={(m) => send(`미안, 걸어서 ${m}분쯤 남았어요. 화살표 따라가는 중이에요.`)}
         idle={({ start, busy, slow, msg }) => (
@@ -117,6 +121,7 @@ export default function MeetClient({ cafes, spots, week, initial }) {
       <div className="mt-spots" role="group" aria-label="만날 동네">
         {spots.map((s) => <button key={s.key} type="button" className="ht-spot" aria-pressed={s.key === spot.key} onClick={() => setSpotKey(s.key)}>{s.region}</button>)}
       </div>
+      <MeetBook spot={spot} list={list} log={log} week={week} />
       <h3 className="ht-q mt-when">언제요?</h3>
       <div className="wk-min" role="group" aria-label="약속 시각">
         {MEET_IN.map((m) => <button key={m} type="button" className="ht-spot mt-in" aria-pressed={m === min} onClick={() => { setMin(m); setNote(''); }}>{IN_LABEL[m]}</button>)}
@@ -124,7 +129,7 @@ export default function MeetClient({ cafes, spots, week, initial }) {
       </div>
       {min === 0 && <label className="mt-when-in"><span className="small">만날 날짜와 시각</span><input type="datetime-local" value={when} step="300" onChange={(e) => { setWhen(e.target.value); setNote(''); }} /></label>}
       <button type="button" className="btn ht-go" onClick={hide}>만날 카페 숨기기</button>
-      <p className="small muted mt-n">{spot.name}에서 걸어서 20분 안, AI가 부른 카페 {spot.n}곳 가운데 이름이 아직 안 보인 곳을 숨겨요. {solo}곳은 AI 6곳 중 한 곳만 불렀어요.</p>
+      <p className="small muted mt-n">{spot.name}에서 걸어서 20분 안이에요. {spot.n}곳 중 {solo}곳은 AI 6곳 가운데 한 곳만 불렀어요.</p>
       <p className="small wk-msg" role="alert">{note}</p>
     </section>
   );
