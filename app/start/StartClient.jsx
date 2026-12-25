@@ -5,7 +5,7 @@ import Link from 'next/link';
 import { useRouter } from 'next/navigation';
 import { usePicks } from '@/lib/usePicks';
 
-export default function StartClient({ categories }) {
+export default function StartClient({ categories, children }) {
   const router = useRouter();
   const [saved, { merge }] = usePicks();
   const [step, setStep] = useState(0);
@@ -68,6 +68,7 @@ export default function StartClient({ categories }) {
       <p className="small muted" style={{ marginTop: '1rem' }}>
         딱 맞는 답이 없으면 가장 가까운 것을 골라 주세요. 다른 브랜드는 카테고리 페이지에서 고를 수 있어요.
       </p>
+      {children}
     </main>
   );
 }

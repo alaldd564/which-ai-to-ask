@@ -32,6 +32,8 @@ const facts = regionalFacts(data.regional ?? {}, tourSurfaces);
 
 const samples = sampleMeets(meetPlaces, walkCafeList);
 
+export const metadata = { alternates: { canonical: '/' }, openGraph: { type: 'website', locale: 'ko_KR', siteName: SITE.name, title: SITE.title, description: SITE.description, url: '/', images: [{ url: '/og/home.png', width: 1200, height: 630, alt: '둘 다 모르는 카페에서 만나요' }] } };
+
 export default function Home() {
   // 검색엔진용 구조화 데이터: 사이트 소개와 카테고리 목록
   const jsonLd = {

@@ -47,7 +47,7 @@ export default function StatusPage() {
         <h2 id="now-title" className="display section-title">지금 데이터</h2>
         <dl className="st-now">
           <div><dt>마지막 수집</dt><dd>{ok ? '성공' : `실패: ${reasonText(status.code)}`} · {kTime(status?.checkedAt)}</dd></div>
-          <div><dt>측정 주</dt><dd>{formatWeek(data.week)} (GenRank.com 방법론 {data.methodologyVersion})</dd></div>
+          <div><dt>측정 주</dt><dd>{formatWeek(data.week)} (GenRank.com 방법론 {data.methodologyVersion}). 원본 예: <a href="https://www.genrank.com/ko-kr/c/places-cafes" target="_blank" rel="noopener">GenRank.com 카페</a></dd></div>
           <div><dt>API 호출</dt><dd>{status?.calls ?? '-'}회 (runs, models, 카테고리 {data.categories.length}개 × matrix·graph)</dd></div>
           <div><dt>마지막 성공</dt><dd>{kTime(status?.lastSuccessAt)}</dd></div>
           <div><dt>다음 정기 갱신</dt><dd>{nextRun(data.week) ?? '-'} (GitHub Actions)</dd></div>

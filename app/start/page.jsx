@@ -1,5 +1,6 @@
 import data from '@/data/genrank.json';
 import { slimData } from '@/lib/guide';
+import SourceNote from '@/components/SourceNote';
 import StartClient from './StartClient';
 
 const slim = slimData(data);
@@ -17,5 +18,5 @@ export default function StartPage() {
     key: c.key, label: c.label, question: c.question, url: c.url,
     brands: c.pool.filter((b) => b.choice).map((b) => ({ id: b.id, label: b.label })),
   }));
-  return <StartClient categories={categories} />;
+  return <StartClient categories={categories}><SourceNote /></StartClient>;
 }
