@@ -818,3 +818,4 @@ button { font: inherit; color: inherit; }
 .wall-log li > :last-child { grid-column: 2; }
 .bk-fact { margin-bottom: .3rem !important; }
 .landing-find { margin: 0 0 .7rem; }
+.landing-intro, .cat-lede { text-wrap: pretty; }
