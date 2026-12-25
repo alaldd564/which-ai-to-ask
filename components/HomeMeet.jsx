@@ -16,7 +16,7 @@ export default function HomeMeet({ cafes, spots, starts, week }) {
         <button type="button" aria-pressed={!solo} onClick={() => setSolo(false)}>친구와 만나기</button>
         <button type="button" aria-pressed={solo} onClick={() => setSolo(true)}>혼자 걷기</button>
       </div>
-      {solo ? <WalkClient cafes={cafes} starts={starts} week={week} /> : <MeetClient cafes={cafes} spots={spots} week={week} initial="gwanghwamun" />}
+      {solo ? <WalkClient cafes={cafes} starts={starts} week={week} /> : <MeetClient cafes={cafes} spots={spots} week={week} initial="gwanghwamun" resume />}
     </div>
   );
 }

@@ -802,3 +802,17 @@ button { font: inherit; color: inherit; }
 .st-r { justify-content: flex-start; border-left-width: 1px; border-radius: 0 14px 14px 0; animation: pair-r .9s .1s cubic-bezier(.3,.7,.3,1) both; }
 @keyframes pair-l { from { transform: translateX(-2.2rem) rotate(-5deg); } to { transform: none; } }
 @keyframes pair-r { from { transform: translateX(2.2rem) rotate(5deg); } to { transform: none; } }
+
+/* 동네 기록: 숨은 카페 하나가 펜 자국 하나, 연 곳은 이름으로 */
+.bk { margin: 1rem -1.1rem 0; padding: .9rem 1.1rem 1rem; border-block: 1px solid var(--line); }
+.bk p { margin: 0; }
+.bk-h { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 .8rem; }
+.bk-bars { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; margin: .5rem 0 .55rem !important; }
+.bk-bars .tape { width: 2.3rem; height: 1.05em; margin: 0; }
+.bk-bars .tape:nth-child(3n) { width: 3.2rem; }
+.bk-bars .mark { font-weight: 700; text-decoration: none; }
+.bk-src { margin-top: .3rem !important; color: var(--ink-2); }
+.wk-kept { margin: 0 0 1rem; font-weight: 700; }
+.wall-log { list-style: none; margin: 0 0 1.2rem; padding: 0; }
+.wall-log li { display: grid; grid-template-columns: 7rem 1fr; gap: 0 .8rem; padding: .6rem 0; border-top: 1px solid var(--line); }
+.wall-log li > :last-child { grid-column: 2; }

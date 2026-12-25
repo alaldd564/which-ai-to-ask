@@ -12,6 +12,7 @@ import HomeMeet from '@/components/HomeMeet';
 import MeetSamples from '@/components/MeetSamples';
 import { sampleMeets } from '@/lib/meet';
 import CafeWall from '@/components/CafeWall';
+import WeeklyReminder from '@/components/WeeklyReminder';
 import { cafes as walkCafeList, starts, meetPlaces } from '@/lib/walk-data';
 import TourFacts from '@/components/TourFacts';
 import { buildNear, regionalSummary, spotByKey, NEAR_KINDS, NEAR_RADIUS } from '@/lib/near';
@@ -51,7 +52,7 @@ export default function Home() {
         <div className="landing-lead">
           <h1 id="hero-title" className="display landing-title">둘 다 모르는<br />카페에서 만나요</h1>
           <p className="landing-intro">
-            친구와 &ldquo;종로에서 보자&rdquo;까지만 정했다면. AI가 부른 카페 하나를 둘에게 똑같이 숨겨 드려요. 각자 화살표만 따라오면 같은 문 앞. 카페 이름은 휴대폰마다 반쪽씩 열려서, 나란히 대야 완성돼요.
+            친구와 &ldquo;종로에서 보자&rdquo;까지만 정했다면. AI가 부른 카페 하나를 둘에게 똑같이 숨겨 드려요. 각자 화살표만 따라오면 같은 문 앞. 카페 이름은 휴대폰마다 반쪽씩 열려서, 나란히 대야 완성돼요. <strong>연 카페는 이 휴대폰에 쌓이고, 다음 약속엔 안 가 본 곳만 숨겨요.</strong>
           </p>
           <HomeStatus slim={slim} />
         </div>
@@ -71,8 +72,10 @@ export default function Home() {
       </section>
 
       <section className="landing-block" aria-labelledby="home-wall-title">
-        <h2 id="home-wall-title" className="display section-title">가려진 카페 {walkCafeList.length}곳, 하나씩 열어요</h2>
+        <h2 id="home-wall-title" className="display section-title">우리가 연 카페, 가려진 {walkCafeList.length}곳</h2>
         <CafeWall cafes={walkCafeList} />
+        <p>매주 월요일 낮 12시에 새 측정이 들어오면 숨은 카페도 새로 정해져요.</p>
+        <WeeklyReminder title="이번 주 새로 숨은 카페" path="/" label="월요일마다 새 카페 알림 받기" />
       </section>
 
       <section className="landing-block" aria-labelledby="home-help-title">

@@ -5,25 +5,32 @@
 - 배포: **https://which-ai-to-ask.vercel.app** · 시연 영상: **https://www.youtube.com/watch?v=cvonDgxSmUs**
 - **결과 예**: 광화문역에서 북동쪽 740m, 걸어서 14분. 내 휴대폰 `관훈 갤러` + 친구 휴대폰 `리 카페` → [관훈 갤러리 카페](https://www.genrank.com/ko-kr/e/%EA%B4%80%ED%9B%88-%EA%B0%A4%EB%9F%AC%EB%A6%AC-%EC%B9%B4%ED%8E%98-seoul-jongno). [종로 카페 추천해 줘](https://www.genrank.com/ko-kr/q/places-cafes--seoul-jongno)에 Claude만 4번 중 4번, 다른 AI 5곳은 0번 (2026년 12월 20일 주 측정)
 - **데이터에서 찾은 사실이 곧 힌트**: AI가 부른 카페 1,107곳 중 884곳(80%)은 한 AI만 불렀고, 6곳이 모두 부른 곳은 3곳뿐입니다. 약속 카드는 "AI 6곳 중 딱 한 곳만 부른 카페예요"까지만 알려 줍니다
-- **서버 없이**: 링크 `/meet/gwanghwamun/?m=943b5854-hub0h`에는 카페 번호와 시각만 있습니다. 서로의 위치는 보내지 않습니다
+- **다시 열 이유**: 첫 화면에 그 동네의 숨은 카페가 펜 자국으로 모두 깔립니다(종로 10곳). 만날 때마다 **이름과 날짜가 이 휴대폰에 저장**되고, 다시 열면 "다음 약속은 안 가 본 9곳 가운데 하나예요"라고 이어집니다. 숨은 카페는 매주 월요일 새 측정으로 바뀝니다
+- **서버 없이**: 약속 링크에는 카페 번호와 시각만 있고, 서로의 위치는 보내지 않습니다
 
-![휴대폰 화면 5장: 화살표 둘이 가린 카페를 가리키는 첫 화면, 힌트가 적힌 약속, 화살표와 740m, 나란히 놓인 두 휴대폰에 반쪽씩 열린 카페 이름](docs/screenshots/01-meet-phones.png)
+![휴대폰 화면 6장: 첫 화면, 숨긴 약속, 화살표와 950m, 두 휴대폰에 반쪽씩 열린 이름, 다시 연 화면의 종로 기록(예시)](docs/screenshots/01-meet-phones.png)
 
 ## 실행 방법
 
 ```bash
 npm install && npm run dev    # http://localhost:3000 (저장된 데이터로 바로, 키 없이)
-npm test                      # 단위 테스트 114개
+npm test                      # 단위 테스트 116개
 ```
 
 ## 쓴 GenRank.com API와 매주 갱신
 
-`https://www.genrank.com/api/v2`, 모두 `GET`. 데이터 옆마다 측정 주와 원본 링크를 답니다.
+`https://www.genrank.com/api/v2`, 모두 `GET`. 데이터 옆마다 측정 주와 누를 수 있는 원본 링크를 답니다(배포 페이지 전체 2,239개).
+
+```jsx
+// components/MeetBook.jsx (첫 화면)
+<a href={c.url}>{c.name}</a>   {/* 연 카페 → genrank.com/ko-kr/e/… */}
+카페 출처 <a href={spot.url}>GenRank.com "{spot.question}"</a> {formatWeek(week)} 측정   {/* → /ko-kr/q/places-cafes--seoul-jongno */}
+```
 
 | 경로 | 쓰임 | 화면의 원본 링크 |
 |---|---|---|
-| `/questions/places-cafes--{지역}/results` | 만나기·걷기의 카페 | [genrank.com/ko-kr/q/places-cafes--seoul-jongno](https://www.genrank.com/ko-kr/q/places-cafes--seoul-jongno) |
-| `/categories/{key}/matrix`, `/graph` | AI별 브랜드 언급 수 | [genrank.com/ko-kr/c/places-cafes](https://www.genrank.com/ko-kr/c/places-cafes) |
+| `/questions/places-cafes--{지역}/results` | 만나기·걷기의 카페 | [종로 카페 질문](https://www.genrank.com/ko-kr/q/places-cafes--seoul-jongno) |
+| `/categories/{key}/matrix`, `/graph` | AI별 브랜드 언급 수 | [카페](https://www.genrank.com/ko-kr/c/places-cafes) |
 | `/runs`, `/models` | 최신 측정 주, AI 6곳 | |
 
 ```yaml
@@ -31,25 +38,24 @@ npm test                      # 단위 테스트 114개
 on:
   schedule:
     - cron: '0 3 * * 1' # 매주 월요일 03:00 UTC = 12:00 KST (일요일 측정 이후)
-#  → npm run fetch (응답을 data/에 저장) → npm test → npm run build → PR 병합 → 재배포
+#  → 응답을 data/에 저장 → 테스트 → 빌드 → 병합 → 재배포
 ```
 
 ## 휴대폰 화면과 디자인
 
-**가릴 때는 검은 펜, 열 때는 형광펜.** 걷는 동안에는 화살표, 거리, 방향만 크게 보입니다. 간판 글씨는 Black Han Sans, 본문은 IBM Plex Sans KR. 종이와 잉크 말고 다른 색은 AI를 뜻할 때만 씁니다. 그라데이션 배경, 이모지, 색 띠 카드, 그림자는 없습니다. 18개 주소 × 360·800·1000·1440px에서 넘침 0건.
+**가릴 때는 검은 펜, 열 때는 형광펜.** 첫 화면은 소개, 화살표 무대, 동네, 카페 기록, 시각, 버튼 하나 순서입니다. 카드 안 버튼은 높이 44px 이상, 안쪽 여백은 1.1rem으로 통일했습니다. 간판 글씨는 Black Han Sans, 본문은 IBM Plex Sans KR. 종이와 잉크 말고 다른 색은 AI를 뜻할 때만 씁니다. 그라데이션 배경, 이모지, 색 띠 카드, 그림자는 없습니다. 18개 주소 × 360·800·1000·1440px에서 넘침 0건.
 
 ```css
 /* app/globals.css */
 --paper: #f7f8fa;  --ink: #1b2030;  --hl-claude: #ffb472;  --hl-chatgpt: #6fe3b4;
 .wk-left { font-size: clamp(3.2rem, 17vw, 4.6rem); }   /* 남은 거리: 걸으면서도 읽히게 */
 .hf-name { font-size: clamp(3rem, 17vw, 4.6rem); margin: .4rem -1.1rem 1rem; }  /* 반쪽 이름을 카드 끝까지 */
-.hf-left { text-align: right; }  .hf-right { text-align: left; }  /* 두 휴대폰이 맞닿는 쪽으로 */
 ```
 
 ## 페이지마다 다른 제목·설명·공유 그림
 
 ```jsx
-// app/meet/[spot]/page.jsx (9곳). app/b/[id] 261개, app/c/[key] 26개도 같은 방식
+// 질문마다 app/meet/[spot] 9개, 브랜드마다 app/b/[id] 261개, 카테고리마다 app/c/[key] 26개
 export async function generateMetadata({ params }) {
   const title = `${s.region} 어딘가에서 만나요: 둘 다 모르는 카페 약속`;
   return { title, description, openGraph: { images: [{ url: `/og/meet-${s.key}.png` }] } };
@@ -141,7 +147,7 @@ GenRank.com API 갱신이 실패하면 모든 페이지 위에 "주간 갱신에
 
 ## GenRank.com 링크와 측정 주
 
-데이터마다 바로 옆에 그 데이터가 나온 GenRank.com 페이지를 답니다. 배포 HTML 341쪽에 2,229개(서로 다른 주소 550개), 홈 첫 HTML에만 35개입니다.
+데이터마다 바로 옆에 그 데이터가 나온 GenRank.com 페이지를 답니다. 배포 HTML 341쪽에 2,239개(서로 다른 주소 550개), 홈 첫 HTML에만 36개입니다.
 
 | 화면의 데이터 | 옆에 붙는 링크 | 코드 |
 |---|---|---|
@@ -189,7 +195,7 @@ GenRank.com API v2 ──(GitHub Actions, 매주)──▶ scripts/fetch-genrank
 - 브라우저는 GenRank.com API를 부르지 않습니다. 키는 `.env.local`(gitignore)과 GitHub Secrets에만 있고, CI가 매번 빌드 결과에서 `grk_`를 검사합니다
 - 이름만 다르게 적은 같은 상호("블랙번즈" = "카페 블랙번즈 신촌점")는 한 곳으로 합쳐 셉니다 ([`lib/genrank-transform.mjs` 181행](lib/genrank-transform.mjs#L181) `mergeShops`)
 - 걷기·투어 점수는 이 기기(localStorage)와 직접 보낸 주소에만 남습니다. 위치는 가까운 동네를 고르거나 지도 서버에 반경을 물을 때만 쓰고(소수 넷째 자리), 걷는 동안에는 이어 걷기용 출발 위치만 이 기기에 두었다가 도착하면 지웁니다
-- 테스트 114개: 약속 코드·시각·숨기기, 걷기 방향·도착·지도 맞추기·카페 벽, 투어 뽑기·점수·친구 비교·뽑기·기록, 상호 합치기, 지도 겹치기, 답 점검, 갱신 실패 ([`test/`](test))
+- 테스트 116개: 약속 코드·시각·숨기기, 걷기 방향·도착·지도 맞추기·카페 벽·방문 기록, 투어 뽑기·점수·친구 비교·뽑기·기록, 상호 합치기, 지도 겹치기, 답 점검, 갱신 실패 ([`test/`](test))
 
 ## 사용한 AI 도구와 범위
 
