@@ -8,6 +8,7 @@ import { visitDay } from '@/lib/walk';
 export default function MeetBook({ spot, list, log, week }) {
   const by = new Map(log.map((v) => [v.id, v]));
   const open = list.filter((c) => by.has(c.id)).sort((a, b) => by.get(b.id).at - by.get(a.id).at);
+  const solo = list.filter((c) => c.ais.length === 1).length;
   const left = list.length - open.length; const last = open[0] && by.get(open[0].id);
   return (
     <div className="bk" aria-live="polite">
@@ -16,6 +17,7 @@ export default function MeetBook({ spot, list, log, week }) {
         {open.map((c) => <a key={c.id} className="mark" data-ai={c.ais[0]} href={c.url} target="_blank" rel="noopener">{c.name}</a>)}
         {list.filter((c) => !by.has(c.id)).map((c) => <span key={c.id} className="tape" aria-hidden="true" />)}
       </p>
+      {solo > 0 && <p className="bk-fact">{solo === list.length ? `${solo}곳 모두` : `${list.length}곳 중 ${solo}곳은`} AI 6곳 가운데 <strong>딱 한 곳만 불렀어요.</strong></p>}
       <p className="small">
         {!open.length && '만날 때마다 한 곳씩 이름이 열려 이 휴대폰에 남아요. 다음 약속엔 안 가 본 곳만 숨겨요.'}
         {open.length > 0 && left > 0 && <>{last.at ? `지난번은 ${visitDay(last.at)} ${last.name}. ` : ''}다음 약속은 안 가 본 {left}곳 가운데 하나예요.</>}

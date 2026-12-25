@@ -59,9 +59,14 @@ export default function Home() {
 
         <HomeMeet cafes={walkCafeList} spots={meetPlaces} starts={starts} week={data.week} />
 
-        <p className="landing-more small muted">
+        <div className="landing-more">
+        <p className="landing-find">
+          <strong>AI가 부른 카페 {facts.total.toLocaleString()}곳 중 {rsum.solo.toLocaleString()}곳({Math.round((rsum.solo / facts.total) * 100)}%)은 한 AI만 불렀어요.</strong> 6곳이 모두 부른 카페는 {facts.all.length}곳뿐이에요. 그래서 둘 다 모를 만한 카페를 숨길 수 있어요. <a href="#home-facts-title">근거 보기</a>
+        </p>
+        <p className="small muted">
           카페 {walkCafeList.length}곳, {formatWeek(data.week)} 측정. 데이터는 GenRank.com 질문 {meetPlaces.slice(0, 3).map((s, i) => <span key={s.key}>{i ? ', ' : ''}<a href={s.url} target="_blank" rel="noopener">&ldquo;{s.question}&rdquo;</a></span>)} 등 동네 {Object.keys(data.regional).length}곳. {nextDrawDate(data.week)} 월요일에 새 측정으로 바뀌어요.
         </p>
+        </div>
       </section>
 
       <section className="landing-block" aria-labelledby="home-sample-title">
