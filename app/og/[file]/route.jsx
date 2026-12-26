@@ -3,7 +3,8 @@
 // (확장자 없는 opengraph-image 파일은 trailingSlash 리다이렉트 + application/octet-stream 이 됨)
 import data from '@/data/genrank.json';
 import { slimData, surfaceFavorites, topBrandBySurface } from '@/lib/guide';
-import { TYPES, TYPE_KEYS, josa } from '@/lib/site';
+import status from '@/data/status.json';
+import { TYPES, TYPE_KEYS, josa, formatWeek } from '@/lib/site';
 import { ogImage, ogMeet } from '@/lib/og';
 import { listBrands } from '@/lib/brands';
 import { buildCheckIndex, checkAnswer, CHECK_EXAMPLE } from '@/lib/check';
@@ -51,6 +52,8 @@ export function generateStaticParams() {
     ...meetPlaces.map((s) => ({ file: `meet-${s.key}.png` })),
     ...tourSpotList.map((s) => ({ file: `tour-${s.key}.png` })),
     { file: 'play.png' },
+    { file: 'start.png' },
+    { file: 'status.png' },
     { file: 'findings.png' },
     ...slim.categories.map((c) => ({ file: `c-${c.key}.png` })),
     ...TYPE_KEYS.map((k) => ({ file: `ai-${k}.png` })),
@@ -96,6 +99,17 @@ function spec(file) {
       title: '이 답은 어느 AI가 했을까?',
       rows: slim.surfaces.map((s) => ({ ai: s, left: TYPES[s].name, right: '?' })),
       note: '이번 주 5문제',
+    };
+  }
+  if (name === 'start') {
+    const quick = slim.categories.filter((c) => c.quick);
+    return { title: `취향 ${quick.length}가지, 내 AI 길잡이`, rows: quick.slice(0, 4).map((c, i) => ({ left: `${i + 1}번째 질문`, right: `${c.label}, 뭘 좋아하세요?` })), note: '고르면 카테고리마다 물어볼 AI' };
+  }
+  if (name === 'status') {
+    return {
+      title: '이번 주 데이터는 언제 받았나',
+      rows: [{ left: '측정 주', right: formatWeek(data.week) }, { left: '마지막 수집', right: status.ok ? '성공' : '실패, 지난 측정 유지' }, { left: 'API 호출', right: `${status.calls ?? '-'}회` }, { left: '다음 갱신', right: '월요일 낮 12시' }],
+      note: '실패하면 화면 맨 위에 알려요',
     };
   }
   if (name === 'findings') {

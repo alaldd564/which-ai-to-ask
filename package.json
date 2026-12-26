@@ -13,6 +13,7 @@
     "build": "next build",
     "fetch": "node scripts/fetch-genrank.mjs",
     "test": "node --test \"test/**/*.test.mjs\"",
+    "check": "node scripts/check-pages.mjs && node scripts/check-phone.mjs",
     "simulate": "node scripts/simulate-types.mjs"
   },
   "dependencies": {

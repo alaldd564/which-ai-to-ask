@@ -22,6 +22,10 @@ jobs:
       - run: npm ci
       - run: npm test
       - run: npm run build
+      - name: 모든 페이지의 제목·설명·공유 그림·원본 링크·측정 주
+        run: node scripts/check-pages.mjs
+      - name: 휴대폰부터 데스크톱까지 실제 Chrome으로 배치 재기
+        run: node scripts/check-phone.mjs
       - name: 빌드 결과에 API 키가 없는지 확인
         run: |
           if grep -rqE 'grk_[A-Za-z0-9]{8,}' out; then echo "빌드 결과에 키 형태 문자열이 있습니다"; exit 1; fi

@@ -7,10 +7,13 @@ import { formatWeek } from '@/lib/site';
 import osm from '@/data/osm-spots.json';
 import { OVERPASS_ENDPOINTS } from '@/lib/near';
 
+const title = '이번 주 데이터는 언제 받았나: 데이터 상태';
+const description = 'GenRank.com API에서 받은 데이터가 언제 갱신됐는지, 갱신이 실패하거나 결과가 비었을 때 화면에서 어떻게 알리는지 보여 드려요.';
 export const metadata = {
-  title: '데이터 상태',
-  description: 'GenRank.com API에서 받은 데이터가 언제 갱신됐는지, 갱신이 실패하거나 결과가 비었을 때 화면에서 어떻게 알리는지 보여 드려요.',
+  title, description,
   alternates: { canonical: '/status/' },
+  openGraph: { title, description, url: '/status/', images: [{ url: '/og/status.png', width: 1200, height: 630, alt: title }] },
+  twitter: { card: 'summary_large_image', title, description, images: ['/og/status.png'] },
 };
 
 const osmDate = new Date(osm.fetchedAt).toLocaleDateString('ko-KR', { month: 'long', day: 'numeric', timeZone: 'Asia/Seoul' });

@@ -7,7 +7,7 @@ import { bearing } from '@/lib/walk';
 import { halves, otherSide } from '@/lib/meet';
 
 const PLAY_MS = 6000;
-const CX = 180; const CY = 106; const RX = 136; const RY = 66;
+const CX = 180; const CY = 106; const RX = 136; const RY = 60;
 const round = (m) => (m >= 1000 ? `${(m / 1000).toFixed(1)}km` : `${Math.max(10, Math.round(m / 10) * 10)}m`);
 
 /** 출발한 방향(카페에서 본 방위각)을 무대 위 자리로. near 1이면 처음 자리, 0이면 카페 앞 */
@@ -55,7 +55,7 @@ export default function MeetStage({ sample = null, week, onSeen }) {
           {people.map((p) => (
             <g key={p.who} className="st-who" style={{ transform: `translate(${p.x.toFixed(1)}px, ${p.y.toFixed(1)}px)` }}>
               <path className="st-arrow" d="M0 -21 L17 16 L0 7 L-17 16 Z" style={{ transform: `rotate(${p.turn.toFixed(1)}deg)` }} />
-              <text y={p.y < CY ? -29 : 41} textAnchor="middle">{p.who}{p.d === null ? '' : ` ${round(p.d)}`}</text>
+              <text y={p.y < CY ? -29 : 38} textAnchor="middle">{p.who}{p.d === null ? '' : ` ${round(p.d)}`}</text>
             </g>
           ))}
         </svg>

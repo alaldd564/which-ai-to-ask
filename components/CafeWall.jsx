@@ -19,6 +19,7 @@ export default function CafeWall({ cafes }) {
     return () => window.removeEventListener('walk-rated', read);
   }, [cafes]);
   const rows = wallRows(cafes, opened);
+  const top = rows.filter((r, i) => i < 3 || r.open); const rest = rows.filter((r) => !top.includes(r));
   const n = rows.reduce((s, r) => s + r.open, 0);
   return (
     <div className="wall">
@@ -34,6 +35,14 @@ export default function CafeWall({ cafes }) {
           ))}
         </ol>
       )}
+      <Rows rows={top} />
+      {rest.length > 0 && <details className="fold"><summary>{rest.slice(0, 3).map((r) => r.region).join(', ')} 등 {rest.length}개 동네 더 보기</summary><Rows rows={rest} /></details>}
+    </div>
+  );
+}
+
+function Rows({ rows }) {
+  return (
       <ul className="wall-rows">
         {rows.map((r) => (
           <li key={r.region}>
@@ -46,6 +55,5 @@ export default function CafeWall({ cafes }) {
           </li>
         ))}
       </ul>
-    </div>
   );
 }
