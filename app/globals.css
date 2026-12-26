@@ -220,7 +220,7 @@ button { font: inherit; color: inherit; }
   border: 1.5px solid var(--line); border-radius: 999px; background: var(--white); text-decoration: none; font-size: var(--step--1);
 }
 .chips a:hover { border-color: var(--ink); }
-.link-btn { background: none; border: 0; padding: .6rem 0; text-decoration: underline; text-underline-offset: .2em; cursor: pointer; font-size: var(--step--1); color: var(--ink-2); }
+.link-btn { background: none; border: 0; min-height: 2.75rem; padding: .6rem 0; text-decoration: underline; text-underline-offset: .2em; cursor: pointer; font-size: var(--step--1); color: var(--ink-2); }
 
 /* 형광펜이 칠해지는 순간: 답이 바뀔 때 한 번 */
 .mark-sweep { background-size: 0% 100%; background-repeat: no-repeat; animation: sweep .45s cubic-bezier(.3,.7,.4,1) .05s forwards; }
@@ -254,7 +254,8 @@ button { font: inherit; color: inherit; }
 .ans-ai { text-align: right; white-space: nowrap; }
 .ans .ask-mini { grid-column: 3; }
 .answers-more { margin-top: .75rem; }
-.answers-more summary { cursor: pointer; font-size: var(--step--1); color: var(--ink-2); text-decoration: underline; padding: .4rem 0; }
+.answers-more summary { display: flex; align-items: center; min-height: 2.75rem; cursor: pointer; font-size: var(--step--1); color: var(--ink-2); text-decoration: underline; padding: .4rem 0; list-style: none; }
+.answers-more summary::-webkit-details-marker { display: none; }
 .answers-more .answers { margin-top: .5rem; }
 .leaders { list-style: none; margin: 0 0 .75rem; padding: 0; border-top: 1px solid var(--line); }
 .leader { display: grid; grid-template-columns: 7.5rem 1fr auto; align-items: baseline; gap: .5rem; padding: .7rem 0; border-bottom: 1px solid var(--line); }
@@ -569,7 +570,7 @@ button { font: inherit; color: inherit; }
 .near-qlist { list-style: none; margin: .3rem 0 .6rem; padding: 0; }
 .near-qlist li { display: grid; gap: .05rem; padding: .5rem 0; border-bottom: 1px solid var(--line); }
 .near-qname { font-weight: 700; }
-.bar-btn { font: inherit; background: none; border: 0; padding: 0; text-align: left; color: inherit; cursor: pointer; text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: .2em; }
+.bar-btn { min-height: 2.75rem; font: inherit; background: none; border: 0; padding: 0; text-align: left; color: inherit; cursor: pointer; text-decoration: underline; text-decoration-color: var(--line); text-underline-offset: .2em; }
 .near-lead-fact { margin: .2rem 0 0; padding: .8rem 1rem; background: var(--white); border: 1.5px solid var(--ink); border-radius: 14px; line-height: 1.55; }
 .near-q .near-pick-h { margin-top: 1rem; }
 .reminder { margin: 1.5rem 0 0; display: flex; flex-wrap: wrap; align-items: center; gap: .4rem .6rem; }
@@ -726,9 +727,12 @@ button { font: inherit; color: inherit; }
 .wall-bars .tape:nth-child(4n) { width: 3.4rem; }
 .wall-bars .mark { font-weight: 700; color: inherit; text-decoration: none; animation: sweep .45s cubic-bezier(.3,.7,.4,1); }
 .home-help { margin: 0; }
-.home-help div { padding: .75rem 0; border-top: 1px solid var(--line); }
-.home-help dt { font-weight: 700; }
-.home-help dd { margin: .1rem 0 0; color: var(--ink-2); }
+.home-help details, .fold { border-top: 1px solid var(--line); }
+.home-help summary, .fold summary { display: flex; align-items: center; justify-content: space-between; gap: 1rem; min-height: 3.25rem; padding: .4rem 0; font-weight: 700; cursor: pointer; list-style: none; }
+.home-help summary::-webkit-details-marker, .fold summary::-webkit-details-marker { display: none; }
+.home-help summary::after, .fold summary::after { content: ''; flex: none; width: .55rem; height: .55rem; margin: 0 .3rem .25rem 0; border: solid var(--ink); border-width: 0 2px 2px 0; transform: rotate(45deg); transition: transform .2s; }
+.home-help details[open] summary::after, .fold[open] summary::after { transform: translateY(.25rem) rotate(225deg); }
+.home-help details p { margin: 0; padding: 0 2rem 1rem 0; color: var(--ink-2); }
 .home-more { list-style: none; margin: 0; padding: 0; }
 .home-more li { padding: .8rem 0; border-top: 1px solid var(--line); }
 .home-more li > a { display: block; font-weight: 700; font-size: var(--step-1); }
@@ -820,3 +824,4 @@ button { font: inherit; color: inherit; }
 .landing-find { margin: 0 0 .7rem; }
 .landing-intro, .cat-lede { text-wrap: pretty; }
 .find-n { display: block; font-size: var(--step-4); line-height: 1; margin: 0 0 .35rem; }
+.near-ai { min-height: 2.75rem; }
