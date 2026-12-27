@@ -120,7 +120,6 @@ export default function MeetClient({ cafes, spots, week, initial, resume = false
       <div className="mt-spots" role="group" aria-label="만날 동네">
         {spots.map((s) => <button key={s.key} type="button" className="ht-spot" aria-pressed={s.key === spot.key} onClick={() => setSpotKey(s.key)}>{s.region}</button>)}
       </div>
-      <MeetBook spot={spot} list={list} log={log} week={week} />
       <h3 className="ht-q mt-when">언제요?</h3>
       <div className="wk-min" role="group" aria-label="약속 시각">
         {MEET_IN.map((m) => <button key={m} type="button" className="ht-spot mt-in" aria-pressed={m === min} onClick={() => { setMin(m); setNote(''); }}>{IN_LABEL[m]}</button>)}
@@ -130,6 +129,7 @@ export default function MeetClient({ cafes, spots, week, initial, resume = false
       <button type="button" className="btn ht-go" onClick={hide}>만날 카페 숨기기</button>
       <p className="small muted mt-n">{spot.name}에서 걸어서 20분 안이에요.</p>
       <p className="small wk-msg" role="alert">{note}</p>
+      <MeetBook spot={spot} list={list} log={log} week={week} />
     </section>
   );
 }

@@ -18,7 +18,7 @@ npm test                      # 단위 테스트 119개
 
 ## 쓴 GenRank.com API와 매주 갱신
 
-`https://www.genrank.com/api/v2`, 모두 `GET`. 데이터 옆마다 측정 주와 누를 수 있는 원본 링크를 답니다(카테고리·브랜드·질문 페이지로 1,926개, 빠진 페이지가 있으면 CI가 실패).
+`https://www.genrank.com/api/v2`, 모두 `GET`. 데이터 옆마다 측정 주와 누를 수 있는 원본 링크를 답니다. 첫 화면의 첫 HTML에만 51개, 색인하는 337쪽 모두를 합쳐 1,926개(카테고리·브랜드·질문)입니다.
 
 | 경로 | 쓰임 | 화면의 원본 링크 |
 |---|---|---|
@@ -40,19 +40,23 @@ on:
 
 ```text
   92  둘 다 모르는 카페에서 만나요   Black Han Sans 43px
- 209  소개 세 줄       IBM Plex Sans KR 16px, 줄 높이 1.65
- 312  [친구와 만나기]  혼자 걷기   높이 44
- 370  ➤ 나 740m   ▇▇▇▇▇▇   친구 520m ◄   남색 무대, 펜 자국 = 숨긴 카페
-      6초 만에 만나 보기   높이 44
- 678  신촌 마포 [종로] 성수 강남 …   높이 44, 간격 6
- 788  종로에 숨은 카페 10곳 ▇▇ ▇▇▇ ▇▇   연 곳은 형광펜 이름으로
-1109  30분 [1시간] 2시간 직접   높이 54
-1176  (      만날 카페 숨기기      )   높이 54, 꽉 찬 큰 버튼은 하나
+ 209  소개 세 줄       IBM Plex Sans KR 16px
+ 370  ➤ 나 740m  ▇▇▇▇▇▇  친구 520m ◄  펜 자국 = 숨긴 카페
+ 678  신촌 마포 [종로] 성수 강남 …
+ 828  30분 뒤 [1시간 뒤] 2시간 뒤 직접
+ 895  (      만날 카페 숨기기      )  큰 버튼은 하나
+1015  종로에 숨은 카페 10곳 ▇▇ ▇▇▇ ▇▇  연 곳은 형광펜 이름
 ```
 
-카드 안쪽 여백 18px. 색은 종이 `#f7f8fa`, 잉크 `#1b2030`, 회색뿐이고 형광 6색은 AI를 뜻할 때만 씁니다. 그라데이션 배경, 이모지, 색 띠 카드, 그림자는 없습니다.
+```css
+/* app/globals.css 발췌 */
+:root { --paper: #f7f8fa; --ink: #1b2030; --hl-claude: #ffb472; /* 형광 6색 = AI 6곳 */ }
+body  { background: var(--paper); color: var(--ink); line-height: 1.65; word-break: keep-all; }
+.tape { height: 1.15em; background: var(--ink); clip-path: polygon(0 12%, 3% 0, 40% 5%, 97% 0, …); } /* 손으로 그은 펜 */
+.tour-list-link { padding: .85rem 0; border-bottom: 1px solid var(--line); } /* 목록은 카드 대신 가는 줄 */
+```
 
-**CI가 PR마다 실제 Chrome으로 60화면(15개 주소 × 폭 4가지)을 잽니다** ([check-phone.mjs](scripts/check-phone.mjs), [실행 기록](https://github.com/alaldd564/which-ai-to-ask/actions/workflows/ci.yml)). 360·390·768·1440px 모두: **가로 넘침 0건, 가장 낮은 버튼 44px, 가장 낮은 글자 대비 5.7:1(형광펜 위는 8.8:1), 콘솔 오류 0건**
+보라·파랑 그라데이션, 이모지, 색 띠 카드, 그림자, 유리 상자를 쓰지 않습니다. **CI가 PR마다 실제 Chrome으로 60화면(15개 주소 × 360·390·768·1440px)을 재서** 가로로 넘치거나, 버튼이 44px보다 낮거나, 글자 대비가 4.5:1보다 낮으면 실패합니다([check-phone.mjs](scripts/check-phone.mjs)).
 
 ## 페이지마다 다른 제목·설명·공유 그림
 
@@ -61,7 +65,7 @@ on:
 | [`/meet/sinchon/`](https://which-ai-to-ask.vercel.app/meet/sinchon/) | 신촌 어딘가에서 만나요: 둘 다 모르는 카페 약속 | `/og/meet-sinchon.png` |
 | [`/b/0dcec988/`](https://which-ai-to-ask.vercel.app/b/0dcec988/) | 스타벅스를 좋아한다면 어느 AI에게 물어볼까 | `/og/b-0dcec988.png` |
 
-색인하는 337개 페이지의 **제목 337가지, 설명 337가지, 공유 그림 337가지**가 모두 다릅니다. 하나라도 겹치면 CI가 실패합니다([check-pages.mjs](scripts/check-pages.mjs)). 질문 `app/meet/[spot]`, 브랜드 `app/b/[key]` 261개, 카테고리 `app/c/[key]` 26개.
+색인하는 337개 페이지의 **제목 337가지, 설명 337가지, 공유 그림 337가지**가 모두 다릅니다. 하나라도 겹치면 CI가 실패합니다([check-pages.mjs](scripts/check-pages.mjs)). 브랜드 261쪽, 카테고리 26쪽, 동네 질문 9쪽도 저마다 답니다.
 
 ## 느린 응답·오류·빈 결과
 
@@ -159,7 +163,7 @@ GenRank.com API 갱신이 실패하면 모든 페이지 위에 "주간 갱신에
 
 ## 호출하는 GenRank.com API
 
-모두 `GET https://www.genrank.com/api/v2…`, 헤더 `Authorization: Bearer $GENRANK_API_KEY`, 쿼리에 항상 `language=ko`. 호출 코드는 [`scripts/fetch-genrank.mjs` 41행 `get`](scripts/fetch-genrank.mjs#L41)입니다.
+모두 `GET https://www.genrank.com/api/v2…`, 헤더 `Authorization: Bearer $GENRANK_API_KEY`, 쿼리에 항상 `language=ko`. 호출 코드는 [`scripts/fetch-genrank.mjs` 45행 `get`](scripts/fetch-genrank.mjs#L45)입니다.
 
 | 호출 (실제 경로와 파라미터) | 무엇에 쓰나 | 저장 위치 |
 |---|---|---|
