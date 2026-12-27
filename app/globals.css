@@ -1,3 +1,10 @@
+/*
+ * 가릴 때는 검은 펜, 열 때는 형광펜.
+ * - 순서: 한 줄 소개 → 두 사람과 숨긴 카페(남색 무대) → 동네 → 시각 → 꽉 찬 버튼 하나 → 그 동네의 숨은 카페
+ * - 색: 종이·잉크·회색만 쓰고, 형광 6색은 그 AI를 뜻할 때만 쓴다
+ * - 글꼴: 큰 말은 Black Han Sans, 읽는 말은 IBM Plex Sans KR 16px / 1.65
+ * - 목록은 카드로 두르지 않고 가는 줄로 나눈다. 누르는 것은 모두 44px 이상
+ */
 :root {
   --paper: #f7f8fa;
   --ink: #1b2030;
@@ -80,7 +87,7 @@ button { font: inherit; color: inherit; }
 .btn[disabled] { opacity: .4; cursor: not-allowed; }
 
 .muted { color: var(--ink-2); }
-.small { font-size: var(--step--1); line-height: 1.55; }
+.small { font-size: var(--step--1); line-height: 1.55; text-wrap: pretty; }
 
 /* 출처 블록 */
 .source { margin-top: auto; padding-top: 2rem; font-size: var(--step--1); color: var(--ink-2); line-height: 1.55; }
@@ -593,9 +600,9 @@ button { font: inherit; color: inherit; }
 .tour-actions { display: flex; flex-wrap: wrap; gap: .5rem; margin-top: 1rem; }
 .tour-src { margin-top: 1.5rem; }
 .tour-finder { margin: 1.2rem 0; display: grid; gap: .4rem; justify-items: start; }
-.tour-list { list-style: none; margin: 1rem 0; padding: 0; display: grid; gap: .5rem; }
-.tour-list-link { display: grid; gap: .1rem; padding: .8rem 1rem; background: var(--white); border: 1.5px solid var(--line); border-radius: 14px; text-decoration: none; color: inherit; }
-.tour-list-link:hover { border-color: var(--ink); }
+.tour-list { list-style: none; margin: 1rem 0; padding: 0; display: grid; column-gap: 1.5rem; border-top: 1px solid var(--line); }
+.tour-list-link { display: grid; grid-template-columns: 5.2rem 1fr; align-items: baseline; padding: .85rem 0; border-bottom: 1px solid var(--line); text-decoration: none; color: inherit; }
+.tour-list-link:hover .tour-list-name { text-decoration: underline; text-underline-offset: .2em; }
 .tour-list-name { font-family: var(--font-display), sans-serif; font-size: var(--step-1); }
 /* 카드 두 줄은 본문을 넓힌 PC에서만: 좁은 폭에서 나누면 점수 버튼 3개가 카드 밖으로 나간다 */
 @media (min-width: 60rem) {
@@ -710,7 +717,8 @@ button { font: inherit; color: inherit; }
 @keyframes unpen { from { background-size: 100% 100%; } to { background-size: 0% 100%; } }
 .wk-ask { font-weight: 700; margin: 1.1rem 0 0; }
 .wk-ais { margin: 1rem 0 0; font-size: var(--step-1); line-height: 1.6; }
-.wk-list li { display: flex; flex-wrap: wrap; align-items: baseline; gap: .2rem .8rem; padding: .8rem 0; }
+.wk-list li { display: grid; grid-template-columns: 1fr auto; align-items: baseline; padding: .8rem 0; border-bottom: 1px solid var(--line); }
+.wk-list li a { grid-column: 1 / -1; justify-self: start; }
 @media (prefers-reduced-motion: reduce) { .wk-open { animation: none; } .wk-arrow { transition: none; } }
 @media (min-width: 60rem) { .landing-hero .landing-lead { align-self: start; padding-top: 2.5rem; } }
 
@@ -808,7 +816,7 @@ button { font: inherit; color: inherit; }
 @keyframes pair-r { from { transform: translateX(2.2rem) rotate(5deg); } to { transform: none; } }
 
 /* 동네 기록: 숨은 카페 하나가 펜 자국 하나, 연 곳은 이름으로 */
-.bk { margin: 1rem -1.1rem 0; padding: .9rem 1.1rem 1rem; border-block: 1px solid var(--line); }
+.bk { margin: 1rem -1.1rem 0; padding: .9rem 1.1rem 0; border-top: 1px solid var(--line); }
 .bk p { margin: 0; }
 .bk-h { display: flex; flex-wrap: wrap; justify-content: space-between; gap: 0 .8rem; }
 .bk-bars { display: flex; flex-wrap: wrap; align-items: center; gap: .4rem; margin: .5rem 0 .55rem !important; }

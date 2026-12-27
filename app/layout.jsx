@@ -11,6 +11,9 @@ const body = IBM_Plex_Sans_KR({ weight: ['400', '500', '700'], subsets: ['latin'
 
 const OG_HOME = [{ url: '/og/home.png', width: 1200, height: 630, alt: '둘 다 모르는 카페에서 만나요' }];
 
+// 사이트 기본값. 색인하는 페이지는 저마다 generateMetadata/metadata 로 제목·설명·공유 그림을 따로 단다:
+//   app/meet/[spot] → /og/meet-<동네>.png, app/b/[key] → /og/b-<브랜드>.png, app/c/[key] → /og/c-<카테고리>.png …
+// 겹치는 페이지가 하나라도 있으면 scripts/check-pages.mjs 가 CI를 실패시킨다.
 export const metadata = {
   metadataBase: new URL(SITE.url),
   title: { default: SITE.title, template: `%s | ${SITE.name}` },

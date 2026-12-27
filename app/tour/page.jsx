@@ -40,7 +40,7 @@ export default function TourIndex() {
           <li key={spot.key}>
             <Link href={`/tour/${spot.key}/`} className="tour-list-link">
               <span className="tour-list-name">{tour.region}</span>
-              <span className="small muted">{spot.name} 근처 · 카페 {tour.stops.length}곳 · {tour.stops.slice(0, 2).map((s) => s.shop.name).join(', ')} …</span>
+              <span className="small muted">{spot.name} 근처 {tour.stops.length}곳. {tour.stops.slice(0, 2).map((s) => s.shop.name).join(', ')} 등</span>
             </Link>
           </li>
         ))}

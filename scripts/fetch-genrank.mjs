@@ -2,6 +2,10 @@
 // GenRank API v2 → data/raw/*.json (원본) + data/genrank.json (가공본)
 // 사용: npm run fetch   (키: .env.local 또는 환경변수 GENRANK_API_KEY — CI는 GitHub Secrets)
 //
+// 언제 실행되나: .github/workflows/update-data.yml 이 매주 자동으로 돌린다
+//   on.schedule.cron: '0 3 * * 1'  = 매주 월요일 12:00 KST, GenRank.com 일요일 측정 다음 날
+//   → npm run fetch → 응답 저장(data/raw, data/genrank.json) → npm test → npm run build → main 병합 → Vercel 재배포
+//
 // 안전 규칙
 // - 호출 간 2.5초, 429 RATE_LIMITED·503 은 Retry-After 만큼 기다렸다 재시도, QUOTA_EXCEEDED 는 즉시 중단
 // - 모든 호출·검증이 성공했을 때만 파일 교체. 실패하면 기존 data/ 그대로 두고 exit 1
