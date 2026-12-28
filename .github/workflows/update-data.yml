@@ -64,18 +64,27 @@ jobs:
           fi
 
       - name: 새 데이터로 테스트·빌드 확인
+        id: verify
         if: steps.diff.outputs.changed == 'true'
+        continue-on-error: true
         run: |
           npm test
+          npm run build
+
+      - name: 확인에 실패하면 이전 데이터로 되돌리고 실패만 기록
+        if: steps.verify.outcome == 'failure'
+        run: |
+          git checkout -- data/
+          node scripts/record-build-failure.mjs
           npm run build
 
       - name: 브랜치 커밋 → PR → 병합
         if: steps.diff.outputs.changed == 'true'
         env:
           GH_TOKEN: ${{ github.token }}
-          WEEK: ${{ steps.diff.outputs.week }}
         run: |
-          if [ "${{ steps.fetch.outcome }}" = "success" ]; then KIND=update; else KIND=status; fi
+          WEEK=$(node -p "require('./data/genrank.json').week")
+          if [ "${{ steps.fetch.outcome }}" = "success" ] && [ "${{ steps.verify.outcome }}" = "success" ]; then KIND=update; else KIND=status; fi
           BRANCH="chore/BE/Batch/weekly-data-${KIND}-${WEEK}-${GITHUB_RUN_NUMBER}"
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
@@ -89,8 +98,8 @@ jobs:
             --body "GitHub Actions 주간 갱신. 결과는 \`data/status.json\`(성공/실패, 오류 종류)에 기록했습니다. 화면 데이터 주차: ${WEEK}. 테스트와 정적 빌드를 통과했습니다."
           gh pr merge "$BRANCH" --merge --delete-branch
 
-      - name: 받기 실패면 작업을 실패로 표시
-        if: steps.fetch.outcome != 'success'
+      - name: 받기나 확인에 실패했으면 작업을 실패로 표시
+        if: steps.fetch.outcome != 'success' || steps.verify.outcome == 'failure'
         run: |
-          echo "GenRank.com API 받기 실패: 기존 데이터를 유지하고 실패 기록만 반영했습니다"
+          echo "갱신 실패: 기존 데이터를 유지하고 실패 기록만 반영했습니다"
           exit 1

@@ -2,7 +2,7 @@ import Link from 'next/link';
 import data from '@/data/genrank.json';
 import status from '@/data/status.json';
 import SourceNote from '@/components/SourceNote';
-import { dataNotice, reasonText } from '@/lib/freshness';
+import { noticeExamples, reasonText } from '@/lib/freshness';
 import { formatWeek } from '@/lib/site';
 import osm from '@/data/osm-spots.json';
 import { OVERPASS_ENDPOINTS } from '@/lib/near';
@@ -33,10 +33,8 @@ function nextRun(week) {
   return `${d.getUTCMonth() + 1}월 ${d.getUTCDate()}일(월) 12:00`;
 }
 
-// 실제 화면 문구 미리보기: 같은 함수(dataNotice)에 실패·지연 상황을 넣어 만든 결과
-const failed = dataNotice({ week: data.week, status: { ok: false, code: 'HTTP_503', checkedAt: '2026-12-28T03:05:00Z' } });
-const quota = dataNotice({ week: data.week, status: { ok: false, code: 'QUOTA_EXCEEDED', checkedAt: '2026-12-28T03:05:00Z' } });
-const stale = dataNotice({ week: data.week, status: null, now: Date.parse('2027-01-02T03:00:00Z') });
+// 실제 화면 문구 미리보기: 머리글 안내와 같은 함수에 실패·지연 상황을 넣어 만든 결과
+const { failed, quota, stale } = noticeExamples(data.week);
 const Preview = ({ n }) => (
   <div className="data-notice st-preview" data-level={n.level}><p><strong>{n.title}</strong> {n.detail}</p></div>
 );
