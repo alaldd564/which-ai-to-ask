@@ -4,21 +4,22 @@
     "language": "ko",
     "scope": "national",
     "region_id": null,
-    "methodology_version": "7.2",
-    "week_start": "2026-12-20",
+    "methodology_version": "7.3",
+    "week_start": "2026-12-27",
     "measured_at": null,
-    "generated_at": "2026-12-21T17:01:17.686Z"
+    "generated_at": "2026-12-28T23:39:04.080Z"
   },
   "category": {
     "key": "products-beauty-suncare",
     "name_ko": "선케어 및 자외선 차단제",
     "name_en": "Sunscreen & Sun Care",
+    "name_ja": "日焼け止め",
     "level": 3,
     "geo_mode": null
   },
   "window": {
-    "from_week": "2026-11-29",
-    "to_week": "2026-12-20"
+    "from_week": "2026-12-06",
+    "to_week": "2026-12-27"
   },
   "surfaces": [
     {
@@ -74,17 +75,17 @@
         {
           "model_id": "serpapi/naver-ai-overview",
           "trials": 32,
-          "mentions": 6
+          "mentions": 8
         },
         {
           "model_id": "anthropic/claude-haiku-5.5",
           "trials": 32,
-          "mentions": 8
+          "mentions": 10
         },
         {
           "model_id": "google/gemini-3.5-flash-lite",
           "trials": 32,
-          "mentions": 14
+          "mentions": 16
         },
         {
           "model_id": "serpapi/google-ai-overview",
@@ -94,25 +95,25 @@
         {
           "model_id": "serpapi/naver-ai-mode",
           "trials": 32,
-          "mentions": 2
+          "mentions": 1
         }
       ],
       "total": {
         "trials": 192,
-        "mentions": 46
+        "mentions": 51
       }
     },
     {
-      "id": "50a882bc-d9af-4568-81d7-bed07b27ac87",
-      "slug": "구달-맑은-어성초-진정-수분-선크림",
-      "name": "구달 맑은 어성초 진정 수분 선크림",
+      "id": "a3ed2d5b-b218-4d45-850f-fb2c5d3df28f",
+      "slug": "닥터지-그린-마일드-업-선-플러스",
+      "name": "닥터지 그린 마일드 업 선 플러스",
       "rank": 2,
       "pinned": true,
       "cells": [
         {
           "model_id": "openai/gpt-6-luna",
           "trials": 32,
-          "mentions": 3
+          "mentions": 7
         },
         {
           "model_id": "serpapi/naver-ai-overview",
@@ -127,12 +128,55 @@
         {
           "model_id": "google/gemini-3.5-flash-lite",
           "trials": 32,
-          "mentions": 18
+          "mentions": 15
         },
         {
           "model_id": "serpapi/google-ai-overview",
           "trials": 32,
-          "mentions": 11
+          "mentions": 12
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 32,
+          "mentions": 6
+        }
+      ],
+      "total": {
+        "trials": 192,
+        "mentions": 55
+      }
+    },
+    {
+      "id": "50a882bc-d9af-4568-81d7-bed07b27ac87",
+      "slug": "구달-맑은-어성초-진정-수분-선크림",
+      "name": "구달 맑은 어성초 진정 수분 선크림",
+      "rank": 3,
+      "pinned": true,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 32,
+          "mentions": 2
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 32,
+          "mentions": 4
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 32,
+          "mentions": 13
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 32,
+          "mentions": 15
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 32,
+          "mentions": 9
         },
         {
           "model_id": "serpapi/naver-ai-mode",
@@ -142,50 +186,7 @@
       ],
       "total": {
         "trials": 192,
-        "mentions": 47
-      }
-    },
-    {
-      "id": "a3ed2d5b-b218-4d45-850f-fb2c5d3df28f",
-      "slug": "닥터지-그린-마일드-업-선-플러스",
-      "name": "닥터지 그린 마일드 업 선 플러스",
-      "rank": 3,
-      "pinned": true,
-      "cells": [
-        {
-          "model_id": "openai/gpt-6-luna",
-          "trials": 32,
-          "mentions": 6
-        },
-        {
-          "model_id": "serpapi/naver-ai-overview",
-          "trials": 32,
-          "mentions": 2
-        },
-        {
-          "model_id": "anthropic/claude-haiku-5.5",
-          "trials": 32,
-          "mentions": 12
-        },
-        {
-          "model_id": "google/gemini-3.5-flash-lite",
-          "trials": 32,
-          "mentions": 12
-        },
-        {
-          "model_id": "serpapi/google-ai-overview",
-          "trials": 32,
-          "mentions": 12
-        },
-        {
-          "model_id": "serpapi/naver-ai-mode",
-          "trials": 32,
-          "mentions": 5
-        }
-      ],
-      "total": {
-        "trials": 192,
-        "mentions": 49
+        "mentions": 43
       }
     },
     {
@@ -198,17 +199,17 @@
         {
           "model_id": "openai/gpt-6-luna",
           "trials": 32,
-          "mentions": 5
+          "mentions": 6
         },
         {
           "model_id": "serpapi/naver-ai-overview",
           "trials": 32,
-          "mentions": 5
+          "mentions": 7
         },
         {
           "model_id": "anthropic/claude-haiku-5.5",
           "trials": 32,
-          "mentions": 7
+          "mentions": 6
         },
         {
           "model_id": "google/gemini-3.5-flash-lite",
@@ -228,7 +229,7 @@
       ],
       "total": {
         "trials": 192,
-        "mentions": 34
+        "mentions": 36
       }
     },
     {
@@ -241,7 +242,7 @@
         {
           "model_id": "openai/gpt-6-luna",
           "trials": 32,
-          "mentions": 2
+          "mentions": 3
         },
         {
           "model_id": "serpapi/naver-ai-overview",
@@ -266,7 +267,7 @@
         {
           "model_id": "serpapi/naver-ai-mode",
           "trials": 32,
-          "mentions": 11
+          "mentions": 10
         }
       ],
       "total": {
@@ -284,17 +285,60 @@
         {
           "model_id": "openai/gpt-6-luna",
           "trials": 32,
-          "mentions": 4
+          "mentions": 3
         },
         {
           "model_id": "serpapi/naver-ai-overview",
           "trials": 32,
-          "mentions": 2
+          "mentions": 3
         },
         {
           "model_id": "anthropic/claude-haiku-5.5",
           "trials": 32,
           "mentions": 4
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 32,
+          "mentions": 4
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 32,
+          "mentions": 2
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 32,
+          "mentions": 0
+        }
+      ],
+      "total": {
+        "trials": 192,
+        "mentions": 16
+      }
+    },
+    {
+      "id": "ae7f12d0-1ffd-47e2-9963-1693f198009f",
+      "slug": "ahc-마스터즈-에어리치-선스틱",
+      "name": "AHC 마스터즈 에어리치 선스틱",
+      "rank": 7,
+      "pinned": false,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 32,
+          "mentions": 0
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 32,
+          "mentions": 3
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 32,
+          "mentions": 3
         },
         {
           "model_id": "google/gemini-3.5-flash-lite",
@@ -309,25 +353,25 @@
         {
           "model_id": "serpapi/naver-ai-mode",
           "trials": 32,
-          "mentions": 0
+          "mentions": 2
         }
       ],
       "total": {
         "trials": 192,
-        "mentions": 16
+        "mentions": 14
       }
     },
     {
       "id": "2da35e57-9aa2-40fa-bcbf-2fb74b870002",
       "slug": "달바-워터풀-톤업-선크림",
       "name": "달바 워터풀 톤업 선크림",
-      "rank": 7,
+      "rank": 8,
       "pinned": false,
       "cells": [
         {
           "model_id": "openai/gpt-6-luna",
           "trials": 32,
-          "mentions": 2
+          "mentions": 1
         },
         {
           "model_id": "serpapi/naver-ai-overview",
@@ -342,7 +386,7 @@
         {
           "model_id": "google/gemini-3.5-flash-lite",
           "trials": 32,
-          "mentions": 3
+          "mentions": 2
         },
         {
           "model_id": "serpapi/google-ai-overview",
@@ -352,55 +396,12 @@
         {
           "model_id": "serpapi/naver-ai-mode",
           "trials": 32,
-          "mentions": 1
-        }
-      ],
-      "total": {
-        "trials": 192,
-        "mentions": 16
-      }
-    },
-    {
-      "id": "ae7f12d0-1ffd-47e2-9963-1693f198009f",
-      "slug": "ahc-마스터즈-에어리치-선스틱",
-      "name": "AHC 마스터즈 에어리치 선스틱",
-      "rank": 8,
-      "pinned": false,
-      "cells": [
-        {
-          "model_id": "openai/gpt-6-luna",
-          "trials": 32,
           "mentions": 0
-        },
-        {
-          "model_id": "serpapi/naver-ai-overview",
-          "trials": 32,
-          "mentions": 3
-        },
-        {
-          "model_id": "anthropic/claude-haiku-5.5",
-          "trials": 32,
-          "mentions": 3
-        },
-        {
-          "model_id": "google/gemini-3.5-flash-lite",
-          "trials": 32,
-          "mentions": 4
-        },
-        {
-          "model_id": "serpapi/google-ai-overview",
-          "trials": 32,
-          "mentions": 1
-        },
-        {
-          "model_id": "serpapi/naver-ai-mode",
-          "trials": 32,
-          "mentions": 3
         }
       ],
       "total": {
         "trials": 192,
-        "mentions": 14
+        "mentions": 13
       }
     },
     {
@@ -413,7 +414,7 @@
         {
           "model_id": "openai/gpt-6-luna",
           "trials": 32,
-          "mentions": 0
+          "mentions": 1
         },
         {
           "model_id": "serpapi/naver-ai-overview",
@@ -423,7 +424,7 @@
         {
           "model_id": "anthropic/claude-haiku-5.5",
           "trials": 32,
-          "mentions": 5
+          "mentions": 4
         },
         {
           "model_id": "google/gemini-3.5-flash-lite",
@@ -438,45 +439,45 @@
         {
           "model_id": "serpapi/naver-ai-mode",
           "trials": 32,
-          "mentions": 6
+          "mentions": 5
         }
       ],
       "total": {
         "trials": 192,
-        "mentions": 14
+        "mentions": 13
       }
     },
     {
-      "id": "b8c38e16-de34-4f14-b455-ee311994257c",
-      "slug": "제로이드-데일리-선크림",
-      "name": "제로이드 데일리 선크림",
+      "id": "40c1c867-25fa-4c27-b3c2-589e142a0169",
+      "slug": "닥터자르트-에브리-선-데이-워터프루프-선-밀크",
+      "name": "닥터자르트 에브리 선 데이 워터프루프 선 밀크",
       "rank": 10,
       "pinned": false,
       "cells": [
         {
           "model_id": "openai/gpt-6-luna",
           "trials": 32,
-          "mentions": 3
+          "mentions": 0
         },
         {
           "model_id": "serpapi/naver-ai-overview",
           "trials": 32,
-          "mentions": 1
+          "mentions": 3
         },
         {
           "model_id": "anthropic/claude-haiku-5.5",
           "trials": 32,
-          "mentions": 1
+          "mentions": 4
         },
         {
           "model_id": "google/gemini-3.5-flash-lite",
           "trials": 32,
-          "mentions": 1
+          "mentions": 2
         },
         {
           "model_id": "serpapi/google-ai-overview",
           "trials": 32,
-          "mentions": 6
+          "mentions": 0
         },
         {
           "model_id": "serpapi/naver-ai-mode",
@@ -486,7 +487,7 @@
       ],
       "total": {
         "trials": 192,
-        "mentions": 12
+        "mentions": 9
       }
     }
   ]

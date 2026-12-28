@@ -4,21 +4,22 @@
     "language": "ko",
     "scope": "national",
     "region_id": null,
-    "methodology_version": "7.2",
-    "week_start": "2026-12-20",
+    "methodology_version": "7.3",
+    "week_start": "2026-12-27",
     "measured_at": null,
-    "generated_at": "2026-12-21T17:00:17.551Z"
+    "generated_at": "2026-12-28T23:38:04.278Z"
   },
   "category": {
     "key": "places-cafes",
     "name_ko": "카페 및 베이커리",
     "name_en": "Cafes & Bakeries",
+    "name_ja": "カフェ・ベーカリー",
     "level": 2,
     "geo_mode": null
   },
   "window": {
-    "from_week": "2026-11-29",
-    "to_week": "2026-12-20"
+    "from_week": "2026-12-06",
+    "to_week": "2026-12-27"
   },
   "surfaces": [
     {
@@ -112,12 +113,12 @@
         {
           "model_id": "openai/gpt-6-luna",
           "trials": 32,
-          "mentions": 8
+          "mentions": 7
         },
         {
           "model_id": "serpapi/naver-ai-overview",
           "trials": 32,
-          "mentions": 10
+          "mentions": 11
         },
         {
           "model_id": "anthropic/claude-haiku-5.5",
@@ -127,12 +128,12 @@
         {
           "model_id": "google/gemini-3.5-flash-lite",
           "trials": 32,
-          "mentions": 7
+          "mentions": 8
         },
         {
           "model_id": "serpapi/google-ai-overview",
           "trials": 32,
-          "mentions": 9
+          "mentions": 10
         },
         {
           "model_id": "serpapi/naver-ai-mode",
@@ -142,7 +143,7 @@
       ],
       "total": {
         "trials": 192,
-        "mentions": 52
+        "mentions": 54
       }
     },
     {
@@ -155,7 +156,7 @@
         {
           "model_id": "openai/gpt-6-luna",
           "trials": 32,
-          "mentions": 4
+          "mentions": 6
         },
         {
           "model_id": "serpapi/naver-ai-overview",
@@ -165,12 +166,12 @@
         {
           "model_id": "anthropic/claude-haiku-5.5",
           "trials": 32,
-          "mentions": 8
+          "mentions": 9
         },
         {
           "model_id": "google/gemini-3.5-flash-lite",
           "trials": 32,
-          "mentions": 8
+          "mentions": 9
         },
         {
           "model_id": "serpapi/google-ai-overview",
@@ -180,12 +181,12 @@
         {
           "model_id": "serpapi/naver-ai-mode",
           "trials": 32,
-          "mentions": 5
+          "mentions": 6
         }
       ],
       "total": {
         "trials": 192,
-        "mentions": 40
+        "mentions": 45
       }
     },
     {
@@ -198,12 +199,12 @@
         {
           "model_id": "openai/gpt-6-luna",
           "trials": 32,
-          "mentions": 5
+          "mentions": 6
         },
         {
           "model_id": "serpapi/naver-ai-overview",
           "trials": 32,
-          "mentions": 11
+          "mentions": 13
         },
         {
           "model_id": "anthropic/claude-haiku-5.5",
@@ -223,12 +224,12 @@
         {
           "model_id": "serpapi/naver-ai-mode",
           "trials": 32,
-          "mentions": 4
+          "mentions": 3
         }
       ],
       "total": {
         "trials": 192,
-        "mentions": 47
+        "mentions": 49
       }
     },
     {
@@ -251,7 +252,7 @@
         {
           "model_id": "anthropic/claude-haiku-5.5",
           "trials": 32,
-          "mentions": 5
+          "mentions": 6
         },
         {
           "model_id": "google/gemini-3.5-flash-lite",
@@ -271,7 +272,7 @@
       ],
       "total": {
         "trials": 192,
-        "mentions": 27
+        "mentions": 28
       }
     },
     {
@@ -289,12 +290,12 @@
         {
           "model_id": "serpapi/naver-ai-overview",
           "trials": 32,
-          "mentions": 6
+          "mentions": 5
         },
         {
           "model_id": "anthropic/claude-haiku-5.5",
           "trials": 32,
-          "mentions": 7
+          "mentions": 6
         },
         {
           "model_id": "google/gemini-3.5-flash-lite",
@@ -304,30 +305,30 @@
         {
           "model_id": "serpapi/google-ai-overview",
           "trials": 32,
-          "mentions": 7
+          "mentions": 6
         },
         {
           "model_id": "serpapi/naver-ai-mode",
           "trials": 32,
-          "mentions": 1
+          "mentions": 0
         }
       ],
       "total": {
         "trials": 192,
-        "mentions": 34
+        "mentions": 30
       }
     },
     {
-      "id": "0dcec988-af33-4d25-aca3-f1f2023c14c5",
-      "slug": "스타벅스",
-      "name": "스타벅스",
+      "id": "d4e934e2-ef7c-49e9-ae0b-22a563c49227",
+      "slug": "이성당",
+      "name": "이성당",
       "rank": 7,
-      "pinned": true,
+      "pinned": false,
       "cells": [
         {
           "model_id": "openai/gpt-6-luna",
           "trials": 32,
-          "mentions": 0
+          "mentions": 4
         },
         {
           "model_id": "serpapi/naver-ai-overview",
@@ -337,12 +338,12 @@
         {
           "model_id": "anthropic/claude-haiku-5.5",
           "trials": 32,
-          "mentions": 10
+          "mentions": 5
         },
         {
           "model_id": "google/gemini-3.5-flash-lite",
           "trials": 32,
-          "mentions": 5
+          "mentions": 8
         },
         {
           "model_id": "serpapi/google-ai-overview",
@@ -352,18 +353,18 @@
         {
           "model_id": "serpapi/naver-ai-mode",
           "trials": 32,
-          "mentions": 5
+          "mentions": 2
         }
       ],
       "total": {
         "trials": 192,
-        "mentions": 30
+        "mentions": 29
       }
     },
     {
-      "id": "584de72b-9e20-4b14-8b4c-fdadcbff42a7",
-      "slug": "이디야",
-      "name": "이디야",
+      "id": "9413a4f1-df28-4a95-8744-6794c06cac0b",
+      "slug": "뚜레쥬르",
+      "name": "뚜레쥬르",
       "rank": 8,
       "pinned": false,
       "cells": [
@@ -375,7 +376,93 @@
         {
           "model_id": "serpapi/naver-ai-overview",
           "trials": 32,
+          "mentions": 4
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 32,
           "mentions": 6
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 32,
+          "mentions": 4
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 32,
+          "mentions": 4
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 32,
+          "mentions": 0
+        }
+      ],
+      "total": {
+        "trials": 192,
+        "mentions": 22
+      }
+    },
+    {
+      "id": "0dcec988-af33-4d25-aca3-f1f2023c14c5",
+      "slug": "스타벅스",
+      "name": "스타벅스",
+      "rank": 9,
+      "pinned": true,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 32,
+          "mentions": 0
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 32,
+          "mentions": 6
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 32,
+          "mentions": 9
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 32,
+          "mentions": 3
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 32,
+          "mentions": 7
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 32,
+          "mentions": 4
+        }
+      ],
+      "total": {
+        "trials": 192,
+        "mentions": 29
+      }
+    },
+    {
+      "id": "584de72b-9e20-4b14-8b4c-fdadcbff42a7",
+      "slug": "이디야",
+      "name": "이디야",
+      "rank": 10,
+      "pinned": false,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 32,
+          "mentions": 4
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 32,
+          "mentions": 5
         },
         {
           "model_id": "anthropic/claude-haiku-5.5",
@@ -390,7 +477,7 @@
         {
           "model_id": "serpapi/google-ai-overview",
           "trials": 32,
-          "mentions": 6
+          "mentions": 5
         },
         {
           "model_id": "serpapi/naver-ai-mode",
@@ -400,93 +487,7 @@
       ],
       "total": {
         "trials": 192,
-        "mentions": 32
-      }
-    },
-    {
-      "id": "9413a4f1-df28-4a95-8744-6794c06cac0b",
-      "slug": "뚜레쥬르",
-      "name": "뚜레쥬르",
-      "rank": 9,
-      "pinned": false,
-      "cells": [
-        {
-          "model_id": "openai/gpt-6-luna",
-          "trials": 32,
-          "mentions": 4
-        },
-        {
-          "model_id": "serpapi/naver-ai-overview",
-          "trials": 32,
-          "mentions": 4
-        },
-        {
-          "model_id": "anthropic/claude-haiku-5.5",
-          "trials": 32,
-          "mentions": 7
-        },
-        {
-          "model_id": "google/gemini-3.5-flash-lite",
-          "trials": 32,
-          "mentions": 4
-        },
-        {
-          "model_id": "serpapi/google-ai-overview",
-          "trials": 32,
-          "mentions": 4
-        },
-        {
-          "model_id": "serpapi/naver-ai-mode",
-          "trials": 32,
-          "mentions": 0
-        }
-      ],
-      "total": {
-        "trials": 192,
-        "mentions": 23
-      }
-    },
-    {
-      "id": "282abef2-e78e-4ce2-a253-c51f7b69e5f1",
-      "slug": "메가엠지씨커피",
-      "name": "메가엠지씨커피",
-      "rank": 10,
-      "pinned": false,
-      "cells": [
-        {
-          "model_id": "openai/gpt-6-luna",
-          "trials": 32,
-          "mentions": 3
-        },
-        {
-          "model_id": "serpapi/naver-ai-overview",
-          "trials": 32,
-          "mentions": 4
-        },
-        {
-          "model_id": "anthropic/claude-haiku-5.5",
-          "trials": 32,
-          "mentions": 4
-        },
-        {
-          "model_id": "google/gemini-3.5-flash-lite",
-          "trials": 32,
-          "mentions": 3
-        },
-        {
-          "model_id": "serpapi/google-ai-overview",
-          "trials": 32,
-          "mentions": 3
-        },
-        {
-          "model_id": "serpapi/naver-ai-mode",
-          "trials": 32,
-          "mentions": 3
-        }
-      ],
-      "total": {
-        "trials": 192,
-        "mentions": 20
+        "mentions": 30
       }
     }
   ]

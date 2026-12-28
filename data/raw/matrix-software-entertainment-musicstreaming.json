@@ -4,21 +4,22 @@
     "language": "ko",
     "scope": "national",
     "region_id": null,
-    "methodology_version": "7.2",
-    "week_start": "2026-12-20",
+    "methodology_version": "7.3",
+    "week_start": "2026-12-27",
     "measured_at": null,
-    "generated_at": "2026-12-21T17:00:40.072Z"
+    "generated_at": "2026-12-28T23:38:26.579Z"
   },
   "category": {
     "key": "software-entertainment-musicstreaming",
     "name_ko": "음악 스트리밍 앱",
     "name_en": "Music Streaming Apps",
+    "name_ja": "音楽配信サービス",
     "level": 3,
     "geo_mode": null
   },
   "window": {
-    "from_week": "2026-11-29",
-    "to_week": "2026-12-20"
+    "from_week": "2026-12-06",
+    "to_week": "2026-12-27"
   },
   "surfaces": [
     {
@@ -60,9 +61,9 @@
   ],
   "rows": [
     {
-      "id": "f18dceea-43f1-48df-aff2-41f1554c3a9c",
-      "slug": "youtube-music-2",
-      "name": "YouTube Music",
+      "id": "395e1508-d680-405f-aa3f-be52e5bef04c",
+      "slug": "spotify-2",
+      "name": "Spotify",
       "rank": 1,
       "pinned": true,
       "cells": [
@@ -74,49 +75,6 @@
         {
           "model_id": "serpapi/naver-ai-overview",
           "trials": 24,
-          "mentions": 23
-        },
-        {
-          "model_id": "anthropic/claude-haiku-5.5",
-          "trials": 24,
-          "mentions": 24
-        },
-        {
-          "model_id": "google/gemini-3.5-flash-lite",
-          "trials": 24,
-          "mentions": 20
-        },
-        {
-          "model_id": "serpapi/google-ai-overview",
-          "trials": 24,
-          "mentions": 22
-        },
-        {
-          "model_id": "serpapi/naver-ai-mode",
-          "trials": 24,
-          "mentions": 17
-        }
-      ],
-      "total": {
-        "trials": 144,
-        "mentions": 123
-      }
-    },
-    {
-      "id": "395e1508-d680-405f-aa3f-be52e5bef04c",
-      "slug": "spotify-2",
-      "name": "Spotify",
-      "rank": 2,
-      "pinned": true,
-      "cells": [
-        {
-          "model_id": "openai/gpt-6-luna",
-          "trials": 24,
-          "mentions": 16
-        },
-        {
-          "model_id": "serpapi/naver-ai-overview",
-          "trials": 24,
           "mentions": 22
         },
         {
@@ -127,12 +85,12 @@
         {
           "model_id": "google/gemini-3.5-flash-lite",
           "trials": 24,
-          "mentions": 17
+          "mentions": 18
         },
         {
           "model_id": "serpapi/google-ai-overview",
           "trials": 24,
-          "mentions": 20
+          "mentions": 21
         },
         {
           "model_id": "serpapi/naver-ai-mode",
@@ -142,7 +100,50 @@
       ],
       "total": {
         "trials": 144,
-        "mentions": 113
+        "mentions": 116
+      }
+    },
+    {
+      "id": "f18dceea-43f1-48df-aff2-41f1554c3a9c",
+      "slug": "youtube-music-2",
+      "name": "YouTube Music",
+      "rank": 2,
+      "pinned": true,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 24,
+          "mentions": 17
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 24,
+          "mentions": 21
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 24,
+          "mentions": 23
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 24,
+          "mentions": 19
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 24,
+          "mentions": 23
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 24,
+          "mentions": 18
+        }
+      ],
+      "total": {
+        "trials": 144,
+        "mentions": 121
       }
     },
     {
@@ -155,37 +156,37 @@
         {
           "model_id": "openai/gpt-6-luna",
           "trials": 24,
-          "mentions": 13
+          "mentions": 15
         },
         {
           "model_id": "serpapi/naver-ai-overview",
           "trials": 24,
-          "mentions": 20
+          "mentions": 21
         },
         {
           "model_id": "anthropic/claude-haiku-5.5",
           "trials": 24,
-          "mentions": 17
+          "mentions": 18
         },
         {
           "model_id": "google/gemini-3.5-flash-lite",
           "trials": 24,
-          "mentions": 18
+          "mentions": 20
         },
         {
           "model_id": "serpapi/google-ai-overview",
           "trials": 24,
-          "mentions": 16
+          "mentions": 18
         },
         {
           "model_id": "serpapi/naver-ai-mode",
           "trials": 24,
-          "mentions": 16
+          "mentions": 17
         }
       ],
       "total": {
         "trials": 144,
-        "mentions": 100
+        "mentions": 109
       }
     },
     {
@@ -198,7 +199,7 @@
         {
           "model_id": "openai/gpt-6-luna",
           "trials": 24,
-          "mentions": 8
+          "mentions": 9
         },
         {
           "model_id": "serpapi/naver-ai-overview",
@@ -208,7 +209,7 @@
         {
           "model_id": "anthropic/claude-haiku-5.5",
           "trials": 24,
-          "mentions": 14
+          "mentions": 15
         },
         {
           "model_id": "google/gemini-3.5-flash-lite",
@@ -218,17 +219,17 @@
         {
           "model_id": "serpapi/google-ai-overview",
           "trials": 24,
-          "mentions": 15
+          "mentions": 16
         },
         {
           "model_id": "serpapi/naver-ai-mode",
           "trials": 24,
-          "mentions": 10
+          "mentions": 8
         }
       ],
       "total": {
         "trials": 144,
-        "mentions": 80
+        "mentions": 81
       }
     },
     {
@@ -246,12 +247,12 @@
         {
           "model_id": "serpapi/naver-ai-overview",
           "trials": 24,
-          "mentions": 10
+          "mentions": 13
         },
         {
           "model_id": "anthropic/claude-haiku-5.5",
           "trials": 24,
-          "mentions": 19
+          "mentions": 18
         },
         {
           "model_id": "google/gemini-3.5-flash-lite",
@@ -261,17 +262,17 @@
         {
           "model_id": "serpapi/google-ai-overview",
           "trials": 24,
-          "mentions": 8
+          "mentions": 9
         },
         {
           "model_id": "serpapi/naver-ai-mode",
           "trials": 24,
-          "mentions": 3
+          "mentions": 2
         }
       ],
       "total": {
         "trials": 144,
-        "mentions": 51
+        "mentions": 53
       }
     },
     {
@@ -289,12 +290,12 @@
         {
           "model_id": "serpapi/naver-ai-overview",
           "trials": 24,
-          "mentions": 6
+          "mentions": 8
         },
         {
           "model_id": "anthropic/claude-haiku-5.5",
           "trials": 24,
-          "mentions": 16
+          "mentions": 17
         },
         {
           "model_id": "google/gemini-3.5-flash-lite",
@@ -304,7 +305,7 @@
         {
           "model_id": "serpapi/google-ai-overview",
           "trials": 24,
-          "mentions": 13
+          "mentions": 15
         },
         {
           "model_id": "serpapi/naver-ai-mode",
@@ -314,7 +315,7 @@
       ],
       "total": {
         "trials": 144,
-        "mentions": 45
+        "mentions": 50
       }
     },
     {
@@ -342,7 +343,7 @@
         {
           "model_id": "google/gemini-3.5-flash-lite",
           "trials": 24,
-          "mentions": 5
+          "mentions": 4
         },
         {
           "model_id": "serpapi/google-ai-overview",
@@ -352,7 +353,7 @@
         {
           "model_id": "serpapi/naver-ai-mode",
           "trials": 24,
-          "mentions": 2
+          "mentions": 3
         }
       ],
       "total": {
@@ -361,74 +362,74 @@
       }
     },
     {
-      "id": "556196b5-de73-41b8-a414-41ee19def686",
-      "slug": "spotify-free-2",
-      "name": "Spotify Free",
+      "id": "e72034c3-644a-41d7-8e3d-d035b058ff91",
+      "slug": "벅스",
+      "name": "벅스",
       "rank": 8,
       "pinned": false,
       "cells": [
         {
           "model_id": "openai/gpt-6-luna",
           "trials": 24,
-          "mentions": 4
+          "mentions": 2
         },
         {
           "model_id": "serpapi/naver-ai-overview",
           "trials": 24,
-          "mentions": 2
+          "mentions": 4
         },
         {
           "model_id": "anthropic/claude-haiku-5.5",
           "trials": 24,
-          "mentions": 3
+          "mentions": 9
         },
         {
           "model_id": "google/gemini-3.5-flash-lite",
           "trials": 24,
-          "mentions": 3
+          "mentions": 8
         },
         {
           "model_id": "serpapi/google-ai-overview",
           "trials": 24,
-          "mentions": 3
+          "mentions": 5
         },
         {
           "model_id": "serpapi/naver-ai-mode",
           "trials": 24,
-          "mentions": 2
+          "mentions": 1
         }
       ],
       "total": {
         "trials": 144,
-        "mentions": 17
+        "mentions": 29
       }
     },
     {
-      "id": "e72034c3-644a-41d7-8e3d-d035b058ff91",
-      "slug": "벅스",
-      "name": "벅스",
+      "id": "556196b5-de73-41b8-a414-41ee19def686",
+      "slug": "spotify-free-2",
+      "name": "Spotify Free",
       "rank": 9,
       "pinned": false,
       "cells": [
         {
           "model_id": "openai/gpt-6-luna",
           "trials": 24,
-          "mentions": 1
+          "mentions": 3
         },
         {
           "model_id": "serpapi/naver-ai-overview",
           "trials": 24,
-          "mentions": 3
+          "mentions": 2
         },
         {
           "model_id": "anthropic/claude-haiku-5.5",
           "trials": 24,
-          "mentions": 8
+          "mentions": 3
         },
         {
           "model_id": "google/gemini-3.5-flash-lite",
           "trials": 24,
-          "mentions": 6
+          "mentions": 3
         },
         {
           "model_id": "serpapi/google-ai-overview",
@@ -443,35 +444,35 @@
       ],
       "total": {
         "trials": 144,
-        "mentions": 23
+        "mentions": 16
       }
     },
     {
-      "id": "7b26b2be-ea8c-409f-93e5-a4ada6caad6d",
-      "slug": "사운드클라우드",
-      "name": "사운드클라우드",
+      "id": "88382f1b-ac9b-44f3-b135-dc5cf48d17c2",
+      "slug": "qobuz-2",
+      "name": "Qobuz",
       "rank": 10,
       "pinned": false,
       "cells": [
         {
           "model_id": "openai/gpt-6-luna",
           "trials": 24,
-          "mentions": 2
+          "mentions": 0
         },
         {
           "model_id": "serpapi/naver-ai-overview",
           "trials": 24,
-          "mentions": 6
+          "mentions": 4
         },
         {
           "model_id": "anthropic/claude-haiku-5.5",
           "trials": 24,
-          "mentions": 4
+          "mentions": 9
         },
         {
           "model_id": "google/gemini-3.5-flash-lite",
           "trials": 24,
-          "mentions": 3
+          "mentions": 2
         },
         {
           "model_id": "serpapi/google-ai-overview",
@@ -481,12 +482,12 @@
         {
           "model_id": "serpapi/naver-ai-mode",
           "trials": 24,
-          "mentions": 3
+          "mentions": 1
         }
       ],
       "total": {
         "trials": 144,
-        "mentions": 21
+        "mentions": 19
       }
     }
   ]

@@ -4,21 +4,22 @@
     "language": "ko",
     "scope": "national",
     "region_id": null,
-    "methodology_version": "7.2",
-    "week_start": "2026-12-20",
+    "methodology_version": "7.3",
+    "week_start": "2026-12-27",
     "measured_at": null,
-    "generated_at": "2026-12-21T17:01:15.250Z"
+    "generated_at": "2026-12-28T23:39:01.673Z"
   },
   "category": {
     "key": "products-beauty-skincare",
     "name_ko": "스킨케어",
     "name_en": "Skincare",
+    "name_ja": "スキンケア",
     "level": 3,
     "geo_mode": null
   },
   "window": {
-    "from_week": "2026-11-29",
-    "to_week": "2026-12-20"
+    "from_week": "2026-12-06",
+    "to_week": "2026-12-27"
   },
   "surfaces": [
     {
@@ -69,7 +70,7 @@
         {
           "model_id": "openai/gpt-6-luna",
           "trials": 20,
-          "mentions": 10
+          "mentions": 8
         },
         {
           "model_id": "serpapi/naver-ai-overview",
@@ -84,7 +85,7 @@
         {
           "model_id": "google/gemini-3.5-flash-lite",
           "trials": 20,
-          "mentions": 8
+          "mentions": 9
         },
         {
           "model_id": "serpapi/google-ai-overview",
@@ -94,7 +95,7 @@
         {
           "model_id": "serpapi/naver-ai-mode",
           "trials": 20,
-          "mentions": 2
+          "mentions": 3
         }
       ],
       "total": {
@@ -112,22 +113,22 @@
         {
           "model_id": "openai/gpt-6-luna",
           "trials": 20,
-          "mentions": 6
+          "mentions": 5
         },
         {
           "model_id": "serpapi/naver-ai-overview",
           "trials": 20,
-          "mentions": 7
+          "mentions": 5
         },
         {
           "model_id": "anthropic/claude-haiku-5.5",
           "trials": 20,
-          "mentions": 4
+          "mentions": 5
         },
         {
           "model_id": "google/gemini-3.5-flash-lite",
           "trials": 20,
-          "mentions": 8
+          "mentions": 9
         },
         {
           "model_id": "serpapi/google-ai-overview",
@@ -137,7 +138,7 @@
         {
           "model_id": "serpapi/naver-ai-mode",
           "trials": 20,
-          "mentions": 2
+          "mentions": 3
         }
       ],
       "total": {
@@ -160,7 +161,7 @@
         {
           "model_id": "serpapi/naver-ai-overview",
           "trials": 20,
-          "mentions": 7
+          "mentions": 6
         },
         {
           "model_id": "anthropic/claude-haiku-5.5",
@@ -180,12 +181,12 @@
         {
           "model_id": "serpapi/naver-ai-mode",
           "trials": 20,
-          "mentions": 1
+          "mentions": 0
         }
       ],
       "total": {
         "trials": 120,
-        "mentions": 34
+        "mentions": 32
       }
     },
     {
@@ -198,7 +199,7 @@
         {
           "model_id": "openai/gpt-6-luna",
           "trials": 20,
-          "mentions": 4
+          "mentions": 5
         },
         {
           "model_id": "serpapi/naver-ai-overview",
@@ -213,22 +214,22 @@
         {
           "model_id": "google/gemini-3.5-flash-lite",
           "trials": 20,
-          "mentions": 6
+          "mentions": 7
         },
         {
           "model_id": "serpapi/google-ai-overview",
           "trials": 20,
-          "mentions": 2
+          "mentions": 3
         },
         {
           "model_id": "serpapi/naver-ai-mode",
           "trials": 20,
-          "mentions": 6
+          "mentions": 7
         }
       ],
       "total": {
         "trials": 120,
-        "mentions": 28
+        "mentions": 32
       }
     },
     {
@@ -241,7 +242,7 @@
         {
           "model_id": "openai/gpt-6-luna",
           "trials": 20,
-          "mentions": 3
+          "mentions": 4
         },
         {
           "model_id": "serpapi/naver-ai-overview",
@@ -251,7 +252,7 @@
         {
           "model_id": "anthropic/claude-haiku-5.5",
           "trials": 20,
-          "mentions": 6
+          "mentions": 5
         },
         {
           "model_id": "google/gemini-3.5-flash-lite",
@@ -289,7 +290,7 @@
         {
           "model_id": "serpapi/naver-ai-overview",
           "trials": 20,
-          "mentions": 3
+          "mentions": 4
         },
         {
           "model_id": "anthropic/claude-haiku-5.5",
@@ -299,7 +300,7 @@
         {
           "model_id": "google/gemini-3.5-flash-lite",
           "trials": 20,
-          "mentions": 6
+          "mentions": 5
         },
         {
           "model_id": "serpapi/google-ai-overview",
@@ -327,7 +328,7 @@
         {
           "model_id": "openai/gpt-6-luna",
           "trials": 20,
-          "mentions": 4
+          "mentions": 3
         },
         {
           "model_id": "serpapi/naver-ai-overview",
@@ -337,7 +338,7 @@
         {
           "model_id": "anthropic/claude-haiku-5.5",
           "trials": 20,
-          "mentions": 5
+          "mentions": 6
         },
         {
           "model_id": "google/gemini-3.5-flash-lite",
@@ -347,17 +348,17 @@
         {
           "model_id": "serpapi/google-ai-overview",
           "trials": 20,
-          "mentions": 2
+          "mentions": 3
         },
         {
           "model_id": "serpapi/naver-ai-mode",
           "trials": 20,
-          "mentions": 1
+          "mentions": 2
         }
       ],
       "total": {
         "trials": 120,
-        "mentions": 19
+        "mentions": 21
       }
     },
     {
@@ -375,17 +376,17 @@
         {
           "model_id": "serpapi/naver-ai-overview",
           "trials": 20,
-          "mentions": 5
+          "mentions": 4
         },
         {
           "model_id": "anthropic/claude-haiku-5.5",
           "trials": 20,
-          "mentions": 6
+          "mentions": 7
         },
         {
           "model_id": "google/gemini-3.5-flash-lite",
           "trials": 20,
-          "mentions": 5
+          "mentions": 4
         },
         {
           "model_id": "serpapi/google-ai-overview",
@@ -395,18 +396,18 @@
         {
           "model_id": "serpapi/naver-ai-mode",
           "trials": 20,
-          "mentions": 4
+          "mentions": 6
         }
       ],
       "total": {
         "trials": 120,
-        "mentions": 24
+        "mentions": 25
       }
     },
     {
-      "id": "ad0e54fb-0349-4edd-9d27-6c382394b2fb",
-      "slug": "la-roche-posay-2",
-      "name": "La Roche-Posay",
+      "id": "d63961a1-5bf8-4b7f-bc7b-41ce02f967f8",
+      "slug": "일리윤-세라마이드-아토-로션",
+      "name": "일리윤 세라마이드 아토 로션",
       "rank": 9,
       "pinned": false,
       "cells": [
@@ -418,17 +419,17 @@
         {
           "model_id": "serpapi/naver-ai-overview",
           "trials": 20,
-          "mentions": 3
+          "mentions": 4
         },
         {
           "model_id": "anthropic/claude-haiku-5.5",
           "trials": 20,
-          "mentions": 9
+          "mentions": 5
         },
         {
           "model_id": "google/gemini-3.5-flash-lite",
           "trials": 20,
-          "mentions": 0
+          "mentions": 4
         },
         {
           "model_id": "serpapi/google-ai-overview",
@@ -438,45 +439,45 @@
         {
           "model_id": "serpapi/naver-ai-mode",
           "trials": 20,
-          "mentions": 5
+          "mentions": 0
         }
       ],
       "total": {
         "trials": 120,
-        "mentions": 19
+        "mentions": 15
       }
     },
     {
-      "id": "d63961a1-5bf8-4b7f-bc7b-41ce02f967f8",
-      "slug": "일리윤-세라마이드-아토-로션",
-      "name": "일리윤 세라마이드 아토 로션",
+      "id": "403c72e9-9f39-4f5c-8654-1ebbe6f167ad",
+      "slug": "일리윤-세라마이드-아토-집중-크림",
+      "name": "일리윤 세라마이드 아토 집중 크림",
       "rank": 10,
       "pinned": false,
       "cells": [
         {
           "model_id": "openai/gpt-6-luna",
           "trials": 20,
-          "mentions": 0
+          "mentions": 7
         },
         {
           "model_id": "serpapi/naver-ai-overview",
           "trials": 20,
-          "mentions": 3
+          "mentions": 0
         },
         {
           "model_id": "anthropic/claude-haiku-5.5",
           "trials": 20,
-          "mentions": 5
+          "mentions": 0
         },
         {
           "model_id": "google/gemini-3.5-flash-lite",
           "trials": 20,
-          "mentions": 2
+          "mentions": 1
         },
         {
           "model_id": "serpapi/google-ai-overview",
           "trials": 20,
-          "mentions": 1
+          "mentions": 2
         },
         {
           "model_id": "serpapi/naver-ai-mode",
@@ -486,7 +487,7 @@
       ],
       "total": {
         "trials": 120,
-        "mentions": 11
+        "mentions": 10
       }
     }
   ]

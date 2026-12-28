@@ -4,10 +4,10 @@
     "language": "ko",
     "scope": "regional",
     "region_id": "befffe4d-52bd-4197-83cc-1cb24b6e9884",
-    "methodology_version": "7.2",
-    "week_start": "2026-12-20",
-    "measured_at": "2026-12-19T19:21:33.748+00:00",
-    "generated_at": "2026-12-21T17:02:27.713Z"
+    "methodology_version": "7.3",
+    "week_start": "2026-12-27",
+    "measured_at": "2026-12-26T19:21:32.249+00:00",
+    "generated_at": "2026-12-28T23:40:14.109Z"
   },
   "question": {
     "id": "38ca88bc-870a-4d42-a27c-bfcec627c624",
@@ -22,8 +22,8 @@
       "places-cafes"
     ]
   },
-  "week_start": "2026-12-20",
-  "methodology_version": "7.2",
+  "week_start": "2026-12-27",
+  "methodology_version": "7.3",
   "models": [
     {
       "model_id": "anthropic/claude-haiku-5.5",
@@ -77,30 +77,30 @@
   "responses": [
     {
       "model_id": "anthropic/claude-haiku-5.5",
-      "measured_at": "2026-12-19T19:20:55.184+00:00",
-      "week_start": "2026-12-20",
+      "measured_at": "2026-12-26T19:21:10.457+00:00",
+      "week_start": "2026-12-27",
       "route": "direct",
       "search_location": null,
-      "response_text": "강남에서 분위기나 용도별로 골라 볼 수 있는 카페를 정리했습니다. 다만 참고한 글 대부분이 1~2년 전 자료라 영업시간과 메뉴가 바뀌었을 수 있으니, 방문 전에 매장 정보를 확인하세요.\n\n**커피 맛으로 고르고 싶다면**\n- **아임뮤트 로스터리 (도산대로)**: 평일 오전 8시부터 오후 4시까지 여는 로스터리로, 에티오피아 싱글오리진 아메리카노가 추천 메뉴로 소개되어 있습니다. 화려하지 않은 외관에 소박한 공간이지만, 좋은 커피와 따뜻한 분위기가 진하게 남았다는 후기도 있습니다.\n- **스탠다드 시스템 커피 (청담/선릉)**: 청담동의 유일한 스페셜티 커피 매장으로 지역 주민들 뿐만 아니라 한국에 방문한 일본인들 사이에서도 인기가 많다고 합니다. 선릉 쪽 매장은 매일 오전 10시부터 오후 6시까지 열고 허니비라떼가 추천 메뉴입니다.\n\n**디저트와 분위기를 원한다면**\n- **셀렉티드닉스 (강남역)**: 재즈 음악이 흐르는 분위기와 티라미수 디저트의 매력 그리고 루프탑까지 있는 공간 구성이 굉장히 인상적이라는 후기가 많습니다. 지하 1층부터 루프탑까지 있고 공간마다 다른 분위기를 느낄 수 있으며, 지하 1층과 2층에는 작품이 전시되어 있어 갤러리 같은 느낌이라고 합니다.\n- **썸띵어바웃커피 (강남역 11번 출구 근처)**: 3층짜리 건물 전체가 카페라서 규모가 어마어마하다고 합니다. 주말에는 웨이팅이 있어 평일 방문을 권장합니다.\n- **소나 (가로수길)**: 디저트가 예술작품 수준이라는 평이 있고, 가격대는 다소 높은 편입니다. 인스타그램에서 예약 가능합니다.\n- **베이커스트 브라운 (강남대로)**: 소금빵이 정말 유명하다고 합니다.\n- **플디 도산점 (압구정로데오역 근처)**: 계절 디저트가 강점이고, 케이크는 부드럽고 고급스러운 맛이라는 평입니다.\n\n**산책하며 돌아보고 싶다면**\n- **도산공원 앞 카페 거리**: 하이엔드 파티세리와 스페셜티 커피 브랜드가 공존하고, 공원의 녹지 뷰를 보며 디저트와 에스프레소를 즐기기 좋다고 합니다.\n- **세로수길**: 조용한 주택가 골목 사이에 숨겨진 독립 로스터리 카페가 많습니다.\n- **강남역 CGV 뒤 언덕길**: 높은 지대에서 도심을 내려다보는 대형 주택 개조형 카페가 모여 있고, 넓은 테라스와 정원을 갖춘 곳이 많다고 합니다.\n\n**작업이나 미팅용이라면**\n- **역삼동 국기원 주변**: 오피스 밀집 지역답게 테이크아웃 전문점과 미팅용 대형 카페가 함께 있고, 회전율이 빠르며 콜드브루 메뉴가 다양하다고 합니다.\n\n원하시는 분위기(데이트, 작업, 디저트 투어 등)나 대략적인 위치를 알려주시면 더 좁혀서 추천해 드릴게요.",
+      "response_text": "강남에서 목적별로 골라 볼 만한 카페를 정리했습니다. 다만 검색된 글 대부분이 1년  이상 지난 후기라 영업시간이나 운영 여부는 방문 전에 한 번 확인하시는 게 좋습니다.\n\n**데이트·대형 카페**\n- **셀렉티드닉스 강남역점**: 지하 1층부터 루프탑까지 있고 공간마다 다른 분위기를 느낄 수 있다고 합니다. 지하1층과 2층에는 작품이 전시되어 있어 갤러리 같은 느낌이 난다는 평이 많습니다. 디저트가 가득해 데이트하기 좋은 곳으로도 추천받습니다.\n- **프라텔리**: 강남역과 신사역 사이에 위치하며 오후 11시까지 운영하는 대형 카페입니다. 오래 머물기 좋다는 후기가 있습니다.\n- **소나(SONA)**: 가로수길에 있고, 디저트가 예술작품 같다는 평가를 받습니다. 화요일 정기휴무이며 예약이 필요하다고 합니다. 가격대는 좀 있는 편입니다.\n\n**디저트**\n- **썸띵어바웃커피**: 강남역에서 가장 유명한 디저트 카페로 소개되며, 3층짜리 건물 전체가 카페입니다. 주말에는 웨이팅이 있으니 평일 방문을 추천합니다.\n- **쿠라우니**: 도산공원 앞에 있는 영국식 스콘 전문점입니다. 간판이 없어서 주의하라는 팁이 있습니다.\n\n**커피 맛에 집중하고 싶을 때**\n- **아임뮤트 로스터리**: 음악가가 운영하는 카페로, 신사역 주변에 있는 로스터리 매장입니다. 도산대로8길 매장은 에티오피아 싱글오리진 아메리카노가 추천 메뉴이며, 월–금 08:00 – 16:00 영업(토, 일 휴무)입니다.\n- **스탠다드 시스템 커피**: 청담동에 있으며 청담동의 유일한 스페셜티 커피 매장이라는 평가가 있습니다. 선릉로148길 매장은 매일 10:00 – 18:00 영업이고 허니비라떼가 추천 메뉴입니다.\n\n**조용히 머물고 싶을 때**\n- **가배도 신논현점**: 말차 한잔하기 좋은 곳으로, 사람이 많은 카페를 피하고 싶을 때 찾기 좋다는 후기가 있습니다.\n\n**지역별 분위기 참고**\n- 압구정 로데오 패션 거리는 야외 테라스 좌석을 갖춘 브런치 카페가 주를 이룹니다.\n- 세로수길 골목에는 조용한 주택가 사이에 숨은 독립 로스터리 카페가 많습니다.\n\n원하시는 목적(데이트, 작업, 디저트, 커피 맛 등)이나 동네를 알려주시면 더 좁혀서 추천해 드릴게요.",
       "entities": [
-        {
-          "id": "4051ceca-2f86-45f2-ad51-84e427226f7d",
-          "slug": "아임뮤트-로스터리-seoul-gangnam",
-          "name": "아임뮤트 로스터리",
-          "rank": 1,
-          "role": "answer"
-        },
-        {
-          "id": "9022f6c5-33fa-4d4a-8198-928544bf68fe",
-          "slug": "스탠다드-시스템-커피-seoul-gangnam",
-          "name": "스탠다드 시스템 커피",
-          "rank": 2,
-          "role": "answer"
-        },
         {
           "id": "11cab920-ee97-4ca9-8182-badea95e5ecb",
           "slug": "셀렉티드닉스-seoul-gangnam",
           "name": "셀렉티드닉스",
+          "rank": 1,
+          "role": "answer"
+        },
+        {
+          "id": "3e2f04df-30c0-40dd-bb85-55420ac6ddf0",
+          "slug": "프라텔리-seoul-gangnam",
+          "name": "프라텔리",
+          "rank": 2,
+          "role": "answer"
+        },
+        {
+          "id": "94dab3fe-25ce-4125-b496-ad1ddef12691",
+          "slug": "소나-sona-seoul-gangnam",
+          "name": "소나(SONA)",
           "rank": 3,
           "role": "answer"
         },
@@ -112,39 +112,57 @@
           "role": "answer"
         },
         {
-          "id": "5b801312-092a-469a-b408-79485ed71c95",
-          "slug": "소나-seoul-gangnam",
-          "name": "소나",
+          "id": "1e0f68c3-13de-4e5a-945e-d93f83bf4ef0",
+          "slug": "쿠라우니-seoul-gangnam",
+          "name": "쿠라우니",
           "rank": 5,
           "role": "answer"
         },
         {
-          "id": "64d35328-3350-4020-8f90-8e02c67de96d",
-          "slug": "베이커스트-브라운-seoul-gangnam",
-          "name": "베이커스트 브라운",
+          "id": "4051ceca-2f86-45f2-ad51-84e427226f7d",
+          "slug": "아임뮤트-로스터리-seoul-gangnam",
+          "name": "아임뮤트 로스터리",
           "rank": 6,
           "role": "answer"
         },
         {
-          "id": "a2eb9b1b-a5f1-4c6c-be8e-f886d178e9bf",
-          "slug": "플디-도산점-seoul-gangnam",
-          "name": "플디 도산점",
+          "id": "9022f6c5-33fa-4d4a-8198-928544bf68fe",
+          "slug": "스탠다드-시스템-커피-seoul-gangnam",
+          "name": "스탠다드 시스템 커피",
           "rank": 7,
           "role": "answer"
         },
         {
-          "id": "26f2cbfc-a1e0-46f9-b3f1-11ba1002a84d",
-          "slug": "세로수길-seoul-gangnam",
-          "name": "세로수길",
-          "rank": 9,
+          "id": "e0975714-8aac-41cf-a2a1-1093692a5210",
+          "slug": "가배도-신논현-seoul-gangnam",
+          "name": "가배도 신논현",
+          "rank": 8,
           "role": "answer"
         }
       ],
       "citations": [
         {
-          "url": "https://v.daum.net/v/5LasUwvaiB",
-          "domain": "v.daum.net",
-          "title": "강남에서 들리기 좋은 고품질 카페 4",
+          "url": "https://kr.trip.com/moments/detail/gangnam-gu-2016458-133061714/",
+          "domain": "kr.trip.com",
+          "title": "강남역 근처 대형 카페 셀렉티드닉스☕️",
+          "type": "directory"
+        },
+        {
+          "url": "https://kr.trip.com/moments/detail/gangnam-gu-2016458-133670847/",
+          "domain": "kr.trip.com",
+          "title": "강남에서 카페 데이트 하기 좋은곳!",
+          "type": "directory"
+        },
+        {
+          "url": "https://ohou.se/cards/feed?query=%EA%B0%95%EB%82%A8%EC%97%AD%EC%B9%B4%ED%8E%98",
+          "domain": "ohou.se",
+          "title": "강남역카페의 사진 검색결과 45개",
+          "type": "shopping"
+        },
+        {
+          "url": "https://brunch.co.kr/@happyer16/4",
+          "domain": "brunch.co.kr",
+          "title": "강남 디저트 카페 BEST 5곳! 웨이팅 각오하고 가야",
           "type": "portal"
         },
         {
@@ -154,21 +172,9 @@
           "type": "other"
         },
         {
-          "url": "https://kr.trip.com/moments/theme/destination-gangnam-2135611-restaurant-993134/",
-          "domain": "kr.trip.com",
-          "title": "2026년 강남 지역 식당 추천| Trip Moments",
-          "type": "directory"
-        },
-        {
-          "url": "https://kr.trip.com/moments/detail/gangnam-gu-2016458-133061714/",
-          "domain": "kr.trip.com",
-          "title": "강남역 근처 대형 카페 셀렉티드닉스☕️",
-          "type": "directory"
-        },
-        {
-          "url": "https://brunch.co.kr/@happyer16/4",
-          "domain": "brunch.co.kr",
-          "title": "강남 디저트 카페 BEST 5곳! 웨이팅 각오하고 가야",
+          "url": "https://v.daum.net/v/5LasUwvaiB",
+          "domain": "v.daum.net",
+          "title": "강남에서 들리기 좋은 고품질 카페 4",
           "type": "portal"
         },
         {
@@ -182,51 +188,64 @@
     },
     {
       "model_id": "google/gemini-3.5-flash-lite",
-      "measured_at": "2026-12-19T19:20:46.902+00:00",
-      "week_start": "2026-12-20",
+      "measured_at": "2026-12-26T19:21:13.994+00:00",
+      "week_start": "2026-12-27",
       "route": "openrouter",
       "search_location": null,
-      "response_text": "강남역 및 신논현역 인근은 복잡한 도심 속에서도 각자의 매력을 가진 멋진 카페들이 많습니다. 목적과 분위기에 따라 가볼 만한 대표 카페들을 추천해 드립니다.\n\n---\n\n### 1. 감성 & 디저트 맛집 (데이트 추천)\n*   **어퍼앤언더 (UPPER AND UNDER)**\n    *   **특징:** 지하 1층부터 2층까지 넓은 공간을 사용하는 대형 카페로, 외관부터 유럽풍의 예쁜 인테리어로 눈길을 사로잡습니다. 다양한 종류의 맛있는 케이크, 타르트, 구움과자류가 많아 디저트를 좋아하신다면 꼭 방문해 볼 만한 곳입니다.\n*   **썸띵어바웃커피**\n    *   **특징:** 강남역 인근에서 디저트와 아늑한 분위기로 워낙 유명한 카페입니다. 주택을 개조한 듯한 포근한 감성에 맛있는 스콘과 케이크가 가득해 늘 인기가 많은 핫플입니다.\n\n### 2. 대형 카페 & 여유로운 테라스/정원\n*   **알베르 (ALVER)**\n    *   **특징:** 신논현역과 강남역 사이에서 오랫동안 사랑받고 있는 대표적인 대형 카페입니다. 도심 속에 보기 드문 큰 나무들과 테라스 공간이 마련되어 있어 날씨가 좋을 때 자연 친화적인 분위기를 즐기며 대화하기 좋습니다. 건물 전체가 카페라 좌석 여유도 비교적 많은 편입니다.\n*   **셀렉티드닉스 (Selected Nick's)**\n    *   **특징:** 강남역 인근에 위치한 대형 카페로, 지하 1층부터 루프탑까지 공간마다 색다른 컨셉(갤러리 느낌 등)을 가지고 있습니다. 특히 부드러운 티라미수 플래터와 예쁜 포토존이 많아 데이트 코스로 인기가 높습니다.\n\n### 3. 브런치 & 분위기 좋은 곳\n*   **라브리크 서울 (LABRIQUE)**\n    *   **특징:** 뉴트럴 감성의 브런치와 커피, 와인 등을 즐길 수 있는 이국적인 분위기의 카페입니다. 예쁜 마당과 테라스 테이블석이 잘 갖추어져 있어 여유로운 낮 시간이나 브런치를 즐기고 싶을 때 추천합니다.\n\n---\n\n원하시는 분위기(예: 조용한 작업용, 주차 가능, 혹은 특정 디저트 선호 등)가 있다면 더 알맞은 곳으로 골라드릴게요!",
+      "response_text": "서울 강남 지역은 워낙 넓고 카페가 많아서 **어떤 목적(테라스/대형 카페, 디저트 맛집, 감성/인테리어 등)**으로 가느냐에 따라 선택지가 달라집니다. 강남역 및 신논현역 인근에서 방문하기 좋은 대표적인 인기 카페들을 목적별로 정리해 드릴게요.\n\n---\n\n### 1. 탁 트인 테라스와 넓은 공간을 원할 때\n* **알베르 (ALVER)**\n  * **특징:** 신논현역·강남역 인근에서 가장 유명한 대형 카페 중 하나입니다. 커다란 나무가 있는 정원 테라스가 있어 도심 속에서도 자연을 느끼기 좋습니다. 건물 전체가 카페라 좌석이 많고 여유로워 모임 장소로 제격입니다.\n* **라브리크 서울 (LABRIQUE)**\n  * **특징:** 이국적인 유럽풍 외관과 예쁜 마당(테라스)이 인상적인 브런치 겸 카페입니다. 분위기가 아늑하고 예뻐서 데이트 코스나 사진 찍기 좋은 곳으로 인기가 많습니다.\n\n### 2. 맛있는 디저트와 베이커리가 당길 때\n* **어퍼앤언더 (UPPER & UNDER)**\n  * **특징:** 강남역 골목에 위치한 디저트 핫플 대형 카페입니다. 타르트, 케이크, 패스츄리 등 비주얼부터 눈을 사로잡는 다양한 베이커리류를 갖추고 있습니다. 내부 인테리어도 감각적이고 공간이 넓습니다.\n\n### 3. 조용하고 감성적인 분위기 또는 이색적인 공간\n* **카페 정월**\n  * **특징:** 강남 빌딩숲 사이에 숨겨진 주택 개조 카페입니다. 마당과 아기자기한 테라스, 대나무숲 인테리어 덕분에 차분하고 젠(Zen)한 분위기에서 휴식을 취할 수 있습니다. 말차 아인슈페너가 시그니처입니다.\n* **셀프시그니처 / 셀렉티드닉스 (SELECTED NICKS)**\n  * **특징:** 지하 1층부터 루프탑까지 공간마다 전시회나 다른 콘셉트로 꾸며져 있어 구경하는 재미가 있는 갤러리형 대형 카페입니다. 탁 트인 루프탑 시티뷰를 즐기기에도 좋습니다.\n\n---\n\n혹시 **특정 역(강남역, 신논현역, 압구정 등)** 근처를 찾으시거나, **작업(카공)하기 좋은 곳, 주차가 되는 곳** 등 원하는 세부 조건을 말씀해 주시면 더 알맞은 곳으로 추천해 드릴게요!",
       "entities": [
-        {
-          "id": "c78cffef-ce7d-4dd2-a95e-983485d62ee3",
-          "slug": "어퍼앤언더-seoul-gangnam",
-          "name": "어퍼앤언더",
-          "rank": 1,
-          "role": "answer"
-        },
-        {
-          "id": "d439fd3c-5f6d-46bb-9d23-d50fd3cacd36",
-          "slug": "썸띵어바웃커피-seoul-gangnam",
-          "name": "썸띵어바웃커피",
-          "rank": 2,
-          "role": "answer"
-        },
         {
           "id": "b3b24e67-cc8b-48c8-9c90-5486298f045d",
           "slug": "알베르-seoul-gangnam",
           "name": "알베르",
-          "rank": 3,
-          "role": "answer"
-        },
-        {
-          "id": "11cab920-ee97-4ca9-8182-badea95e5ecb",
-          "slug": "셀렉티드닉스-seoul-gangnam",
-          "name": "셀렉티드닉스",
-          "rank": 4,
+          "rank": 1,
           "role": "answer"
         },
         {
           "id": "8ea4225f-ce22-4b86-9aca-1dc4c6a8cee7",
           "slug": "라브리크-서울-seoul-gangnam",
           "name": "라브리크 서울",
+          "rank": 2,
+          "role": "answer"
+        },
+        {
+          "id": "c78cffef-ce7d-4dd2-a95e-983485d62ee3",
+          "slug": "어퍼앤언더-seoul-gangnam",
+          "name": "어퍼앤언더",
+          "rank": 3,
+          "role": "answer"
+        },
+        {
+          "id": "40cddba0-f09c-48f2-aa00-c866b14fb1ff",
+          "slug": "카페-정월-seoul-gangnam",
+          "name": "카페 정월",
+          "rank": 4,
+          "role": "answer"
+        },
+        {
+          "id": "b04a2548-ffcc-4def-8100-cd2e6dbb7a70",
+          "slug": "셀프시그니처-seoul-gangnam",
+          "name": "셀프시그니처",
           "rank": 5,
+          "role": "answer"
+        },
+        {
+          "id": "11cab920-ee97-4ca9-8182-badea95e5ecb",
+          "slug": "셀렉티드닉스-seoul-gangnam",
+          "name": "셀렉티드닉스",
+          "rank": 6,
           "role": "answer"
         }
       ],
       "citations": [
         {
-          "url": "https://kr.trip.com/moments/detail/gangnam-gu-2016458-126841955/",
+          "url": "https://secretseoul.com/outdoor-cafe-in-gangnam/",
+          "domain": "secretseoul.com",
+          "title": "secretseoul.com",
+          "type": "other"
+        },
+        {
+          "url": "https://kr.trip.com/moments/detail/gangnam-gu-2016458-126861639/",
           "domain": "kr.trip.com",
           "title": "trip.com",
           "type": "directory"
@@ -238,25 +257,7 @@
           "type": "other"
         },
         {
-          "url": "https://zzv001.tistory.com/entry/%EA%B0%95%EB%82%A8%EC%97%AD-%EA%B0%90%EC%84%B1%EC%B9%B4%ED%8E%98-%EC%B6%94%EC%B2%9C-BEST-10",
-          "domain": "zzv001.tistory.com",
-          "title": "tistory.com",
-          "type": "portal"
-        },
-        {
-          "url": "https://secretseoul.com/outdoor-cafe-in-gangnam/",
-          "domain": "secretseoul.com",
-          "title": "secretseoul.com",
-          "type": "other"
-        },
-        {
           "url": "https://kr.trip.com/moments/detail/gangnam-gu-2016458-133061714/",
-          "domain": "kr.trip.com",
-          "title": "trip.com",
-          "type": "directory"
-        },
-        {
-          "url": "https://kr.trip.com/moments/detail/gangnam-gu-2016458-133670847/",
           "domain": "kr.trip.com",
           "title": "trip.com",
           "type": "directory"
@@ -266,76 +267,11 @@
     },
     {
       "model_id": "openai/gpt-6-luna",
-      "measured_at": "2026-12-19T19:20:50.577+00:00",
-      "week_start": "2026-12-20",
+      "measured_at": "2026-12-26T19:21:32.249+00:00",
+      "week_start": "2026-12-27",
       "route": "direct",
       "search_location": null,
-      "response_text": "강남역 근처 기준으로 **분위기·디저트·커피 취향별**로 골라봤어요.\n\n- **어퍼앤언더** — 강남역·신논현역 사이. 지하부터 2층까지 공간이 넓고, 말차 디저트나 파이 먹으며 수다 떨기 좋아요. ([diningcode.com](https://www.diningcode.com/profile.php?rid=vlFAQLJc9xGT&utm_source=openai))\n- **정월** — 신논현역 쪽. 교토풍 분위기에서 말차라떼나 말차 아인슈페너가 당길 때 추천해요. ([visitgangnam.net](https://visitgangnam.net/images/guidebooks/gangnam-guide-2026.pdf?utm_source=openai#page=30))\n- **포스톤즈 커피로스터스 삼성본점** — 삼성역·코엑스 근처. 주택 개조 공간에서 커피를 마시며 잠깐 쉬어가기 좋아요. ([diningcode.com](https://www.diningcode.com/profile.php?rid=ONYh23ORdEgw&utm_source=openai))\n- **파치노 에스프레소 바** — 신사·가로수길 쪽. 에스프레소와 시가 휘낭시에 같은 디저트를 즐기고 싶을 때 잘 어울려요. ([diningcode.com](https://www.diningcode.com/profile.php?rid=DXWAQlkm0ng6&utm_source=openai))\n\n**하나만 고르면:** 디저트·넓은 공간은 어퍼앤언더, 커피 자체를 즐기려면 포스톤즈요. 영업시간은 방문 전에 지도에서 확인해 주세요.",
-      "entities": [
-        {
-          "id": "c78cffef-ce7d-4dd2-a95e-983485d62ee3",
-          "slug": "어퍼앤언더-seoul-gangnam",
-          "name": "어퍼앤언더",
-          "rank": 1,
-          "role": "answer"
-        },
-        {
-          "id": "40cddba0-f09c-48f2-aa00-c866b14fb1ff",
-          "slug": "카페-정월-seoul-gangnam",
-          "name": "카페 정월",
-          "rank": 2,
-          "role": "answer"
-        },
-        {
-          "id": "00a4763b-b96d-431a-a401-07c0e0fabe87",
-          "slug": "포스톤즈-커피로스터스-삼성본점-seoul-gangnam",
-          "name": "포스톤즈 커피로스터스 삼성본점",
-          "rank": 3,
-          "role": "answer"
-        },
-        {
-          "id": "5885e6ff-161c-447f-bfb4-473ffcba783c",
-          "slug": "파치노-에스프레소-바-seoul-gangnam",
-          "name": "파치노 에스프레소 바",
-          "rank": 4,
-          "role": "answer"
-        }
-      ],
-      "citations": [
-        {
-          "url": "https://www.diningcode.com/profile.php?rid=vlFAQLJc9xGT",
-          "domain": "diningcode.com",
-          "title": "어퍼앤언더 - 강남역 디저트, 카페 맛집 - 다이닝코드",
-          "type": "directory"
-        },
-        {
-          "url": "https://visitgangnam.net/images/guidebooks/gangnam-guide-2026.pdf#page=30",
-          "domain": "visitgangnam.net",
-          "title": "강남의 디저트·카페·바 추천 페이지",
-          "type": "other"
-        },
-        {
-          "url": "https://www.diningcode.com/profile.php?rid=ONYh23ORdEgw",
-          "domain": "diningcode.com",
-          "title": "포스톤즈 커피로스터스 - 삼성역 커피, 카페 맛집 - 다이닝코드",
-          "type": "directory"
-        },
-        {
-          "url": "https://www.diningcode.com/profile.php?rid=DXWAQlkm0ng6",
-          "domain": "diningcode.com",
-          "title": "파치노 에스프레소 바 - 가로수길 에스프레소바, 에스프레소 맛집 - 다이닝코드",
-          "type": "directory"
-        }
-      ],
-      "status": "ok"
-    },
-    {
-      "model_id": "serpapi/google-ai-overview",
-      "measured_at": "2026-12-19T19:21:33.748+00:00",
-      "week_start": "2026-12-20",
-      "route": "direct",
-      "search_location": null,
-      "response_text": "강남역·신논현역 일대에서는 [강조 표시 시작] 셀렉티드닉스 (Selected Nick's) 강남역점\n\n## 테마별 추천 카페\n\n## 디저트·베이커리 중심\n\n- 셀렉티드닉스 (Selected Nick's) 강남역점\n\n  - 특징: 여러 층과 루프탑을 갖춘 대형 카페로, 티라미수 라인업과 베이커리가 강점입니다.\n\n  - 가격대: 1인 10,000~20,000원대(아메리카노 6,000원대, 티라미수 7,800원~).\n\n  - 운영시간: 평일 08:00~24:00, 주말 11:00~23:30.\n\n- 베이커스트 브라운\n\n  - 특징: 붉은 벽돌 건물 4개 층을 쓰는 베이커리 카페로 소금빵·퀸아망·쿠키류와 커피 조합이 무난합니다.\n\n  - 가격대: 1인 10,000~20,000원대(아메리카노 6,500원, 흑임자 라떼 7,800원).\n\n  - 운영시간: 매일 11:00~23:00.\n\n- 썸띵어바웃커피\n\n  - 특징: 3층 규모의 디저트 카페로 치즈케이크·크림류 음료와 테라스 좌석이 있어 여럿이 모이기 좋습니다.\n\n  - 가격대: 1인 10,000~20,000원대.\n\n  - 운영시간: 월~금·일 11:00~22:30(토요일 표기 확인 필요).\n\n## 늦은 시간·데이트 분위기\n\n- 퍼스트커피랩 강남점\n\n  - 특징: 자정을 넘겨 새벽 1시까지 여는 편이라 늦은 저녁 모임이나 데이트 코스로 쓰기 좋고, 원두 선택과 디저트 폭이 넓습니다.\n\n  - 가격대: 1인 10,000~20,000원대.\n\n  - 운영시간: 매일 11:00~01:00.\n\n- 어퍼앤언더\n\n  - 특징: 크림 라떼와 구움과자·파이류가 돋보이며 감성적인 인테리어와 좌석 구성을 갖췄습니다.\n\n  - 가격대: 1인 10,000~20,000원대.\n\n  - 운영시간: 매일 11:00~22:00.\n\n## 콘셉트·선물 겸용\n\n- 까치화방 카페 강남점\n\n  - 특징: 케이크와 꽃 선물을 함께 볼 수 있어 기념일이나 약속 전후 들르기 좋습니다.\n\n  - 가격대: 1인 10,000~20,000원대(아메리카노 4,800원~).\n\n  - 운영시간: 매일 11:00~22:00.\n\n- 힉스커피(HIGGS COFFEE)\n\n  - 특징: 과학·우주 콘셉트 인테리어에 소금빵과 드립·라떼 메뉴를 곁들일 수 있습니다.\n\n  - 가격대: 1인 10,000원 안팎~.\n\n  - 운영시간: 매일 11:00~22:00.\n\n## 한눈에 비교\n\n카페명 | 평점 (리뷰 수) | 대표 포인트 | 주차 팁\n\n셀렉티드닉스 (Selected Nick's) 강남역점 | 4.9 (1,750) | 대형 층고·루프탑·티라미수 | 매장 주차 안내 확인 권장\n\n베이커스트 브라운 | 4.9 (685) | 4층 베이커리·소금빵·선물세트 | 인근 유료 공영주차장 이용\n\n어퍼앤언더 | 4.9 (1,291) | 크림 라떼·까눌레·파이 | 주차 협소·인근 공영 이용\n\n퍼스트커피랩 강남점 | 4.8 (886) | 심야 운영(01:00)·원두 선택 | 인근 유료 주차장 이용\n\n썸띵어바웃커피 | 4.8 (1,370) | 3층 좌석·케이크·테라스 | 인근 유료 주차장 이용\n\n원하시는 조건을 알려주시면 동선과 좌석 기준에 맞춰 후보를 더 좁혀드릴게요:\n\n- 방문 목적 (데이트, 친구 모임, 노트북 작업·카공, 혼자 휴식)\n\n- 선호 구역 (강남역·신논현역 인근, 역삼·선릉, 압구정·도산)\n\n- 중요 요소 (주차 가능 여부, 늦은 시간 영업, 디저트·차 위주)",
+      "response_text": "강남역부터 가로수길·압구정까지, 분위기별로 골라봤어요.\n\n- **셀렉티드닉스 — 강남역**: 넓은 공간에서 오래 머물거나 전시도 보고 싶을 때. 갤러리 공간과 루프탑이 있는 대형 카페예요. ([korean.visitseoul.net](https://korean.visitseoul.net/gangnam/SelectedNicks/KOPbnh01r?utm_source=openai))\n- **트리오드 — 강남역**: 케이크가 목적이라면 추천! 케이크를 아이스크림처럼 스쿱으로 담아주는 곳이에요. ([korean.visitseoul.net](https://korean.visitseoul.net/hallyu/%EC%97%AD%EC%82%AC%EB%B6%80%ED%84%B0-%EB%AC%B8%ED%99%94%EA%B3%B5%EA%B0%84%EA%B9%8C%EC%A7%80-%EC%95%8C%EC%B0%A8%EA%B2%8C-%EB%8B%B4%EA%B3%A0%EC%9E%88%EB%8A%94-%EA%B0%95%EB%82%A8/40238?utm_source=openai))\n- **마일스톤 커피 — 가로수길**: 커피와 디저트 둘 다 즐기고 싶을 때. 아인슈페너와 애플 크럼블이 대표 메뉴로 소개돼 있어요. ([visitgangnam.net](https://visitgangnam.net/places/milestone-coffee?utm_source=openai))\n- **랄프스 커피 — 가로수길**: 브랜드 감성 있는 공간에서 커피 한잔하고 싶을 때. 가로수길 매장 위치와 영업 정보는 공식 매장 안내에서 확인할 수 있어요. ([ralphlauren.co.kr](https://www.ralphlauren.co.kr/locations/KR/%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C/30528?utm_source=openai))\n- **누데이크 — 압구정·도산공원**: 독특한 비주얼의 디저트와 감각적인 공간을 원한다면. 시그니처 ‘피크 케이크’가 있어요. ([visitgangnam.net](https://visitgangnam.net/places/nudake-haus-dosan-sweetness-between-art-and-gourmet?utm_source=openai))\n\n**하나만 고르자면:** 커피 맛은 마일스톤, 디저트는 트리오드, 공간 구경까지 하고 싶으면 누데이크요. 영업시간은 방문 전에 한 번 확인해 주세요. **강남역 쪽**인지 **압구정·가로수길 쪽**인지 알려주시면 그 근처로 더 추려드릴게요.",
       "entities": [
         {
           "id": "11cab920-ee97-4ca9-8182-badea95e5ecb",
@@ -345,159 +281,236 @@
           "role": "answer"
         },
         {
-          "id": "64d35328-3350-4020-8f90-8e02c67de96d",
-          "slug": "베이커스트-브라운-seoul-gangnam",
-          "name": "베이커스트 브라운",
+          "id": "24bac703-47ac-4535-93db-4046db9de4ad",
+          "slug": "트리오드-강남역-seoul-gangnam",
+          "name": "트리오드 강남역",
           "rank": 2,
           "role": "answer"
         },
         {
-          "id": "d439fd3c-5f6d-46bb-9d23-d50fd3cacd36",
-          "slug": "썸띵어바웃커피-seoul-gangnam",
-          "name": "썸띵어바웃커피",
+          "id": "fc2f0744-c1da-4564-8916-f88c747202e2",
+          "slug": "마일스톤-커피-seoul-gangnam",
+          "name": "마일스톤 커피",
           "rank": 3,
           "role": "answer"
         },
         {
-          "id": "6bc5a618-20ab-4244-b168-bc3e4f5c39c3",
-          "slug": "퍼스트커피랩-seoul-gangnam",
-          "name": "퍼스트커피랩",
+          "id": "1caf462b-73f7-485b-be87-3759840bb1d3",
+          "slug": "랄프스-커피-seoul-gangnam",
+          "name": "랄프스 커피",
           "rank": 4,
           "role": "answer"
         },
         {
-          "id": "c78cffef-ce7d-4dd2-a95e-983485d62ee3",
-          "slug": "어퍼앤언더-seoul-gangnam",
-          "name": "어퍼앤언더",
+          "id": "019165bc-a193-447e-a503-98c2160be02e",
+          "slug": "누데이크-seoul-gangnam",
+          "name": "누데이크",
           "rank": 5,
+          "role": "answer"
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://korean.visitseoul.net/gangnam/SelectedNicks/KOPbnh01r",
+          "domain": "korean.visitseoul.net",
+          "title": "셀렉티드닉스 강남역 갤러리·루프탑 대형 카페 | 서울 공식 관광정보 웹사이트",
+          "type": "other"
+        },
+        {
+          "url": "https://korean.visitseoul.net/hallyu/%EC%97%AD%EC%82%AC%EB%B6%80%ED%84%B0-%EB%AC%B8%ED%99%94%EA%B3%B5%EA%B0%84%EA%B9%8C%EC%A7%80-%EC%95%8C%EC%B0%A8%EA%B2%8C-%EB%8B%B4%EA%B3%A0%EC%9E%88%EB%8A%94-%EA%B0%95%EB%82%A8/40238",
+          "domain": "korean.visitseoul.net",
+          "title": "서울 도심 속 K-Pop 한류관광 | 서울 공식 관광정보 웹사이트",
+          "type": "other"
+        },
+        {
+          "url": "https://visitgangnam.net/places/milestone-coffee",
+          "domain": "visitgangnam.net",
+          "title": "마일스톤 커피 — Visit Gangnam",
+          "type": "other"
+        },
+        {
+          "url": "https://www.ralphlauren.co.kr/locations/KR/%EC%84%9C%EC%9A%B8%ED%8A%B9%EB%B3%84%EC%8B%9C/30528",
+          "domain": "ralphlauren.co.kr",
+          "title": "Ralph's Coffee 가로수길 | 랄프 로렌®KR",
+          "type": "other"
+        },
+        {
+          "url": "https://visitgangnam.net/places/nudake-haus-dosan-sweetness-between-art-and-gourmet",
+          "domain": "visitgangnam.net",
+          "title": "누데이크 하우스 노웨어 도산 작품과 디저트 사이, 달콤한 경계 — Visit Gangnam",
+          "type": "other"
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "model_id": "serpapi/google-ai-overview",
+      "measured_at": "2026-12-26T19:21:24.988+00:00",
+      "week_start": "2026-12-27",
+      "route": "direct",
+      "search_location": null,
+      "response_text": "강남역·신논현 일대에서는 공간이 넓고 늦게까지 여는 알베르 강남, 에이비카페, 셀렉티드닉스 를 우선 추천합니다. 목적에 따라 조용한 대화·데이트에는 까치화방 강남역점, 베이커리 위주라면 베이커스트 브라운가 잘 맞습니다.\n\n## 대형·모임 및 카공\n\n- 알베르 강남: 강남대로102길 34, 매일 10:00~23:00, 아메리카노 6,000원, 건물 전체를 쓰는 구조에 테라스와 반려동물 동반 안내가 있습니다.\n\n- 에이비카페: 강남대로102길 32, 리조트풍 인테리어와 좌석 수가 많은 편이며 층별 운영시간·휴식시간이 다를 수 있습니다.\n\n- 셀렉티드닉스: 테헤란로4길 37, 평일 08:00~24:00·주말 11:00~23:30, 티라미수 계열과 루프탑 좌석이 특징입니다.\n\n## 조용한 대화·데이트\n\n- 까치화방 강남역점: 봉은사로4길 23, 11:00~22:00, 꽃과 베이커리를 함께 다루며 좌석 간격이 비교적 여유롭습니다.\n\n## 베이커리·디저트\n\n- 베이커스트 브라운: 강남대로102길 21, 매일 11:00~23:00, 소금빵과 페이스트리 위주로 운영하며 인기 품목은 일찍 소진될 수 있습니다.\n\n- 소나: 강남대로162길 40 2층, 12:30~22:00(화 휴무), 플레이팅 디저트 중심이라 사전 예약 확인이 권장됩니다.\n\n## 참고 모음\n\n- 네이버 블로그 강남역 카페 모음에서 조용한 데이트 위주 후기를 볼 수 있습니다.\n\n- 티스토리 강남 카페 후기에서 테라로사·스탠다드브레드 등 다른 동선도 비교해 보세요.\n\n원하는 방문 목적(노트북 작업, 조용한 대화, 디저트 위주 등), 인원수, 시간대를 알려주시면 동선과 좌석 여유 기준으로 후보를 더 좁혀드릴게요.",
+      "entities": [
+        {
+          "id": "b3b24e67-cc8b-48c8-9c90-5486298f045d",
+          "slug": "알베르-seoul-gangnam",
+          "name": "알베르",
+          "rank": 1,
+          "role": "answer"
+        },
+        {
+          "id": "9af8b1af-7e6a-4dab-bfe0-0619875f2fd5",
+          "slug": "에이비카페-at-bali-강남역-seoul-gangnam",
+          "name": "에이비카페 At Bali 강남역",
+          "rank": 2,
+          "role": "answer"
+        },
+        {
+          "id": "11cab920-ee97-4ca9-8182-badea95e5ecb",
+          "slug": "셀렉티드닉스-seoul-gangnam",
+          "name": "셀렉티드닉스",
+          "rank": 3,
           "role": "answer"
         },
         {
           "id": "69a552d0-790e-418d-8470-1072fa891f21",
           "slug": "까치화방-카페-강남점-seoul-gangnam",
           "name": "까치화방 카페 강남점",
-          "rank": 6,
-          "role": "answer"
-        },
-        {
-          "id": "fd9985ea-9cee-44a8-a8b1-d6ebcd663e06",
-          "slug": "힉스커피-higgs-coffee-seoul-gangnam",
-          "name": "힉스커피(HIGGS COFFEE)",
-          "rank": 7,
-          "role": "answer"
-        }
-      ],
-      "citations": [],
-      "status": "ok"
-    },
-    {
-      "model_id": "serpapi/naver-ai-mode",
-      "measured_at": "2026-12-19T19:20:55.42+00:00",
-      "week_start": "2026-12-20",
-      "route": "direct",
-      "search_location": null,
-      "response_text": "강남에서 디저트를 즐기려면 신사동 **프론트서울**의 크로플과 케이크, 논현동 **카페 델마르**의 애프터눈 티를 추천해요. 신사동 **파티클리에**에서는 다양한 소금빵을 맛볼 수 있습니다. [1, 2, 3]\n\n### 프론트서울\n- [프론트서울](https://map.naver.com/p/entry/place/1122254586?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)\n\n**딸기가득 머랭 케이크**와 **후르츠 크로플**처럼 과일을 곁들인 디저트가 있어요. 커피는 프론트 크림 라떼와 카페라떼를 고를 수 있습니다. [1]\n\n### 그랜드 머큐어 임피리얼 팰리스 서울 강남 카페 델마르\n- [그랜드 머큐어 임피리얼 팰리스 서울 강남 카페 델마르](https://map.naver.com/p/entry/place/33879607?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)\n\n**겨울 애프터눈 티**와 **크리스마스 애프터눈 티**가 있어 특별한 날 방문하기 좋아요. 네이버 예약으로 이용할 수 있습니다. [2]\n\n### 파티클리에\n- [파티클리에](https://map.naver.com/p/entry/place/1397123488?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)\n\n**소금빵**을 중심으로 고를 수 있어요. 기본 소금빵 외에 명란, 바질 토마토, 쪽파 크림치즈 등 속재료가 다른 메뉴가 있습니다. [3]\n\n### 도레도레 코엑스점\n- [도레도레 코엑스점](https://map.naver.com/p/entry/place/1416629535?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)\n\n**모찌 치즈케이크**를 과일별로 고를 수 있어요. 딸기, 블루베리, 샤인머스캣, 만다린 등이 있고, 케이크를 포장할 수도 있습니다. [4]\n\n### 힉스커피\n- [힉스커피](https://map.naver.com/p/entry/place/1785877248?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)\n\n**코코넛 크림 말차 라떼**와 **버터 스카치 크림 라떼**처럼 크림을 곁들인 음료가 있어요. 커피를 마시지 않는다면 사과당근주스도 고를 수 있습니다. [5]\n\n### 기욤 청담점\n- [기욤 청담점](https://map.naver.com/p/entry/place/13093133?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)\n\n**티라미수와 에끌레르**를 즐길 수 있는 곳이에요. 홀케이크도 판매해 기념일에 케이크를 준비하기 좋습니다. [6]\n\n### 테라로사 포스코센터점\n- [테라로사 포스코센터점](https://map.naver.com/p/entry/place/1542149931?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)\n\n**강릉 크림 라테**와 **나주배유자 캐모마일티**가 있어요. 커피 대신 과일 향이 나는 차를 마시고 싶을 때 고르기 좋습니다. [7]\n\n### 노크 커피바 선릉\n- [노크 커피바 선릉](https://map.naver.com/p/entry/place/2040815061?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)\n\n**핸드드립 커피**를 마시면서 **후르츠산도**를 곁들이기 좋아요. 반려동물 동반이 가능합니다. [8]\n\n### 카페 아란로빈 강남역점\n- [카페 아란로빈 강남역점](https://map.naver.com/p/entry/place/1926287321?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)\n\n**겨울 한정 멜로샷**과 **아란로빈 스페셜 라떼**가 있어요. 에끌레르는 브라운 치즈와 레드빈 중 고를 수 있습니다. [9]\n\n### 카페포모\n- [카페포모](https://map.naver.com/p/entry/place/2031106817?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)\n\n**롤 크레이프 케이크**와 **두바이 쫀득쿠키**를 함께 즐길 수 있어요. 커피는 브루잉 커피를 고를 수 있습니다. [10]\n\n\n\n누구와 함께 가시나요? (혼자, 친구, 연인, 가족) 동행에 따라 분위기가 맞는 곳으로 더 세밀하게 추천해 드릴 수 있어요.\n\n[1] [프론트서울](https://m.place.naver.com/place/1122254586/home?entry=pai)\n[2] [그랜드 머큐어 임피리얼 팰리스 서울 강남 카페 델마르](https://m.place.naver.com/place/33879607/home?entry=pai)\n[3] [파티클리에](https://m.place.naver.com/place/1397123488/home?entry=pai)\n[4] [도레도레 코엑스점](https://m.place.naver.com/place/1416629535/home?entry=pai)\n[5] [힉스커피](https://m.place.naver.com/place/1785877248/home?entry=pai)\n[6] [기욤 청담점](https://m.place.naver.com/place/13093133/home?entry=pai)\n[7] [테라로사 포스코센터점](https://m.place.naver.com/place/1542149931/home?entry=pai)\n[8] [노크 커피바 선릉](https://m.place.naver.com/place/2040815061/home?entry=pai)\n[9] [카페 아란로빈 강남역점](https://m.place.naver.com/place/1926287321/home?entry=pai)\n[10] [카페포모](https://m.place.naver.com/place/2031106817/home?entry=pai)\n\nAI 답변으로 정확하지 않은 정보가 포함될 수 있어요.",
-      "entities": [
-        {
-          "id": "402d60c1-9adb-45e5-a5ac-a559619f8745",
-          "slug": "프론트서울-seoul-gangnam",
-          "name": "프론트서울",
-          "rank": 1,
-          "role": "answer"
-        },
-        {
-          "id": "d47e7892-821b-4bcb-a620-29f120923f41",
-          "slug": "그랜드-머큐어-임피리얼-팰리스-서울-강남-카페-델마르-seoul-gangnam",
-          "name": "그랜드 머큐어 임피리얼 팰리스 서울 강남 카페 델마르",
-          "rank": 2,
-          "role": "answer"
-        },
-        {
-          "id": "871cfc11-8e52-4434-b298-3978dbcf0d3c",
-          "slug": "파티클리에-seoul-gangnam",
-          "name": "파티클리에",
-          "rank": 3,
-          "role": "answer"
-        },
-        {
-          "id": "0834e278-6400-4cf6-8609-30d88d00961d",
-          "slug": "도레도레-코엑스점-seoul-gangnam",
-          "name": "도레도레 코엑스점",
           "rank": 4,
           "role": "answer"
         },
         {
-          "id": "fd9985ea-9cee-44a8-a8b1-d6ebcd663e06",
-          "slug": "힉스커피-higgs-coffee-seoul-gangnam",
-          "name": "힉스커피(HIGGS COFFEE)",
+          "id": "64d35328-3350-4020-8f90-8e02c67de96d",
+          "slug": "베이커스트-브라운-seoul-gangnam",
+          "name": "베이커스트 브라운",
           "rank": 5,
           "role": "answer"
         },
         {
-          "id": "70c0fb44-68e4-4580-97f3-1f67198b7633",
-          "slug": "기욤-청담점-seoul-gangnam",
-          "name": "기욤 청담점",
+          "id": "5b801312-092a-469a-b408-79485ed71c95",
+          "slug": "소나-seoul-gangnam",
+          "name": "소나",
           "rank": 6,
           "role": "answer"
         },
         {
-          "id": "a02a6e2d-d9de-411b-9c92-68253fc7617a",
-          "slug": "테라로사-포스코센터점-seoul-gangnam",
-          "name": "테라로사 포스코센터점",
-          "rank": 7,
-          "role": "answer"
-        },
-        {
-          "id": "ac554d88-1d34-4e27-aee1-eedd8fd6f3f6",
-          "slug": "노크-커피바-선릉-seoul-gangnam",
-          "name": "노크 커피바 선릉",
-          "rank": 8,
-          "role": "answer"
-        },
-        {
-          "id": "d2685658-07fe-4f7b-9f04-da1400685eb3",
-          "slug": "아란로빈-강남역-seoul-gangnam",
-          "name": "아란로빈 강남역",
+          "id": "fad6f24e-dd43-49d6-801c-f4fdcee3ef34",
+          "slug": "테라로사-seoul-gangnam",
+          "name": "테라로사",
           "rank": 9,
           "role": "answer"
         },
         {
-          "id": "366f76f1-de9d-4d9d-a26e-b430eec6aad6",
-          "slug": "카페포모-seoul-gangnam",
-          "name": "카페포모",
+          "id": "35da05fc-6773-4b6b-9529-9ecea9348dfd",
+          "slug": "스탠다드브레드-seoul-gangnam",
+          "name": "스탠다드브레드",
           "rank": 10,
           "role": "answer"
         }
       ],
       "citations": [
         {
-          "url": "https://map.naver.com/p/entry/place/1122254586?entry=pai&placePath=%2Fhome%3Fentry%3Dpai",
-          "domain": "map.naver.com",
-          "title": "프론트서울",
-          "type": "directory"
+          "url": "https://m.blog.naver.com/wtd4765/224043637748",
+          "domain": "m.blog.naver.com",
+          "title": "[강남역 카페 추천] 강남 주민이 아껴놓고 몰래 다닌 조용한 분위기 좋은 카페 모음zip(강남역 소개팅 카페 / 강남역 데이트) : 네이버 블로그",
+          "type": "portal"
         },
         {
-          "url": "https://map.naver.com/p/entry/place/33879607?entry=pai&placePath=%2Fhome%3Fentry%3Dpai",
-          "domain": "map.naver.com",
-          "title": "그랜드 머큐어 임피리얼 팰리스 서울 강남 카페 델마르",
-          "type": "directory"
+          "url": "https://www.instagram.com/p/CrN0b-PBfat/",
+          "domain": "instagram.com",
+          "title": "[분위기부터 좋은 강남역 예쁜카페 10곳 총정리!❤️] 신논현에서 강남역 근처까지 예쁜 카페로 모았어! 달달꼬숩한 디저트에 커피 한잔 마시자구>< @@우리 어디부터 가볼래",
+          "type": "social"
         },
         {
-          "url": "https://map.naver.com/p/entry/place/1397123488?entry=pai&placePath=%2Fhome%3Fentry%3Dpai",
-          "domain": "map.naver.com",
-          "title": "파티클리에",
-          "type": "directory"
+          "url": "https://brunch.co.kr/@happyer16/4",
+          "domain": "brunch.co.kr",
+          "title": "강남 디저트 카페 BEST 5곳! 웨이팅 각오하고 가야",
+          "type": "portal"
         },
         {
-          "url": "https://map.naver.com/p/entry/place/1416629535?entry=pai&placePath=%2Fhome%3Fentry%3Dpai",
-          "domain": "map.naver.com",
-          "title": "도레도레 코엑스점",
-          "type": "directory"
+          "url": "https://www.instagram.com/reel/DREbjEjAeBT/",
+          "domain": "instagram.com",
+          "title": "𐙚 💌 팔로우 후 디엠으로 강남역 보내주시면 ① 베이커스트 브라운",
+          "type": "social"
         },
         {
-          "url": "https://map.naver.com/p/entry/place/1785877248?entry=pai&placePath=%2Fhome%3Fentry%3Dpai",
+          "url": "https://www.instagram.com/reel/DR4UPwNgbPT/",
+          "domain": "instagram.com",
+          "title": "작업하기 좋은 강남역 카페 추천드립니다 강남역 1번 출구로 나와 5분 거리에 있는데 왜 여기 ...",
+          "type": "social"
+        },
+        {
+          "url": "https://traveling-cat.tistory.com/entry/%EB%82%98%EB%A7%8C-%EC%95%8C%EA%B3%A0%EC%8B%B6%EC%9D%80-%EA%B0%95%EB%82%A8-%EC%B9%B4%ED%8E%98-%EC%B6%94%EC%B2%9C-BEST-5-%ED%9B%84%EA%B8%B0",
+          "domain": "traveling-cat.tistory.com",
+          "title": "나만 알고싶은 강남 카페 추천 BEST 5 후기",
+          "type": "portal"
+        }
+      ],
+      "status": "ok"
+    },
+    {
+      "model_id": "serpapi/naver-ai-mode",
+      "measured_at": "2026-12-26T19:21:18.132+00:00",
+      "week_start": "2026-12-27",
+      "route": "direct",
+      "search_location": null,
+      "response_text": "강남에서 차를 마시고 싶다면 역삼동 **한과와락**, 디저트를 즐기고 싶다면 청담동 **기욤 청담점**, 브런치를 원한다면 신사동 **센티넬**을 추천해요. 세 곳 모두 네이버 예약을 지원합니다. [1, 2, 3]\n\n### 한과와락\n- [한과와락](https://map.naver.com/p/entry/place/1245126161?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)\n\n매화꽃 백차, 장미꽃 오미자차, 금목서꽃 우롱차처럼 **꽃을 테마로 한 차**가 있어요. 커피 대신 향긋한 차를 마시고 싶을 때 잘 맞습니다. [1]\n\n### 기욤 청담점\n- [기욤 청담점](https://map.naver.com/p/entry/place/13093133?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)\n\n마카롱과 에끌레르를 파는 곳이에요. **홀케이크**도 있어 기념일 케이크를 찾을 때 살펴볼 만합니다. [2]\n\n### 센티넬\n- [센티넬](https://map.naver.com/p/entry/place/1078137749?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)\n\n파스트라미 샌드위치와 머쉬룸 에그 베네딕트처럼 **식사 메뉴**가 다양해요. 커피 한 잔보다 브런치를 즐기고 싶을 때 잘 맞습니다. [3]\n\n### 그라운드8\n- [그라운드8](https://map.naver.com/p/entry/place/1498100901?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)\n\n생딸기 초코 케이크와 버터바를 파는 곳이에요. **반려동물 동반**이 가능해 반려동물과 함께 들를 카페를 찾을 때 살펴볼 만합니다. [4]\n\n### 소과당 강남본점\n- [소과당 강남본점](https://map.naver.com/p/entry/place/1689410898?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)\n\n**우리쌀로 만든 수플레 팬케이크**가 대표 메뉴예요. 딸기, 복숭아, 초코 등 취향에 맞춰 고를 수 있고, 커스터드 푸딩빙수도 있습니다. [5]\n\n### 구테로이테 본점\n- [구테로이테 본점](https://map.naver.com/p/entry/place/1770967295?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)\n\n**몽블랑 빙수**와 솔트콘버터 슈페너가 있어요. 유아의자가 있고 반려동물 동반도 가능해 아이나 반려동물과 함께 들를 곳을 찾을 때 살펴볼 만합니다. [6]\n\n### 마르케\n- [마르케](https://map.naver.com/p/entry/place/1374995918?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)\n\n**머랭롤과 소금빵**을 함께 즐길 수 있어요. 생레몬케이크도 있어 상큼한 디저트를 좋아한다면 잘 맞습니다. [7]\n\n\n\n누구와 함께 가시나요? (혼자, 친구, 연인, 가족) 동행에 따라 분위기가 맞는 곳으로 더 세밀하게 추천해 드릴 수 있어요.\n\n[1] [한과와락](https://m.place.naver.com/place/1245126161/home?entry=pai)\n[2] [기욤 청담점](https://m.place.naver.com/place/13093133/home?entry=pai)\n[3] [센티넬](https://m.place.naver.com/place/1078137749/home?entry=pai)\n[4] [그라운드8](https://m.place.naver.com/place/1498100901/home?entry=pai)\n[5] [소과당 강남본점](https://m.place.naver.com/place/1689410898/home?entry=pai)\n[6] [구테로이테 본점](https://m.place.naver.com/place/1770967295/home?entry=pai)\n[7] [마르케](https://m.place.naver.com/place/1374995918/home?entry=pai)\n\nAI 답변으로 정확하지 않은 정보가 포함될 수 있어요.",
+      "entities": [
+        {
+          "id": "fbe5f525-51d1-4e51-997a-603b48fbe964",
+          "slug": "한과와락-seoul-gangnam",
+          "name": "한과와락",
+          "rank": 1,
+          "role": "answer"
+        },
+        {
+          "id": "70c0fb44-68e4-4580-97f3-1f67198b7633",
+          "slug": "기욤-청담점-seoul-gangnam",
+          "name": "기욤 청담점",
+          "rank": 2,
+          "role": "answer"
+        },
+        {
+          "id": "2d292935-3530-477f-80d6-1650a1b242d7",
+          "slug": "센티넬-seoul-gangnam",
+          "name": "센티넬",
+          "rank": 3,
+          "role": "answer"
+        },
+        {
+          "id": "a9d41176-96cb-42c3-b135-feeaf915e707",
+          "slug": "그라운드8-seoul-gangnam",
+          "name": "그라운드8",
+          "rank": 4,
+          "role": "answer"
+        },
+        {
+          "id": "9ac62166-47ef-47d4-b448-8c1789ac6a3e",
+          "slug": "소과당-강남본점-seoul-gangnam",
+          "name": "소과당 강남본점",
+          "rank": 5,
+          "role": "answer"
+        },
+        {
+          "id": "ac3d11af-4450-4459-a200-bc0f0af1e1f4",
+          "slug": "구테로이테-본점-seoul-gangnam",
+          "name": "구테로이테 본점",
+          "rank": 6,
+          "role": "answer"
+        },
+        {
+          "id": "f7dd5f0e-5beb-4ffc-8028-cb8b3cfc28df",
+          "slug": "마르케-seoul-gangnam",
+          "name": "마르케",
+          "rank": 7,
+          "role": "answer"
+        }
+      ],
+      "citations": [
+        {
+          "url": "https://map.naver.com/p/entry/place/1245126161?entry=pai&placePath=%2Fhome%3Fentry%3Dpai",
           "domain": "map.naver.com",
-          "title": "힉스커피",
+          "title": "한과와락",
           "type": "directory"
         },
         {
@@ -507,57 +520,39 @@
           "type": "directory"
         },
         {
-          "url": "https://map.naver.com/p/entry/place/1542149931?entry=pai&placePath=%2Fhome%3Fentry%3Dpai",
+          "url": "https://map.naver.com/p/entry/place/1078137749?entry=pai&placePath=%2Fhome%3Fentry%3Dpai",
           "domain": "map.naver.com",
-          "title": "테라로사 포스코센터점",
+          "title": "센티넬",
           "type": "directory"
         },
         {
-          "url": "https://map.naver.com/p/entry/place/2040815061?entry=pai&placePath=%2Fhome%3Fentry%3Dpai",
+          "url": "https://map.naver.com/p/entry/place/1498100901?entry=pai&placePath=%2Fhome%3Fentry%3Dpai",
           "domain": "map.naver.com",
-          "title": "노크 커피바 선릉",
+          "title": "그라운드8",
           "type": "directory"
         },
         {
-          "url": "https://map.naver.com/p/entry/place/1926287321?entry=pai&placePath=%2Fhome%3Fentry%3Dpai",
+          "url": "https://map.naver.com/p/entry/place/1689410898?entry=pai&placePath=%2Fhome%3Fentry%3Dpai",
           "domain": "map.naver.com",
-          "title": "카페 아란로빈 강남역점",
+          "title": "소과당 강남본점",
           "type": "directory"
         },
         {
-          "url": "https://map.naver.com/p/entry/place/2031106817?entry=pai&placePath=%2Fhome%3Fentry%3Dpai",
+          "url": "https://map.naver.com/p/entry/place/1770967295?entry=pai&placePath=%2Fhome%3Fentry%3Dpai",
           "domain": "map.naver.com",
-          "title": "카페포모",
+          "title": "구테로이테 본점",
           "type": "directory"
         },
         {
-          "url": "https://m.place.naver.com/place/1122254586/home?entry=pai",
-          "domain": "m.place.naver.com",
-          "title": "프론트서울",
+          "url": "https://map.naver.com/p/entry/place/1374995918?entry=pai&placePath=%2Fhome%3Fentry%3Dpai",
+          "domain": "map.naver.com",
+          "title": "마르케",
           "type": "directory"
         },
         {
-          "url": "https://m.place.naver.com/place/33879607/home?entry=pai",
+          "url": "https://m.place.naver.com/place/1245126161/home?entry=pai",
           "domain": "m.place.naver.com",
-          "title": "그랜드 머큐어 임피리얼 팰리스 서울 강남 카페 델마르",
-          "type": "directory"
-        },
-        {
-          "url": "https://m.place.naver.com/place/1397123488/home?entry=pai",
-          "domain": "m.place.naver.com",
-          "title": "파티클리에",
-          "type": "directory"
-        },
-        {
-          "url": "https://m.place.naver.com/place/1416629535/home?entry=pai",
-          "domain": "m.place.naver.com",
-          "title": "도레도레 코엑스점",
-          "type": "directory"
-        },
-        {
-          "url": "https://m.place.naver.com/place/1785877248/home?entry=pai",
-          "domain": "m.place.naver.com",
-          "title": "힉스커피",
+          "title": "한과와락",
           "type": "directory"
         },
         {
@@ -567,27 +562,33 @@
           "type": "directory"
         },
         {
-          "url": "https://m.place.naver.com/place/1542149931/home?entry=pai",
+          "url": "https://m.place.naver.com/place/1078137749/home?entry=pai",
           "domain": "m.place.naver.com",
-          "title": "테라로사 포스코센터점",
+          "title": "센티넬",
           "type": "directory"
         },
         {
-          "url": "https://m.place.naver.com/place/2040815061/home?entry=pai",
+          "url": "https://m.place.naver.com/place/1498100901/home?entry=pai",
           "domain": "m.place.naver.com",
-          "title": "노크 커피바 선릉",
+          "title": "그라운드8",
           "type": "directory"
         },
         {
-          "url": "https://m.place.naver.com/place/1926287321/home?entry=pai",
+          "url": "https://m.place.naver.com/place/1689410898/home?entry=pai",
           "domain": "m.place.naver.com",
-          "title": "카페 아란로빈 강남역점",
+          "title": "소과당 강남본점",
           "type": "directory"
         },
         {
-          "url": "https://m.place.naver.com/place/2031106817/home?entry=pai",
+          "url": "https://m.place.naver.com/place/1770967295/home?entry=pai",
           "domain": "m.place.naver.com",
-          "title": "카페포모",
+          "title": "구테로이테 본점",
+          "type": "directory"
+        },
+        {
+          "url": "https://m.place.naver.com/place/1374995918/home?entry=pai",
+          "domain": "m.place.naver.com",
+          "title": "마르케",
           "type": "directory"
         }
       ],
@@ -595,89 +596,89 @@
     },
     {
       "model_id": "serpapi/naver-ai-overview",
-      "measured_at": "2026-12-19T19:20:50.388+00:00",
-      "week_start": "2026-12-20",
+      "measured_at": "2026-12-26T19:21:22.898+00:00",
+      "week_start": "2026-12-27",
       "route": "direct",
       "search_location": null,
-      "response_text": "강남 지역에는 크리스마스 분위기를 즐길 수 있는 대형 카페부터 노트북 작업이 가능한 공간까지 다양한 매력의 카페들이 있습니다.\n\n### 강남 추천 카페 비교[1] [4]\n\n| 카페 이름 | 주요 특징 | 추천 대상 |\n|---|---|---|\n| 어퍼앤언더 | 크리스마스 분위기, 다양한 구움과자 및 케이크 | 분위기 좋은 데이트를 원하는 분 |\n| 카테고릭 | 커피 맛에 집중, 갤러리 같은 인테리어 | 커피 맛을 중요하게 생각하는 분 |\n| 퍼스트커피랩 | 디저트(크루아상, 휘낭시에) 맛집, 좋은 분위기 | 디저트와 분위기를 모두 중시하는 분 |\n| 셀렉티드닉스 | 5개 층 규모, 8층에서 노트북 작업 가능 | 조용히 작업하거나 여유를 즐기고 싶은 분 |\n| 에이비카페 | 24시간 운영, 6개 층의 다양한 컨셉, 반려동물 동반 가능 | 늦은 시간까지 이용하거나 반려동물과 방문할 분 |\n\n### 카페별 주요 정보 요약\n\n*   어퍼앤언더는 강남역과 신논현역 사이에 위치하며, 크리스마스 장식과 함께 까눌레, 티라미수 등 다양한 디저트를 즐길 수 있습니다.[1] [7]\n*   카테고릭은 신세계강남점 11층에 위치하며, 커피 맛에 중점을 두며 아시아 태평양 지역 100대 카페 명단에서 한국 2위를 차지한 곳으로 언급됩니다.[3]\n*   퍼스트커피랩은 강남역 근처에 위치하며, 크루아상과 휘낭시에 등 디저트의 맛과 좋은 분위기로 추천됩니다.[4] [5]\n*   셀렉티드닉스는 강남역에서 도보 약 5분 거리에 있으며, 8층에 노트북 작업이 가능한 공간이 마련되어 있습니다.[8]\n*   에이비카페는 강남역과 신논현역 사이 골목에 위치하며, 24시간 운영하고 6개 층마다 다른 컨셉을 가지고 있어 방문의 재미가 있습니다.[10]",
+      "response_text": "강남 지역에는 분위기, 디저트 종류, 공간 특성에 따라 다양한 매력을 가진 카페들이 있습니다.\n\n### 강남 추천 카페 비교[1] [2]\n\n| 카페 이름 | 주요 특징 | 추천 메뉴/특징 | 분위기 |\n|---|---|---|---|\n| 노크 커피바 | 선릉역 인근, 카이막 전문 | 꾸덕하고 고소한 카이막 | 아늑하고 조용함 |\n| 퍼스트커피랩 | 강남역 근처, 디저트 다양 | 블루베리 크루아상, 휘낭시에 | 분위기가 좋고 친절함 |\n| 알베르 (ALVER) | 대형 카페, 애견 동반 가능 | 시나몬롤, 다양한 베이커리 | 힙하고 감각적이며 층별 콘셉트 다름 |\n| 베이커스트브라운 | 4층 대형 베이커리 카페 | 딸기 크로와상, 고구마크림라떼 | 넓고 좌석 선택지가 다양함 |\n| 카페 레이어프로젝트 | 늦은 밤까지 운영, 감성적 | 수제 밀크티, 커스타드 레이어 식빵 | 모던하고 빈티지하며 감성적임 |\n\n### 카페별 세부 정보\n\n*   노크 커피바는 선릉역 근처에 위치하며, 우유로 만든 튀르키예식 크림인 카이막이 특징인 곳입니다.[1]\n*   퍼스트커피랩은 크루아상과 휘낭시에 등 디저트가 맛있고, 바닥에 파도 미디어아트가 있는 것이 특징입니다.[2] [5]\n*   알베르는 루프탑과 테라스가 있으며, 이동가방을 이용하면 전 층에서 반려동물과 함께 이용 가능한 대형 카페입니다.[4] [8]\n*   베이커스트브라운은 지하부터 3층까지 넓으며, 크루아상, 에그타르트 등 다양한 종류의 빵을 판매합니다.[9]\n*   카페 레이어프로젝트는 1층과 2층의 분위기가 다른 대형 카페로, 늦은 시간까지 운영하며 감성적인 공간을 제공합니다.[10]",
       "entities": [
         {
-          "id": "c78cffef-ce7d-4dd2-a95e-983485d62ee3",
-          "slug": "어퍼앤언더-seoul-gangnam",
-          "name": "어퍼앤언더",
+          "id": "ac554d88-1d34-4e27-aee1-eedd8fd6f3f6",
+          "slug": "노크-커피바-선릉-seoul-gangnam",
+          "name": "노크 커피바 선릉",
           "rank": 1,
-          "role": "answer"
-        },
-        {
-          "id": "800aa762-5c72-4f2b-a99c-107219785607",
-          "slug": "카테고릭-seoul-gangnam",
-          "name": "카테고릭",
-          "rank": 2,
           "role": "answer"
         },
         {
           "id": "6bc5a618-20ab-4244-b168-bc3e4f5c39c3",
           "slug": "퍼스트커피랩-seoul-gangnam",
           "name": "퍼스트커피랩",
+          "rank": 2,
+          "role": "answer"
+        },
+        {
+          "id": "b3b24e67-cc8b-48c8-9c90-5486298f045d",
+          "slug": "알베르-seoul-gangnam",
+          "name": "알베르",
           "rank": 3,
           "role": "answer"
         },
         {
-          "id": "11cab920-ee97-4ca9-8182-badea95e5ecb",
-          "slug": "셀렉티드닉스-seoul-gangnam",
-          "name": "셀렉티드닉스",
+          "id": "64d35328-3350-4020-8f90-8e02c67de96d",
+          "slug": "베이커스트-브라운-seoul-gangnam",
+          "name": "베이커스트 브라운",
           "rank": 4,
           "role": "answer"
         },
         {
-          "id": "9af8b1af-7e6a-4dab-bfe0-0619875f2fd5",
-          "slug": "에이비카페-at-bali-강남역-seoul-gangnam",
-          "name": "에이비카페 At Bali 강남역",
+          "id": "6ce2de4a-5ee7-4691-9aba-11f245b0e01d",
+          "slug": "카페-레이어프로젝트-seoul-gangnam",
+          "name": "카페 레이어프로젝트",
           "rank": 5,
           "role": "answer"
         }
       ],
       "citations": [
         {
-          "url": "https://blog.naver.com/smh700902/224502397231",
+          "url": "https://blog.naver.com/u_echei/224526304921",
           "domain": "blog.naver.com",
-          "title": "[강남역/신논현역] 크리스마스 연말 분위기 가득한 카페 어퍼앤언더 후기 ㅣ내돈내산 디저트 맛집 추천",
-          "type": "portal"
-        },
-        {
-          "url": "https://blog.naver.com/ettomon/224494718238",
-          "domain": "blog.naver.com",
-          "title": "신세계강남 고속버스터미널 카페 추천 - 카테고릭/서울 1등 커피",
+          "title": "강남놀거리 가볼만한곳 선릉역 카페 노크 커피바 카이막",
           "type": "portal"
         },
         {
           "url": "https://blog.naver.com/2geot_jgeot/224523327351",
           "domain": "blog.naver.com",
-          "title": "[강남역] 파도가 일렁이는 공간, 디저트까지 완벽했던 '퍼스트커피랩' 후기",
+          "title": "[강남역] 파도가 일렁이는 공간, 디저트까지 완벽했던 카페 '퍼스트커피랩' 후기",
           "type": "portal"
         },
         {
-          "url": "https://blog.naver.com/dbslghksl/224511623098",
+          "url": "https://blog.naver.com/happyhouse2875/224520800143",
           "domain": "blog.naver.com",
-          "title": "서울 크리스마스 카페 강남 데이트 추천 퍼스트커피랩",
+          "title": "힙한 1층부터 뉴욕 감성 지하자리까지, 강남역 카페 알베르(ALVER) 솔직 후기",
           "type": "portal"
         },
         {
-          "url": "https://blog.naver.com/ehehtha/224510563325",
+          "url": "https://blog.naver.com/hdfirstcafe/224502420371",
           "domain": "blog.naver.com",
-          "title": "[서울 강남] 어퍼앤언더 방문후기 | 진짜 케이크 미쳤어요(P) 제발 먹어줘 다양한 디저트 데이트 코스 추천 3층 규....",
+          "title": "신논현데이트 금요일 퇴근 후 추천 코스, 크로플 한 접시와 파도 미디어아트를 즐기는 강남역카페 퍼스트커피랩 ....",
           "type": "portal"
         },
         {
-          "url": "https://blog.naver.com/yummy_travel/224516851241",
+          "url": "https://blog.naver.com/sjjky27/224527047711",
           "domain": "blog.naver.com",
-          "title": "강남역 카페 셀렉티드닉스 강남 노트북 작업 가능한 강남역 대형카페 초코바나나 티라미수 후기",
+          "title": "[카페/서울 강남역] 알베르 | 전 층 애견동반 가능한 대형 카페",
           "type": "portal"
         },
         {
-          "url": "https://blog.naver.com/penguinlog-/224522125510",
+          "url": "https://blog.naver.com/toyeein22/224526007035",
           "domain": "blog.naver.com",
-          "title": "강남역 24시간 크리스마스 대형카페 에이비카페 반려동물 동반가능 층별 총정리",
+          "title": "〚강남역 베이커리〛베이커스트브라운 / 4층짜리 강남역 대형카페 ˚₊·✩",
+          "type": "portal"
+        },
+        {
+          "url": "https://blog.naver.com/drumming_star/224510815871",
+          "domain": "blog.naver.com",
+          "title": "[강남 카페] 1·2층 반전 매력! 늦은 밤 분위기 좋은 '카페 레이어프로젝트'",
           "type": "portal"
         }
       ],
@@ -685,8 +686,8 @@
     }
   ],
   "cells_4w": {
-    "from_week": "2026-11-29",
-    "to_week": "2026-12-20",
+    "from_week": "2026-12-06",
+    "to_week": "2026-12-27",
     "cells": [
       {
         "entity_id": "00a4763b-b96d-431a-a401-07c0e0fabe87",
@@ -697,15 +698,7 @@
         "cited": null
       },
       {
-        "entity_id": "05fed6c0-3c8a-480e-aa7d-f6492d3eb6ce",
-        "model_id": "anthropic/claude-haiku-5.5",
-        "trials": 4,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "08191091-4a85-4043-9319-f8d46f6346c8",
+        "entity_id": "019165bc-a193-447e-a503-98c2160be02e",
         "model_id": "anthropic/claude-haiku-5.5",
         "trials": 4,
         "mentions": 0,
@@ -741,11 +734,11 @@
         "model_id": "anthropic/claude-haiku-5.5",
         "trials": 4,
         "mentions": 4,
-        "mean_rank": 6.75,
+        "mean_rank": 5,
         "cited": null
       },
       {
-        "entity_id": "1f006a0c-a913-48cd-83d6-6b7ff5db54b4",
+        "entity_id": "1caf462b-73f7-485b-be87-3759840bb1d3",
         "model_id": "anthropic/claude-haiku-5.5",
         "trials": 4,
         "mentions": 0,
@@ -753,7 +746,15 @@
         "cited": null
       },
       {
-        "entity_id": "2490c4d1-751a-4f08-a236-67e954cd253c",
+        "entity_id": "1e0f68c3-13de-4e5a-945e-d93f83bf4ef0",
+        "model_id": "anthropic/claude-haiku-5.5",
+        "trials": 4,
+        "mentions": 1,
+        "mean_rank": 5,
+        "cited": null
+      },
+      {
+        "entity_id": "1f006a0c-a913-48cd-83d6-6b7ff5db54b4",
         "model_id": "anthropic/claude-haiku-5.5",
         "trials": 4,
         "mentions": 0,
@@ -785,14 +786,6 @@
         "cited": null
       },
       {
-        "entity_id": "26d857ea-a462-43db-9848-9a7e5b0860ea",
-        "model_id": "anthropic/claude-haiku-5.5",
-        "trials": 4,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
         "entity_id": "26f2cbfc-a1e0-46f9-b3f1-11ba1002a84d",
         "model_id": "anthropic/claude-haiku-5.5",
         "trials": 4,
@@ -801,7 +794,23 @@
         "cited": null
       },
       {
+        "entity_id": "2d292935-3530-477f-80d6-1650a1b242d7",
+        "model_id": "anthropic/claude-haiku-5.5",
+        "trials": 4,
+        "mentions": 0,
+        "mean_rank": null,
+        "cited": null
+      },
+      {
         "entity_id": "2f170228-b12e-4bdf-b061-15d1d1e48059",
+        "model_id": "anthropic/claude-haiku-5.5",
+        "trials": 4,
+        "mentions": 0,
+        "mean_rank": null,
+        "cited": null
+      },
+      {
+        "entity_id": "35da05fc-6773-4b6b-9529-9ecea9348dfd",
         "model_id": "anthropic/claude-haiku-5.5",
         "trials": 4,
         "mentions": 0,
@@ -825,19 +834,11 @@
         "cited": null
       },
       {
-        "entity_id": "3c563593-6a1b-434c-821c-db075194c384",
-        "model_id": "anthropic/claude-haiku-5.5",
-        "trials": 4,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
         "entity_id": "3e2f04df-30c0-40dd-bb85-55420ac6ddf0",
         "model_id": "anthropic/claude-haiku-5.5",
         "trials": 4,
         "mentions": 2,
-        "mean_rank": 9,
+        "mean_rank": 5.5,
         "cited": null
       },
       {
@@ -853,7 +854,7 @@
         "model_id": "anthropic/claude-haiku-5.5",
         "trials": 4,
         "mentions": 4,
-        "mean_rank": 1.25,
+        "mean_rank": 2.25,
         "cited": null
       },
       {
@@ -884,7 +885,7 @@
         "entity_id": "64d35328-3350-4020-8f90-8e02c67de96d",
         "model_id": "anthropic/claude-haiku-5.5",
         "trials": 4,
-        "mentions": 4,
+        "mentions": 3,
         "mean_rank": 6,
         "cited": null
       },
@@ -892,7 +893,7 @@
         "entity_id": "6688a497-984d-4018-b3f8-3003bf9bee19",
         "model_id": "anthropic/claude-haiku-5.5",
         "trials": 4,
-        "mentions": 2,
+        "mentions": 1,
         "mean_rank": 10,
         "cited": null
       },
@@ -914,6 +915,14 @@
       },
       {
         "entity_id": "6bc5a618-20ab-4244-b168-bc3e4f5c39c3",
+        "model_id": "anthropic/claude-haiku-5.5",
+        "trials": 4,
+        "mentions": 0,
+        "mean_rank": null,
+        "cited": null
+      },
+      {
+        "entity_id": "6ce2de4a-5ee7-4691-9aba-11f245b0e01d",
         "model_id": "anthropic/claude-haiku-5.5",
         "trials": 4,
         "mentions": 0,
@@ -965,15 +974,7 @@
         "model_id": "anthropic/claude-haiku-5.5",
         "trials": 4,
         "mentions": 4,
-        "mean_rank": 1.75,
-        "cited": null
-      },
-      {
-        "entity_id": "921bb73b-f3d0-4179-908d-cbee52752d2e",
-        "model_id": "anthropic/claude-haiku-5.5",
-        "trials": 4,
-        "mentions": 0,
-        "mean_rank": null,
+        "mean_rank": 3.25,
         "cited": null
       },
       {
@@ -981,7 +982,7 @@
         "model_id": "anthropic/claude-haiku-5.5",
         "trials": 4,
         "mentions": 1,
-        "mean_rank": 5,
+        "mean_rank": 3,
         "cited": null
       },
       {
@@ -1020,7 +1021,7 @@
         "entity_id": "a2eb9b1b-a5f1-4c6c-be8e-f886d178e9bf",
         "model_id": "anthropic/claude-haiku-5.5",
         "trials": 4,
-        "mentions": 4,
+        "mentions": 3,
         "mean_rank": 7,
         "cited": null
       },
@@ -1052,8 +1053,16 @@
         "entity_id": "ac24e2f4-be28-4ffd-a57b-1cbe5fe6d622",
         "model_id": "anthropic/claude-haiku-5.5",
         "trials": 4,
-        "mentions": 2,
+        "mentions": 1,
         "mean_rank": 3,
+        "cited": null
+      },
+      {
+        "entity_id": "ac3d11af-4450-4459-a200-bc0f0af1e1f4",
+        "model_id": "anthropic/claude-haiku-5.5",
+        "trials": 4,
+        "mentions": 0,
+        "mean_rank": null,
         "cited": null
       },
       {
@@ -1066,6 +1075,14 @@
       },
       {
         "entity_id": "ad75002d-b3ec-424a-b3b3-1caa0eb9cd56",
+        "model_id": "anthropic/claude-haiku-5.5",
+        "trials": 4,
+        "mentions": 0,
+        "mean_rank": null,
+        "cited": null
+      },
+      {
+        "entity_id": "b04a2548-ffcc-4def-8100-cd2e6dbb7a70",
         "model_id": "anthropic/claude-haiku-5.5",
         "trials": 4,
         "mentions": 0,
@@ -1140,8 +1157,8 @@
         "entity_id": "d6cbc74b-64f1-4e05-ada9-e007391b6892",
         "model_id": "anthropic/claude-haiku-5.5",
         "trials": 4,
-        "mentions": 2,
-        "mean_rank": 7.5,
+        "mentions": 1,
+        "mean_rank": 3,
         "cited": null
       },
       {
@@ -1157,19 +1174,11 @@
         "model_id": "anthropic/claude-haiku-5.5",
         "trials": 4,
         "mentions": 3,
-        "mean_rank": 11.33,
+        "mean_rank": 10.33,
         "cited": null
       },
       {
         "entity_id": "e3aa1dcc-6ba9-4630-93eb-1944bb92099f",
-        "model_id": "anthropic/claude-haiku-5.5",
-        "trials": 4,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "e4e4a828-c769-47b5-9d39-ea6623d03591",
         "model_id": "anthropic/claude-haiku-5.5",
         "trials": 4,
         "mentions": 0,
@@ -1193,7 +1202,7 @@
         "cited": null
       },
       {
-        "entity_id": "f83369b6-7dcc-438d-92f2-808a116f08a4",
+        "entity_id": "f7dd5f0e-5beb-4ffc-8028-cb8b3cfc28df",
         "model_id": "anthropic/claude-haiku-5.5",
         "trials": 4,
         "mentions": 0,
@@ -1217,7 +1226,7 @@
         "cited": null
       },
       {
-        "entity_id": "fd9985ea-9cee-44a8-a8b1-d6ebcd663e06",
+        "entity_id": "fc2f0744-c1da-4564-8916-f88c747202e2",
         "model_id": "anthropic/claude-haiku-5.5",
         "trials": 4,
         "mentions": 0,
@@ -1225,7 +1234,7 @@
         "cited": null
       },
       {
-        "entity_id": "ff3790ee-3029-4260-a93c-4f5cb570b541",
+        "entity_id": "fd9985ea-9cee-44a8-a8b1-d6ebcd663e06",
         "model_id": "anthropic/claude-haiku-5.5",
         "trials": 4,
         "mentions": 0,
@@ -1241,15 +1250,7 @@
         "cited": null
       },
       {
-        "entity_id": "05fed6c0-3c8a-480e-aa7d-f6492d3eb6ce",
-        "model_id": "google/gemini-3.5-flash-lite",
-        "trials": 4,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "08191091-4a85-4043-9319-f8d46f6346c8",
+        "entity_id": "019165bc-a193-447e-a503-98c2160be02e",
         "model_id": "google/gemini-3.5-flash-lite",
         "trials": 4,
         "mentions": 0,
@@ -1284,12 +1285,12 @@
         "entity_id": "11cab920-ee97-4ca9-8182-badea95e5ecb",
         "model_id": "google/gemini-3.5-flash-lite",
         "trials": 4,
-        "mentions": 1,
-        "mean_rank": 4,
+        "mentions": 2,
+        "mean_rank": 5,
         "cited": null
       },
       {
-        "entity_id": "1f006a0c-a913-48cd-83d6-6b7ff5db54b4",
+        "entity_id": "1caf462b-73f7-485b-be87-3759840bb1d3",
         "model_id": "google/gemini-3.5-flash-lite",
         "trials": 4,
         "mentions": 0,
@@ -1297,7 +1298,15 @@
         "cited": null
       },
       {
-        "entity_id": "2490c4d1-751a-4f08-a236-67e954cd253c",
+        "entity_id": "1e0f68c3-13de-4e5a-945e-d93f83bf4ef0",
+        "model_id": "google/gemini-3.5-flash-lite",
+        "trials": 4,
+        "mentions": 0,
+        "mean_rank": null,
+        "cited": null
+      },
+      {
+        "entity_id": "1f006a0c-a913-48cd-83d6-6b7ff5db54b4",
         "model_id": "google/gemini-3.5-flash-lite",
         "trials": 4,
         "mentions": 0,
@@ -1329,14 +1338,6 @@
         "cited": null
       },
       {
-        "entity_id": "26d857ea-a462-43db-9848-9a7e5b0860ea",
-        "model_id": "google/gemini-3.5-flash-lite",
-        "trials": 4,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
         "entity_id": "26f2cbfc-a1e0-46f9-b3f1-11ba1002a84d",
         "model_id": "google/gemini-3.5-flash-lite",
         "trials": 4,
@@ -1345,7 +1346,23 @@
         "cited": null
       },
       {
+        "entity_id": "2d292935-3530-477f-80d6-1650a1b242d7",
+        "model_id": "google/gemini-3.5-flash-lite",
+        "trials": 4,
+        "mentions": 0,
+        "mean_rank": null,
+        "cited": null
+      },
+      {
         "entity_id": "2f170228-b12e-4bdf-b061-15d1d1e48059",
+        "model_id": "google/gemini-3.5-flash-lite",
+        "trials": 4,
+        "mentions": 0,
+        "mean_rank": null,
+        "cited": null
+      },
+      {
+        "entity_id": "35da05fc-6773-4b6b-9529-9ecea9348dfd",
         "model_id": "google/gemini-3.5-flash-lite",
         "trials": 4,
         "mentions": 0,
@@ -1362,14 +1379,6 @@
       },
       {
         "entity_id": "3c254cce-2913-4d70-a72e-4baf6dfddf0f",
-        "model_id": "google/gemini-3.5-flash-lite",
-        "trials": 4,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "3c563593-6a1b-434c-821c-db075194c384",
         "model_id": "google/gemini-3.5-flash-lite",
         "trials": 4,
         "mentions": 0,
@@ -1404,8 +1413,8 @@
         "entity_id": "40cddba0-f09c-48f2-aa00-c866b14fb1ff",
         "model_id": "google/gemini-3.5-flash-lite",
         "trials": 4,
-        "mentions": 2,
-        "mean_rank": 2.5,
+        "mentions": 3,
+        "mean_rank": 3,
         "cited": null
       },
       {
@@ -1465,6 +1474,14 @@
         "cited": null
       },
       {
+        "entity_id": "6ce2de4a-5ee7-4691-9aba-11f245b0e01d",
+        "model_id": "google/gemini-3.5-flash-lite",
+        "trials": 4,
+        "mentions": 0,
+        "mean_rank": null,
+        "cited": null
+      },
+      {
         "entity_id": "70c0fb44-68e4-4580-97f3-1f67198b7633",
         "model_id": "google/gemini-3.5-flash-lite",
         "trials": 4,
@@ -1492,8 +1509,8 @@
         "entity_id": "8ea4225f-ce22-4b86-9aca-1dc4c6a8cee7",
         "model_id": "google/gemini-3.5-flash-lite",
         "trials": 4,
-        "mentions": 1,
-        "mean_rank": 5,
+        "mentions": 2,
+        "mean_rank": 3.5,
         "cited": null
       },
       {
@@ -1506,14 +1523,6 @@
       },
       {
         "entity_id": "9022f6c5-33fa-4d4a-8198-928544bf68fe",
-        "model_id": "google/gemini-3.5-flash-lite",
-        "trials": 4,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "921bb73b-f3d0-4179-908d-cbee52752d2e",
         "model_id": "google/gemini-3.5-flash-lite",
         "trials": 4,
         "mentions": 0,
@@ -1540,8 +1549,8 @@
         "entity_id": "9af8b1af-7e6a-4dab-bfe0-0619875f2fd5",
         "model_id": "google/gemini-3.5-flash-lite",
         "trials": 4,
-        "mentions": 2,
-        "mean_rank": 2.5,
+        "mentions": 1,
+        "mean_rank": 3,
         "cited": null
       },
       {
@@ -1601,6 +1610,14 @@
         "cited": null
       },
       {
+        "entity_id": "ac3d11af-4450-4459-a200-bc0f0af1e1f4",
+        "model_id": "google/gemini-3.5-flash-lite",
+        "trials": 4,
+        "mentions": 0,
+        "mean_rank": null,
+        "cited": null
+      },
+      {
         "entity_id": "ac554d88-1d34-4e27-aee1-eedd8fd6f3f6",
         "model_id": "google/gemini-3.5-flash-lite",
         "trials": 4,
@@ -1614,6 +1631,14 @@
         "trials": 4,
         "mentions": 0,
         "mean_rank": null,
+        "cited": null
+      },
+      {
+        "entity_id": "b04a2548-ffcc-4def-8100-cd2e6dbb7a70",
+        "model_id": "google/gemini-3.5-flash-lite",
+        "trials": 4,
+        "mentions": 1,
+        "mean_rank": 5,
         "cited": null
       },
       {
@@ -1668,7 +1693,7 @@
         "entity_id": "d439fd3c-5f6d-46bb-9d23-d50fd3cacd36",
         "model_id": "google/gemini-3.5-flash-lite",
         "trials": 4,
-        "mentions": 3,
+        "mentions": 2,
         "mean_rank": 4,
         "cited": null
       },
@@ -1713,14 +1738,6 @@
         "cited": null
       },
       {
-        "entity_id": "e4e4a828-c769-47b5-9d39-ea6623d03591",
-        "model_id": "google/gemini-3.5-flash-lite",
-        "trials": 4,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
         "entity_id": "ec2d60da-5ca4-4169-bb7a-864f8e916ffb",
         "model_id": "google/gemini-3.5-flash-lite",
         "trials": 4,
@@ -1737,7 +1754,7 @@
         "cited": null
       },
       {
-        "entity_id": "f83369b6-7dcc-438d-92f2-808a116f08a4",
+        "entity_id": "f7dd5f0e-5beb-4ffc-8028-cb8b3cfc28df",
         "model_id": "google/gemini-3.5-flash-lite",
         "trials": 4,
         "mentions": 0,
@@ -1756,12 +1773,12 @@
         "entity_id": "fbe5f525-51d1-4e51-997a-603b48fbe964",
         "model_id": "google/gemini-3.5-flash-lite",
         "trials": 4,
-        "mentions": 1,
-        "mean_rank": 5,
+        "mentions": 0,
+        "mean_rank": null,
         "cited": null
       },
       {
-        "entity_id": "fd9985ea-9cee-44a8-a8b1-d6ebcd663e06",
+        "entity_id": "fc2f0744-c1da-4564-8916-f88c747202e2",
         "model_id": "google/gemini-3.5-flash-lite",
         "trials": 4,
         "mentions": 0,
@@ -1769,7 +1786,7 @@
         "cited": null
       },
       {
-        "entity_id": "ff3790ee-3029-4260-a93c-4f5cb570b541",
+        "entity_id": "fd9985ea-9cee-44a8-a8b1-d6ebcd663e06",
         "model_id": "google/gemini-3.5-flash-lite",
         "trials": 4,
         "mentions": 0,
@@ -1785,19 +1802,11 @@
         "cited": null
       },
       {
-        "entity_id": "05fed6c0-3c8a-480e-aa7d-f6492d3eb6ce",
+        "entity_id": "019165bc-a193-447e-a503-98c2160be02e",
         "model_id": "openai/gpt-6-luna",
         "trials": 4,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "08191091-4a85-4043-9319-f8d46f6346c8",
-        "model_id": "openai/gpt-6-luna",
-        "trials": 4,
-        "mentions": 0,
-        "mean_rank": null,
+        "mentions": 1,
+        "mean_rank": 5,
         "cited": null
       },
       {
@@ -1828,6 +1837,22 @@
         "entity_id": "11cab920-ee97-4ca9-8182-badea95e5ecb",
         "model_id": "openai/gpt-6-luna",
         "trials": 4,
+        "mentions": 1,
+        "mean_rank": 1,
+        "cited": null
+      },
+      {
+        "entity_id": "1caf462b-73f7-485b-be87-3759840bb1d3",
+        "model_id": "openai/gpt-6-luna",
+        "trials": 4,
+        "mentions": 1,
+        "mean_rank": 4,
+        "cited": null
+      },
+      {
+        "entity_id": "1e0f68c3-13de-4e5a-945e-d93f83bf4ef0",
+        "model_id": "openai/gpt-6-luna",
+        "trials": 4,
         "mentions": 0,
         "mean_rank": null,
         "cited": null
@@ -1838,14 +1863,6 @@
         "trials": 4,
         "mentions": 1,
         "mean_rank": 3,
-        "cited": null
-      },
-      {
-        "entity_id": "2490c4d1-751a-4f08-a236-67e954cd253c",
-        "model_id": "openai/gpt-6-luna",
-        "trials": 4,
-        "mentions": 0,
-        "mean_rank": null,
         "cited": null
       },
       {
@@ -1860,8 +1877,8 @@
         "entity_id": "24bac703-47ac-4535-93db-4046db9de4ad",
         "model_id": "openai/gpt-6-luna",
         "trials": 4,
-        "mentions": 1,
-        "mean_rank": 3,
+        "mentions": 2,
+        "mean_rank": 2.5,
         "cited": null
       },
       {
@@ -1873,14 +1890,6 @@
         "cited": null
       },
       {
-        "entity_id": "26d857ea-a462-43db-9848-9a7e5b0860ea",
-        "model_id": "openai/gpt-6-luna",
-        "trials": 4,
-        "mentions": 1,
-        "mean_rank": 2,
-        "cited": null
-      },
-      {
         "entity_id": "26f2cbfc-a1e0-46f9-b3f1-11ba1002a84d",
         "model_id": "openai/gpt-6-luna",
         "trials": 4,
@@ -1889,7 +1898,23 @@
         "cited": null
       },
       {
+        "entity_id": "2d292935-3530-477f-80d6-1650a1b242d7",
+        "model_id": "openai/gpt-6-luna",
+        "trials": 4,
+        "mentions": 0,
+        "mean_rank": null,
+        "cited": null
+      },
+      {
         "entity_id": "2f170228-b12e-4bdf-b061-15d1d1e48059",
+        "model_id": "openai/gpt-6-luna",
+        "trials": 4,
+        "mentions": 0,
+        "mean_rank": null,
+        "cited": null
+      },
+      {
+        "entity_id": "35da05fc-6773-4b6b-9529-9ecea9348dfd",
         "model_id": "openai/gpt-6-luna",
         "trials": 4,
         "mentions": 0,
@@ -1906,14 +1931,6 @@
       },
       {
         "entity_id": "3c254cce-2913-4d70-a72e-4baf6dfddf0f",
-        "model_id": "openai/gpt-6-luna",
-        "trials": 4,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "3c563593-6a1b-434c-821c-db075194c384",
         "model_id": "openai/gpt-6-luna",
         "trials": 4,
         "mentions": 0,
@@ -2009,6 +2026,14 @@
         "cited": null
       },
       {
+        "entity_id": "6ce2de4a-5ee7-4691-9aba-11f245b0e01d",
+        "model_id": "openai/gpt-6-luna",
+        "trials": 4,
+        "mentions": 0,
+        "mean_rank": null,
+        "cited": null
+      },
+      {
         "entity_id": "70c0fb44-68e4-4580-97f3-1f67198b7633",
         "model_id": "openai/gpt-6-luna",
         "trials": 4,
@@ -2054,14 +2079,6 @@
         "trials": 4,
         "mentions": 0,
         "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "921bb73b-f3d0-4179-908d-cbee52752d2e",
-        "model_id": "openai/gpt-6-luna",
-        "trials": 4,
-        "mentions": 1,
-        "mean_rank": 4,
         "cited": null
       },
       {
@@ -2116,8 +2133,8 @@
         "entity_id": "a3af1ad0-2c96-4953-8ab6-f3a3deadbaed",
         "model_id": "openai/gpt-6-luna",
         "trials": 4,
-        "mentions": 1,
-        "mean_rank": 1,
+        "mentions": 0,
+        "mean_rank": null,
         "cited": null
       },
       {
@@ -2145,6 +2162,14 @@
         "cited": null
       },
       {
+        "entity_id": "ac3d11af-4450-4459-a200-bc0f0af1e1f4",
+        "model_id": "openai/gpt-6-luna",
+        "trials": 4,
+        "mentions": 0,
+        "mean_rank": null,
+        "cited": null
+      },
+      {
         "entity_id": "ac554d88-1d34-4e27-aee1-eedd8fd6f3f6",
         "model_id": "openai/gpt-6-luna",
         "trials": 4,
@@ -2154,6 +2179,14 @@
       },
       {
         "entity_id": "ad75002d-b3ec-424a-b3b3-1caa0eb9cd56",
+        "model_id": "openai/gpt-6-luna",
+        "trials": 4,
+        "mentions": 0,
+        "mean_rank": null,
+        "cited": null
+      },
+      {
+        "entity_id": "b04a2548-ffcc-4def-8100-cd2e6dbb7a70",
         "model_id": "openai/gpt-6-luna",
         "trials": 4,
         "mentions": 0,
@@ -2244,1166 +2277,70 @@
         "entity_id": "e0975714-8aac-41cf-a2a1-1093692a5210",
         "model_id": "openai/gpt-6-luna",
         "trials": 4,
-        "mentions": 2,
-        "mean_rank": 2.5,
-        "cited": null
-      },
-      {
-        "entity_id": "e3aa1dcc-6ba9-4630-93eb-1944bb92099f",
-        "model_id": "openai/gpt-6-luna",
-        "trials": 4,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "e4e4a828-c769-47b5-9d39-ea6623d03591",
-        "model_id": "openai/gpt-6-luna",
-        "trials": 4,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "ec2d60da-5ca4-4169-bb7a-864f8e916ffb",
-        "model_id": "openai/gpt-6-luna",
-        "trials": 4,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "f5d0fba9-0528-481b-8b87-e7f5333a3f5f",
-        "model_id": "openai/gpt-6-luna",
-        "trials": 4,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "f83369b6-7dcc-438d-92f2-808a116f08a4",
-        "model_id": "openai/gpt-6-luna",
-        "trials": 4,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "fad6f24e-dd43-49d6-801c-f4fdcee3ef34",
-        "model_id": "openai/gpt-6-luna",
-        "trials": 4,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "fbe5f525-51d1-4e51-997a-603b48fbe964",
-        "model_id": "openai/gpt-6-luna",
-        "trials": 4,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "fd9985ea-9cee-44a8-a8b1-d6ebcd663e06",
-        "model_id": "openai/gpt-6-luna",
-        "trials": 4,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "ff3790ee-3029-4260-a93c-4f5cb570b541",
-        "model_id": "openai/gpt-6-luna",
-        "trials": 4,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "00a4763b-b96d-431a-a401-07c0e0fabe87",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "05fed6c0-3c8a-480e-aa7d-f6492d3eb6ce",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
         "mentions": 1,
         "mean_rank": 2,
         "cited": null
       },
       {
-        "entity_id": "08191091-4a85-4043-9319-f8d46f6346c8",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "0834e278-6400-4cf6-8609-30d88d00961d",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "0ad51eb7-1198-4db6-b9e9-a2ec69edbc4a",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "116f9a53-44a5-4d1d-b185-e893c3af6893",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "11cab920-ee97-4ca9-8182-badea95e5ecb",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "1f006a0c-a913-48cd-83d6-6b7ff5db54b4",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "2490c4d1-751a-4f08-a236-67e954cd253c",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 1,
-        "mean_rank": 4,
-        "cited": null
-      },
-      {
-        "entity_id": "24a78e96-01bb-4959-b18b-615b358c9620",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "24bac703-47ac-4535-93db-4046db9de4ad",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "24d5dd7e-45b0-4507-b3e4-451fbfdc5959",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "26d857ea-a462-43db-9848-9a7e5b0860ea",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "26f2cbfc-a1e0-46f9-b3f1-11ba1002a84d",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "2f170228-b12e-4bdf-b061-15d1d1e48059",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "366f76f1-de9d-4d9d-a26e-b430eec6aad6",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "3c254cce-2913-4d70-a72e-4baf6dfddf0f",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "3c563593-6a1b-434c-821c-db075194c384",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 1,
-        "mean_rank": 1,
-        "cited": null
-      },
-      {
-        "entity_id": "3e2f04df-30c0-40dd-bb85-55420ac6ddf0",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "402d60c1-9adb-45e5-a5ac-a559619f8745",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "4051ceca-2f86-45f2-ad51-84e427226f7d",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "40cddba0-f09c-48f2-aa00-c866b14fb1ff",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "5885e6ff-161c-447f-bfb4-473ffcba783c",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "5b801312-092a-469a-b408-79485ed71c95",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "64d35328-3350-4020-8f90-8e02c67de96d",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "6688a497-984d-4018-b3f8-3003bf9bee19",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "679588f4-3c2d-4db7-b2e1-5c3e088cfffb",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "69a552d0-790e-418d-8470-1072fa891f21",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "6bc5a618-20ab-4244-b168-bc3e4f5c39c3",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "70c0fb44-68e4-4580-97f3-1f67198b7633",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "800aa762-5c72-4f2b-a99c-107219785607",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "871cfc11-8e52-4434-b298-3978dbcf0d3c",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "8ea4225f-ce22-4b86-9aca-1dc4c6a8cee7",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "8fb36120-001d-46f4-89d5-1dbc298e7a7b",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "9022f6c5-33fa-4d4a-8198-928544bf68fe",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "921bb73b-f3d0-4179-908d-cbee52752d2e",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "94dab3fe-25ce-4125-b496-ad1ddef12691",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "9ac62166-47ef-47d4-b448-8c1789ac6a3e",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "9af8b1af-7e6a-4dab-bfe0-0619875f2fd5",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "9fcc32e6-5cd3-4bd6-9c41-6cbcfc7f1fea",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "a02a6e2d-d9de-411b-9c92-68253fc7617a",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "a2eb9b1b-a5f1-4c6c-be8e-f886d178e9bf",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "a3af1ad0-2c96-4953-8ab6-f3a3deadbaed",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "a54b8615-1161-4d35-b441-b55e8f02b2a2",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "a9d41176-96cb-42c3-b135-feeaf915e707",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "ac24e2f4-be28-4ffd-a57b-1cbe5fe6d622",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "ac554d88-1d34-4e27-aee1-eedd8fd6f3f6",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "ad75002d-b3ec-424a-b3b3-1caa0eb9cd56",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 1,
-        "mean_rank": 3,
-        "cited": null
-      },
-      {
-        "entity_id": "b3b24e67-cc8b-48c8-9c90-5486298f045d",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 1,
-        "mean_rank": 5,
-        "cited": null
-      },
-      {
-        "entity_id": "b8872e49-07b7-4580-8eec-f2a3efe1ad1c",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "c5b9707d-e93c-42f1-9f90-7d90ac825e24",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "c78cffef-ce7d-4dd2-a95e-983485d62ee3",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "cd200f2b-64f4-4dc8-9f74-e12fa091b6e9",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "d2685658-07fe-4f7b-9f04-da1400685eb3",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "d439fd3c-5f6d-46bb-9d23-d50fd3cacd36",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "d47e7892-821b-4bcb-a620-29f120923f41",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "d6cbc74b-64f1-4e05-ada9-e007391b6892",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "d8e27928-666e-4b9d-b05e-c161140417ca",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "e0975714-8aac-41cf-a2a1-1093692a5210",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
         "entity_id": "e3aa1dcc-6ba9-4630-93eb-1944bb92099f",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "e4e4a828-c769-47b5-9d39-ea6623d03591",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
+        "model_id": "openai/gpt-6-luna",
+        "trials": 4,
         "mentions": 0,
         "mean_rank": null,
         "cited": null
       },
       {
         "entity_id": "ec2d60da-5ca4-4169-bb7a-864f8e916ffb",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
+        "model_id": "openai/gpt-6-luna",
+        "trials": 4,
         "mentions": 0,
         "mean_rank": null,
         "cited": null
       },
       {
         "entity_id": "f5d0fba9-0528-481b-8b87-e7f5333a3f5f",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
+        "model_id": "openai/gpt-6-luna",
+        "trials": 4,
         "mentions": 0,
         "mean_rank": null,
         "cited": null
       },
       {
-        "entity_id": "f83369b6-7dcc-438d-92f2-808a116f08a4",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
+        "entity_id": "f7dd5f0e-5beb-4ffc-8028-cb8b3cfc28df",
+        "model_id": "openai/gpt-6-luna",
+        "trials": 4,
         "mentions": 0,
         "mean_rank": null,
         "cited": null
       },
       {
         "entity_id": "fad6f24e-dd43-49d6-801c-f4fdcee3ef34",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
+        "model_id": "openai/gpt-6-luna",
+        "trials": 4,
         "mentions": 0,
         "mean_rank": null,
         "cited": null
       },
       {
         "entity_id": "fbe5f525-51d1-4e51-997a-603b48fbe964",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
+        "model_id": "openai/gpt-6-luna",
+        "trials": 4,
         "mentions": 0,
         "mean_rank": null,
         "cited": null
       },
       {
-        "entity_id": "fd9985ea-9cee-44a8-a8b1-d6ebcd663e06",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "ff3790ee-3029-4260-a93c-4f5cb570b541",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "00a4763b-b96d-431a-a401-07c0e0fabe87",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "05fed6c0-3c8a-480e-aa7d-f6492d3eb6ce",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "08191091-4a85-4043-9319-f8d46f6346c8",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 1,
-        "mean_rank": 7,
-        "cited": null
-      },
-      {
-        "entity_id": "0834e278-6400-4cf6-8609-30d88d00961d",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "0ad51eb7-1198-4db6-b9e9-a2ec69edbc4a",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "116f9a53-44a5-4d1d-b185-e893c3af6893",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "11cab920-ee97-4ca9-8182-badea95e5ecb",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 1,
-        "mean_rank": 1,
-        "cited": null
-      },
-      {
-        "entity_id": "1f006a0c-a913-48cd-83d6-6b7ff5db54b4",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "2490c4d1-751a-4f08-a236-67e954cd253c",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "24a78e96-01bb-4959-b18b-615b358c9620",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "24bac703-47ac-4535-93db-4046db9de4ad",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "24d5dd7e-45b0-4507-b3e4-451fbfdc5959",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "26d857ea-a462-43db-9848-9a7e5b0860ea",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "26f2cbfc-a1e0-46f9-b3f1-11ba1002a84d",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "2f170228-b12e-4bdf-b061-15d1d1e48059",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "366f76f1-de9d-4d9d-a26e-b430eec6aad6",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "3c254cce-2913-4d70-a72e-4baf6dfddf0f",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "3c563593-6a1b-434c-821c-db075194c384",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "3e2f04df-30c0-40dd-bb85-55420ac6ddf0",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "402d60c1-9adb-45e5-a5ac-a559619f8745",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "4051ceca-2f86-45f2-ad51-84e427226f7d",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "40cddba0-f09c-48f2-aa00-c866b14fb1ff",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 1,
-        "mean_rank": 6,
-        "cited": null
-      },
-      {
-        "entity_id": "5885e6ff-161c-447f-bfb4-473ffcba783c",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "5b801312-092a-469a-b408-79485ed71c95",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "64d35328-3350-4020-8f90-8e02c67de96d",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "6688a497-984d-4018-b3f8-3003bf9bee19",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "679588f4-3c2d-4db7-b2e1-5c3e088cfffb",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "69a552d0-790e-418d-8470-1072fa891f21",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 1,
-        "mean_rank": 5,
-        "cited": null
-      },
-      {
-        "entity_id": "6bc5a618-20ab-4244-b168-bc3e4f5c39c3",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "70c0fb44-68e4-4580-97f3-1f67198b7633",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "800aa762-5c72-4f2b-a99c-107219785607",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "871cfc11-8e52-4434-b298-3978dbcf0d3c",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "8ea4225f-ce22-4b86-9aca-1dc4c6a8cee7",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "8fb36120-001d-46f4-89d5-1dbc298e7a7b",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "9022f6c5-33fa-4d4a-8198-928544bf68fe",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "921bb73b-f3d0-4179-908d-cbee52752d2e",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "94dab3fe-25ce-4125-b496-ad1ddef12691",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "9ac62166-47ef-47d4-b448-8c1789ac6a3e",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "9af8b1af-7e6a-4dab-bfe0-0619875f2fd5",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
+        "entity_id": "fc2f0744-c1da-4564-8916-f88c747202e2",
+        "model_id": "openai/gpt-6-luna",
+        "trials": 4,
         "mentions": 1,
         "mean_rank": 3,
         "cited": null
       },
       {
-        "entity_id": "9fcc32e6-5cd3-4bd6-9c41-6cbcfc7f1fea",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "a02a6e2d-d9de-411b-9c92-68253fc7617a",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "a2eb9b1b-a5f1-4c6c-be8e-f886d178e9bf",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "a3af1ad0-2c96-4953-8ab6-f3a3deadbaed",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "a54b8615-1161-4d35-b441-b55e8f02b2a2",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "a9d41176-96cb-42c3-b135-feeaf915e707",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "ac24e2f4-be28-4ffd-a57b-1cbe5fe6d622",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "ac554d88-1d34-4e27-aee1-eedd8fd6f3f6",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "ad75002d-b3ec-424a-b3b3-1caa0eb9cd56",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "b3b24e67-cc8b-48c8-9c90-5486298f045d",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "b8872e49-07b7-4580-8eec-f2a3efe1ad1c",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "c5b9707d-e93c-42f1-9f90-7d90ac825e24",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "c78cffef-ce7d-4dd2-a95e-983485d62ee3",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 1,
-        "mean_rank": 2,
-        "cited": null
-      },
-      {
-        "entity_id": "cd200f2b-64f4-4dc8-9f74-e12fa091b6e9",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "d2685658-07fe-4f7b-9f04-da1400685eb3",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "d439fd3c-5f6d-46bb-9d23-d50fd3cacd36",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 1,
-        "mean_rank": 4,
-        "cited": null
-      },
-      {
-        "entity_id": "d47e7892-821b-4bcb-a620-29f120923f41",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "d6cbc74b-64f1-4e05-ada9-e007391b6892",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "d8e27928-666e-4b9d-b05e-c161140417ca",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "e0975714-8aac-41cf-a2a1-1093692a5210",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "e3aa1dcc-6ba9-4630-93eb-1944bb92099f",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "e4e4a828-c769-47b5-9d39-ea6623d03591",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "ec2d60da-5ca4-4169-bb7a-864f8e916ffb",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "f5d0fba9-0528-481b-8b87-e7f5333a3f5f",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "f83369b6-7dcc-438d-92f2-808a116f08a4",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "fad6f24e-dd43-49d6-801c-f4fdcee3ef34",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "fbe5f525-51d1-4e51-997a-603b48fbe964",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
         "entity_id": "fd9985ea-9cee-44a8-a8b1-d6ebcd663e06",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "ff3790ee-3029-4260-a93c-4f5cb570b541",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
+        "model_id": "openai/gpt-6-luna",
+        "trials": 4,
         "mentions": 0,
         "mean_rank": null,
         "cited": null
@@ -3417,15 +2354,7 @@
         "cited": null
       },
       {
-        "entity_id": "05fed6c0-3c8a-480e-aa7d-f6492d3eb6ce",
-        "model_id": "serpapi/google-ai-overview",
-        "trials": 4,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "08191091-4a85-4043-9319-f8d46f6346c8",
+        "entity_id": "019165bc-a193-447e-a503-98c2160be02e",
         "model_id": "serpapi/google-ai-overview",
         "trials": 4,
         "mentions": 0,
@@ -3461,11 +2390,11 @@
         "model_id": "serpapi/google-ai-overview",
         "trials": 4,
         "mentions": 4,
-        "mean_rank": 1.75,
+        "mean_rank": 2.25,
         "cited": null
       },
       {
-        "entity_id": "1f006a0c-a913-48cd-83d6-6b7ff5db54b4",
+        "entity_id": "1caf462b-73f7-485b-be87-3759840bb1d3",
         "model_id": "serpapi/google-ai-overview",
         "trials": 4,
         "mentions": 0,
@@ -3473,7 +2402,15 @@
         "cited": null
       },
       {
-        "entity_id": "2490c4d1-751a-4f08-a236-67e954cd253c",
+        "entity_id": "1e0f68c3-13de-4e5a-945e-d93f83bf4ef0",
+        "model_id": "serpapi/google-ai-overview",
+        "trials": 4,
+        "mentions": 0,
+        "mean_rank": null,
+        "cited": null
+      },
+      {
+        "entity_id": "1f006a0c-a913-48cd-83d6-6b7ff5db54b4",
         "model_id": "serpapi/google-ai-overview",
         "trials": 4,
         "mentions": 0,
@@ -3505,7 +2442,7 @@
         "cited": null
       },
       {
-        "entity_id": "26d857ea-a462-43db-9848-9a7e5b0860ea",
+        "entity_id": "26f2cbfc-a1e0-46f9-b3f1-11ba1002a84d",
         "model_id": "serpapi/google-ai-overview",
         "trials": 4,
         "mentions": 0,
@@ -3513,7 +2450,7 @@
         "cited": null
       },
       {
-        "entity_id": "26f2cbfc-a1e0-46f9-b3f1-11ba1002a84d",
+        "entity_id": "2d292935-3530-477f-80d6-1650a1b242d7",
         "model_id": "serpapi/google-ai-overview",
         "trials": 4,
         "mentions": 0,
@@ -3529,6 +2466,14 @@
         "cited": null
       },
       {
+        "entity_id": "35da05fc-6773-4b6b-9529-9ecea9348dfd",
+        "model_id": "serpapi/google-ai-overview",
+        "trials": 4,
+        "mentions": 1,
+        "mean_rank": 10,
+        "cited": null
+      },
+      {
         "entity_id": "366f76f1-de9d-4d9d-a26e-b430eec6aad6",
         "model_id": "serpapi/google-ai-overview",
         "trials": 4,
@@ -3538,14 +2483,6 @@
       },
       {
         "entity_id": "3c254cce-2913-4d70-a72e-4baf6dfddf0f",
-        "model_id": "serpapi/google-ai-overview",
-        "trials": 4,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "3c563593-6a1b-434c-821c-db075194c384",
         "model_id": "serpapi/google-ai-overview",
         "trials": 4,
         "mentions": 0,
@@ -3596,48 +2533,56 @@
         "entity_id": "5b801312-092a-469a-b408-79485ed71c95",
         "model_id": "serpapi/google-ai-overview",
         "trials": 4,
-        "mentions": 0,
-        "mean_rank": null,
+        "mentions": 1,
+        "mean_rank": 6,
         "cited": null
       },
       {
         "entity_id": "64d35328-3350-4020-8f90-8e02c67de96d",
-        "model_id": "serpapi/google-ai-overview",
-        "trials": 4,
-        "mentions": 2,
-        "mean_rank": 4,
-        "cited": null
-      },
-      {
-        "entity_id": "6688a497-984d-4018-b3f8-3003bf9bee19",
-        "model_id": "serpapi/google-ai-overview",
-        "trials": 4,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "679588f4-3c2d-4db7-b2e1-5c3e088cfffb",
-        "model_id": "serpapi/google-ai-overview",
-        "trials": 4,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "69a552d0-790e-418d-8470-1072fa891f21",
-        "model_id": "serpapi/google-ai-overview",
-        "trials": 4,
-        "mentions": 2,
-        "mean_rank": 4.5,
-        "cited": null
-      },
-      {
-        "entity_id": "6bc5a618-20ab-4244-b168-bc3e4f5c39c3",
         "model_id": "serpapi/google-ai-overview",
         "trials": 4,
         "mentions": 3,
-        "mean_rank": 3.67,
+        "mean_rank": 4.33,
+        "cited": null
+      },
+      {
+        "entity_id": "6688a497-984d-4018-b3f8-3003bf9bee19",
+        "model_id": "serpapi/google-ai-overview",
+        "trials": 4,
+        "mentions": 0,
+        "mean_rank": null,
+        "cited": null
+      },
+      {
+        "entity_id": "679588f4-3c2d-4db7-b2e1-5c3e088cfffb",
+        "model_id": "serpapi/google-ai-overview",
+        "trials": 4,
+        "mentions": 0,
+        "mean_rank": null,
+        "cited": null
+      },
+      {
+        "entity_id": "69a552d0-790e-418d-8470-1072fa891f21",
+        "model_id": "serpapi/google-ai-overview",
+        "trials": 4,
+        "mentions": 3,
+        "mean_rank": 4.33,
+        "cited": null
+      },
+      {
+        "entity_id": "6bc5a618-20ab-4244-b168-bc3e4f5c39c3",
+        "model_id": "serpapi/google-ai-overview",
+        "trials": 4,
+        "mentions": 2,
+        "mean_rank": 3.5,
+        "cited": null
+      },
+      {
+        "entity_id": "6ce2de4a-5ee7-4691-9aba-11f245b0e01d",
+        "model_id": "serpapi/google-ai-overview",
+        "trials": 4,
+        "mentions": 0,
+        "mean_rank": null,
         "cited": null
       },
       {
@@ -3689,14 +2634,6 @@
         "cited": null
       },
       {
-        "entity_id": "921bb73b-f3d0-4179-908d-cbee52752d2e",
-        "model_id": "serpapi/google-ai-overview",
-        "trials": 4,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
         "entity_id": "94dab3fe-25ce-4125-b496-ad1ddef12691",
         "model_id": "serpapi/google-ai-overview",
         "trials": 4,
@@ -3716,8 +2653,8 @@
         "entity_id": "9af8b1af-7e6a-4dab-bfe0-0619875f2fd5",
         "model_id": "serpapi/google-ai-overview",
         "trials": 4,
-        "mentions": 1,
-        "mean_rank": 4,
+        "mentions": 2,
+        "mean_rank": 3,
         "cited": null
       },
       {
@@ -3777,6 +2714,14 @@
         "cited": null
       },
       {
+        "entity_id": "ac3d11af-4450-4459-a200-bc0f0af1e1f4",
+        "model_id": "serpapi/google-ai-overview",
+        "trials": 4,
+        "mentions": 0,
+        "mean_rank": null,
+        "cited": null
+      },
+      {
         "entity_id": "ac554d88-1d34-4e27-aee1-eedd8fd6f3f6",
         "model_id": "serpapi/google-ai-overview",
         "trials": 4,
@@ -3793,11 +2738,19 @@
         "cited": null
       },
       {
+        "entity_id": "b04a2548-ffcc-4def-8100-cd2e6dbb7a70",
+        "model_id": "serpapi/google-ai-overview",
+        "trials": 4,
+        "mentions": 0,
+        "mean_rank": null,
+        "cited": null
+      },
+      {
         "entity_id": "b3b24e67-cc8b-48c8-9c90-5486298f045d",
         "model_id": "serpapi/google-ai-overview",
         "trials": 4,
         "mentions": 1,
-        "mean_rank": 2,
+        "mean_rank": 1,
         "cited": null
       },
       {
@@ -3820,8 +2773,8 @@
         "entity_id": "c78cffef-ce7d-4dd2-a95e-983485d62ee3",
         "model_id": "serpapi/google-ai-overview",
         "trials": 4,
-        "mentions": 4,
-        "mean_rank": 2.75,
+        "mentions": 3,
+        "mean_rank": 2.67,
         "cited": null
       },
       {
@@ -3889,14 +2842,6 @@
         "cited": null
       },
       {
-        "entity_id": "e4e4a828-c769-47b5-9d39-ea6623d03591",
-        "model_id": "serpapi/google-ai-overview",
-        "trials": 4,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
         "entity_id": "ec2d60da-5ca4-4169-bb7a-864f8e916ffb",
         "model_id": "serpapi/google-ai-overview",
         "trials": 4,
@@ -3913,7 +2858,7 @@
         "cited": null
       },
       {
-        "entity_id": "f83369b6-7dcc-438d-92f2-808a116f08a4",
+        "entity_id": "f7dd5f0e-5beb-4ffc-8028-cb8b3cfc28df",
         "model_id": "serpapi/google-ai-overview",
         "trials": 4,
         "mentions": 0,
@@ -3924,12 +2869,20 @@
         "entity_id": "fad6f24e-dd43-49d6-801c-f4fdcee3ef34",
         "model_id": "serpapi/google-ai-overview",
         "trials": 4,
+        "mentions": 1,
+        "mean_rank": 9,
+        "cited": null
+      },
+      {
+        "entity_id": "fbe5f525-51d1-4e51-997a-603b48fbe964",
+        "model_id": "serpapi/google-ai-overview",
+        "trials": 4,
         "mentions": 0,
         "mean_rank": null,
         "cited": null
       },
       {
-        "entity_id": "fbe5f525-51d1-4e51-997a-603b48fbe964",
+        "entity_id": "fc2f0744-c1da-4564-8916-f88c747202e2",
         "model_id": "serpapi/google-ai-overview",
         "trials": 4,
         "mentions": 0,
@@ -3945,14 +2898,6 @@
         "cited": null
       },
       {
-        "entity_id": "ff3790ee-3029-4260-a93c-4f5cb570b541",
-        "model_id": "serpapi/google-ai-overview",
-        "trials": 4,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
         "entity_id": "00a4763b-b96d-431a-a401-07c0e0fabe87",
         "model_id": "serpapi/naver-ai-mode",
         "trials": 4,
@@ -3961,15 +2906,7 @@
         "cited": null
       },
       {
-        "entity_id": "05fed6c0-3c8a-480e-aa7d-f6492d3eb6ce",
-        "model_id": "serpapi/naver-ai-mode",
-        "trials": 4,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "08191091-4a85-4043-9319-f8d46f6346c8",
+        "entity_id": "019165bc-a193-447e-a503-98c2160be02e",
         "model_id": "serpapi/naver-ai-mode",
         "trials": 4,
         "mentions": 0,
@@ -4004,12 +2941,12 @@
         "entity_id": "11cab920-ee97-4ca9-8182-badea95e5ecb",
         "model_id": "serpapi/naver-ai-mode",
         "trials": 4,
-        "mentions": 2,
-        "mean_rank": 3,
+        "mentions": 1,
+        "mean_rank": 2,
         "cited": null
       },
       {
-        "entity_id": "1f006a0c-a913-48cd-83d6-6b7ff5db54b4",
+        "entity_id": "1caf462b-73f7-485b-be87-3759840bb1d3",
         "model_id": "serpapi/naver-ai-mode",
         "trials": 4,
         "mentions": 0,
@@ -4017,7 +2954,15 @@
         "cited": null
       },
       {
-        "entity_id": "2490c4d1-751a-4f08-a236-67e954cd253c",
+        "entity_id": "1e0f68c3-13de-4e5a-945e-d93f83bf4ef0",
+        "model_id": "serpapi/naver-ai-mode",
+        "trials": 4,
+        "mentions": 0,
+        "mean_rank": null,
+        "cited": null
+      },
+      {
+        "entity_id": "1f006a0c-a913-48cd-83d6-6b7ff5db54b4",
         "model_id": "serpapi/naver-ai-mode",
         "trials": 4,
         "mentions": 0,
@@ -4044,16 +2989,8 @@
         "entity_id": "24d5dd7e-45b0-4507-b3e4-451fbfdc5959",
         "model_id": "serpapi/naver-ai-mode",
         "trials": 4,
-        "mentions": 3,
-        "mean_rank": 6,
-        "cited": null
-      },
-      {
-        "entity_id": "26d857ea-a462-43db-9848-9a7e5b0860ea",
-        "model_id": "serpapi/naver-ai-mode",
-        "trials": 4,
-        "mentions": 0,
-        "mean_rank": null,
+        "mentions": 2,
+        "mean_rank": 5,
         "cited": null
       },
       {
@@ -4065,7 +3002,23 @@
         "cited": null
       },
       {
+        "entity_id": "2d292935-3530-477f-80d6-1650a1b242d7",
+        "model_id": "serpapi/naver-ai-mode",
+        "trials": 4,
+        "mentions": 1,
+        "mean_rank": 3,
+        "cited": null
+      },
+      {
         "entity_id": "2f170228-b12e-4bdf-b061-15d1d1e48059",
+        "model_id": "serpapi/naver-ai-mode",
+        "trials": 4,
+        "mentions": 0,
+        "mean_rank": null,
+        "cited": null
+      },
+      {
+        "entity_id": "35da05fc-6773-4b6b-9529-9ecea9348dfd",
         "model_id": "serpapi/naver-ai-mode",
         "trials": 4,
         "mentions": 0,
@@ -4089,14 +3042,6 @@
         "cited": null
       },
       {
-        "entity_id": "3c563593-6a1b-434c-821c-db075194c384",
-        "model_id": "serpapi/naver-ai-mode",
-        "trials": 4,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
         "entity_id": "3e2f04df-30c0-40dd-bb85-55420ac6ddf0",
         "model_id": "serpapi/naver-ai-mode",
         "trials": 4,
@@ -4108,8 +3053,8 @@
         "entity_id": "402d60c1-9adb-45e5-a5ac-a559619f8745",
         "model_id": "serpapi/naver-ai-mode",
         "trials": 4,
-        "mentions": 4,
-        "mean_rank": 4,
+        "mentions": 3,
+        "mean_rank": 3.33,
         "cited": null
       },
       {
@@ -4185,11 +3130,19 @@
         "cited": null
       },
       {
+        "entity_id": "6ce2de4a-5ee7-4691-9aba-11f245b0e01d",
+        "model_id": "serpapi/naver-ai-mode",
+        "trials": 4,
+        "mentions": 0,
+        "mean_rank": null,
+        "cited": null
+      },
+      {
         "entity_id": "70c0fb44-68e4-4580-97f3-1f67198b7633",
         "model_id": "serpapi/naver-ai-mode",
         "trials": 4,
-        "mentions": 1,
-        "mean_rank": 6,
+        "mentions": 2,
+        "mean_rank": 4,
         "cited": null
       },
       {
@@ -4220,20 +3173,12 @@
         "entity_id": "8fb36120-001d-46f4-89d5-1dbc298e7a7b",
         "model_id": "serpapi/naver-ai-mode",
         "trials": 4,
-        "mentions": 2,
-        "mean_rank": 3,
+        "mentions": 1,
+        "mean_rank": 1,
         "cited": null
       },
       {
         "entity_id": "9022f6c5-33fa-4d4a-8198-928544bf68fe",
-        "model_id": "serpapi/naver-ai-mode",
-        "trials": 4,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "921bb73b-f3d0-4179-908d-cbee52752d2e",
         "model_id": "serpapi/naver-ai-mode",
         "trials": 4,
         "mentions": 0,
@@ -4252,8 +3197,8 @@
         "entity_id": "9ac62166-47ef-47d4-b448-8c1789ac6a3e",
         "model_id": "serpapi/naver-ai-mode",
         "trials": 4,
-        "mentions": 1,
-        "mean_rank": 1,
+        "mentions": 2,
+        "mean_rank": 3,
         "cited": null
       },
       {
@@ -4309,7 +3254,7 @@
         "model_id": "serpapi/naver-ai-mode",
         "trials": 4,
         "mentions": 2,
-        "mean_rank": 10,
+        "mean_rank": 7,
         "cited": null
       },
       {
@@ -4318,6 +3263,14 @@
         "trials": 4,
         "mentions": 0,
         "mean_rank": null,
+        "cited": null
+      },
+      {
+        "entity_id": "ac3d11af-4450-4459-a200-bc0f0af1e1f4",
+        "model_id": "serpapi/naver-ai-mode",
+        "trials": 4,
+        "mentions": 1,
+        "mean_rank": 6,
         "cited": null
       },
       {
@@ -4332,8 +3285,16 @@
         "entity_id": "ad75002d-b3ec-424a-b3b3-1caa0eb9cd56",
         "model_id": "serpapi/naver-ai-mode",
         "trials": 4,
-        "mentions": 1,
-        "mean_rank": 7,
+        "mentions": 0,
+        "mean_rank": null,
+        "cited": null
+      },
+      {
+        "entity_id": "b04a2548-ffcc-4def-8100-cd2e6dbb7a70",
+        "model_id": "serpapi/naver-ai-mode",
+        "trials": 4,
+        "mentions": 0,
+        "mean_rank": null,
         "cited": null
       },
       {
@@ -4380,8 +3341,8 @@
         "entity_id": "d2685658-07fe-4f7b-9f04-da1400685eb3",
         "model_id": "serpapi/naver-ai-mode",
         "trials": 4,
-        "mentions": 4,
-        "mean_rank": 5.25,
+        "mentions": 3,
+        "mean_rank": 6.67,
         "cited": null
       },
       {
@@ -4433,14 +3394,6 @@
         "cited": null
       },
       {
-        "entity_id": "e4e4a828-c769-47b5-9d39-ea6623d03591",
-        "model_id": "serpapi/naver-ai-mode",
-        "trials": 4,
-        "mentions": 1,
-        "mean_rank": 3,
-        "cited": null
-      },
-      {
         "entity_id": "ec2d60da-5ca4-4169-bb7a-864f8e916ffb",
         "model_id": "serpapi/naver-ai-mode",
         "trials": 4,
@@ -4457,7 +3410,15 @@
         "cited": null
       },
       {
-        "entity_id": "f83369b6-7dcc-438d-92f2-808a116f08a4",
+        "entity_id": "f7dd5f0e-5beb-4ffc-8028-cb8b3cfc28df",
+        "model_id": "serpapi/naver-ai-mode",
+        "trials": 4,
+        "mentions": 1,
+        "mean_rank": 7,
+        "cited": null
+      },
+      {
+        "entity_id": "fad6f24e-dd43-49d6-801c-f4fdcee3ef34",
         "model_id": "serpapi/naver-ai-mode",
         "trials": 4,
         "mentions": 0,
@@ -4465,15 +3426,15 @@
         "cited": null
       },
       {
-        "entity_id": "fad6f24e-dd43-49d6-801c-f4fdcee3ef34",
+        "entity_id": "fbe5f525-51d1-4e51-997a-603b48fbe964",
         "model_id": "serpapi/naver-ai-mode",
         "trials": 4,
         "mentions": 1,
-        "mean_rank": 9,
+        "mean_rank": 1,
         "cited": null
       },
       {
-        "entity_id": "fbe5f525-51d1-4e51-997a-603b48fbe964",
+        "entity_id": "fc2f0744-c1da-4564-8916-f88c747202e2",
         "model_id": "serpapi/naver-ai-mode",
         "trials": 4,
         "mentions": 0,
@@ -4489,14 +3450,6 @@
         "cited": null
       },
       {
-        "entity_id": "ff3790ee-3029-4260-a93c-4f5cb570b541",
-        "model_id": "serpapi/naver-ai-mode",
-        "trials": 4,
-        "mentions": 1,
-        "mean_rank": 2,
-        "cited": null
-      },
-      {
         "entity_id": "00a4763b-b96d-431a-a401-07c0e0fabe87",
         "model_id": "serpapi/naver-ai-overview",
         "trials": 4,
@@ -4505,15 +3458,7 @@
         "cited": null
       },
       {
-        "entity_id": "05fed6c0-3c8a-480e-aa7d-f6492d3eb6ce",
-        "model_id": "serpapi/naver-ai-overview",
-        "trials": 4,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "08191091-4a85-4043-9319-f8d46f6346c8",
+        "entity_id": "019165bc-a193-447e-a503-98c2160be02e",
         "model_id": "serpapi/naver-ai-overview",
         "trials": 4,
         "mentions": 0,
@@ -4553,7 +3498,7 @@
         "cited": null
       },
       {
-        "entity_id": "1f006a0c-a913-48cd-83d6-6b7ff5db54b4",
+        "entity_id": "1caf462b-73f7-485b-be87-3759840bb1d3",
         "model_id": "serpapi/naver-ai-overview",
         "trials": 4,
         "mentions": 0,
@@ -4561,7 +3506,15 @@
         "cited": null
       },
       {
-        "entity_id": "2490c4d1-751a-4f08-a236-67e954cd253c",
+        "entity_id": "1e0f68c3-13de-4e5a-945e-d93f83bf4ef0",
+        "model_id": "serpapi/naver-ai-overview",
+        "trials": 4,
+        "mentions": 0,
+        "mean_rank": null,
+        "cited": null
+      },
+      {
+        "entity_id": "1f006a0c-a913-48cd-83d6-6b7ff5db54b4",
         "model_id": "serpapi/naver-ai-overview",
         "trials": 4,
         "mentions": 0,
@@ -4593,14 +3546,6 @@
         "cited": null
       },
       {
-        "entity_id": "26d857ea-a462-43db-9848-9a7e5b0860ea",
-        "model_id": "serpapi/naver-ai-overview",
-        "trials": 4,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
         "entity_id": "26f2cbfc-a1e0-46f9-b3f1-11ba1002a84d",
         "model_id": "serpapi/naver-ai-overview",
         "trials": 4,
@@ -4609,7 +3554,23 @@
         "cited": null
       },
       {
+        "entity_id": "2d292935-3530-477f-80d6-1650a1b242d7",
+        "model_id": "serpapi/naver-ai-overview",
+        "trials": 4,
+        "mentions": 0,
+        "mean_rank": null,
+        "cited": null
+      },
+      {
         "entity_id": "2f170228-b12e-4bdf-b061-15d1d1e48059",
+        "model_id": "serpapi/naver-ai-overview",
+        "trials": 4,
+        "mentions": 0,
+        "mean_rank": null,
+        "cited": null
+      },
+      {
+        "entity_id": "35da05fc-6773-4b6b-9529-9ecea9348dfd",
         "model_id": "serpapi/naver-ai-overview",
         "trials": 4,
         "mentions": 0,
@@ -4633,19 +3594,11 @@
         "cited": null
       },
       {
-        "entity_id": "3c563593-6a1b-434c-821c-db075194c384",
+        "entity_id": "3e2f04df-30c0-40dd-bb85-55420ac6ddf0",
         "model_id": "serpapi/naver-ai-overview",
         "trials": 4,
         "mentions": 0,
         "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "3e2f04df-30c0-40dd-bb85-55420ac6ddf0",
-        "model_id": "serpapi/naver-ai-overview",
-        "trials": 4,
-        "mentions": 1,
-        "mean_rank": 2,
         "cited": null
       },
       {
@@ -4692,8 +3645,8 @@
         "entity_id": "64d35328-3350-4020-8f90-8e02c67de96d",
         "model_id": "serpapi/naver-ai-overview",
         "trials": 4,
-        "mentions": 1,
-        "mean_rank": 5,
+        "mentions": 2,
+        "mean_rank": 4.5,
         "cited": null
       },
       {
@@ -4725,7 +3678,15 @@
         "model_id": "serpapi/naver-ai-overview",
         "trials": 4,
         "mentions": 4,
-        "mean_rank": 3,
+        "mean_rank": 2.5,
+        "cited": null
+      },
+      {
+        "entity_id": "6ce2de4a-5ee7-4691-9aba-11f245b0e01d",
+        "model_id": "serpapi/naver-ai-overview",
+        "trials": 4,
+        "mentions": 1,
+        "mean_rank": 5,
         "cited": null
       },
       {
@@ -4770,14 +3731,6 @@
       },
       {
         "entity_id": "9022f6c5-33fa-4d4a-8198-928544bf68fe",
-        "model_id": "serpapi/naver-ai-overview",
-        "trials": 4,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "921bb73b-f3d0-4179-908d-cbee52752d2e",
         "model_id": "serpapi/naver-ai-overview",
         "trials": 4,
         "mentions": 0,
@@ -4865,11 +3818,19 @@
         "cited": null
       },
       {
-        "entity_id": "ac554d88-1d34-4e27-aee1-eedd8fd6f3f6",
+        "entity_id": "ac3d11af-4450-4459-a200-bc0f0af1e1f4",
         "model_id": "serpapi/naver-ai-overview",
         "trials": 4,
         "mentions": 0,
         "mean_rank": null,
+        "cited": null
+      },
+      {
+        "entity_id": "ac554d88-1d34-4e27-aee1-eedd8fd6f3f6",
+        "model_id": "serpapi/naver-ai-overview",
+        "trials": 4,
+        "mentions": 1,
+        "mean_rank": 1,
         "cited": null
       },
       {
@@ -4881,11 +3842,19 @@
         "cited": null
       },
       {
-        "entity_id": "b3b24e67-cc8b-48c8-9c90-5486298f045d",
+        "entity_id": "b04a2548-ffcc-4def-8100-cd2e6dbb7a70",
         "model_id": "serpapi/naver-ai-overview",
         "trials": 4,
         "mentions": 0,
         "mean_rank": null,
+        "cited": null
+      },
+      {
+        "entity_id": "b3b24e67-cc8b-48c8-9c90-5486298f045d",
+        "model_id": "serpapi/naver-ai-overview",
+        "trials": 4,
+        "mentions": 1,
+        "mean_rank": 3,
         "cited": null
       },
       {
@@ -4908,7 +3877,7 @@
         "entity_id": "c78cffef-ce7d-4dd2-a95e-983485d62ee3",
         "model_id": "serpapi/naver-ai-overview",
         "trials": 4,
-        "mentions": 4,
+        "mentions": 3,
         "mean_rank": 3,
         "cited": null
       },
@@ -4932,8 +3901,8 @@
         "entity_id": "d439fd3c-5f6d-46bb-9d23-d50fd3cacd36",
         "model_id": "serpapi/naver-ai-overview",
         "trials": 4,
-        "mentions": 1,
-        "mean_rank": 1,
+        "mentions": 0,
+        "mean_rank": null,
         "cited": null
       },
       {
@@ -4977,14 +3946,6 @@
         "cited": null
       },
       {
-        "entity_id": "e4e4a828-c769-47b5-9d39-ea6623d03591",
-        "model_id": "serpapi/naver-ai-overview",
-        "trials": 4,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
         "entity_id": "ec2d60da-5ca4-4169-bb7a-864f8e916ffb",
         "model_id": "serpapi/naver-ai-overview",
         "trials": 4,
@@ -5001,11 +3962,11 @@
         "cited": null
       },
       {
-        "entity_id": "f83369b6-7dcc-438d-92f2-808a116f08a4",
+        "entity_id": "f7dd5f0e-5beb-4ffc-8028-cb8b3cfc28df",
         "model_id": "serpapi/naver-ai-overview",
         "trials": 4,
-        "mentions": 1,
-        "mean_rank": 5,
+        "mentions": 0,
+        "mean_rank": null,
         "cited": null
       },
       {
@@ -5025,7 +3986,7 @@
         "cited": null
       },
       {
-        "entity_id": "fd9985ea-9cee-44a8-a8b1-d6ebcd663e06",
+        "entity_id": "fc2f0744-c1da-4564-8916-f88c747202e2",
         "model_id": "serpapi/naver-ai-overview",
         "trials": 4,
         "mentions": 0,
@@ -5033,7 +3994,7 @@
         "cited": null
       },
       {
-        "entity_id": "ff3790ee-3029-4260-a93c-4f5cb570b541",
+        "entity_id": "fd9985ea-9cee-44a8-a8b1-d6ebcd663e06",
         "model_id": "serpapi/naver-ai-overview",
         "trials": 4,
         "mentions": 0,
@@ -5044,14 +4005,9 @@
   },
   "entities": [
     {
-      "id": "00a4763b-b96d-431a-a401-07c0e0fabe87",
-      "slug": "포스톤즈-커피로스터스-삼성본점-seoul-gangnam",
-      "name": "포스톤즈 커피로스터스 삼성본점"
-    },
-    {
-      "id": "0834e278-6400-4cf6-8609-30d88d00961d",
-      "slug": "도레도레-코엑스점-seoul-gangnam",
-      "name": "도레도레 코엑스점"
+      "id": "019165bc-a193-447e-a503-98c2160be02e",
+      "slug": "누데이크-seoul-gangnam",
+      "name": "누데이크"
     },
     {
       "id": "11cab920-ee97-4ca9-8182-badea95e5ecb",
@@ -5059,19 +4015,34 @@
       "name": "셀렉티드닉스"
     },
     {
-      "id": "26f2cbfc-a1e0-46f9-b3f1-11ba1002a84d",
-      "slug": "세로수길-seoul-gangnam",
-      "name": "세로수길"
+      "id": "1caf462b-73f7-485b-be87-3759840bb1d3",
+      "slug": "랄프스-커피-seoul-gangnam",
+      "name": "랄프스 커피"
     },
     {
-      "id": "366f76f1-de9d-4d9d-a26e-b430eec6aad6",
-      "slug": "카페포모-seoul-gangnam",
-      "name": "카페포모"
+      "id": "1e0f68c3-13de-4e5a-945e-d93f83bf4ef0",
+      "slug": "쿠라우니-seoul-gangnam",
+      "name": "쿠라우니"
     },
     {
-      "id": "402d60c1-9adb-45e5-a5ac-a559619f8745",
-      "slug": "프론트서울-seoul-gangnam",
-      "name": "프론트서울"
+      "id": "24bac703-47ac-4535-93db-4046db9de4ad",
+      "slug": "트리오드-강남역-seoul-gangnam",
+      "name": "트리오드 강남역"
+    },
+    {
+      "id": "2d292935-3530-477f-80d6-1650a1b242d7",
+      "slug": "센티넬-seoul-gangnam",
+      "name": "센티넬"
+    },
+    {
+      "id": "35da05fc-6773-4b6b-9529-9ecea9348dfd",
+      "slug": "스탠다드브레드-seoul-gangnam",
+      "name": "스탠다드브레드"
+    },
+    {
+      "id": "3e2f04df-30c0-40dd-bb85-55420ac6ddf0",
+      "slug": "프라텔리-seoul-gangnam",
+      "name": "프라텔리"
     },
     {
       "id": "4051ceca-2f86-45f2-ad51-84e427226f7d",
@@ -5082,11 +4053,6 @@
       "id": "40cddba0-f09c-48f2-aa00-c866b14fb1ff",
       "slug": "카페-정월-seoul-gangnam",
       "name": "카페 정월"
-    },
-    {
-      "id": "5885e6ff-161c-447f-bfb4-473ffcba783c",
-      "slug": "파치노-에스프레소-바-seoul-gangnam",
-      "name": "파치노 에스프레소 바"
     },
     {
       "id": "5b801312-092a-469a-b408-79485ed71c95",
@@ -5109,19 +4075,14 @@
       "name": "퍼스트커피랩"
     },
     {
+      "id": "6ce2de4a-5ee7-4691-9aba-11f245b0e01d",
+      "slug": "카페-레이어프로젝트-seoul-gangnam",
+      "name": "카페 레이어프로젝트"
+    },
+    {
       "id": "70c0fb44-68e4-4580-97f3-1f67198b7633",
       "slug": "기욤-청담점-seoul-gangnam",
       "name": "기욤 청담점"
-    },
-    {
-      "id": "800aa762-5c72-4f2b-a99c-107219785607",
-      "slug": "카테고릭-seoul-gangnam",
-      "name": "카테고릭"
-    },
-    {
-      "id": "871cfc11-8e52-4434-b298-3978dbcf0d3c",
-      "slug": "파티클리에-seoul-gangnam",
-      "name": "파티클리에"
     },
     {
       "id": "8ea4225f-ce22-4b86-9aca-1dc4c6a8cee7",
@@ -5134,24 +4095,39 @@
       "name": "스탠다드 시스템 커피"
     },
     {
+      "id": "94dab3fe-25ce-4125-b496-ad1ddef12691",
+      "slug": "소나-sona-seoul-gangnam",
+      "name": "소나(SONA)"
+    },
+    {
+      "id": "9ac62166-47ef-47d4-b448-8c1789ac6a3e",
+      "slug": "소과당-강남본점-seoul-gangnam",
+      "name": "소과당 강남본점"
+    },
+    {
       "id": "9af8b1af-7e6a-4dab-bfe0-0619875f2fd5",
       "slug": "에이비카페-at-bali-강남역-seoul-gangnam",
       "name": "에이비카페 At Bali 강남역"
     },
     {
-      "id": "a02a6e2d-d9de-411b-9c92-68253fc7617a",
-      "slug": "테라로사-포스코센터점-seoul-gangnam",
-      "name": "테라로사 포스코센터점"
+      "id": "a9d41176-96cb-42c3-b135-feeaf915e707",
+      "slug": "그라운드8-seoul-gangnam",
+      "name": "그라운드8"
     },
     {
-      "id": "a2eb9b1b-a5f1-4c6c-be8e-f886d178e9bf",
-      "slug": "플디-도산점-seoul-gangnam",
-      "name": "플디 도산점"
+      "id": "ac3d11af-4450-4459-a200-bc0f0af1e1f4",
+      "slug": "구테로이테-본점-seoul-gangnam",
+      "name": "구테로이테 본점"
     },
     {
       "id": "ac554d88-1d34-4e27-aee1-eedd8fd6f3f6",
       "slug": "노크-커피바-선릉-seoul-gangnam",
       "name": "노크 커피바 선릉"
+    },
+    {
+      "id": "b04a2548-ffcc-4def-8100-cd2e6dbb7a70",
+      "slug": "셀프시그니처-seoul-gangnam",
+      "name": "셀프시그니처"
     },
     {
       "id": "b3b24e67-cc8b-48c8-9c90-5486298f045d",
@@ -5164,34 +4140,44 @@
       "name": "어퍼앤언더"
     },
     {
-      "id": "d2685658-07fe-4f7b-9f04-da1400685eb3",
-      "slug": "아란로빈-강남역-seoul-gangnam",
-      "name": "아란로빈 강남역"
-    },
-    {
       "id": "d439fd3c-5f6d-46bb-9d23-d50fd3cacd36",
       "slug": "썸띵어바웃커피-seoul-gangnam",
       "name": "썸띵어바웃커피"
     },
     {
-      "id": "d47e7892-821b-4bcb-a620-29f120923f41",
-      "slug": "그랜드-머큐어-임피리얼-팰리스-서울-강남-카페-델마르-seoul-gangnam",
-      "name": "그랜드 머큐어 임피리얼 팰리스 서울 강남 카페 델마르"
+      "id": "e0975714-8aac-41cf-a2a1-1093692a5210",
+      "slug": "가배도-신논현-seoul-gangnam",
+      "name": "가배도 신논현"
     },
     {
-      "id": "fd9985ea-9cee-44a8-a8b1-d6ebcd663e06",
-      "slug": "힉스커피-higgs-coffee-seoul-gangnam",
-      "name": "힉스커피(HIGGS COFFEE)"
+      "id": "f7dd5f0e-5beb-4ffc-8028-cb8b3cfc28df",
+      "slug": "마르케-seoul-gangnam",
+      "name": "마르케"
     },
     {
-      "id": "05fed6c0-3c8a-480e-aa7d-f6492d3eb6ce",
-      "slug": "matt-cafe-seoul-gangnam",
-      "name": "Matt Cafe"
+      "id": "fad6f24e-dd43-49d6-801c-f4fdcee3ef34",
+      "slug": "테라로사-seoul-gangnam",
+      "name": "테라로사"
     },
     {
-      "id": "08191091-4a85-4043-9319-f8d46f6346c8",
-      "slug": "리퍼크-seoul-gangnam",
-      "name": "리퍼크"
+      "id": "fbe5f525-51d1-4e51-997a-603b48fbe964",
+      "slug": "한과와락-seoul-gangnam",
+      "name": "한과와락"
+    },
+    {
+      "id": "fc2f0744-c1da-4564-8916-f88c747202e2",
+      "slug": "마일스톤-커피-seoul-gangnam",
+      "name": "마일스톤 커피"
+    },
+    {
+      "id": "00a4763b-b96d-431a-a401-07c0e0fabe87",
+      "slug": "포스톤즈-커피로스터스-삼성본점-seoul-gangnam",
+      "name": "포스톤즈 커피로스터스 삼성본점"
+    },
+    {
+      "id": "0834e278-6400-4cf6-8609-30d88d00961d",
+      "slug": "도레도레-코엑스점-seoul-gangnam",
+      "name": "도레도레 코엑스점"
     },
     {
       "id": "0ad51eb7-1198-4db6-b9e9-a2ec69edbc4a",
@@ -5209,19 +4195,9 @@
       "name": "카페공명"
     },
     {
-      "id": "2490c4d1-751a-4f08-a236-67e954cd253c",
-      "slug": "t1-cafe-arena-seoul-gangnam",
-      "name": "T1 Cafe & Arena"
-    },
-    {
       "id": "24a78e96-01bb-4959-b18b-615b358c9620",
       "slug": "그레이그리스트밀-seoul-gangnam",
       "name": "그레이그리스트밀"
-    },
-    {
-      "id": "24bac703-47ac-4535-93db-4046db9de4ad",
-      "slug": "트리오드-강남역-seoul-gangnam",
-      "name": "트리오드 강남역"
     },
     {
       "id": "24d5dd7e-45b0-4507-b3e4-451fbfdc5959",
@@ -5229,9 +4205,9 @@
       "name": "그랜드 인터컨티넨탈 서울 파르나스 로비 라운지 & 바"
     },
     {
-      "id": "26d857ea-a462-43db-9848-9a7e5b0860ea",
-      "slug": "이퍼앤언더-seoul-gangnam",
-      "name": "이퍼앤언더"
+      "id": "26f2cbfc-a1e0-46f9-b3f1-11ba1002a84d",
+      "slug": "세로수길-seoul-gangnam",
+      "name": "세로수길"
     },
     {
       "id": "2f170228-b12e-4bdf-b061-15d1d1e48059",
@@ -5239,19 +4215,24 @@
       "name": "플라워아티장베이커리 신사"
     },
     {
+      "id": "366f76f1-de9d-4d9d-a26e-b430eec6aad6",
+      "slug": "카페포모-seoul-gangnam",
+      "name": "카페포모"
+    },
+    {
       "id": "3c254cce-2913-4d70-a72e-4baf6dfddf0f",
       "slug": "스웨이드-베이커리-청담-seoul-gangnam",
       "name": "스웨이드 베이커리 청담"
     },
     {
-      "id": "3c563593-6a1b-434c-821c-db075194c384",
-      "slug": "gangnam-cafe-cong-cafe-seoul-gangnam",
-      "name": "Gangnam Cafe Cong Cafe"
+      "id": "402d60c1-9adb-45e5-a5ac-a559619f8745",
+      "slug": "프론트서울-seoul-gangnam",
+      "name": "프론트서울"
     },
     {
-      "id": "3e2f04df-30c0-40dd-bb85-55420ac6ddf0",
-      "slug": "프라텔리-seoul-gangnam",
-      "name": "프라텔리"
+      "id": "5885e6ff-161c-447f-bfb4-473ffcba783c",
+      "slug": "파치노-에스프레소-바-seoul-gangnam",
+      "name": "파치노 에스프레소 바"
     },
     {
       "id": "6688a497-984d-4018-b3f8-3003bf9bee19",
@@ -5264,29 +4245,34 @@
       "name": "카페 아란로빈"
     },
     {
+      "id": "800aa762-5c72-4f2b-a99c-107219785607",
+      "slug": "카테고릭-seoul-gangnam",
+      "name": "카테고릭"
+    },
+    {
+      "id": "871cfc11-8e52-4434-b298-3978dbcf0d3c",
+      "slug": "파티클리에-seoul-gangnam",
+      "name": "파티클리에"
+    },
+    {
       "id": "8fb36120-001d-46f4-89d5-1dbc298e7a7b",
       "slug": "새들러-하우스-seoul-gangnam",
       "name": "새들러 하우스"
     },
     {
-      "id": "921bb73b-f3d0-4179-908d-cbee52752d2e",
-      "slug": "쇼토-seoul-gangnam",
-      "name": "쇼토"
-    },
-    {
-      "id": "94dab3fe-25ce-4125-b496-ad1ddef12691",
-      "slug": "소나-sona-seoul-gangnam",
-      "name": "소나(SONA)"
-    },
-    {
-      "id": "9ac62166-47ef-47d4-b448-8c1789ac6a3e",
-      "slug": "소과당-강남본점-seoul-gangnam",
-      "name": "소과당 강남본점"
-    },
-    {
       "id": "9fcc32e6-5cd3-4bd6-9c41-6cbcfc7f1fea",
       "slug": "스탠다드브레드-도산-seoul-gangnam",
       "name": "스탠다드브레드 도산"
+    },
+    {
+      "id": "a02a6e2d-d9de-411b-9c92-68253fc7617a",
+      "slug": "테라로사-포스코센터점-seoul-gangnam",
+      "name": "테라로사 포스코센터점"
+    },
+    {
+      "id": "a2eb9b1b-a5f1-4c6c-be8e-f886d178e9bf",
+      "slug": "플디-도산점-seoul-gangnam",
+      "name": "플디 도산점"
     },
     {
       "id": "a3af1ad0-2c96-4953-8ab6-f3a3deadbaed",
@@ -5297,11 +4283,6 @@
       "id": "a54b8615-1161-4d35-b441-b55e8f02b2a2",
       "slug": "바샤커피-청담-seoul-gangnam",
       "name": "바샤커피 청담"
-    },
-    {
-      "id": "a9d41176-96cb-42c3-b135-feeaf915e707",
-      "slug": "그라운드8-seoul-gangnam",
-      "name": "그라운드8"
     },
     {
       "id": "ac24e2f4-be28-4ffd-a57b-1cbe5fe6d622",
@@ -5329,6 +4310,16 @@
       "name": "컨플릭트스토어 신사 본점"
     },
     {
+      "id": "d2685658-07fe-4f7b-9f04-da1400685eb3",
+      "slug": "아란로빈-강남역-seoul-gangnam",
+      "name": "아란로빈 강남역"
+    },
+    {
+      "id": "d47e7892-821b-4bcb-a620-29f120923f41",
+      "slug": "그랜드-머큐어-임피리얼-팰리스-서울-강남-카페-델마르-seoul-gangnam",
+      "name": "그랜드 머큐어 임피리얼 팰리스 서울 강남 카페 델마르"
+    },
+    {
       "id": "d6cbc74b-64f1-4e05-ada9-e007391b6892",
       "slug": "어딕티브-seoul-gangnam",
       "name": "어딕티브"
@@ -5339,19 +4330,9 @@
       "name": "포스톤즈"
     },
     {
-      "id": "e0975714-8aac-41cf-a2a1-1093692a5210",
-      "slug": "가배도-신논현-seoul-gangnam",
-      "name": "가배도 신논현"
-    },
-    {
       "id": "e3aa1dcc-6ba9-4630-93eb-1944bb92099f",
       "slug": "엉클브루-seoul-gangnam",
       "name": "엉클브루"
-    },
-    {
-      "id": "e4e4a828-c769-47b5-9d39-ea6623d03591",
-      "slug": "소과당-seoul-gangnam",
-      "name": "소과당"
     },
     {
       "id": "ec2d60da-5ca4-4169-bb7a-864f8e916ffb",
@@ -5364,24 +4345,9 @@
       "name": "비포블루밍 강남점"
     },
     {
-      "id": "f83369b6-7dcc-438d-92f2-808a116f08a4",
-      "slug": "마우어베를린-seoul-gangnam",
-      "name": "마우어베를린"
-    },
-    {
-      "id": "fad6f24e-dd43-49d6-801c-f4fdcee3ef34",
-      "slug": "테라로사-seoul-gangnam",
-      "name": "테라로사"
-    },
-    {
-      "id": "fbe5f525-51d1-4e51-997a-603b48fbe964",
-      "slug": "한과와락-seoul-gangnam",
-      "name": "한과와락"
-    },
-    {
-      "id": "ff3790ee-3029-4260-a93c-4f5cb570b541",
-      "slug": "까치화방-seoul-gangnam",
-      "name": "까치화방"
+      "id": "fd9985ea-9cee-44a8-a8b1-d6ebcd663e06",
+      "slug": "힉스커피-higgs-coffee-seoul-gangnam",
+      "name": "힉스커피(HIGGS COFFEE)"
     }
   ]
 }

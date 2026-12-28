@@ -4,12 +4,63 @@
     "language": "ko",
     "scope": "national",
     "region_id": null,
-    "methodology_version": "7.2",
+    "methodology_version": "7.3",
     "week_start": null,
     "measured_at": null,
-    "generated_at": "2026-12-21T16:16:20.072Z"
+    "generated_at": "2026-12-28T23:32:17.523Z"
   },
   "runs": [
+    {
+      "id": "244fe5df-c29a-4ff1-b91b-587316979908",
+      "week_start": "2026-12-27",
+      "scope": "national",
+      "language": "ko",
+      "trigger_type": "manual",
+      "status": "failed",
+      "questions_total": 3,
+      "questions_completed": 0,
+      "started_at": "2026-12-27T18:01:22.725009+00:00",
+      "completed_at": null,
+      "routes": {
+        "batch": 0,
+        "direct": 0,
+        "openrouter": 6
+      }
+    },
+    {
+      "id": "e8c787a3-21b4-4abf-bd0e-cc07c11897cf",
+      "week_start": "2026-12-27",
+      "scope": "national",
+      "language": "ko",
+      "trigger_type": "scheduled",
+      "status": "completed",
+      "questions_total": 500,
+      "questions_completed": 500,
+      "started_at": "2026-12-27T13:00:13.007095+00:00",
+      "completed_at": "2026-12-27T13:15:17.011899+00:00",
+      "routes": {
+        "batch": 0,
+        "direct": 2500,
+        "openrouter": 500
+      }
+    },
+    {
+      "id": "1bc83040-ed46-4b02-b541-5e011d9175a6",
+      "week_start": "2026-12-27",
+      "scope": "national",
+      "language": "ko",
+      "trigger_type": "scheduled",
+      "status": "completed",
+      "questions_total": 2939,
+      "questions_completed": 2939,
+      "started_at": "2026-12-26T15:10:09.603421+00:00",
+      "completed_at": "2026-12-26T16:29:18.411565+00:00",
+      "routes": {
+        "batch": 0,
+        "direct": 14695,
+        "openrouter": 2939
+      }
+    },
     {
       "id": "28667522-4104-43ce-851a-42b1b7158589",
       "week_start": "2026-12-20",
@@ -59,23 +110,6 @@
         "batch": 0,
         "direct": 14644,
         "openrouter": 2930
-      }
-    },
-    {
-      "id": "219124ae-ec29-4292-bba6-99dbad88a7a8",
-      "week_start": "2026-11-29",
-      "scope": "national",
-      "language": "ko",
-      "trigger_type": "scheduled",
-      "status": "completed",
-      "questions_total": 2917,
-      "questions_completed": 2917,
-      "started_at": "2026-11-28T15:10:15.446703+00:00",
-      "completed_at": "2026-11-28T17:16:39.138587+00:00",
-      "routes": {
-        "batch": 0,
-        "direct": 20417,
-        "openrouter": 2919
       }
     }
   ]
