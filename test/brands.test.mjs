@@ -44,3 +44,12 @@ test('실제 데이터: 주소가 모두 다르고 URL에 안전하다', () => {
   assert.equal(new Set(list.map((b) => b.key)).size, list.length);
   assert.ok(list.every((b) => /^[0-9a-f-]+$/.test(b.key)));
 });
+
+test('slimData: 줄인 이름이 다른 브랜드와 겹치면 원래 이름을 쓴다', () => {
+  const s = slimData({ week: '2026-12-27', surfaces: [{ key: 'chatgpt' }], categories: [{
+    key: 'water', label: '생수', matrix: {},
+    brands: [{ id: '1', name: '아이시스 8.0', label: '아이시스', url: 'u1' }, { id: '2', name: '제주 삼다수', label: '삼다수', url: 'u2' }],
+    top: [{ id: '3', name: '아이시스', url: 'u3', mentions: {}, attempts: 19 }],
+  }] });
+  assert.deepEqual(s.categories[0].pool.map((b) => b.label), ['아이시스 8.0', '삼다수', '아이시스']);
+});
