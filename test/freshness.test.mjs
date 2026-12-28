@@ -1,6 +1,6 @@
 import test from 'node:test';
 import assert from 'node:assert/strict';
-import { dataNotice, daysSince, reasonText, STALE_DAYS } from '../lib/freshness.js';
+import { dataNotice, daysSince, noticeExamples, reasonText, STALE_DAYS } from '../lib/freshness.js';
 
 const at = (s) => Date.parse(s);
 
@@ -40,4 +40,15 @@ test('dataNotice: 실패 기록 없이 오래되면 warn', () => {
 
 test('dataNotice: 주차를 못 읽으면 error', () => {
   assert.equal(dataNotice({ week: null, status: null }).level, 'error');
+});
+
+test('noticeExamples: 어느 주차가 들어와도 예시 세 개가 모두 나온다 (12-28 갱신 실패 재발 방지)', () => {
+  for (const week of ['2026-12-20', '2026-12-27', '2027-01-03', '2027-01-10', '2027-06-06']) {
+    const x = noticeExamples(week);
+    assert.equal(x.failed.level, 'error');
+    assert.equal(x.quota.level, 'error');
+    assert.equal(x.stale.level, 'warn');
+  }
+  assert.match(noticeExamples('2026-12-27').failed.title, /1월 4일 주간 갱신에 실패/);
+  assert.equal(noticeExamples(null).stale.level, 'error');
 });
