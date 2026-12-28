@@ -55,12 +55,15 @@ const base = `http://127.0.0.1:${server.address().port}`;
 const chrome = [process.env.CHROME_PATH, '/usr/bin/google-chrome', '/usr/bin/chromium', '/Applications/Google Chrome.app/Contents/MacOS/Google Chrome', 'C:/Program Files/Google/Chrome/Application/chrome.exe'].find((p) => p && existsSync(p));
 if (!chrome) { console.error('Chrome을 찾지 못했습니다. CHROME_PATH에 경로를 넣어 주세요.'); process.exit(1); }
 const profile = mkdtempSync(join(tmpdir(), 'phone-'));
-const proc = spawn(chrome, ['--headless=new', '--remote-debugging-port=0', `--user-data-dir=${profile}`, '--no-first-run', '--no-sandbox', '--hide-scrollbars', 'about:blank'], { stdio: ['ignore', 'ignore', 'pipe'] });
-const wsUrl = await new Promise((ok, no) => {
+let proc;
+const launch = () => new Promise((ok, no) => {
+  proc = spawn(chrome, ['--headless=new', '--remote-debugging-port=0', `--user-data-dir=${profile}`, '--no-first-run', '--no-sandbox', '--hide-scrollbars', 'about:blank'], { stdio: ['ignore', 'ignore', 'pipe'] });
   let log = '';
-  const t = setTimeout(() => no(new Error('Chrome이 20초 안에 열리지 않음')), 20000);
+  const t = setTimeout(() => { proc.kill(); no(new Error('Chrome이 30초 안에 열리지 않음')); }, 30000);
   proc.stderr.on('data', (d) => { log += d; const m = log.match(/ws:\/\/\S+/); if (m) { clearTimeout(t); ok(m[0]); } });
 });
+// CI 서버가 붐비면 첫 시작이 늦을 때가 있어 한 번만 더 연다
+const wsUrl = await launch().catch((e) => { console.warn(`${e.message}, 다시 엽니다`); return launch(); });
 const ws = new WebSocket(wsUrl);
 await new Promise((ok) => { ws.onopen = ok; });
 let id = 0; const wait = new Map(); const on = new Map();
