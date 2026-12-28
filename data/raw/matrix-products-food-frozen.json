@@ -4,21 +4,22 @@
     "language": "ko",
     "scope": "national",
     "region_id": null,
-    "methodology_version": "7.2",
-    "week_start": "2026-12-20",
+    "methodology_version": "7.3",
+    "week_start": "2026-12-27",
     "measured_at": null,
-    "generated_at": "2026-12-21T17:00:30.008Z"
+    "generated_at": "2026-12-28T23:38:16.517Z"
   },
   "category": {
     "key": "products-food-frozen",
     "name_ko": "아이스크림 및 빙과",
     "name_en": "Ice Cream & Frozen Desserts",
+    "name_ja": "アイスクリーム",
     "level": 3,
     "geo_mode": null
   },
   "window": {
-    "from_week": "2026-11-29",
-    "to_week": "2026-12-20"
+    "from_week": "2026-12-06",
+    "to_week": "2026-12-27"
   },
   "surfaces": [
     {
@@ -74,32 +75,32 @@
         {
           "model_id": "serpapi/naver-ai-overview",
           "trials": 32,
-          "mentions": 9
+          "mentions": 8
         },
         {
           "model_id": "anthropic/claude-haiku-5.5",
           "trials": 32,
-          "mentions": 7
+          "mentions": 9
         },
         {
           "model_id": "google/gemini-3.5-flash-lite",
           "trials": 32,
-          "mentions": 11
+          "mentions": 10
         },
         {
           "model_id": "serpapi/google-ai-overview",
           "trials": 32,
-          "mentions": 10
+          "mentions": 12
         },
         {
           "model_id": "serpapi/naver-ai-mode",
           "trials": 32,
-          "mentions": 2
+          "mentions": 3
         }
       ],
       "total": {
         "trials": 192,
-        "mentions": 41
+        "mentions": 44
       }
     },
     {
@@ -117,7 +118,7 @@
         {
           "model_id": "serpapi/naver-ai-overview",
           "trials": 32,
-          "mentions": 9
+          "mentions": 7
         },
         {
           "model_id": "anthropic/claude-haiku-5.5",
@@ -127,12 +128,12 @@
         {
           "model_id": "google/gemini-3.5-flash-lite",
           "trials": 32,
-          "mentions": 17
+          "mentions": 15
         },
         {
           "model_id": "serpapi/google-ai-overview",
           "trials": 32,
-          "mentions": 7
+          "mentions": 6
         },
         {
           "model_id": "serpapi/naver-ai-mode",
@@ -142,7 +143,7 @@
       ],
       "total": {
         "trials": 192,
-        "mentions": 38
+        "mentions": 33
       }
     },
     {
@@ -160,22 +161,22 @@
         {
           "model_id": "serpapi/naver-ai-overview",
           "trials": 32,
-          "mentions": 5
+          "mentions": 6
         },
         {
           "model_id": "anthropic/claude-haiku-5.5",
           "trials": 32,
-          "mentions": 2
+          "mentions": 3
         },
         {
           "model_id": "google/gemini-3.5-flash-lite",
           "trials": 32,
-          "mentions": 8
+          "mentions": 7
         },
         {
           "model_id": "serpapi/google-ai-overview",
           "trials": 32,
-          "mentions": 8
+          "mentions": 10
         },
         {
           "model_id": "serpapi/naver-ai-mode",
@@ -185,7 +186,7 @@
       ],
       "total": {
         "trials": 192,
-        "mentions": 24
+        "mentions": 27
       }
     },
     {
@@ -198,17 +199,17 @@
         {
           "model_id": "openai/gpt-6-luna",
           "trials": 32,
-          "mentions": 2
+          "mentions": 1
         },
         {
           "model_id": "serpapi/naver-ai-overview",
           "trials": 32,
-          "mentions": 0
+          "mentions": 1
         },
         {
           "model_id": "anthropic/claude-haiku-5.5",
           "trials": 32,
-          "mentions": 6
+          "mentions": 7
         },
         {
           "model_id": "google/gemini-3.5-flash-lite",
@@ -218,50 +219,50 @@
         {
           "model_id": "serpapi/google-ai-overview",
           "trials": 32,
-          "mentions": 3
+          "mentions": 5
         },
         {
           "model_id": "serpapi/naver-ai-mode",
           "trials": 32,
-          "mentions": 3
+          "mentions": 2
         }
       ],
       "total": {
         "trials": 192,
-        "mentions": 18
+        "mentions": 20
       }
     },
     {
-      "id": "18fae6d6-a201-4ce1-8b8d-3148cd82a2b4",
-      "slug": "나뚜루",
-      "name": "나뚜루",
+      "id": "f516daa3-d0b5-4bca-ac9e-24cd2414f8de",
+      "slug": "빙그레-투게더",
+      "name": "빙그레 투게더",
       "rank": 5,
-      "pinned": true,
+      "pinned": false,
       "cells": [
         {
           "model_id": "openai/gpt-6-luna",
           "trials": 32,
-          "mentions": 1
+          "mentions": 4
         },
         {
           "model_id": "serpapi/naver-ai-overview",
           "trials": 32,
-          "mentions": 3
+          "mentions": 2
         },
         {
           "model_id": "anthropic/claude-haiku-5.5",
           "trials": 32,
-          "mentions": 3
+          "mentions": 1
         },
         {
           "model_id": "google/gemini-3.5-flash-lite",
           "trials": 32,
-          "mentions": 7
+          "mentions": 6
         },
         {
           "model_id": "serpapi/google-ai-overview",
           "trials": 32,
-          "mentions": 3
+          "mentions": 1
         },
         {
           "model_id": "serpapi/naver-ai-mode",
@@ -271,7 +272,7 @@
       ],
       "total": {
         "trials": 192,
-        "mentions": 17
+        "mentions": 14
       }
     },
     {
@@ -284,7 +285,7 @@
         {
           "model_id": "openai/gpt-6-luna",
           "trials": 32,
-          "mentions": 3
+          "mentions": 4
         },
         {
           "model_id": "serpapi/naver-ai-overview",
@@ -294,7 +295,7 @@
         {
           "model_id": "anthropic/claude-haiku-5.5",
           "trials": 32,
-          "mentions": 7
+          "mentions": 6
         },
         {
           "model_id": "google/gemini-3.5-flash-lite",
@@ -318,10 +319,53 @@
       }
     },
     {
-      "id": "f516daa3-d0b5-4bca-ac9e-24cd2414f8de",
-      "slug": "빙그레-투게더",
-      "name": "빙그레 투게더",
+      "id": "18fae6d6-a201-4ce1-8b8d-3148cd82a2b4",
+      "slug": "나뚜루",
+      "name": "나뚜루",
       "rank": 7,
+      "pinned": true,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 32,
+          "mentions": 1
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 32,
+          "mentions": 2
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 32,
+          "mentions": 5
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 32,
+          "mentions": 6
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 32,
+          "mentions": 3
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 32,
+          "mentions": 0
+        }
+      ],
+      "total": {
+        "trials": 192,
+        "mentions": 17
+      }
+    },
+    {
+      "id": "61005d0b-a8de-464f-aae9-7caca5030709",
+      "slug": "cu",
+      "name": "CU",
+      "rank": 8,
       "pinned": false,
       "cells": [
         {
@@ -337,60 +381,17 @@
         {
           "model_id": "anthropic/claude-haiku-5.5",
           "trials": 32,
-          "mentions": 0
-        },
-        {
-          "model_id": "google/gemini-3.5-flash-lite",
-          "trials": 32,
-          "mentions": 6
-        },
-        {
-          "model_id": "serpapi/google-ai-overview",
-          "trials": 32,
-          "mentions": 1
-        },
-        {
-          "model_id": "serpapi/naver-ai-mode",
-          "trials": 32,
-          "mentions": 0
-        }
-      ],
-      "total": {
-        "trials": 192,
-        "mentions": 11
-      }
-    },
-    {
-      "id": "c4cd7bcc-98e9-48d9-aa38-ca6594491e34",
-      "slug": "스키니피그",
-      "name": "스키니피그",
-      "rank": 8,
-      "pinned": false,
-      "cells": [
-        {
-          "model_id": "openai/gpt-6-luna",
-          "trials": 32,
-          "mentions": 0
-        },
-        {
-          "model_id": "serpapi/naver-ai-overview",
-          "trials": 32,
-          "mentions": 2
-        },
-        {
-          "model_id": "anthropic/claude-haiku-5.5",
-          "trials": 32,
           "mentions": 2
         },
         {
           "model_id": "google/gemini-3.5-flash-lite",
           "trials": 32,
-          "mentions": 7
+          "mentions": 4
         },
         {
           "model_id": "serpapi/google-ai-overview",
           "trials": 32,
-          "mentions": 2
+          "mentions": 3
         },
         {
           "model_id": "serpapi/naver-ai-mode",
@@ -404,21 +405,21 @@
       }
     },
     {
-      "id": "72d61d0f-6d8d-4afd-87cd-34f52bdf0b3a",
-      "slug": "노브랜드-복순도가-쌀젤라또",
-      "name": "노브랜드 × 복순도가 쌀젤라또",
+      "id": "3f09680d-5260-43a6-ab4c-2c98725b0880",
+      "slug": "라라스윗-초코바",
+      "name": "라라스윗 초코바",
       "rank": 9,
       "pinned": false,
       "cells": [
         {
           "model_id": "openai/gpt-6-luna",
           "trials": 32,
-          "mentions": 4
+          "mentions": 0
         },
         {
           "model_id": "serpapi/naver-ai-overview",
           "trials": 32,
-          "mentions": 3
+          "mentions": 4
         },
         {
           "model_id": "anthropic/claude-haiku-5.5",
@@ -428,28 +429,28 @@
         {
           "model_id": "google/gemini-3.5-flash-lite",
           "trials": 32,
-          "mentions": 0
+          "mentions": 4
         },
         {
           "model_id": "serpapi/google-ai-overview",
           "trials": 32,
-          "mentions": 0
+          "mentions": 2
         },
         {
           "model_id": "serpapi/naver-ai-mode",
           "trials": 32,
-          "mentions": 0
+          "mentions": 1
         }
       ],
       "total": {
         "trials": 192,
-        "mentions": 7
+        "mentions": 11
       }
     },
     {
-      "id": "662dae26-4d58-45f6-9322-22cf6356c9e7",
-      "slug": "빙그레-딥앤로우",
-      "name": "빙그레 딥앤로우",
+      "id": "0282fde2-f70e-46f4-8f1d-20e7bcfe9dc9",
+      "slug": "누가바",
+      "name": "누가바",
       "rank": 10,
       "pinned": false,
       "cells": [
@@ -461,32 +462,32 @@
         {
           "model_id": "serpapi/naver-ai-overview",
           "trials": 32,
-          "mentions": 3
+          "mentions": 4
         },
         {
           "model_id": "anthropic/claude-haiku-5.5",
           "trials": 32,
-          "mentions": 4
+          "mentions": 3
         },
         {
           "model_id": "google/gemini-3.5-flash-lite",
           "trials": 32,
-          "mentions": 0
+          "mentions": 2
         },
         {
           "model_id": "serpapi/google-ai-overview",
           "trials": 32,
-          "mentions": 0
+          "mentions": 1
         },
         {
           "model_id": "serpapi/naver-ai-mode",
           "trials": 32,
-          "mentions": 4
+          "mentions": 2
         }
       ],
       "total": {
         "trials": 192,
-        "mentions": 11
+        "mentions": 12
       }
     }
   ]

@@ -4,21 +4,22 @@
     "language": "ko",
     "scope": "national",
     "region_id": null,
-    "methodology_version": "7.2",
-    "week_start": "2026-12-20",
+    "methodology_version": "7.3",
+    "week_start": "2026-12-27",
     "measured_at": null,
-    "generated_at": "2026-12-21T17:02:17.818Z"
+    "generated_at": "2026-12-28T23:40:04.026Z"
   },
   "category": {
     "key": "products-vehicles-ev",
     "name_ko": "전기차",
     "name_en": "Electric Vehicles",
+    "name_ja": "電気自動車（EV）",
     "level": 3,
     "geo_mode": null
   },
   "window": {
-    "from_week": "2026-11-29",
-    "to_week": "2026-12-20",
+    "from_week": "2026-12-06",
+    "to_week": "2026-12-27",
     "weeks": 4
   },
   "nodes": [
@@ -27,35 +28,35 @@
       "slug": "현대-캐스퍼-일렉트릭",
       "name": "현대 캐스퍼 일렉트릭",
       "rank": 1,
-      "answers": 73
+      "answers": 65
     },
     {
       "id": "05c17fc9-ddcc-4118-9ac2-45784c845103",
       "slug": "기아-ev3",
       "name": "기아 EV3",
       "rank": 2,
-      "answers": 76
+      "answers": 71
     },
     {
       "id": "85458760-6f5b-4201-b979-76d3b6e7df5e",
       "slug": "기아-레이-ev",
       "name": "기아 레이 EV",
       "rank": 3,
-      "answers": 46
-    },
-    {
-      "id": "b9e74386-5a38-4e6c-ba3c-058b999f2320",
-      "slug": "byd-dolphin",
-      "name": "BYD Dolphin",
-      "rank": 4,
-      "answers": 55
+      "answers": 49
     },
     {
       "id": "402ab5f0-7f02-465a-ab4c-cf85fc9d6c1c",
       "slug": "테슬라-model-y",
       "name": "테슬라 Model Y",
+      "rank": 4,
+      "answers": 53
+    },
+    {
+      "id": "b9e74386-5a38-4e6c-ba3c-058b999f2320",
+      "slug": "byd-dolphin",
+      "name": "BYD Dolphin",
       "rank": 5,
-      "answers": 50
+      "answers": 51
     },
     {
       "id": "2885fe11-d137-41b6-b942-0c5f6a0fc343",
@@ -69,358 +70,351 @@
       "slug": "볼보-ex30",
       "name": "볼보 EX30",
       "rank": 7,
-      "answers": 45
+      "answers": 38
     },
     {
       "id": "baf80e29-e912-4c40-9b33-09c202440b16",
       "slug": "기아-ev6",
       "name": "기아 EV6",
       "rank": 8,
-      "answers": 36
+      "answers": 35
     },
     {
       "id": "6dd249c6-33e8-472b-875e-58545c48fcab",
       "slug": "기아-ev5",
       "name": "기아 EV5",
       "rank": 9,
-      "answers": 41
+      "answers": 31
     },
     {
       "id": "1da31467-1336-432b-8204-7cfe8d6d38c7",
       "slug": "tesla-model-y-rwd",
       "name": "Tesla Model Y RWD",
       "rank": 10,
-      "answers": 40
+      "answers": 31
     },
     {
       "id": "aab87de9-4355-447e-a943-0e22aa7e51fb",
       "slug": "bmw-ix3-2",
       "name": "BMW iX3",
       "rank": 11,
-      "answers": 29
-    },
-    {
-      "id": "105ace52-bd17-4232-9aec-8a9fbfd99c45",
-      "slug": "tesla-model-3-2",
-      "name": "Tesla Model 3",
-      "rank": 12,
-      "answers": 18
+      "answers": 25
     },
     {
       "id": "b520cea0-b3ff-4737-ae61-2f42bdd22651",
       "slug": "현대-더-뉴-아이오닉6-롱레인지",
       "name": "현대 더 뉴 아이오닉6 롱레인지",
-      "rank": 13,
+      "rank": 12,
       "answers": 14
     },
     {
-      "id": "2a6523e9-0e89-48c8-84d5-a4b0c867bb47",
-      "slug": "현대-아이오닉-6",
-      "name": "현대 아이오닉 6",
-      "rank": 14,
+      "id": "105ace52-bd17-4232-9aec-8a9fbfd99c45",
+      "slug": "tesla-model-3-2",
+      "name": "Tesla Model 3",
+      "rank": 13,
       "answers": 18
     },
     {
       "id": "1a6b873c-8074-4030-b3e8-7d8118e72459",
       "slug": "현대-코나-일렉트릭",
       "name": "현대 코나 일렉트릭",
-      "rank": 15,
-      "answers": 15
+      "rank": 14,
+      "answers": 16
     },
     {
       "id": "239bdbc3-ff20-453b-85af-343d697f0eed",
       "slug": "byd-씨라이언-7",
       "name": "BYD 씨라이언 7",
+      "rank": 15,
+      "answers": 18
+    },
+    {
+      "id": "2a6523e9-0e89-48c8-84d5-a4b0c867bb47",
+      "slug": "현대-아이오닉-6",
+      "name": "현대 아이오닉 6",
       "rank": 16,
-      "answers": 20
+      "answers": 18
     },
     {
       "id": "dfe428b5-6983-4140-8a48-69393cdae58b",
       "slug": "kia-ev9-2",
       "name": "Kia EV9",
       "rank": 17,
-      "answers": 17
-    },
-    {
-      "id": "45c14202-68f4-426d-b789-b2c75ac843c8",
-      "slug": "테슬라-모델-y-l",
-      "name": "테슬라 모델 Y L",
-      "rank": 18,
-      "answers": 11
-    },
-    {
-      "id": "d2c955b5-136c-4dcf-8bdf-dc55f0aef77a",
-      "slug": "폴스타-4",
-      "name": "폴스타 4",
-      "rank": 19,
-      "answers": 12
+      "answers": 14
     },
     {
       "id": "89727cb5-48eb-4136-85f5-16ef3f45d6fd",
       "slug": "현대-아이오닉-9",
       "name": "현대 아이오닉 9",
-      "rank": 20,
+      "rank": 18,
       "answers": 12
     },
     {
       "id": "c7271874-a92b-481d-bd31-e14f198caf18",
       "slug": "캐딜락-에스컬레이드-iq",
       "name": "캐딜락 에스컬레이드 IQ",
-      "rank": 21,
+      "rank": 19,
       "answers": 7
     },
     {
-      "id": "b3b27a47-5635-482f-9a9e-35c51f534290",
-      "slug": "폭스바겐-id-4",
-      "name": "폭스바겐 ID.4",
-      "rank": 22,
+      "id": "45c14202-68f4-426d-b789-b2c75ac843c8",
+      "slug": "테슬라-모델-y-l",
+      "name": "테슬라 모델 Y L",
+      "rank": 20,
       "answers": 8
-    },
-    {
-      "id": "cfb1123d-29cd-4d35-92a5-002e8a93ff07",
-      "slug": "kgm-토레스-evx",
-      "name": "KGM 토레스 EVX",
-      "rank": 23,
-      "answers": 9
-    },
-    {
-      "id": "fdea284e-7342-423b-af35-6739509abd7b",
-      "slug": "현대-아이오닉-6-롱레인지",
-      "name": "현대 아이오닉 6 롱레인지",
-      "rank": 24,
-      "answers": 6
-    },
-    {
-      "id": "5e90c863-232b-40cb-8816-00c0cc793bb8",
-      "slug": "테슬라-model-3-rwd",
-      "name": "테슬라 Model 3 RWD",
-      "rank": 25,
-      "answers": 7
-    },
-    {
-      "id": "291e36a7-59d0-4e07-94f8-38c5e8f061a4",
-      "slug": "tesla-model-3-premium-long-range-rwd",
-      "name": "Tesla Model 3 Premium Long Range RWD",
-      "rank": 26,
-      "answers": 6
-    },
-    {
-      "id": "bfbc4c26-9ce6-413b-a544-187b0fe15eb0",
-      "slug": "테슬라-모델-y-프리미엄-rwd",
-      "name": "테슬라 모델 Y 프리미엄 RWD",
-      "rank": 27,
-      "answers": 3
-    },
-    {
-      "id": "c36d2165-c534-4679-82a0-047cea890c8a",
-      "slug": "genesis-gv60-2",
-      "name": "Genesis GV60",
-      "rank": 28,
-      "answers": 7
-    },
-    {
-      "id": "a6211abb-8557-41b3-8f6d-7da879477772",
-      "slug": "테슬라-모델x-플레이드",
-      "name": "테슬라 모델X 플레이드",
-      "rank": 29,
-      "answers": 4
-    },
-    {
-      "id": "5e4bc658-4117-4fea-bded-7e65e0fa94b5",
-      "slug": "기아-ev4",
-      "name": "기아 EV4",
-      "rank": 30,
-      "answers": 7
     },
     {
       "id": "e527ef1c-7fd0-415a-bbb8-8487e584bf85",
       "slug": "기아-니로-ev",
       "name": "기아 니로 EV",
+      "rank": 21,
+      "answers": 11
+    },
+    {
+      "id": "d2c955b5-136c-4dcf-8bdf-dc55f0aef77a",
+      "slug": "폴스타-4",
+      "name": "폴스타 4",
+      "rank": 22,
+      "answers": 10
+    },
+    {
+      "id": "b3b27a47-5635-482f-9a9e-35c51f534290",
+      "slug": "폭스바겐-id-4",
+      "name": "폭스바겐 ID.4",
+      "rank": 23,
+      "answers": 7
+    },
+    {
+      "id": "5e90c863-232b-40cb-8816-00c0cc793bb8",
+      "slug": "테슬라-model-3-rwd",
+      "name": "테슬라 Model 3 RWD",
+      "rank": 24,
+      "answers": 6
+    },
+    {
+      "id": "5e4bc658-4117-4fea-bded-7e65e0fa94b5",
+      "slug": "기아-ev4",
+      "name": "기아 EV4",
+      "rank": 25,
+      "answers": 8
+    },
+    {
+      "id": "1ee99b9c-ac05-4c14-b2c2-27bfffbaf0ed",
+      "slug": "슈퍼차저",
+      "name": "슈퍼차저",
+      "rank": 26,
+      "answers": 9
+    },
+    {
+      "id": "cfb1123d-29cd-4d35-92a5-002e8a93ff07",
+      "slug": "kgm-토레스-evx",
+      "name": "KGM 토레스 EVX",
+      "rank": 27,
+      "answers": 8
+    },
+    {
+      "id": "fdea284e-7342-423b-af35-6739509abd7b",
+      "slug": "현대-아이오닉-6-롱레인지",
+      "name": "현대 아이오닉 6 롱레인지",
+      "rank": 28,
+      "answers": 5
+    },
+    {
+      "id": "11236d86-3379-4b2d-b585-13f466132fea",
+      "slug": "kia-ev3-long-range",
+      "name": "Kia EV3 Long Range",
+      "rank": 29,
+      "answers": 4
+    },
+    {
+      "id": "a6211abb-8557-41b3-8f6d-7da879477772",
+      "slug": "테슬라-모델x-플레이드",
+      "name": "테슬라 모델X 플레이드",
+      "rank": 30,
+      "answers": 4
+    },
+    {
+      "id": "3b01974b-2d40-4a02-a5b0-99a2c862ebfb",
+      "slug": "kia-ev4-long-range",
+      "name": "Kia EV4 Long Range",
       "rank": 31,
+      "answers": 6
+    },
+    {
+      "id": "6a2a0d8f-b126-4c41-a7cb-b75957f259f4",
+      "slug": "bmw-i4-2",
+      "name": "BMW i4",
+      "rank": 32,
       "answers": 8
     },
     {
       "id": "af39ea96-a964-46e8-81b6-906c1016f342",
       "slug": "기아-ev6-롱레인지",
       "name": "기아 EV6 롱레인지",
-      "rank": 32,
-      "answers": 7
-    },
-    {
-      "id": "3b01974b-2d40-4a02-a5b0-99a2c862ebfb",
-      "slug": "kia-ev4-long-range",
-      "name": "Kia EV4 Long Range",
       "rank": 33,
       "answers": 5
-    },
-    {
-      "id": "6a2a0d8f-b126-4c41-a7cb-b75957f259f4",
-      "slug": "bmw-i4-2",
-      "name": "BMW i4",
-      "rank": 34,
-      "answers": 8
-    },
-    {
-      "id": "2b042269-c24f-4b73-96fb-e2da67a8f25e",
-      "slug": "bmw-i5-2",
-      "name": "BMW i5",
-      "rank": 35,
-      "answers": 6
-    },
-    {
-      "id": "2cda6ebf-f013-4b71-a1fc-b71f17721f70",
-      "slug": "폴스타2",
-      "name": "폴스타2",
-      "rank": 36,
-      "answers": 5
-    },
-    {
-      "id": "118fddd8-cc83-44dd-a1ca-3ae42d77e2ad",
-      "slug": "테슬라-모델3-롱레인지",
-      "name": "테슬라 모델3 롱레인지",
-      "rank": 37,
-      "answers": 6
     },
     {
       "id": "e346d891-e48a-4f05-b285-b0e662c12477",
       "slug": "현대-아이오닉-6-롱레인지-2wd",
       "name": "현대 아이오닉 6 롱레인지 2WD",
+      "rank": 34,
+      "answers": 3
+    },
+    {
+      "id": "118fddd8-cc83-44dd-a1ca-3ae42d77e2ad",
+      "slug": "테슬라-모델3-롱레인지",
+      "name": "테슬라 모델3 롱레인지",
+      "rank": 35,
+      "answers": 6
+    },
+    {
+      "id": "291e36a7-59d0-4e07-94f8-38c5e8f061a4",
+      "slug": "tesla-model-3-premium-long-range-rwd",
+      "name": "Tesla Model 3 Premium Long Range RWD",
+      "rank": 36,
+      "answers": 4
+    },
+    {
+      "id": "c36d2165-c534-4679-82a0-047cea890c8a",
+      "slug": "genesis-gv60-2",
+      "name": "Genesis GV60",
+      "rank": 37,
+      "answers": 5
+    },
+    {
+      "id": "bfbc4c26-9ce6-413b-a544-187b0fe15eb0",
+      "slug": "테슬라-모델-y-프리미엄-rwd",
+      "name": "테슬라 모델 Y 프리미엄 RWD",
       "rank": 38,
       "answers": 2
     },
     {
-      "id": "f9f11807-9643-4aa5-a0bc-8ba290a26872",
-      "slug": "audi-q4-e-tron",
-      "name": "Audi Q4 e-tron",
+      "id": "2b042269-c24f-4b73-96fb-e2da67a8f25e",
+      "slug": "bmw-i5-2",
+      "name": "BMW i5",
       "rank": 39,
-      "answers": 5
-    },
-    {
-      "id": "c051e01d-ac3a-4f5a-98e7-6e523f3606d1",
-      "slug": "루시드-에어-그랜드-투어링",
-      "name": "루시드 에어 그랜드 투어링",
-      "rank": 40,
-      "answers": 4
-    },
-    {
-      "id": "bee58027-1e18-457f-bf69-0a5edca21dac",
-      "slug": "기아-ev6-롱레인지-2wd",
-      "name": "기아 EV6 롱레인지 2WD",
-      "rank": 41,
-      "answers": 3
-    },
-    {
-      "id": "1ee99b9c-ac05-4c14-b2c2-27bfffbaf0ed",
-      "slug": "슈퍼차저",
-      "name": "슈퍼차저",
-      "rank": 42,
-      "answers": 5
-    },
-    {
-      "id": "6a8978a5-b3e9-450a-84bb-4aa4a4286f78",
-      "slug": "현대-더-뉴-아이오닉-6-롱레인지-2wd-18인치",
-      "name": "현대 더 뉴 아이오닉 6 롱레인지 2WD·18인치",
-      "rank": 43,
-      "answers": 3
-    },
-    {
-      "id": "d2634b1a-3bd0-43ca-9bec-066a426bd922",
-      "slug": "volvo-es90",
-      "name": "Volvo ES90",
-      "rank": 44,
-      "answers": 3
-    },
-    {
-      "id": "a8aa6feb-5d3a-446a-861b-b2eff28e7d22",
-      "slug": "메르세데스-벤츠-eqe",
-      "name": "메르세데스-벤츠 EQE",
-      "rank": 45,
       "answers": 6
-    },
-    {
-      "id": "5d04e84b-01ea-41e5-9f80-4b1b36fc0c79",
-      "slug": "bmw-ix",
-      "name": "BMW iX",
-      "rank": 46,
-      "answers": 5
-    },
-    {
-      "id": "99598cc8-5e96-4153-b387-c3f5f22c346f",
-      "slug": "테슬라-모델-y-long-range",
-      "name": "테슬라 모델 Y Long Range",
-      "rank": 47,
-      "answers": 5
     },
     {
       "id": "e85a799a-998a-421d-8f9b-99bb5e041a5d",
       "slug": "아우디-q4-45-e-트론",
       "name": "아우디 Q4 45 e-트론",
-      "rank": 48,
-      "answers": 3
+      "rank": 40,
+      "answers": 4
     },
     {
-      "id": "11236d86-3379-4b2d-b585-13f466132fea",
-      "slug": "kia-ev3-long-range",
-      "name": "Kia EV3 Long Range",
-      "rank": 49,
+      "id": "0f86e93d-f2af-456a-af35-8de125d1a05d",
+      "slug": "byd-아토-3",
+      "name": "BYD 아토 3",
+      "rank": 41,
+      "answers": 5
+    },
+    {
+      "id": "8a098ebf-cd73-450f-b3e0-b0b9488efe24",
+      "slug": "기아-ev9-롱레인지-2wd",
+      "name": "기아 EV9 롱레인지 2WD",
+      "rank": 42,
+      "answers": 5
+    },
+    {
+      "id": "2cda6ebf-f013-4b71-a1fc-b71f17721f70",
+      "slug": "폴스타2",
+      "name": "폴스타2",
+      "rank": 43,
+      "answers": 4
+    },
+    {
+      "id": "c051e01d-ac3a-4f5a-98e7-6e523f3606d1",
+      "slug": "루시드-에어-그랜드-투어링",
+      "name": "루시드 에어 그랜드 투어링",
+      "rank": 44,
+      "answers": 4
+    },
+    {
+      "id": "86a2fc8b-bb4e-4251-b16f-99815c711a00",
+      "slug": "기아-ev6-롱레인지-2wd-19인치",
+      "name": "기아 EV6 롱레인지 2WD 19인치",
+      "rank": 45,
       "answers": 2
+    },
+    {
+      "id": "cc34d204-73a3-4dab-8429-41cb10db96a1",
+      "slug": "kgm-무쏘ev",
+      "name": "KGM 무쏘EV",
+      "rank": 46,
+      "answers": 5
+    },
+    {
+      "id": "68e6716e-bb20-4174-820f-ad3e913fd2a0",
+      "slug": "메르세데스-벤츠-eqs",
+      "name": "메르세데스-벤츠 EQS",
+      "rank": 47,
+      "answers": 4
+    },
+    {
+      "id": "f9f11807-9643-4aa5-a0bc-8ba290a26872",
+      "slug": "audi-q4-e-tron",
+      "name": "Audi Q4 e-tron",
+      "rank": 48,
+      "answers": 5
+    },
+    {
+      "id": "fa5aebfb-b3ce-4bb3-8fe1-00238e053b90",
+      "slug": "베가-t510d",
+      "name": "베가 T510D",
+      "rank": 49,
+      "answers": 5
     },
     {
       "id": "4b651aec-6526-4aad-b3da-5e3b3d125af2",
       "slug": "kg모빌리티-토레스-evx",
       "name": "KG모빌리티 토레스 EVX",
       "rank": 50,
-      "answers": 3
+      "answers": 4
     }
   ],
   "edges": [
     {
       "a": "05c17fc9-ddcc-4118-9ac2-45784c845103",
       "b": "0d8d4d71-65b7-4fd6-a1cd-751e59fafd36",
-      "answers": 58,
-      "questions": 4,
-      "surfaces": 7
+      "answers": 51,
+      "questions": 3,
+      "surfaces": 6
     },
     {
       "a": "0d8d4d71-65b7-4fd6-a1cd-751e59fafd36",
-      "b": "b9e74386-5a38-4e6c-ba3c-058b999f2320",
+      "b": "85458760-6f5b-4201-b979-76d3b6e7df5e",
       "answers": 45,
-      "questions": 4,
-      "surfaces": 8
+      "questions": 3,
+      "surfaces": 6
     },
     {
       "a": "0d8d4d71-65b7-4fd6-a1cd-751e59fafd36",
-      "b": "85458760-6f5b-4201-b979-76d3b6e7df5e",
-      "answers": 44,
-      "questions": 3,
-      "surfaces": 7
+      "b": "b9e74386-5a38-4e6c-ba3c-058b999f2320",
+      "answers": 42,
+      "questions": 6,
+      "surfaces": 6
     },
     {
       "a": "05c17fc9-ddcc-4118-9ac2-45784c845103",
       "b": "85458760-6f5b-4201-b979-76d3b6e7df5e",
-      "answers": 38,
+      "answers": 39,
       "questions": 3,
-      "surfaces": 7
+      "surfaces": 6
+    },
+    {
+      "a": "85458760-6f5b-4201-b979-76d3b6e7df5e",
+      "b": "b9e74386-5a38-4e6c-ba3c-058b999f2320",
+      "answers": 30,
+      "questions": 3,
+      "surfaces": 6
     },
     {
       "a": "05c17fc9-ddcc-4118-9ac2-45784c845103",
       "b": "b9e74386-5a38-4e6c-ba3c-058b999f2320",
-      "answers": 35,
+      "answers": 30,
       "questions": 4,
-      "surfaces": 7
-    },
-    {
-      "a": "05c17fc9-ddcc-4118-9ac2-45784c845103",
-      "b": "6dd249c6-33e8-472b-875e-58545c48fcab",
-      "answers": 29,
-      "questions": 4,
-      "surfaces": 7
-    },
-    {
-      "a": "2885fe11-d137-41b6-b942-0c5f6a0fc343",
-      "b": "402ab5f0-7f02-465a-ab4c-cf85fc9d6c1c",
-      "answers": 27,
-      "questions": 5,
       "surfaces": 6
     },
     {
@@ -434,218 +428,190 @@
       "a": "2885fe11-d137-41b6-b942-0c5f6a0fc343",
       "b": "baf80e29-e912-4c40-9b33-09c202440b16",
       "answers": 27,
-      "questions": 3,
-      "surfaces": 6
-    },
-    {
-      "a": "85458760-6f5b-4201-b979-76d3b6e7df5e",
-      "b": "b9e74386-5a38-4e6c-ba3c-058b999f2320",
-      "answers": 27,
-      "questions": 3,
-      "surfaces": 6
-    },
-    {
-      "a": "0d8d4d71-65b7-4fd6-a1cd-751e59fafd36",
-      "b": "1da31467-1336-432b-8204-7cfe8d6d38c7",
-      "answers": 27,
-      "questions": 3,
-      "surfaces": 7
-    },
-    {
-      "a": "0d8d4d71-65b7-4fd6-a1cd-751e59fafd36",
-      "b": "6dd249c6-33e8-472b-875e-58545c48fcab",
-      "answers": 26,
       "questions": 4,
-      "surfaces": 7
+      "surfaces": 6
+    },
+    {
+      "a": "2885fe11-d137-41b6-b942-0c5f6a0fc343",
+      "b": "402ab5f0-7f02-465a-ab4c-cf85fc9d6c1c",
+      "answers": 25,
+      "questions": 4,
+      "surfaces": 6
+    },
+    {
+      "a": "402ab5f0-7f02-465a-ab4c-cf85fc9d6c1c",
+      "b": "514ca868-3b4c-44a1-a3fc-782b612f79ad",
+      "answers": 25,
+      "questions": 3,
+      "surfaces": 6
     },
     {
       "a": "05c17fc9-ddcc-4118-9ac2-45784c845103",
-      "b": "1da31467-1336-432b-8204-7cfe8d6d38c7",
-      "answers": 25,
-      "questions": 3,
-      "surfaces": 7
-    },
-    {
-      "a": "1da31467-1336-432b-8204-7cfe8d6d38c7",
-      "b": "6dd249c6-33e8-472b-875e-58545c48fcab",
+      "b": "402ab5f0-7f02-465a-ab4c-cf85fc9d6c1c",
       "answers": 24,
       "questions": 4,
       "surfaces": 6
     },
     {
+      "a": "0d8d4d71-65b7-4fd6-a1cd-751e59fafd36",
+      "b": "1da31467-1336-432b-8204-7cfe8d6d38c7",
+      "answers": 22,
+      "questions": 3,
+      "surfaces": 5
+    },
+    {
       "a": "05c17fc9-ddcc-4118-9ac2-45784c845103",
-      "b": "402ab5f0-7f02-465a-ab4c-cf85fc9d6c1c",
-      "answers": 23,
-      "questions": 4,
+      "b": "1da31467-1336-432b-8204-7cfe8d6d38c7",
+      "answers": 22,
+      "questions": 3,
       "surfaces": 6
     },
     {
-      "a": "514ca868-3b4c-44a1-a3fc-782b612f79ad",
-      "b": "b9e74386-5a38-4e6c-ba3c-058b999f2320",
+      "a": "05c17fc9-ddcc-4118-9ac2-45784c845103",
+      "b": "6dd249c6-33e8-472b-875e-58545c48fcab",
       "answers": 22,
       "questions": 4,
       "surfaces": 6
     },
     {
-      "a": "402ab5f0-7f02-465a-ab4c-cf85fc9d6c1c",
-      "b": "514ca868-3b4c-44a1-a3fc-782b612f79ad",
+      "a": "05c17fc9-ddcc-4118-9ac2-45784c845103",
+      "b": "baf80e29-e912-4c40-9b33-09c202440b16",
       "answers": 21,
       "questions": 3,
+      "surfaces": 6
+    },
+    {
+      "a": "402ab5f0-7f02-465a-ab4c-cf85fc9d6c1c",
+      "b": "aab87de9-4355-447e-a943-0e22aa7e51fb",
+      "answers": 19,
+      "questions": 3,
       "surfaces": 5
     },
     {
-      "a": "05c17fc9-ddcc-4118-9ac2-45784c845103",
-      "b": "514ca868-3b4c-44a1-a3fc-782b612f79ad",
-      "answers": 20,
-      "questions": 4,
-      "surfaces": 5
-    },
-    {
-      "a": "1da31467-1336-432b-8204-7cfe8d6d38c7",
+      "a": "514ca868-3b4c-44a1-a3fc-782b612f79ad",
       "b": "b9e74386-5a38-4e6c-ba3c-058b999f2320",
-      "answers": 20,
-      "questions": 3,
-      "surfaces": 7
+      "answers": 19,
+      "questions": 5,
+      "surfaces": 4
     },
     {
-      "a": "05c17fc9-ddcc-4118-9ac2-45784c845103",
+      "a": "402ab5f0-7f02-465a-ab4c-cf85fc9d6c1c",
       "b": "baf80e29-e912-4c40-9b33-09c202440b16",
-      "answers": 19,
-      "questions": 3,
-      "surfaces": 5
-    },
-    {
-      "a": "0d8d4d71-65b7-4fd6-a1cd-751e59fafd36",
-      "b": "514ca868-3b4c-44a1-a3fc-782b612f79ad",
-      "answers": 19,
-      "questions": 4,
-      "surfaces": 6
-    },
-    {
-      "a": "2885fe11-d137-41b6-b942-0c5f6a0fc343",
-      "b": "6dd249c6-33e8-472b-875e-58545c48fcab",
       "answers": 18,
-      "questions": 2,
+      "questions": 3,
       "surfaces": 6
     },
     {
       "a": "0d8d4d71-65b7-4fd6-a1cd-751e59fafd36",
       "b": "baf80e29-e912-4c40-9b33-09c202440b16",
-      "answers": 18,
+      "answers": 17,
       "questions": 3,
       "surfaces": 4
     },
     {
-      "a": "0d8d4d71-65b7-4fd6-a1cd-751e59fafd36",
-      "b": "2885fe11-d137-41b6-b942-0c5f6a0fc343",
-      "answers": 17,
+      "a": "05c17fc9-ddcc-4118-9ac2-45784c845103",
+      "b": "514ca868-3b4c-44a1-a3fc-782b612f79ad",
+      "answers": 16,
+      "questions": 4,
+      "surfaces": 4
+    },
+    {
+      "a": "2885fe11-d137-41b6-b942-0c5f6a0fc343",
+      "b": "6dd249c6-33e8-472b-875e-58545c48fcab",
+      "answers": 16,
+      "questions": 2,
+      "surfaces": 6
+    },
+    {
+      "a": "1da31467-1336-432b-8204-7cfe8d6d38c7",
+      "b": "b9e74386-5a38-4e6c-ba3c-058b999f2320",
+      "answers": 16,
       "questions": 4,
       "surfaces": 5
     },
     {
       "a": "1da31467-1336-432b-8204-7cfe8d6d38c7",
       "b": "85458760-6f5b-4201-b979-76d3b6e7df5e",
-      "answers": 17,
+      "answers": 16,
       "questions": 2,
-      "surfaces": 7
-    },
-    {
-      "a": "402ab5f0-7f02-465a-ab4c-cf85fc9d6c1c",
-      "b": "baf80e29-e912-4c40-9b33-09c202440b16",
-      "answers": 17,
-      "questions": 3,
       "surfaces": 6
     },
     {
-      "a": "402ab5f0-7f02-465a-ab4c-cf85fc9d6c1c",
-      "b": "aab87de9-4355-447e-a943-0e22aa7e51fb",
-      "answers": 17,
-      "questions": 3,
-      "surfaces": 7
-    },
-    {
-      "a": "514ca868-3b4c-44a1-a3fc-782b612f79ad",
+      "a": "0d8d4d71-65b7-4fd6-a1cd-751e59fafd36",
       "b": "6dd249c6-33e8-472b-875e-58545c48fcab",
       "answers": 16,
-      "questions": 5,
-      "surfaces": 5
-    },
-    {
-      "a": "239bdbc3-ff20-453b-85af-343d697f0eed",
-      "b": "514ca868-3b4c-44a1-a3fc-782b612f79ad",
-      "answers": 15,
-      "questions": 5,
-      "surfaces": 5
+      "questions": 4,
+      "surfaces": 4
     },
     {
       "a": "105ace52-bd17-4232-9aec-8a9fbfd99c45",
       "b": "aab87de9-4355-447e-a943-0e22aa7e51fb",
       "answers": 15,
       "questions": 2,
-      "surfaces": 6
+      "surfaces": 5
     },
     {
       "a": "105ace52-bd17-4232-9aec-8a9fbfd99c45",
       "b": "402ab5f0-7f02-465a-ab4c-cf85fc9d6c1c",
-      "answers": 14,
-      "questions": 2,
-      "surfaces": 6
-    },
-    {
-      "a": "514ca868-3b4c-44a1-a3fc-782b612f79ad",
-      "b": "baf80e29-e912-4c40-9b33-09c202440b16",
-      "answers": 14,
+      "answers": 15,
       "questions": 2,
       "surfaces": 5
     },
     {
-      "a": "6dd249c6-33e8-472b-875e-58545c48fcab",
-      "b": "b9e74386-5a38-4e6c-ba3c-058b999f2320",
-      "answers": 14,
-      "questions": 3,
-      "surfaces": 6
+      "a": "0d8d4d71-65b7-4fd6-a1cd-751e59fafd36",
+      "b": "2a6523e9-0e89-48c8-84d5-a4b0c867bb47",
+      "answers": 15,
+      "questions": 2,
+      "surfaces": 4
     },
     {
       "a": "1da31467-1336-432b-8204-7cfe8d6d38c7",
-      "b": "514ca868-3b4c-44a1-a3fc-782b612f79ad",
-      "answers": 14,
-      "questions": 5,
-      "surfaces": 5
+      "b": "6dd249c6-33e8-472b-875e-58545c48fcab",
+      "answers": 15,
+      "questions": 3,
+      "surfaces": 4
     },
     {
       "a": "05c17fc9-ddcc-4118-9ac2-45784c845103",
       "b": "2a6523e9-0e89-48c8-84d5-a4b0c867bb47",
-      "answers": 14,
+      "answers": 15,
       "questions": 3,
+      "surfaces": 4
+    },
+    {
+      "a": "0d8d4d71-65b7-4fd6-a1cd-751e59fafd36",
+      "b": "2885fe11-d137-41b6-b942-0c5f6a0fc343",
+      "answers": 14,
+      "questions": 4,
+      "surfaces": 5
+    },
+    {
+      "a": "0d8d4d71-65b7-4fd6-a1cd-751e59fafd36",
+      "b": "514ca868-3b4c-44a1-a3fc-782b612f79ad",
+      "answers": 14,
+      "questions": 5,
       "surfaces": 4
     },
     {
       "a": "402ab5f0-7f02-465a-ab4c-cf85fc9d6c1c",
       "b": "b9e74386-5a38-4e6c-ba3c-058b999f2320",
       "answers": 14,
-      "questions": 3,
-      "surfaces": 7
-    },
-    {
-      "a": "0d8d4d71-65b7-4fd6-a1cd-751e59fafd36",
-      "b": "2a6523e9-0e89-48c8-84d5-a4b0c867bb47",
-      "answers": 13,
-      "questions": 2,
-      "surfaces": 4
+      "questions": 4,
+      "surfaces": 5
     },
     {
       "a": "0d8d4d71-65b7-4fd6-a1cd-751e59fafd36",
       "b": "1a6b873c-8074-4030-b3e8-7d8118e72459",
       "answers": 13,
-      "questions": 3,
-      "surfaces": 4
+      "questions": 4,
+      "surfaces": 3
     },
     {
-      "a": "6dd249c6-33e8-472b-875e-58545c48fcab",
-      "b": "baf80e29-e912-4c40-9b33-09c202440b16",
+      "a": "239bdbc3-ff20-453b-85af-343d697f0eed",
+      "b": "402ab5f0-7f02-465a-ab4c-cf85fc9d6c1c",
       "answers": 13,
       "questions": 2,
-      "surfaces": 5
+      "surfaces": 4
     },
     {
       "a": "2885fe11-d137-41b6-b942-0c5f6a0fc343",
@@ -662,23 +628,65 @@
       "surfaces": 4
     },
     {
+      "a": "05c17fc9-ddcc-4118-9ac2-45784c845103",
+      "b": "1a6b873c-8074-4030-b3e8-7d8118e72459",
+      "answers": 12,
+      "questions": 4,
+      "surfaces": 3
+    },
+    {
+      "a": "514ca868-3b4c-44a1-a3fc-782b612f79ad",
+      "b": "baf80e29-e912-4c40-9b33-09c202440b16",
+      "answers": 12,
+      "questions": 2,
+      "surfaces": 4
+    },
+    {
+      "a": "239bdbc3-ff20-453b-85af-343d697f0eed",
+      "b": "514ca868-3b4c-44a1-a3fc-782b612f79ad",
+      "answers": 12,
+      "questions": 3,
+      "surfaces": 4
+    },
+    {
+      "a": "0d8d4d71-65b7-4fd6-a1cd-751e59fafd36",
+      "b": "402ab5f0-7f02-465a-ab4c-cf85fc9d6c1c",
+      "answers": 12,
+      "questions": 4,
+      "surfaces": 5
+    },
+    {
+      "a": "402ab5f0-7f02-465a-ab4c-cf85fc9d6c1c",
+      "b": "6dd249c6-33e8-472b-875e-58545c48fcab",
+      "answers": 12,
+      "questions": 2,
+      "surfaces": 5
+    },
+    {
       "a": "514ca868-3b4c-44a1-a3fc-782b612f79ad",
       "b": "aab87de9-4355-447e-a943-0e22aa7e51fb",
-      "answers": 13,
-      "questions": 3,
-      "surfaces": 6
+      "answers": 12,
+      "questions": 2,
+      "surfaces": 5
+    },
+    {
+      "a": "514ca868-3b4c-44a1-a3fc-782b612f79ad",
+      "b": "6dd249c6-33e8-472b-875e-58545c48fcab",
+      "answers": 11,
+      "questions": 4,
+      "surfaces": 3
     },
     {
       "a": "baf80e29-e912-4c40-9b33-09c202440b16",
       "b": "dfe428b5-6983-4140-8a48-69393cdae58b",
-      "answers": 12,
+      "answers": 11,
       "questions": 2,
-      "surfaces": 4
+      "surfaces": 3
     },
     {
-      "a": "05c17fc9-ddcc-4118-9ac2-45784c845103",
-      "b": "1a6b873c-8074-4030-b3e8-7d8118e72459",
-      "answers": 12,
+      "a": "239bdbc3-ff20-453b-85af-343d697f0eed",
+      "b": "b9e74386-5a38-4e6c-ba3c-058b999f2320",
+      "answers": 11,
       "questions": 4,
       "surfaces": 3
     },
@@ -690,221 +698,221 @@
       "surfaces": 5
     },
     {
-      "a": "239bdbc3-ff20-453b-85af-343d697f0eed",
-      "b": "b9e74386-5a38-4e6c-ba3c-058b999f2320",
-      "answers": 11,
-      "questions": 3,
-      "surfaces": 5
-    },
-    {
-      "a": "0d8d4d71-65b7-4fd6-a1cd-751e59fafd36",
-      "b": "402ab5f0-7f02-465a-ab4c-cf85fc9d6c1c",
-      "answers": 11,
-      "questions": 3,
-      "surfaces": 5
-    },
-    {
-      "a": "402ab5f0-7f02-465a-ab4c-cf85fc9d6c1c",
-      "b": "6dd249c6-33e8-472b-875e-58545c48fcab",
-      "answers": 11,
-      "questions": 2,
-      "surfaces": 5
-    },
-    {
-      "a": "239bdbc3-ff20-453b-85af-343d697f0eed",
-      "b": "402ab5f0-7f02-465a-ab4c-cf85fc9d6c1c",
-      "answers": 11,
-      "questions": 2,
-      "surfaces": 4
-    },
-    {
-      "a": "105ace52-bd17-4232-9aec-8a9fbfd99c45",
-      "b": "b9e74386-5a38-4e6c-ba3c-058b999f2320",
-      "answers": 10,
-      "questions": 3,
-      "surfaces": 5
-    },
-    {
-      "a": "1da31467-1336-432b-8204-7cfe8d6d38c7",
-      "b": "baf80e29-e912-4c40-9b33-09c202440b16",
-      "answers": 10,
-      "questions": 3,
-      "surfaces": 4
-    },
-    {
-      "a": "105ace52-bd17-4232-9aec-8a9fbfd99c45",
-      "b": "d2c955b5-136c-4dcf-8bdf-dc55f0aef77a",
-      "answers": 10,
-      "questions": 1,
-      "surfaces": 4
-    },
-    {
       "a": "1da31467-1336-432b-8204-7cfe8d6d38c7",
       "b": "2885fe11-d137-41b6-b942-0c5f6a0fc343",
-      "answers": 10,
+      "answers": 11,
       "questions": 2,
-      "surfaces": 5
-    },
-    {
-      "a": "2a6523e9-0e89-48c8-84d5-a4b0c867bb47",
-      "b": "baf80e29-e912-4c40-9b33-09c202440b16",
-      "answers": 10,
-      "questions": 3,
-      "surfaces": 4
-    },
-    {
-      "a": "05c17fc9-ddcc-4118-9ac2-45784c845103",
-      "b": "dfe428b5-6983-4140-8a48-69393cdae58b",
-      "answers": 10,
-      "questions": 2,
-      "surfaces": 5
-    },
-    {
-      "a": "aab87de9-4355-447e-a943-0e22aa7e51fb",
-      "b": "d2c955b5-136c-4dcf-8bdf-dc55f0aef77a",
-      "answers": 10,
-      "questions": 1,
-      "surfaces": 4
-    },
-    {
-      "a": "514ca868-3b4c-44a1-a3fc-782b612f79ad",
-      "b": "d2c955b5-136c-4dcf-8bdf-dc55f0aef77a",
-      "answers": 10,
-      "questions": 1,
-      "surfaces": 5
-    },
-    {
-      "a": "514ca868-3b4c-44a1-a3fc-782b612f79ad",
-      "b": "dfe428b5-6983-4140-8a48-69393cdae58b",
-      "answers": 10,
-      "questions": 2,
-      "surfaces": 4
-    },
-    {
-      "a": "402ab5f0-7f02-465a-ab4c-cf85fc9d6c1c",
-      "b": "d2c955b5-136c-4dcf-8bdf-dc55f0aef77a",
-      "answers": 10,
-      "questions": 1,
       "surfaces": 5
     },
     {
       "a": "1a6b873c-8074-4030-b3e8-7d8118e72459",
-      "b": "b9e74386-5a38-4e6c-ba3c-058b999f2320",
-      "answers": 9,
+      "b": "85458760-6f5b-4201-b979-76d3b6e7df5e",
+      "answers": 10,
       "questions": 3,
-      "surfaces": 4
+      "surfaces": 3
     },
     {
       "a": "6dd249c6-33e8-472b-875e-58545c48fcab",
-      "b": "85458760-6f5b-4201-b979-76d3b6e7df5e",
-      "answers": 9,
-      "questions": 3,
-      "surfaces": 5
+      "b": "b9e74386-5a38-4e6c-ba3c-058b999f2320",
+      "answers": 10,
+      "questions": 4,
+      "surfaces": 4
     },
     {
-      "a": "514ca868-3b4c-44a1-a3fc-782b612f79ad",
+      "a": "2a6523e9-0e89-48c8-84d5-a4b0c867bb47",
       "b": "85458760-6f5b-4201-b979-76d3b6e7df5e",
-      "answers": 9,
+      "answers": 10,
       "questions": 2,
       "surfaces": 4
     },
     {
-      "a": "1da31467-1336-432b-8204-7cfe8d6d38c7",
-      "b": "239bdbc3-ff20-453b-85af-343d697f0eed",
-      "answers": 9,
-      "questions": 5,
+      "a": "6dd249c6-33e8-472b-875e-58545c48fcab",
+      "b": "baf80e29-e912-4c40-9b33-09c202440b16",
+      "answers": 10,
+      "questions": 2,
       "surfaces": 4
     },
     {
       "a": "1da31467-1336-432b-8204-7cfe8d6d38c7",
       "b": "2a6523e9-0e89-48c8-84d5-a4b0c867bb47",
-      "answers": 9,
+      "answers": 10,
       "questions": 2,
       "surfaces": 4
     },
     {
-      "a": "aab87de9-4355-447e-a943-0e22aa7e51fb",
-      "b": "b9e74386-5a38-4e6c-ba3c-058b999f2320",
-      "answers": 9,
-      "questions": 2,
+      "a": "402ab5f0-7f02-465a-ab4c-cf85fc9d6c1c",
+      "b": "d2c955b5-136c-4dcf-8bdf-dc55f0aef77a",
+      "answers": 10,
+      "questions": 1,
       "surfaces": 5
     },
     {
-      "a": "6dd249c6-33e8-472b-875e-58545c48fcab",
-      "b": "dfe428b5-6983-4140-8a48-69393cdae58b",
+      "a": "1da31467-1336-432b-8204-7cfe8d6d38c7",
+      "b": "514ca868-3b4c-44a1-a3fc-782b612f79ad",
       "answers": 9,
-      "questions": 2,
-      "surfaces": 6
+      "questions": 4,
+      "surfaces": 4
     },
     {
-      "a": "1a6b873c-8074-4030-b3e8-7d8118e72459",
-      "b": "85458760-6f5b-4201-b979-76d3b6e7df5e",
+      "a": "1da31467-1336-432b-8204-7cfe8d6d38c7",
+      "b": "baf80e29-e912-4c40-9b33-09c202440b16",
       "answers": 9,
       "questions": 3,
       "surfaces": 3
     },
     {
-      "a": "239bdbc3-ff20-453b-85af-343d697f0eed",
-      "b": "aab87de9-4355-447e-a943-0e22aa7e51fb",
-      "answers": 8,
-      "questions": 2,
+      "a": "105ace52-bd17-4232-9aec-8a9fbfd99c45",
+      "b": "d2c955b5-136c-4dcf-8bdf-dc55f0aef77a",
+      "answers": 9,
+      "questions": 1,
       "surfaces": 4
     },
     {
-      "a": "1da31467-1336-432b-8204-7cfe8d6d38c7",
-      "b": "cfb1123d-29cd-4d35-92a5-002e8a93ff07",
-      "answers": 8,
-      "questions": 2,
-      "surfaces": 4
+      "a": "2a6523e9-0e89-48c8-84d5-a4b0c867bb47",
+      "b": "baf80e29-e912-4c40-9b33-09c202440b16",
+      "answers": 9,
+      "questions": 3,
+      "surfaces": 3
     },
     {
-      "a": "1da31467-1336-432b-8204-7cfe8d6d38c7",
+      "a": "05c17fc9-ddcc-4118-9ac2-45784c845103",
       "b": "dfe428b5-6983-4140-8a48-69393cdae58b",
-      "answers": 8,
+      "answers": 9,
       "questions": 2,
-      "surfaces": 5
+      "surfaces": 4
     },
     {
       "a": "2885fe11-d137-41b6-b942-0c5f6a0fc343",
       "b": "89727cb5-48eb-4136-85f5-16ef3f45d6fd",
-      "answers": 8,
+      "answers": 9,
       "questions": 2,
       "surfaces": 5
     },
     {
-      "a": "05c17fc9-ddcc-4118-9ac2-45784c845103",
-      "b": "cfb1123d-29cd-4d35-92a5-002e8a93ff07",
-      "answers": 8,
+      "a": "239bdbc3-ff20-453b-85af-343d697f0eed",
+      "b": "aab87de9-4355-447e-a943-0e22aa7e51fb",
+      "answers": 9,
       "questions": 2,
       "surfaces": 3
     },
     {
-      "a": "105ace52-bd17-4232-9aec-8a9fbfd99c45",
-      "b": "239bdbc3-ff20-453b-85af-343d697f0eed",
-      "answers": 8,
+      "a": "85458760-6f5b-4201-b979-76d3b6e7df5e",
+      "b": "baf80e29-e912-4c40-9b33-09c202440b16",
+      "answers": 9,
       "questions": 2,
       "surfaces": 4
     },
     {
-      "a": "239bdbc3-ff20-453b-85af-343d697f0eed",
-      "b": "6dd249c6-33e8-472b-875e-58545c48fcab",
-      "answers": 8,
-      "questions": 4,
+      "a": "aab87de9-4355-447e-a943-0e22aa7e51fb",
+      "b": "b9e74386-5a38-4e6c-ba3c-058b999f2320",
+      "answers": 9,
+      "questions": 2,
       "surfaces": 3
     },
     {
       "a": "402ab5f0-7f02-465a-ab4c-cf85fc9d6c1c",
       "b": "dfe428b5-6983-4140-8a48-69393cdae58b",
-      "answers": 8,
+      "answers": 9,
       "questions": 2,
       "surfaces": 3
     },
     {
-      "a": "baf80e29-e912-4c40-9b33-09c202440b16",
-      "b": "c36d2165-c534-4679-82a0-047cea890c8a",
+      "a": "1a6b873c-8074-4030-b3e8-7d8118e72459",
+      "b": "b9e74386-5a38-4e6c-ba3c-058b999f2320",
+      "answers": 8,
+      "questions": 4,
+      "surfaces": 3
+    },
+    {
+      "a": "6dd249c6-33e8-472b-875e-58545c48fcab",
+      "b": "85458760-6f5b-4201-b979-76d3b6e7df5e",
+      "answers": 8,
+      "questions": 3,
+      "surfaces": 5
+    },
+    {
+      "a": "aab87de9-4355-447e-a943-0e22aa7e51fb",
+      "b": "d2c955b5-136c-4dcf-8bdf-dc55f0aef77a",
+      "answers": 8,
+      "questions": 1,
+      "surfaces": 4
+    },
+    {
+      "a": "89727cb5-48eb-4136-85f5-16ef3f45d6fd",
+      "b": "baf80e29-e912-4c40-9b33-09c202440b16",
+      "answers": 8,
+      "questions": 1,
+      "surfaces": 4
+    },
+    {
+      "a": "105ace52-bd17-4232-9aec-8a9fbfd99c45",
+      "b": "b9e74386-5a38-4e6c-ba3c-058b999f2320",
+      "answers": 8,
+      "questions": 1,
+      "surfaces": 3
+    },
+    {
+      "a": "402ab5f0-7f02-465a-ab4c-cf85fc9d6c1c",
+      "b": "89727cb5-48eb-4136-85f5-16ef3f45d6fd",
+      "answers": 8,
+      "questions": 1,
+      "surfaces": 3
+    },
+    {
+      "a": "402ab5f0-7f02-465a-ab4c-cf85fc9d6c1c",
+      "b": "6a2a0d8f-b126-4c41-a7cb-b75957f259f4",
+      "answers": 8,
+      "questions": 2,
+      "surfaces": 2
+    },
+    {
+      "a": "1a6b873c-8074-4030-b3e8-7d8118e72459",
+      "b": "baf80e29-e912-4c40-9b33-09c202440b16",
+      "answers": 8,
+      "questions": 2,
+      "surfaces": 2
+    },
+    {
+      "a": "514ca868-3b4c-44a1-a3fc-782b612f79ad",
+      "b": "d2c955b5-136c-4dcf-8bdf-dc55f0aef77a",
+      "answers": 8,
+      "questions": 1,
+      "surfaces": 4
+    },
+    {
+      "a": "0d8d4d71-65b7-4fd6-a1cd-751e59fafd36",
+      "b": "e527ef1c-7fd0-415a-bbb8-8487e584bf85",
+      "answers": 8,
+      "questions": 4,
+      "surfaces": 3
+    },
+    {
+      "a": "239bdbc3-ff20-453b-85af-343d697f0eed",
+      "b": "2885fe11-d137-41b6-b942-0c5f6a0fc343",
+      "answers": 7,
+      "questions": 3,
+      "surfaces": 3
+    },
+    {
+      "a": "05c17fc9-ddcc-4118-9ac2-45784c845103",
+      "b": "5e4bc658-4117-4fea-bded-7e65e0fa94b5",
+      "answers": 7,
+      "questions": 2,
+      "surfaces": 4
+    },
+    {
+      "a": "89727cb5-48eb-4136-85f5-16ef3f45d6fd",
+      "b": "dfe428b5-6983-4140-8a48-69393cdae58b",
       "answers": 7,
       "questions": 2,
       "surfaces": 2
+    },
+    {
+      "a": "0d8d4d71-65b7-4fd6-a1cd-751e59fafd36",
+      "b": "5e4bc658-4117-4fea-bded-7e65e0fa94b5",
+      "answers": 7,
+      "questions": 2,
+      "surfaces": 4
     },
     {
       "a": "2885fe11-d137-41b6-b942-0c5f6a0fc343",
@@ -912,6 +920,13 @@
       "answers": 7,
       "questions": 3,
       "surfaces": 3
+    },
+    {
+      "a": "1da31467-1336-432b-8204-7cfe8d6d38c7",
+      "b": "cfb1123d-29cd-4d35-92a5-002e8a93ff07",
+      "answers": 7,
+      "questions": 2,
+      "surfaces": 4
     },
     {
       "a": "2885fe11-d137-41b6-b942-0c5f6a0fc343",
@@ -921,134 +936,71 @@
       "surfaces": 3
     },
     {
-      "a": "2a6523e9-0e89-48c8-84d5-a4b0c867bb47",
-      "b": "6dd249c6-33e8-472b-875e-58545c48fcab",
-      "answers": 7,
-      "questions": 1,
-      "surfaces": 3
-    },
-    {
-      "a": "2a6523e9-0e89-48c8-84d5-a4b0c867bb47",
-      "b": "85458760-6f5b-4201-b979-76d3b6e7df5e",
+      "a": "05c17fc9-ddcc-4118-9ac2-45784c845103",
+      "b": "cfb1123d-29cd-4d35-92a5-002e8a93ff07",
       "answers": 7,
       "questions": 2,
       "surfaces": 3
     },
     {
-      "a": "2a6523e9-0e89-48c8-84d5-a4b0c867bb47",
-      "b": "b9e74386-5a38-4e6c-ba3c-058b999f2320",
+      "a": "105ace52-bd17-4232-9aec-8a9fbfd99c45",
+      "b": "239bdbc3-ff20-453b-85af-343d697f0eed",
       "answers": 7,
-      "questions": 3,
-      "surfaces": 2
+      "questions": 1,
+      "surfaces": 3
     },
     {
-      "a": "45c14202-68f4-426d-b789-b2c75ac843c8",
-      "b": "aab87de9-4355-447e-a943-0e22aa7e51fb",
-      "answers": 7,
-      "questions": 3,
-      "surfaces": 4
+      "a": "1da31467-1336-432b-8204-7cfe8d6d38c7",
+      "b": "239bdbc3-ff20-453b-85af-343d697f0eed",
+      "answers": 6,
+      "questions": 4,
+      "surfaces": 3
     },
     {
       "a": "514ca868-3b4c-44a1-a3fc-782b612f79ad",
       "b": "6a2a0d8f-b126-4c41-a7cb-b75957f259f4",
-      "answers": 7,
+      "answers": 6,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "514ca868-3b4c-44a1-a3fc-782b612f79ad",
+      "b": "dfe428b5-6983-4140-8a48-69393cdae58b",
+      "answers": 6,
+      "questions": 2,
+      "surfaces": 3
+    },
+    {
+      "a": "85458760-6f5b-4201-b979-76d3b6e7df5e",
+      "b": "e527ef1c-7fd0-415a-bbb8-8487e584bf85",
+      "answers": 6,
+      "questions": 3,
+      "surfaces": 2
+    },
+    {
+      "a": "b9e74386-5a38-4e6c-ba3c-058b999f2320",
+      "b": "e527ef1c-7fd0-415a-bbb8-8487e584bf85",
+      "answers": 6,
+      "questions": 2,
+      "surfaces": 3
+    },
+    {
+      "a": "0d8d4d71-65b7-4fd6-a1cd-751e59fafd36",
+      "b": "cfb1123d-29cd-4d35-92a5-002e8a93ff07",
+      "answers": 6,
       "questions": 1,
       "surfaces": 3
     },
     {
-      "a": "239bdbc3-ff20-453b-85af-343d697f0eed",
-      "b": "2885fe11-d137-41b6-b942-0c5f6a0fc343",
-      "answers": 7,
-      "questions": 3,
-      "surfaces": 3
-    },
-    {
-      "a": "2885fe11-d137-41b6-b942-0c5f6a0fc343",
-      "b": "c36d2165-c534-4679-82a0-047cea890c8a",
-      "answers": 7,
+      "a": "2a6523e9-0e89-48c8-84d5-a4b0c867bb47",
+      "b": "6dd249c6-33e8-472b-875e-58545c48fcab",
+      "answers": 6,
       "questions": 2,
       "surfaces": 2
     },
     {
-      "a": "0d8d4d71-65b7-4fd6-a1cd-751e59fafd36",
-      "b": "cfb1123d-29cd-4d35-92a5-002e8a93ff07",
-      "answers": 7,
-      "questions": 1,
-      "surfaces": 3
-    },
-    {
-      "a": "0d8d4d71-65b7-4fd6-a1cd-751e59fafd36",
-      "b": "dfe428b5-6983-4140-8a48-69393cdae58b",
-      "answers": 7,
-      "questions": 2,
-      "surfaces": 4
-    },
-    {
-      "a": "402ab5f0-7f02-465a-ab4c-cf85fc9d6c1c",
-      "b": "89727cb5-48eb-4136-85f5-16ef3f45d6fd",
-      "answers": 7,
-      "questions": 1,
-      "surfaces": 3
-    },
-    {
-      "a": "aab87de9-4355-447e-a943-0e22aa7e51fb",
-      "b": "baf80e29-e912-4c40-9b33-09c202440b16",
-      "answers": 7,
-      "questions": 3,
-      "surfaces": 4
-    },
-    {
-      "a": "2885fe11-d137-41b6-b942-0c5f6a0fc343",
-      "b": "b9e74386-5a38-4e6c-ba3c-058b999f2320",
-      "answers": 7,
-      "questions": 4,
-      "surfaces": 5
-    },
-    {
-      "a": "89727cb5-48eb-4136-85f5-16ef3f45d6fd",
-      "b": "dfe428b5-6983-4140-8a48-69393cdae58b",
-      "answers": 7,
-      "questions": 2,
-      "surfaces": 3
-    },
-    {
-      "a": "89727cb5-48eb-4136-85f5-16ef3f45d6fd",
-      "b": "baf80e29-e912-4c40-9b33-09c202440b16",
-      "answers": 7,
-      "questions": 1,
-      "surfaces": 4
-    },
-    {
-      "a": "85458760-6f5b-4201-b979-76d3b6e7df5e",
-      "b": "cfb1123d-29cd-4d35-92a5-002e8a93ff07",
-      "answers": 7,
-      "questions": 1,
-      "surfaces": 3
-    },
-    {
-      "a": "b9e74386-5a38-4e6c-ba3c-058b999f2320",
-      "b": "baf80e29-e912-4c40-9b33-09c202440b16",
-      "answers": 6,
-      "questions": 2,
-      "surfaces": 3
-    },
-    {
-      "a": "1a6b873c-8074-4030-b3e8-7d8118e72459",
-      "b": "6dd249c6-33e8-472b-875e-58545c48fcab",
-      "answers": 6,
-      "questions": 4,
-      "surfaces": 3
-    },
-    {
-      "a": "05c17fc9-ddcc-4118-9ac2-45784c845103",
-      "b": "89727cb5-48eb-4136-85f5-16ef3f45d6fd",
-      "answers": 6,
-      "questions": 1,
-      "surfaces": 3
-    },
-    {
-      "a": "0d8d4d71-65b7-4fd6-a1cd-751e59fafd36",
-      "b": "c36d2165-c534-4679-82a0-047cea890c8a",
+      "a": "105ace52-bd17-4232-9aec-8a9fbfd99c45",
+      "b": "6a2a0d8f-b126-4c41-a7cb-b75957f259f4",
       "answers": 6,
       "questions": 2,
       "surfaces": 2
@@ -1057,28 +1009,98 @@
       "a": "1a6b873c-8074-4030-b3e8-7d8118e72459",
       "b": "514ca868-3b4c-44a1-a3fc-782b612f79ad",
       "answers": 6,
-      "questions": 3,
+      "questions": 4,
       "surfaces": 1
     },
     {
-      "a": "85458760-6f5b-4201-b979-76d3b6e7df5e",
+      "a": "402ab5f0-7f02-465a-ab4c-cf85fc9d6c1c",
+      "b": "e527ef1c-7fd0-415a-bbb8-8487e584bf85",
+      "answers": 6,
+      "questions": 3,
+      "surfaces": 3
+    },
+    {
+      "a": "1a6b873c-8074-4030-b3e8-7d8118e72459",
+      "b": "2885fe11-d137-41b6-b942-0c5f6a0fc343",
+      "answers": 6,
+      "questions": 2,
+      "surfaces": 2
+    },
+    {
+      "a": "514ca868-3b4c-44a1-a3fc-782b612f79ad",
+      "b": "89727cb5-48eb-4136-85f5-16ef3f45d6fd",
+      "answers": 6,
+      "questions": 1,
+      "surfaces": 3
+    },
+    {
+      "a": "1a6b873c-8074-4030-b3e8-7d8118e72459",
+      "b": "6dd249c6-33e8-472b-875e-58545c48fcab",
+      "answers": 6,
+      "questions": 4,
+      "surfaces": 3
+    },
+    {
+      "a": "b520cea0-b3ff-4737-ae61-2f42bdd22651",
+      "b": "c7271874-a92b-481d-bd31-e14f198caf18",
+      "answers": 6,
+      "questions": 1,
+      "surfaces": 3
+    },
+    {
+      "a": "05c17fc9-ddcc-4118-9ac2-45784c845103",
+      "b": "89727cb5-48eb-4136-85f5-16ef3f45d6fd",
+      "answers": 6,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "2885fe11-d137-41b6-b942-0c5f6a0fc343",
+      "b": "85458760-6f5b-4201-b979-76d3b6e7df5e",
+      "answers": 6,
+      "questions": 2,
+      "surfaces": 4
+    },
+    {
+      "a": "2a6523e9-0e89-48c8-84d5-a4b0c867bb47",
+      "b": "b9e74386-5a38-4e6c-ba3c-058b999f2320",
+      "answers": 6,
+      "questions": 3,
+      "surfaces": 2
+    },
+    {
+      "a": "aab87de9-4355-447e-a943-0e22aa7e51fb",
       "b": "baf80e29-e912-4c40-9b33-09c202440b16",
       "answers": 6,
       "questions": 2,
       "surfaces": 3
     },
     {
-      "a": "2b042269-c24f-4b73-96fb-e2da67a8f25e",
-      "b": "aab87de9-4355-447e-a943-0e22aa7e51fb",
+      "a": "1ee99b9c-ac05-4c14-b2c2-27bfffbaf0ed",
+      "b": "baf80e29-e912-4c40-9b33-09c202440b16",
       "answers": 6,
-      "questions": 1,
+      "questions": 3,
       "surfaces": 2
     },
     {
-      "a": "239bdbc3-ff20-453b-85af-343d697f0eed",
-      "b": "6a2a0d8f-b126-4c41-a7cb-b75957f259f4",
+      "a": "85458760-6f5b-4201-b979-76d3b6e7df5e",
+      "b": "cfb1123d-29cd-4d35-92a5-002e8a93ff07",
       "answers": 6,
       "questions": 1,
+      "surfaces": 3
+    },
+    {
+      "a": "239bdbc3-ff20-453b-85af-343d697f0eed",
+      "b": "baf80e29-e912-4c40-9b33-09c202440b16",
+      "answers": 6,
+      "questions": 3,
+      "surfaces": 2
+    },
+    {
+      "a": "1ee99b9c-ac05-4c14-b2c2-27bfffbaf0ed",
+      "b": "2885fe11-d137-41b6-b942-0c5f6a0fc343",
+      "answers": 6,
+      "questions": 3,
       "surfaces": 3
     },
     {
@@ -1089,8 +1111,22 @@
       "surfaces": 3
     },
     {
-      "a": "402ab5f0-7f02-465a-ab4c-cf85fc9d6c1c",
-      "b": "6a2a0d8f-b126-4c41-a7cb-b75957f259f4",
+      "a": "1ee99b9c-ac05-4c14-b2c2-27bfffbaf0ed",
+      "b": "402ab5f0-7f02-465a-ab4c-cf85fc9d6c1c",
+      "answers": 6,
+      "questions": 3,
+      "surfaces": 3
+    },
+    {
+      "a": "514ca868-3b4c-44a1-a3fc-782b612f79ad",
+      "b": "85458760-6f5b-4201-b979-76d3b6e7df5e",
+      "answers": 6,
+      "questions": 2,
+      "surfaces": 3
+    },
+    {
+      "a": "1da31467-1336-432b-8204-7cfe8d6d38c7",
+      "b": "5e4bc658-4117-4fea-bded-7e65e0fa94b5",
       "answers": 6,
       "questions": 2,
       "surfaces": 3
@@ -1098,36 +1134,127 @@
     {
       "a": "45c14202-68f4-426d-b789-b2c75ac843c8",
       "b": "b520cea0-b3ff-4737-ae61-2f42bdd22651",
-      "answers": 6,
+      "answers": 5,
+      "questions": 1,
+      "surfaces": 3
+    },
+    {
+      "a": "2885fe11-d137-41b6-b942-0c5f6a0fc343",
+      "b": "b9e74386-5a38-4e6c-ba3c-058b999f2320",
+      "answers": 5,
+      "questions": 4,
+      "surfaces": 3
+    },
+    {
+      "a": "2885fe11-d137-41b6-b942-0c5f6a0fc343",
+      "b": "c36d2165-c534-4679-82a0-047cea890c8a",
+      "answers": 5,
       "questions": 2,
-      "surfaces": 4
+      "surfaces": 2
+    },
+    {
+      "a": "514ca868-3b4c-44a1-a3fc-782b612f79ad",
+      "b": "e527ef1c-7fd0-415a-bbb8-8487e584bf85",
+      "answers": 5,
+      "questions": 2,
+      "surfaces": 2
+    },
+    {
+      "a": "1a6b873c-8074-4030-b3e8-7d8118e72459",
+      "b": "402ab5f0-7f02-465a-ab4c-cf85fc9d6c1c",
+      "answers": 5,
+      "questions": 3,
+      "surfaces": 2
+    },
+    {
+      "a": "239bdbc3-ff20-453b-85af-343d697f0eed",
+      "b": "d2c955b5-136c-4dcf-8bdf-dc55f0aef77a",
+      "answers": 5,
+      "questions": 1,
+      "surfaces": 3
     },
     {
       "a": "6a2a0d8f-b126-4c41-a7cb-b75957f259f4",
       "b": "aab87de9-4355-447e-a943-0e22aa7e51fb",
-      "answers": 6,
+      "answers": 5,
       "questions": 2,
-      "surfaces": 3
-    },
-    {
-      "a": "239bdbc3-ff20-453b-85af-343d697f0eed",
-      "b": "dfe428b5-6983-4140-8a48-69393cdae58b",
-      "answers": 6,
-      "questions": 3,
-      "surfaces": 3
+      "surfaces": 2
     },
     {
       "a": "105ace52-bd17-4232-9aec-8a9fbfd99c45",
-      "b": "6a2a0d8f-b126-4c41-a7cb-b75957f259f4",
-      "answers": 6,
-      "questions": 2,
+      "b": "2b042269-c24f-4b73-96fb-e2da67a8f25e",
+      "answers": 5,
+      "questions": 1,
       "surfaces": 3
     },
     {
-      "a": "514ca868-3b4c-44a1-a3fc-782b612f79ad",
-      "b": "89727cb5-48eb-4136-85f5-16ef3f45d6fd",
-      "answers": 6,
+      "a": "6a2a0d8f-b126-4c41-a7cb-b75957f259f4",
+      "b": "b9e74386-5a38-4e6c-ba3c-058b999f2320",
+      "answers": 5,
       "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "2a6523e9-0e89-48c8-84d5-a4b0c867bb47",
+      "b": "402ab5f0-7f02-465a-ab4c-cf85fc9d6c1c",
+      "answers": 5,
+      "questions": 3,
+      "surfaces": 5
+    },
+    {
+      "a": "239bdbc3-ff20-453b-85af-343d697f0eed",
+      "b": "b3b27a47-5635-482f-9a9e-35c51f534290",
+      "answers": 5,
+      "questions": 2,
+      "surfaces": 2
+    },
+    {
+      "a": "239bdbc3-ff20-453b-85af-343d697f0eed",
+      "b": "6dd249c6-33e8-472b-875e-58545c48fcab",
+      "answers": 5,
+      "questions": 2,
+      "surfaces": 2
+    },
+    {
+      "a": "6dd249c6-33e8-472b-875e-58545c48fcab",
+      "b": "dfe428b5-6983-4140-8a48-69393cdae58b",
+      "answers": 5,
+      "questions": 2,
+      "surfaces": 4
+    },
+    {
+      "a": "6dd249c6-33e8-472b-875e-58545c48fcab",
+      "b": "e527ef1c-7fd0-415a-bbb8-8487e584bf85",
+      "answers": 5,
+      "questions": 2,
+      "surfaces": 2
+    },
+    {
+      "a": "05c17fc9-ddcc-4118-9ac2-45784c845103",
+      "b": "e527ef1c-7fd0-415a-bbb8-8487e584bf85",
+      "answers": 5,
+      "questions": 4,
+      "surfaces": 3
+    },
+    {
+      "a": "2b042269-c24f-4b73-96fb-e2da67a8f25e",
+      "b": "402ab5f0-7f02-465a-ab4c-cf85fc9d6c1c",
+      "answers": 5,
+      "questions": 1,
+      "surfaces": 3
+    },
+    {
+      "a": "2b042269-c24f-4b73-96fb-e2da67a8f25e",
+      "b": "aab87de9-4355-447e-a943-0e22aa7e51fb",
+      "answers": 5,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "45c14202-68f4-426d-b789-b2c75ac843c8",
+      "b": "aab87de9-4355-447e-a943-0e22aa7e51fb",
+      "answers": 5,
+      "questions": 2,
       "surfaces": 3
     },
     {
@@ -1138,165 +1265,67 @@
       "surfaces": 3
     },
     {
-      "a": "b520cea0-b3ff-4737-ae61-2f42bdd22651",
-      "b": "c7271874-a92b-481d-bd31-e14f198caf18",
+      "a": "b9e74386-5a38-4e6c-ba3c-058b999f2320",
+      "b": "baf80e29-e912-4c40-9b33-09c202440b16",
       "answers": 5,
-      "questions": 1,
+      "questions": 3,
+      "surfaces": 2
+    },
+    {
+      "a": "0d8d4d71-65b7-4fd6-a1cd-751e59fafd36",
+      "b": "cc34d204-73a3-4dab-8429-41cb10db96a1",
+      "answers": 5,
+      "questions": 3,
       "surfaces": 3
     },
     {
-      "a": "c36d2165-c534-4679-82a0-047cea890c8a",
-      "b": "dfe428b5-6983-4140-8a48-69393cdae58b",
-      "answers": 5,
-      "questions": 2,
-      "surfaces": 1
-    },
-    {
-      "a": "0d8d4d71-65b7-4fd6-a1cd-751e59fafd36",
-      "b": "5e4bc658-4117-4fea-bded-7e65e0fa94b5",
-      "answers": 5,
-      "questions": 2,
-      "surfaces": 4
-    },
-    {
-      "a": "0d8d4d71-65b7-4fd6-a1cd-751e59fafd36",
-      "b": "e527ef1c-7fd0-415a-bbb8-8487e584bf85",
-      "answers": 5,
-      "questions": 3,
-      "surfaces": 4
-    },
-    {
-      "a": "105ace52-bd17-4232-9aec-8a9fbfd99c45",
-      "b": "a8aa6feb-5d3a-446a-861b-b2eff28e7d22",
-      "answers": 5,
-      "questions": 2,
-      "surfaces": 4
-    },
-    {
-      "a": "a8aa6feb-5d3a-446a-861b-b2eff28e7d22",
-      "b": "aab87de9-4355-447e-a943-0e22aa7e51fb",
-      "answers": 5,
-      "questions": 2,
-      "surfaces": 4
-    },
-    {
-      "a": "99598cc8-5e96-4153-b387-c3f5f22c346f",
-      "b": "af39ea96-a964-46e8-81b6-906c1016f342",
-      "answers": 5,
-      "questions": 2,
-      "surfaces": 4
-    },
-    {
-      "a": "6dd249c6-33e8-472b-875e-58545c48fcab",
+      "a": "baf80e29-e912-4c40-9b33-09c202440b16",
       "b": "c36d2165-c534-4679-82a0-047cea890c8a",
       "answers": 5,
       "questions": 2,
       "surfaces": 2
     },
     {
-      "a": "05c17fc9-ddcc-4118-9ac2-45784c845103",
-      "b": "5e4bc658-4117-4fea-bded-7e65e0fa94b5",
-      "answers": 5,
-      "questions": 2,
-      "surfaces": 4
-    },
-    {
-      "a": "1a6b873c-8074-4030-b3e8-7d8118e72459",
-      "b": "baf80e29-e912-4c40-9b33-09c202440b16",
-      "answers": 5,
-      "questions": 2,
-      "surfaces": 2
-    },
-    {
-      "a": "6a2a0d8f-b126-4c41-a7cb-b75957f259f4",
+      "a": "5e4bc658-4117-4fea-bded-7e65e0fa94b5",
       "b": "b9e74386-5a38-4e6c-ba3c-058b999f2320",
       "answers": 5,
-      "questions": 1,
+      "questions": 2,
       "surfaces": 3
     },
     {
-      "a": "1da31467-1336-432b-8204-7cfe8d6d38c7",
-      "b": "aab87de9-4355-447e-a943-0e22aa7e51fb",
-      "answers": 5,
-      "questions": 3,
-      "surfaces": 5
-    },
-    {
-      "a": "239bdbc3-ff20-453b-85af-343d697f0eed",
-      "b": "b3b27a47-5635-482f-9a9e-35c51f534290",
+      "a": "5e4bc658-4117-4fea-bded-7e65e0fa94b5",
+      "b": "85458760-6f5b-4201-b979-76d3b6e7df5e",
       "answers": 5,
       "questions": 2,
-      "surfaces": 2
-    },
-    {
-      "a": "239bdbc3-ff20-453b-85af-343d697f0eed",
-      "b": "baf80e29-e912-4c40-9b33-09c202440b16",
-      "answers": 5,
-      "questions": 2,
-      "surfaces": 2
-    },
-    {
-      "a": "45c14202-68f4-426d-b789-b2c75ac843c8",
-      "b": "514ca868-3b4c-44a1-a3fc-782b612f79ad",
-      "answers": 5,
-      "questions": 2,
-      "surfaces": 4
-    },
-    {
-      "a": "239bdbc3-ff20-453b-85af-343d697f0eed",
-      "b": "d2c955b5-136c-4dcf-8bdf-dc55f0aef77a",
-      "answers": 5,
-      "questions": 1,
       "surfaces": 3
+    },
+    {
+      "a": "105ace52-bd17-4232-9aec-8a9fbfd99c45",
+      "b": "1ee99b9c-ac05-4c14-b2c2-27bfffbaf0ed",
+      "answers": 4,
+      "questions": 2,
+      "surfaces": 1
     },
     {
       "a": "402ab5f0-7f02-465a-ab4c-cf85fc9d6c1c",
-      "b": "e527ef1c-7fd0-415a-bbb8-8487e584bf85",
-      "answers": 5,
-      "questions": 2,
-      "surfaces": 3
-    },
-    {
-      "a": "402ab5f0-7f02-465a-ab4c-cf85fc9d6c1c",
-      "b": "b3b27a47-5635-482f-9a9e-35c51f534290",
-      "answers": 5,
-      "questions": 2,
-      "surfaces": 3
-    },
-    {
-      "a": "05c17fc9-ddcc-4118-9ac2-45784c845103",
-      "b": "e527ef1c-7fd0-415a-bbb8-8487e584bf85",
-      "answers": 5,
-      "questions": 3,
-      "surfaces": 4
-    },
-    {
-      "a": "402ab5f0-7f02-465a-ab4c-cf85fc9d6c1c",
-      "b": "a8aa6feb-5d3a-446a-861b-b2eff28e7d22",
-      "answers": 5,
-      "questions": 3,
-      "surfaces": 4
-    },
-    {
-      "a": "2a6523e9-0e89-48c8-84d5-a4b0c867bb47",
-      "b": "cfb1123d-29cd-4d35-92a5-002e8a93ff07",
+      "b": "a6211abb-8557-41b3-8f6d-7da879477772",
       "answers": 4,
       "questions": 1,
       "surfaces": 1
     },
     {
-      "a": "105ace52-bd17-4232-9aec-8a9fbfd99c45",
+      "a": "402ab5f0-7f02-465a-ab4c-cf85fc9d6c1c",
       "b": "b3b27a47-5635-482f-9a9e-35c51f534290",
       "answers": 4,
       "questions": 1,
       "surfaces": 2
     },
     {
-      "a": "1da31467-1336-432b-8204-7cfe8d6d38c7",
-      "b": "5e90c863-232b-40cb-8816-00c0cc793bb8",
+      "a": "402ab5f0-7f02-465a-ab4c-cf85fc9d6c1c",
+      "b": "e85a799a-998a-421d-8f9b-99bb5e041a5d",
       "answers": 4,
-      "questions": 3,
-      "surfaces": 3
+      "questions": 1,
+      "surfaces": 2
     },
     {
       "a": "514ca868-3b4c-44a1-a3fc-782b612f79ad",
@@ -1306,46 +1335,18 @@
       "surfaces": 1
     },
     {
-      "a": "6dd249c6-33e8-472b-875e-58545c48fcab",
-      "b": "e527ef1c-7fd0-415a-bbb8-8487e584bf85",
+      "a": "1a6b873c-8074-4030-b3e8-7d8118e72459",
+      "b": "1da31467-1336-432b-8204-7cfe8d6d38c7",
       "answers": 4,
-      "questions": 2,
-      "surfaces": 2
-    },
-    {
-      "a": "aab87de9-4355-447e-a943-0e22aa7e51fb",
-      "b": "c7271874-a92b-481d-bd31-e14f198caf18",
-      "answers": 4,
-      "questions": 1,
-      "surfaces": 2
-    },
-    {
-      "a": "105ace52-bd17-4232-9aec-8a9fbfd99c45",
-      "b": "2b042269-c24f-4b73-96fb-e2da67a8f25e",
-      "answers": 4,
-      "questions": 1,
-      "surfaces": 1
-    },
-    {
-      "a": "af39ea96-a964-46e8-81b6-906c1016f342",
-      "b": "b520cea0-b3ff-4737-ae61-2f42bdd22651",
-      "answers": 4,
-      "questions": 2,
-      "surfaces": 4
-    },
-    {
-      "a": "5e4bc658-4117-4fea-bded-7e65e0fa94b5",
-      "b": "85458760-6f5b-4201-b979-76d3b6e7df5e",
-      "answers": 4,
-      "questions": 2,
+      "questions": 3,
       "surfaces": 3
     },
     {
-      "a": "5d04e84b-01ea-41e5-9f80-4b1b36fc0c79",
-      "b": "aab87de9-4355-447e-a943-0e22aa7e51fb",
+      "a": "5e4bc658-4117-4fea-bded-7e65e0fa94b5",
+      "b": "baf80e29-e912-4c40-9b33-09c202440b16",
       "answers": 4,
-      "questions": 1,
-      "surfaces": 4
+      "questions": 3,
+      "surfaces": 3
     },
     {
       "a": "6a2a0d8f-b126-4c41-a7cb-b75957f259f4",
@@ -1355,69 +1356,6 @@
       "surfaces": 2
     },
     {
-      "a": "1da31467-1336-432b-8204-7cfe8d6d38c7",
-      "b": "5e4bc658-4117-4fea-bded-7e65e0fa94b5",
-      "answers": 4,
-      "questions": 2,
-      "surfaces": 3
-    },
-    {
-      "a": "514ca868-3b4c-44a1-a3fc-782b612f79ad",
-      "b": "e527ef1c-7fd0-415a-bbb8-8487e584bf85",
-      "answers": 4,
-      "questions": 2,
-      "surfaces": 2
-    },
-    {
-      "a": "aab87de9-4355-447e-a943-0e22aa7e51fb",
-      "b": "b3b27a47-5635-482f-9a9e-35c51f534290",
-      "answers": 4,
-      "questions": 1,
-      "surfaces": 2
-    },
-    {
-      "a": "2a6523e9-0e89-48c8-84d5-a4b0c867bb47",
-      "b": "402ab5f0-7f02-465a-ab4c-cf85fc9d6c1c",
-      "answers": 4,
-      "questions": 3,
-      "surfaces": 4
-    },
-    {
-      "a": "105ace52-bd17-4232-9aec-8a9fbfd99c45",
-      "b": "baf80e29-e912-4c40-9b33-09c202440b16",
-      "answers": 4,
-      "questions": 2,
-      "surfaces": 3
-    },
-    {
-      "a": "105ace52-bd17-4232-9aec-8a9fbfd99c45",
-      "b": "2885fe11-d137-41b6-b942-0c5f6a0fc343",
-      "answers": 4,
-      "questions": 3,
-      "surfaces": 2
-    },
-    {
-      "a": "45c14202-68f4-426d-b789-b2c75ac843c8",
-      "b": "c7271874-a92b-481d-bd31-e14f198caf18",
-      "answers": 4,
-      "questions": 1,
-      "surfaces": 1
-    },
-    {
-      "a": "6dd249c6-33e8-472b-875e-58545c48fcab",
-      "b": "aab87de9-4355-447e-a943-0e22aa7e51fb",
-      "answers": 4,
-      "questions": 2,
-      "surfaces": 3
-    },
-    {
-      "a": "2b042269-c24f-4b73-96fb-e2da67a8f25e",
-      "b": "402ab5f0-7f02-465a-ab4c-cf85fc9d6c1c",
-      "answers": 4,
-      "questions": 1,
-      "surfaces": 1
-    },
-    {
       "a": "6dd249c6-33e8-472b-875e-58545c48fcab",
       "b": "89727cb5-48eb-4136-85f5-16ef3f45d6fd",
       "answers": 4,
@@ -1425,102 +1363,263 @@
       "surfaces": 4
     },
     {
-      "a": "514ca868-3b4c-44a1-a3fc-782b612f79ad",
-      "b": "c36d2165-c534-4679-82a0-047cea890c8a",
+      "a": "1a6b873c-8074-4030-b3e8-7d8118e72459",
+      "b": "dfe428b5-6983-4140-8a48-69393cdae58b",
       "answers": 4,
       "questions": 2,
       "surfaces": 2
     },
     {
       "a": "1a6b873c-8074-4030-b3e8-7d8118e72459",
-      "b": "2885fe11-d137-41b6-b942-0c5f6a0fc343",
+      "b": "e527ef1c-7fd0-415a-bbb8-8487e584bf85",
+      "answers": 4,
+      "questions": 3,
+      "surfaces": 1
+    },
+    {
+      "a": "aab87de9-4355-447e-a943-0e22aa7e51fb",
+      "b": "c7271874-a92b-481d-bd31-e14f198caf18",
+      "answers": 4,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "b9e74386-5a38-4e6c-ba3c-058b999f2320",
+      "b": "cc34d204-73a3-4dab-8429-41cb10db96a1",
+      "answers": 4,
+      "questions": 3,
+      "surfaces": 3
+    },
+    {
+      "a": "1da31467-1336-432b-8204-7cfe8d6d38c7",
+      "b": "dfe428b5-6983-4140-8a48-69393cdae58b",
+      "answers": 4,
+      "questions": 2,
+      "surfaces": 3
+    },
+    {
+      "a": "0d8d4d71-65b7-4fd6-a1cd-751e59fafd36",
+      "b": "c36d2165-c534-4679-82a0-047cea890c8a",
       "answers": 4,
       "questions": 2,
       "surfaces": 2
     },
     {
-      "a": "5e4bc658-4117-4fea-bded-7e65e0fa94b5",
+      "a": "baf80e29-e912-4c40-9b33-09c202440b16",
+      "b": "e527ef1c-7fd0-415a-bbb8-8487e584bf85",
+      "answers": 4,
+      "questions": 2,
+      "surfaces": 1
+    },
+    {
+      "a": "c36d2165-c534-4679-82a0-047cea890c8a",
+      "b": "dfe428b5-6983-4140-8a48-69393cdae58b",
+      "answers": 4,
+      "questions": 2,
+      "surfaces": 1
+    },
+    {
+      "a": "0d8d4d71-65b7-4fd6-a1cd-751e59fafd36",
+      "b": "dfe428b5-6983-4140-8a48-69393cdae58b",
+      "answers": 4,
+      "questions": 2,
+      "surfaces": 2
+    },
+    {
+      "a": "239bdbc3-ff20-453b-85af-343d697f0eed",
+      "b": "6a2a0d8f-b126-4c41-a7cb-b75957f259f4",
+      "answers": 4,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "0f86e93d-f2af-456a-af35-8de125d1a05d",
       "b": "b9e74386-5a38-4e6c-ba3c-058b999f2320",
       "answers": 4,
       "questions": 2,
       "surfaces": 3
     },
     {
-      "a": "45c14202-68f4-426d-b789-b2c75ac843c8",
-      "b": "b9e74386-5a38-4e6c-ba3c-058b999f2320",
+      "a": "239bdbc3-ff20-453b-85af-343d697f0eed",
+      "b": "dfe428b5-6983-4140-8a48-69393cdae58b",
       "answers": 4,
       "questions": 3,
+      "surfaces": 2
+    },
+    {
+      "a": "05c17fc9-ddcc-4118-9ac2-45784c845103",
+      "b": "cc34d204-73a3-4dab-8429-41cb10db96a1",
+      "answers": 4,
+      "questions": 2,
+      "surfaces": 3
+    },
+    {
+      "a": "105ace52-bd17-4232-9aec-8a9fbfd99c45",
+      "b": "2885fe11-d137-41b6-b942-0c5f6a0fc343",
+      "answers": 4,
+      "questions": 3,
+      "surfaces": 2
+    },
+    {
+      "a": "05c17fc9-ddcc-4118-9ac2-45784c845103",
+      "b": "1ee99b9c-ac05-4c14-b2c2-27bfffbaf0ed",
+      "answers": 4,
+      "questions": 2,
+      "surfaces": 3
+    },
+    {
+      "a": "2a6523e9-0e89-48c8-84d5-a4b0c867bb47",
+      "b": "5e4bc658-4117-4fea-bded-7e65e0fa94b5",
+      "answers": 4,
+      "questions": 2,
+      "surfaces": 3
+    },
+    {
+      "a": "105ace52-bd17-4232-9aec-8a9fbfd99c45",
+      "b": "b3b27a47-5635-482f-9a9e-35c51f534290",
+      "answers": 4,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "105ace52-bd17-4232-9aec-8a9fbfd99c45",
+      "b": "baf80e29-e912-4c40-9b33-09c202440b16",
+      "answers": 4,
+      "questions": 2,
+      "surfaces": 2
+    },
+    {
+      "a": "2b042269-c24f-4b73-96fb-e2da67a8f25e",
+      "b": "b3b27a47-5635-482f-9a9e-35c51f534290",
+      "answers": 4,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "3b01974b-2d40-4a02-a5b0-99a2c862ebfb",
+      "b": "b520cea0-b3ff-4737-ae61-2f42bdd22651",
+      "answers": 4,
+      "questions": 2,
+      "surfaces": 2
+    },
+    {
+      "a": "0d8d4d71-65b7-4fd6-a1cd-751e59fafd36",
+      "b": "239bdbc3-ff20-453b-85af-343d697f0eed",
+      "answers": 4,
+      "questions": 4,
+      "surfaces": 1
+    },
+    {
+      "a": "2a6523e9-0e89-48c8-84d5-a4b0c867bb47",
+      "b": "cfb1123d-29cd-4d35-92a5-002e8a93ff07",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "1da31467-1336-432b-8204-7cfe8d6d38c7",
+      "b": "4b651aec-6526-4aad-b3da-5e3b3d125af2",
+      "answers": 3,
+      "questions": 2,
       "surfaces": 3
     },
     {
       "a": "aab87de9-4355-447e-a943-0e22aa7e51fb",
       "b": "b520cea0-b3ff-4737-ae61-2f42bdd22651",
-      "answers": 4,
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "aab87de9-4355-447e-a943-0e22aa7e51fb",
+      "b": "b3b27a47-5635-482f-9a9e-35c51f534290",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "a6211abb-8557-41b3-8f6d-7da879477772",
+      "b": "e85a799a-998a-421d-8f9b-99bb5e041a5d",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "1da31467-1336-432b-8204-7cfe8d6d38c7",
+      "b": "402ab5f0-7f02-465a-ab4c-cf85fc9d6c1c",
+      "answers": 3,
       "questions": 2,
-      "surfaces": 3
+      "surfaces": 2
     },
     {
-      "a": "05c17fc9-ddcc-4118-9ac2-45784c845103",
-      "b": "c36d2165-c534-4679-82a0-047cea890c8a",
-      "answers": 4,
+      "a": "baf80e29-e912-4c40-9b33-09c202440b16",
+      "b": "fdea284e-7342-423b-af35-6739509abd7b",
+      "answers": 3,
+      "questions": 2,
+      "surfaces": 2
+    },
+    {
+      "a": "1ee99b9c-ac05-4c14-b2c2-27bfffbaf0ed",
+      "b": "68e6716e-bb20-4174-820f-ad3e913fd2a0",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "1ee99b9c-ac05-4c14-b2c2-27bfffbaf0ed",
+      "b": "aab87de9-4355-447e-a943-0e22aa7e51fb",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "89727cb5-48eb-4136-85f5-16ef3f45d6fd",
+      "b": "e527ef1c-7fd0-415a-bbb8-8487e584bf85",
+      "answers": 3,
       "questions": 1,
       "surfaces": 2
     },
     {
-      "a": "1a6b873c-8074-4030-b3e8-7d8118e72459",
-      "b": "1da31467-1336-432b-8204-7cfe8d6d38c7",
-      "answers": 4,
-      "questions": 3,
-      "surfaces": 3
-    },
-    {
-      "a": "b9e74386-5a38-4e6c-ba3c-058b999f2320",
-      "b": "cfb1123d-29cd-4d35-92a5-002e8a93ff07",
-      "answers": 4,
-      "questions": 1,
-      "surfaces": 2
-    },
-    {
-      "a": "291e36a7-59d0-4e07-94f8-38c5e8f061a4",
+      "a": "89727cb5-48eb-4136-85f5-16ef3f45d6fd",
       "b": "b520cea0-b3ff-4737-ae61-2f42bdd22651",
-      "answers": 4,
-      "questions": 1,
-      "surfaces": 3
-    },
-    {
-      "a": "514ca868-3b4c-44a1-a3fc-782b612f79ad",
-      "b": "5d04e84b-01ea-41e5-9f80-4b1b36fc0c79",
       "answers": 3,
       "questions": 1,
-      "surfaces": 3
-    },
-    {
-      "a": "05c17fc9-ddcc-4118-9ac2-45784c845103",
-      "b": "239bdbc3-ff20-453b-85af-343d697f0eed",
-      "answers": 3,
-      "questions": 3,
       "surfaces": 2
     },
     {
-      "a": "b520cea0-b3ff-4737-ae61-2f42bdd22651",
+      "a": "239bdbc3-ff20-453b-85af-343d697f0eed",
+      "b": "2b042269-c24f-4b73-96fb-e2da67a8f25e",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "85458760-6f5b-4201-b979-76d3b6e7df5e",
+      "b": "cc34d204-73a3-4dab-8429-41cb10db96a1",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 3
+    },
+    {
+      "a": "0f86e93d-f2af-456a-af35-8de125d1a05d",
+      "b": "6dd249c6-33e8-472b-875e-58545c48fcab",
+      "answers": 3,
+      "questions": 2,
+      "surfaces": 2
+    },
+    {
+      "a": "3b01974b-2d40-4a02-a5b0-99a2c862ebfb",
       "b": "baf80e29-e912-4c40-9b33-09c202440b16",
       "answers": 3,
       "questions": 2,
       "surfaces": 2
     },
     {
-      "a": "45c14202-68f4-426d-b789-b2c75ac843c8",
-      "b": "d2c955b5-136c-4dcf-8bdf-dc55f0aef77a",
+      "a": "0f86e93d-f2af-456a-af35-8de125d1a05d",
+      "b": "85458760-6f5b-4201-b979-76d3b6e7df5e",
       "answers": 3,
       "questions": 1,
       "surfaces": 2
-    },
-    {
-      "a": "b520cea0-b3ff-4737-ae61-2f42bdd22651",
-      "b": "c051e01d-ac3a-4f5a-98e7-6e523f3606d1",
-      "answers": 3,
-      "questions": 1,
-      "surfaces": 1
     },
     {
       "a": "239bdbc3-ff20-453b-85af-343d697f0eed",
@@ -1530,25 +1629,95 @@
       "surfaces": 2
     },
     {
-      "a": "2b042269-c24f-4b73-96fb-e2da67a8f25e",
-      "b": "b3b27a47-5635-482f-9a9e-35c51f534290",
+      "a": "6dd249c6-33e8-472b-875e-58545c48fcab",
+      "b": "cc34d204-73a3-4dab-8429-41cb10db96a1",
+      "answers": 3,
+      "questions": 3,
+      "surfaces": 2
+    },
+    {
+      "a": "6dd249c6-33e8-472b-875e-58545c48fcab",
+      "b": "c36d2165-c534-4679-82a0-047cea890c8a",
+      "answers": 3,
+      "questions": 2,
+      "surfaces": 2
+    },
+    {
+      "a": "6dd249c6-33e8-472b-875e-58545c48fcab",
+      "b": "aab87de9-4355-447e-a943-0e22aa7e51fb",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "1a6b873c-8074-4030-b3e8-7d8118e72459",
+      "b": "aab87de9-4355-447e-a943-0e22aa7e51fb",
+      "answers": 3,
+      "questions": 2,
+      "surfaces": 2
+    },
+    {
+      "a": "68e6716e-bb20-4174-820f-ad3e913fd2a0",
+      "b": "aab87de9-4355-447e-a943-0e22aa7e51fb",
+      "answers": 3,
+      "questions": 2,
+      "surfaces": 2
+    },
+    {
+      "a": "2885fe11-d137-41b6-b942-0c5f6a0fc343",
+      "b": "3b01974b-2d40-4a02-a5b0-99a2c862ebfb",
+      "answers": 3,
+      "questions": 2,
+      "surfaces": 2
+    },
+    {
+      "a": "45c14202-68f4-426d-b789-b2c75ac843c8",
+      "b": "514ca868-3b4c-44a1-a3fc-782b612f79ad",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "0f86e93d-f2af-456a-af35-8de125d1a05d",
+      "b": "e527ef1c-7fd0-415a-bbb8-8487e584bf85",
+      "answers": 3,
+      "questions": 2,
+      "surfaces": 2
+    },
+    {
+      "a": "1a6b873c-8074-4030-b3e8-7d8118e72459",
+      "b": "239bdbc3-ff20-453b-85af-343d697f0eed",
+      "answers": 3,
+      "questions": 3,
+      "surfaces": 1
+    },
+    {
+      "a": "402ab5f0-7f02-465a-ab4c-cf85fc9d6c1c",
+      "b": "85458760-6f5b-4201-b979-76d3b6e7df5e",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 3
+    },
+    {
+      "a": "118fddd8-cc83-44dd-a1ca-3ae42d77e2ad",
+      "b": "fdea284e-7342-423b-af35-6739509abd7b",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "514ca868-3b4c-44a1-a3fc-782b612f79ad",
+      "b": "e85a799a-998a-421d-8f9b-99bb5e041a5d",
       "answers": 3,
       "questions": 1,
       "surfaces": 1
     },
     {
-      "a": "2b042269-c24f-4b73-96fb-e2da67a8f25e",
-      "b": "b9e74386-5a38-4e6c-ba3c-058b999f2320",
+      "a": "105ace52-bd17-4232-9aec-8a9fbfd99c45",
+      "b": "2a6523e9-0e89-48c8-84d5-a4b0c867bb47",
       "answers": 3,
-      "questions": 1,
-      "surfaces": 1
-    },
-    {
-      "a": "2b042269-c24f-4b73-96fb-e2da67a8f25e",
-      "b": "d2c955b5-136c-4dcf-8bdf-dc55f0aef77a",
-      "answers": 3,
-      "questions": 1,
-      "surfaces": 1
+      "questions": 3,
+      "surfaces": 2
     },
     {
       "a": "2885fe11-d137-41b6-b942-0c5f6a0fc343",
@@ -1558,73 +1727,129 @@
       "surfaces": 1
     },
     {
-      "a": "2a6523e9-0e89-48c8-84d5-a4b0c867bb47",
-      "b": "c36d2165-c534-4679-82a0-047cea890c8a",
+      "a": "402ab5f0-7f02-465a-ab4c-cf85fc9d6c1c",
+      "b": "45c14202-68f4-426d-b789-b2c75ac843c8",
       "answers": 3,
       "questions": 1,
       "surfaces": 2
     },
     {
-      "a": "239bdbc3-ff20-453b-85af-343d697f0eed",
-      "b": "c36d2165-c534-4679-82a0-047cea890c8a",
+      "a": "2885fe11-d137-41b6-b942-0c5f6a0fc343",
+      "b": "fdea284e-7342-423b-af35-6739509abd7b",
       "answers": 3,
       "questions": 2,
       "surfaces": 1
     },
     {
       "a": "291e36a7-59d0-4e07-94f8-38c5e8f061a4",
-      "b": "6a8978a5-b3e9-450a-84bb-4aa4a4286f78",
+      "b": "b520cea0-b3ff-4737-ae61-2f42bdd22651",
       "answers": 3,
       "questions": 1,
       "surfaces": 3
     },
     {
-      "a": "402ab5f0-7f02-465a-ab4c-cf85fc9d6c1c",
-      "b": "e85a799a-998a-421d-8f9b-99bb5e041a5d",
+      "a": "514ca868-3b4c-44a1-a3fc-782b612f79ad",
+      "b": "c36d2165-c534-4679-82a0-047cea890c8a",
+      "answers": 3,
+      "questions": 2,
+      "surfaces": 2
+    },
+    {
+      "a": "105ace52-bd17-4232-9aec-8a9fbfd99c45",
+      "b": "45c14202-68f4-426d-b789-b2c75ac843c8",
       "answers": 3,
       "questions": 1,
       "surfaces": 2
     },
     {
       "a": "402ab5f0-7f02-465a-ab4c-cf85fc9d6c1c",
-      "b": "5d04e84b-01ea-41e5-9f80-4b1b36fc0c79",
+      "b": "c36d2165-c534-4679-82a0-047cea890c8a",
+      "answers": 3,
+      "questions": 2,
+      "surfaces": 1
+    },
+    {
+      "a": "105ace52-bd17-4232-9aec-8a9fbfd99c45",
+      "b": "68e6716e-bb20-4174-820f-ad3e913fd2a0",
       "answers": 3,
       "questions": 2,
       "surfaces": 2
     },
     {
-      "a": "2b042269-c24f-4b73-96fb-e2da67a8f25e",
+      "a": "514ca868-3b4c-44a1-a3fc-782b612f79ad",
+      "b": "5e4bc658-4117-4fea-bded-7e65e0fa94b5",
+      "answers": 3,
+      "questions": 2,
+      "surfaces": 3
+    },
+    {
+      "a": "118fddd8-cc83-44dd-a1ca-3ae42d77e2ad",
+      "b": "8a098ebf-cd73-450f-b3e0-b0b9488efe24",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "4b651aec-6526-4aad-b3da-5e3b3d125af2",
+      "b": "6dd249c6-33e8-472b-875e-58545c48fcab",
+      "answers": 3,
+      "questions": 2,
+      "surfaces": 2
+    },
+    {
+      "a": "b9e74386-5a38-4e6c-ba3c-058b999f2320",
+      "b": "cfb1123d-29cd-4d35-92a5-002e8a93ff07",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "402ab5f0-7f02-465a-ab4c-cf85fc9d6c1c",
       "b": "f9f11807-9643-4aa5-a0bc-8ba290a26872",
       "answers": 3,
       "questions": 1,
       "surfaces": 2
     },
     {
-      "a": "2a6523e9-0e89-48c8-84d5-a4b0c867bb47",
-      "b": "aab87de9-4355-447e-a943-0e22aa7e51fb",
+      "a": "45c14202-68f4-426d-b789-b2c75ac843c8",
+      "b": "d2c955b5-136c-4dcf-8bdf-dc55f0aef77a",
       "answers": 3,
-      "questions": 2,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "45c14202-68f4-426d-b789-b2c75ac843c8",
+      "b": "c7271874-a92b-481d-bd31-e14f198caf18",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "2b042269-c24f-4b73-96fb-e2da67a8f25e",
+      "b": "514ca868-3b4c-44a1-a3fc-782b612f79ad",
+      "answers": 3,
+      "questions": 1,
       "surfaces": 3
     },
     {
-      "a": "2885fe11-d137-41b6-b942-0c5f6a0fc343",
-      "b": "b3b27a47-5635-482f-9a9e-35c51f534290",
+      "a": "402ab5f0-7f02-465a-ab4c-cf85fc9d6c1c",
+      "b": "68e6716e-bb20-4174-820f-ad3e913fd2a0",
       "answers": 3,
       "questions": 2,
-      "surfaces": 3
+      "surfaces": 2
     },
     {
-      "a": "2a6523e9-0e89-48c8-84d5-a4b0c867bb47",
-      "b": "5e4bc658-4117-4fea-bded-7e65e0fa94b5",
+      "a": "2b042269-c24f-4b73-96fb-e2da67a8f25e",
+      "b": "b9e74386-5a38-4e6c-ba3c-058b999f2320",
       "answers": 3,
-      "questions": 3,
-      "surfaces": 3
+      "questions": 1,
+      "surfaces": 1
     },
     {
-      "a": "0d8d4d71-65b7-4fd6-a1cd-751e59fafd36",
-      "b": "239bdbc3-ff20-453b-85af-343d697f0eed",
+      "a": "2b042269-c24f-4b73-96fb-e2da67a8f25e",
+      "b": "d2c955b5-136c-4dcf-8bdf-dc55f0aef77a",
       "answers": 3,
-      "questions": 2,
+      "questions": 1,
       "surfaces": 2
     },
     {
@@ -1635,284 +1860,32 @@
       "surfaces": 2
     },
     {
-      "a": "402ab5f0-7f02-465a-ab4c-cf85fc9d6c1c",
-      "b": "c36d2165-c534-4679-82a0-047cea890c8a",
-      "answers": 3,
-      "questions": 2,
-      "surfaces": 1
-    },
-    {
-      "a": "3b01974b-2d40-4a02-a5b0-99a2c862ebfb",
-      "b": "b520cea0-b3ff-4737-ae61-2f42bdd22651",
-      "answers": 3,
-      "questions": 1,
-      "surfaces": 3
-    },
-    {
-      "a": "3b01974b-2d40-4a02-a5b0-99a2c862ebfb",
-      "b": "baf80e29-e912-4c40-9b33-09c202440b16",
+      "a": "45c14202-68f4-426d-b789-b2c75ac843c8",
+      "b": "b9e74386-5a38-4e6c-ba3c-058b999f2320",
       "answers": 3,
       "questions": 2,
       "surfaces": 2
-    },
-    {
-      "a": "b9e74386-5a38-4e6c-ba3c-058b999f2320",
-      "b": "e527ef1c-7fd0-415a-bbb8-8487e584bf85",
-      "answers": 3,
-      "questions": 2,
-      "surfaces": 3
-    },
-    {
-      "a": "402ab5f0-7f02-465a-ab4c-cf85fc9d6c1c",
-      "b": "45c14202-68f4-426d-b789-b2c75ac843c8",
-      "answers": 3,
-      "questions": 1,
-      "surfaces": 2
-    },
-    {
-      "a": "402ab5f0-7f02-465a-ab4c-cf85fc9d6c1c",
-      "b": "a6211abb-8557-41b3-8f6d-7da879477772",
-      "answers": 3,
-      "questions": 1,
-      "surfaces": 1
     },
     {
       "a": "05c17fc9-ddcc-4118-9ac2-45784c845103",
-      "b": "105ace52-bd17-4232-9aec-8a9fbfd99c45",
+      "b": "239bdbc3-ff20-453b-85af-343d697f0eed",
       "answers": 3,
       "questions": 3,
       "surfaces": 2
     },
     {
-      "a": "1a6b873c-8074-4030-b3e8-7d8118e72459",
-      "b": "dfe428b5-6983-4140-8a48-69393cdae58b",
-      "answers": 3,
-      "questions": 2,
-      "surfaces": 2
-    },
-    {
-      "a": "1a6b873c-8074-4030-b3e8-7d8118e72459",
-      "b": "e527ef1c-7fd0-415a-bbb8-8487e584bf85",
-      "answers": 3,
-      "questions": 2,
-      "surfaces": 2
-    },
-    {
-      "a": "118fddd8-cc83-44dd-a1ca-3ae42d77e2ad",
-      "b": "fdea284e-7342-423b-af35-6739509abd7b",
-      "answers": 3,
-      "questions": 1,
-      "surfaces": 2
-    },
-    {
-      "a": "118fddd8-cc83-44dd-a1ca-3ae42d77e2ad",
-      "b": "99598cc8-5e96-4153-b387-c3f5f22c346f",
-      "answers": 3,
-      "questions": 1,
-      "surfaces": 3
-    },
-    {
-      "a": "118fddd8-cc83-44dd-a1ca-3ae42d77e2ad",
-      "b": "af39ea96-a964-46e8-81b6-906c1016f342",
-      "answers": 3,
-      "questions": 1,
-      "surfaces": 3
-    },
-    {
-      "a": "85458760-6f5b-4201-b979-76d3b6e7df5e",
-      "b": "e527ef1c-7fd0-415a-bbb8-8487e584bf85",
-      "answers": 3,
-      "questions": 2,
-      "surfaces": 3
-    },
-    {
-      "a": "89727cb5-48eb-4136-85f5-16ef3f45d6fd",
-      "b": "b520cea0-b3ff-4737-ae61-2f42bdd22651",
-      "answers": 3,
-      "questions": 1,
-      "surfaces": 2
-    },
-    {
-      "a": "b9e74386-5a38-4e6c-ba3c-058b999f2320",
-      "b": "dfe428b5-6983-4140-8a48-69393cdae58b",
-      "answers": 3,
-      "questions": 1,
-      "surfaces": 2
-    },
-    {
-      "a": "89727cb5-48eb-4136-85f5-16ef3f45d6fd",
-      "b": "e527ef1c-7fd0-415a-bbb8-8487e584bf85",
-      "answers": 3,
-      "questions": 1,
-      "surfaces": 2
-    },
-    {
-      "a": "291e36a7-59d0-4e07-94f8-38c5e8f061a4",
-      "b": "bee58027-1e18-457f-bf69-0a5edca21dac",
-      "answers": 3,
-      "questions": 1,
-      "surfaces": 2
-    },
-    {
-      "a": "1da31467-1336-432b-8204-7cfe8d6d38c7",
-      "b": "6a2a0d8f-b126-4c41-a7cb-b75957f259f4",
-      "answers": 3,
-      "questions": 1,
-      "surfaces": 2
-    },
-    {
-      "a": "99598cc8-5e96-4153-b387-c3f5f22c346f",
-      "b": "aab87de9-4355-447e-a943-0e22aa7e51fb",
-      "answers": 3,
-      "questions": 2,
-      "surfaces": 3
-    },
-    {
-      "a": "99598cc8-5e96-4153-b387-c3f5f22c346f",
-      "b": "b520cea0-b3ff-4737-ae61-2f42bdd22651",
-      "answers": 3,
-      "questions": 2,
-      "surfaces": 3
-    },
-    {
-      "a": "aab87de9-4355-447e-a943-0e22aa7e51fb",
-      "b": "af39ea96-a964-46e8-81b6-906c1016f342",
-      "answers": 3,
-      "questions": 2,
-      "surfaces": 3
-    },
-    {
-      "a": "6a2a0d8f-b126-4c41-a7cb-b75957f259f4",
-      "b": "a8aa6feb-5d3a-446a-861b-b2eff28e7d22",
-      "answers": 3,
-      "questions": 2,
-      "surfaces": 2
-    },
-    {
-      "a": "5e90c863-232b-40cb-8816-00c0cc793bb8",
-      "b": "b9e74386-5a38-4e6c-ba3c-058b999f2320",
-      "answers": 3,
-      "questions": 3,
-      "surfaces": 3
-    },
-    {
-      "a": "2885fe11-d137-41b6-b942-0c5f6a0fc343",
-      "b": "85458760-6f5b-4201-b979-76d3b6e7df5e",
-      "answers": 3,
-      "questions": 1,
-      "surfaces": 3
-    },
-    {
-      "a": "105ace52-bd17-4232-9aec-8a9fbfd99c45",
-      "b": "5d04e84b-01ea-41e5-9f80-4b1b36fc0c79",
-      "answers": 3,
-      "questions": 1,
-      "surfaces": 3
-    },
-    {
-      "a": "105ace52-bd17-4232-9aec-8a9fbfd99c45",
-      "b": "45c14202-68f4-426d-b789-b2c75ac843c8",
-      "answers": 3,
-      "questions": 1,
-      "surfaces": 2
-    },
-    {
-      "a": "5d04e84b-01ea-41e5-9f80-4b1b36fc0c79",
-      "b": "a8aa6feb-5d3a-446a-861b-b2eff28e7d22",
-      "answers": 3,
-      "questions": 2,
-      "surfaces": 3
-    },
-    {
-      "a": "1ee99b9c-ac05-4c14-b2c2-27bfffbaf0ed",
+      "a": "11236d86-3379-4b2d-b585-13f466132fea",
       "b": "2885fe11-d137-41b6-b942-0c5f6a0fc343",
       "answers": 3,
       "questions": 2,
       "surfaces": 2
     },
     {
-      "a": "105ace52-bd17-4232-9aec-8a9fbfd99c45",
-      "b": "2a6523e9-0e89-48c8-84d5-a4b0c867bb47",
-      "answers": 3,
-      "questions": 3,
-      "surfaces": 2
-    },
-    {
-      "a": "1ee99b9c-ac05-4c14-b2c2-27bfffbaf0ed",
-      "b": "402ab5f0-7f02-465a-ab4c-cf85fc9d6c1c",
-      "answers": 3,
-      "questions": 2,
-      "surfaces": 2
-    },
-    {
-      "a": "baf80e29-e912-4c40-9b33-09c202440b16",
-      "b": "e527ef1c-7fd0-415a-bbb8-8487e584bf85",
-      "answers": 3,
-      "questions": 1,
-      "surfaces": 1
-    },
-    {
-      "a": "105ace52-bd17-4232-9aec-8a9fbfd99c45",
-      "b": "1da31467-1336-432b-8204-7cfe8d6d38c7",
-      "answers": 3,
-      "questions": 2,
-      "surfaces": 3
-    },
-    {
-      "a": "baf80e29-e912-4c40-9b33-09c202440b16",
-      "b": "fdea284e-7342-423b-af35-6739509abd7b",
-      "answers": 3,
-      "questions": 2,
-      "surfaces": 2
-    },
-    {
-      "a": "1ee99b9c-ac05-4c14-b2c2-27bfffbaf0ed",
-      "b": "baf80e29-e912-4c40-9b33-09c202440b16",
-      "answers": 3,
-      "questions": 1,
-      "surfaces": 1
-    },
-    {
-      "a": "aab87de9-4355-447e-a943-0e22aa7e51fb",
-      "b": "dfe428b5-6983-4140-8a48-69393cdae58b",
-      "answers": 3,
-      "questions": 2,
-      "surfaces": 3
-    },
-    {
-      "a": "aab87de9-4355-447e-a943-0e22aa7e51fb",
-      "b": "fdea284e-7342-423b-af35-6739509abd7b",
-      "answers": 3,
-      "questions": 1,
-      "surfaces": 3
-    },
-    {
-      "a": "0d8d4d71-65b7-4fd6-a1cd-751e59fafd36",
-      "b": "aab87de9-4355-447e-a943-0e22aa7e51fb",
-      "answers": 3,
-      "questions": 2,
-      "surfaces": 2
-    },
-    {
       "a": "af39ea96-a964-46e8-81b6-906c1016f342",
-      "b": "dfe428b5-6983-4140-8a48-69393cdae58b",
-      "answers": 3,
-      "questions": 3,
-      "surfaces": 3
-    },
-    {
-      "a": "239bdbc3-ff20-453b-85af-343d697f0eed",
-      "b": "2b042269-c24f-4b73-96fb-e2da67a8f25e",
+      "b": "c051e01d-ac3a-4f5a-98e7-6e523f3606d1",
       "answers": 3,
       "questions": 1,
       "surfaces": 1
-    },
-    {
-      "a": "0d8d4d71-65b7-4fd6-a1cd-751e59fafd36",
-      "b": "5e90c863-232b-40cb-8816-00c0cc793bb8",
-      "answers": 3,
-      "questions": 2,
-      "surfaces": 2
     },
     {
       "a": "b3b27a47-5635-482f-9a9e-35c51f534290",
@@ -1922,207 +1895,95 @@
       "surfaces": 1
     },
     {
-      "a": "4b651aec-6526-4aad-b3da-5e3b3d125af2",
-      "b": "6dd249c6-33e8-472b-875e-58545c48fcab",
-      "answers": 2,
-      "questions": 1,
-      "surfaces": 2
-    },
-    {
-      "a": "05c17fc9-ddcc-4118-9ac2-45784c845103",
-      "b": "5e90c863-232b-40cb-8816-00c0cc793bb8",
-      "answers": 2,
-      "questions": 1,
-      "surfaces": 1
-    },
-    {
-      "a": "05c17fc9-ddcc-4118-9ac2-45784c845103",
+      "a": "1da31467-1336-432b-8204-7cfe8d6d38c7",
       "b": "aab87de9-4355-447e-a943-0e22aa7e51fb",
-      "answers": 2,
+      "answers": 3,
       "questions": 2,
-      "surfaces": 2
+      "surfaces": 3
     },
     {
-      "a": "05c17fc9-ddcc-4118-9ac2-45784c845103",
-      "b": "b3b27a47-5635-482f-9a9e-35c51f534290",
-      "answers": 2,
-      "questions": 2,
-      "surfaces": 2
-    },
-    {
-      "a": "0d8d4d71-65b7-4fd6-a1cd-751e59fafd36",
-      "b": "105ace52-bd17-4232-9aec-8a9fbfd99c45",
-      "answers": 2,
-      "questions": 2,
-      "surfaces": 2
-    },
-    {
-      "a": "0d8d4d71-65b7-4fd6-a1cd-751e59fafd36",
-      "b": "45c14202-68f4-426d-b789-b2c75ac843c8",
-      "answers": 2,
-      "questions": 2,
-      "surfaces": 2
-    },
-    {
-      "a": "0d8d4d71-65b7-4fd6-a1cd-751e59fafd36",
-      "b": "89727cb5-48eb-4136-85f5-16ef3f45d6fd",
-      "answers": 2,
-      "questions": 2,
-      "surfaces": 2
-    },
-    {
-      "a": "0d8d4d71-65b7-4fd6-a1cd-751e59fafd36",
-      "b": "b520cea0-b3ff-4737-ae61-2f42bdd22651",
-      "answers": 2,
-      "questions": 2,
-      "surfaces": 2
-    },
-    {
-      "a": "0d8d4d71-65b7-4fd6-a1cd-751e59fafd36",
-      "b": "fdea284e-7342-423b-af35-6739509abd7b",
-      "answers": 2,
-      "questions": 1,
-      "surfaces": 1
-    },
-    {
-      "a": "105ace52-bd17-4232-9aec-8a9fbfd99c45",
-      "b": "1ee99b9c-ac05-4c14-b2c2-27bfffbaf0ed",
-      "answers": 2,
-      "questions": 1,
-      "surfaces": 1
-    },
-    {
-      "a": "118fddd8-cc83-44dd-a1ca-3ae42d77e2ad",
-      "b": "aab87de9-4355-447e-a943-0e22aa7e51fb",
-      "answers": 2,
-      "questions": 1,
-      "surfaces": 2
-    },
-    {
-      "a": "118fddd8-cc83-44dd-a1ca-3ae42d77e2ad",
-      "b": "b520cea0-b3ff-4737-ae61-2f42bdd22651",
-      "answers": 2,
-      "questions": 1,
-      "surfaces": 2
-    },
-    {
-      "a": "118fddd8-cc83-44dd-a1ca-3ae42d77e2ad",
-      "b": "baf80e29-e912-4c40-9b33-09c202440b16",
-      "answers": 2,
-      "questions": 1,
-      "surfaces": 2
-    },
-    {
-      "a": "1a6b873c-8074-4030-b3e8-7d8118e72459",
-      "b": "239bdbc3-ff20-453b-85af-343d697f0eed",
-      "answers": 2,
-      "questions": 2,
-      "surfaces": 1
-    },
-    {
-      "a": "1a6b873c-8074-4030-b3e8-7d8118e72459",
-      "b": "402ab5f0-7f02-465a-ab4c-cf85fc9d6c1c",
-      "answers": 2,
-      "questions": 2,
-      "surfaces": 1
-    },
-    {
-      "a": "1a6b873c-8074-4030-b3e8-7d8118e72459",
-      "b": "aab87de9-4355-447e-a943-0e22aa7e51fb",
-      "answers": 2,
-      "questions": 1,
-      "surfaces": 2
-    },
-    {
-      "a": "1a6b873c-8074-4030-b3e8-7d8118e72459",
-      "b": "c36d2165-c534-4679-82a0-047cea890c8a",
-      "answers": 2,
-      "questions": 1,
-      "surfaces": 1
-    },
-    {
-      "a": "1a6b873c-8074-4030-b3e8-7d8118e72459",
-      "b": "fdea284e-7342-423b-af35-6739509abd7b",
-      "answers": 2,
-      "questions": 1,
-      "surfaces": 1
-    },
-    {
-      "a": "1da31467-1336-432b-8204-7cfe8d6d38c7",
-      "b": "2cda6ebf-f013-4b71-a1fc-b71f17721f70",
-      "answers": 2,
-      "questions": 2,
-      "surfaces": 2
-    },
-    {
-      "a": "1da31467-1336-432b-8204-7cfe8d6d38c7",
-      "b": "402ab5f0-7f02-465a-ab4c-cf85fc9d6c1c",
-      "answers": 2,
-      "questions": 1,
-      "surfaces": 1
-    },
-    {
-      "a": "1da31467-1336-432b-8204-7cfe8d6d38c7",
-      "b": "45c14202-68f4-426d-b789-b2c75ac843c8",
-      "answers": 2,
-      "questions": 2,
-      "surfaces": 2
-    },
-    {
-      "a": "1da31467-1336-432b-8204-7cfe8d6d38c7",
-      "b": "af39ea96-a964-46e8-81b6-906c1016f342",
-      "answers": 2,
-      "questions": 2,
-      "surfaces": 2
-    },
-    {
-      "a": "1da31467-1336-432b-8204-7cfe8d6d38c7",
-      "b": "b3b27a47-5635-482f-9a9e-35c51f534290",
-      "answers": 2,
-      "questions": 1,
-      "surfaces": 1
-    },
-    {
-      "a": "1da31467-1336-432b-8204-7cfe8d6d38c7",
-      "b": "c36d2165-c534-4679-82a0-047cea890c8a",
-      "answers": 2,
-      "questions": 1,
-      "surfaces": 1
-    },
-    {
-      "a": "1da31467-1336-432b-8204-7cfe8d6d38c7",
+      "a": "b3b27a47-5635-482f-9a9e-35c51f534290",
       "b": "d2c955b5-136c-4dcf-8bdf-dc55f0aef77a",
-      "answers": 2,
+      "answers": 3,
       "questions": 1,
       "surfaces": 2
     },
     {
-      "a": "1ee99b9c-ac05-4c14-b2c2-27bfffbaf0ed",
+      "a": "0d8d4d71-65b7-4fd6-a1cd-751e59fafd36",
       "b": "aab87de9-4355-447e-a943-0e22aa7e51fb",
-      "answers": 2,
-      "questions": 1,
-      "surfaces": 1
-    },
-    {
-      "a": "239bdbc3-ff20-453b-85af-343d697f0eed",
-      "b": "2a6523e9-0e89-48c8-84d5-a4b0c867bb47",
-      "answers": 2,
+      "answers": 3,
       "questions": 2,
       "surfaces": 1
     },
     {
-      "a": "239bdbc3-ff20-453b-85af-343d697f0eed",
-      "b": "a8aa6feb-5d3a-446a-861b-b2eff28e7d22",
-      "answers": 2,
+      "a": "b520cea0-b3ff-4737-ae61-2f42bdd22651",
+      "b": "baf80e29-e912-4c40-9b33-09c202440b16",
+      "answers": 3,
+      "questions": 2,
+      "surfaces": 2
+    },
+    {
+      "a": "1da31467-1336-432b-8204-7cfe8d6d38c7",
+      "b": "5e90c863-232b-40cb-8816-00c0cc793bb8",
+      "answers": 3,
+      "questions": 2,
+      "surfaces": 2
+    },
+    {
+      "a": "aab87de9-4355-447e-a943-0e22aa7e51fb",
+      "b": "e85a799a-998a-421d-8f9b-99bb5e041a5d",
+      "answers": 3,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "1da31467-1336-432b-8204-7cfe8d6d38c7",
+      "b": "cc34d204-73a3-4dab-8429-41cb10db96a1",
+      "answers": 3,
+      "questions": 3,
+      "surfaces": 2
+    },
+    {
+      "a": "0d8d4d71-65b7-4fd6-a1cd-751e59fafd36",
+      "b": "0f86e93d-f2af-456a-af35-8de125d1a05d",
+      "answers": 3,
       "questions": 1,
       "surfaces": 2
     },
     {
       "a": "239bdbc3-ff20-453b-85af-343d697f0eed",
-      "b": "af39ea96-a964-46e8-81b6-906c1016f342",
+      "b": "c36d2165-c534-4679-82a0-047cea890c8a",
       "answers": 2,
       "questions": 2,
-      "surfaces": 2
+      "surfaces": 1
+    },
+    {
+      "a": "05c17fc9-ddcc-4118-9ac2-45784c845103",
+      "b": "3b01974b-2d40-4a02-a5b0-99a2c862ebfb",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "0d8d4d71-65b7-4fd6-a1cd-751e59fafd36",
+      "b": "3b01974b-2d40-4a02-a5b0-99a2c862ebfb",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "68e6716e-bb20-4174-820f-ad3e913fd2a0",
+      "b": "e346d891-e48a-4f05-b285-b0e662c12477",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "11236d86-3379-4b2d-b585-13f466132fea",
+      "b": "85458760-6f5b-4201-b979-76d3b6e7df5e",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
     },
     {
       "a": "239bdbc3-ff20-453b-85af-343d697f0eed",
@@ -2132,99 +1993,43 @@
       "surfaces": 1
     },
     {
-      "a": "2885fe11-d137-41b6-b942-0c5f6a0fc343",
-      "b": "a8aa6feb-5d3a-446a-861b-b2eff28e7d22",
-      "answers": 2,
-      "questions": 2,
-      "surfaces": 2
-    },
-    {
-      "a": "2885fe11-d137-41b6-b942-0c5f6a0fc343",
-      "b": "c7271874-a92b-481d-bd31-e14f198caf18",
-      "answers": 2,
-      "questions": 1,
-      "surfaces": 2
-    },
-    {
-      "a": "2885fe11-d137-41b6-b942-0c5f6a0fc343",
-      "b": "cfb1123d-29cd-4d35-92a5-002e8a93ff07",
-      "answers": 2,
-      "questions": 1,
-      "surfaces": 2
-    },
-    {
-      "a": "2885fe11-d137-41b6-b942-0c5f6a0fc343",
-      "b": "fdea284e-7342-423b-af35-6739509abd7b",
+      "a": "68e6716e-bb20-4174-820f-ad3e913fd2a0",
+      "b": "baf80e29-e912-4c40-9b33-09c202440b16",
       "answers": 2,
       "questions": 1,
       "surfaces": 1
     },
     {
-      "a": "291e36a7-59d0-4e07-94f8-38c5e8f061a4",
-      "b": "45c14202-68f4-426d-b789-b2c75ac843c8",
-      "answers": 2,
-      "questions": 1,
-      "surfaces": 2
-    },
-    {
       "a": "2a6523e9-0e89-48c8-84d5-a4b0c867bb47",
-      "b": "3b01974b-2d40-4a02-a5b0-99a2c862ebfb",
+      "b": "cc34d204-73a3-4dab-8429-41cb10db96a1",
       "answers": 2,
       "questions": 2,
       "surfaces": 2
     },
     {
-      "a": "2a6523e9-0e89-48c8-84d5-a4b0c867bb47",
-      "b": "514ca868-3b4c-44a1-a3fc-782b612f79ad",
-      "answers": 2,
-      "questions": 1,
-      "surfaces": 2
-    },
-    {
-      "a": "2a6523e9-0e89-48c8-84d5-a4b0c867bb47",
-      "b": "d2634b1a-3bd0-43ca-9bec-066a426bd922",
-      "answers": 2,
-      "questions": 2,
-      "surfaces": 2
-    },
-    {
-      "a": "2a6523e9-0e89-48c8-84d5-a4b0c867bb47",
-      "b": "dfe428b5-6983-4140-8a48-69393cdae58b",
-      "answers": 2,
-      "questions": 1,
-      "surfaces": 2
-    },
-    {
-      "a": "2b042269-c24f-4b73-96fb-e2da67a8f25e",
-      "b": "2cda6ebf-f013-4b71-a1fc-b71f17721f70",
+      "a": "68e6716e-bb20-4174-820f-ad3e913fd2a0",
+      "b": "6a2a0d8f-b126-4c41-a7cb-b75957f259f4",
       "answers": 2,
       "questions": 1,
       "surfaces": 1
     },
     {
-      "a": "2b042269-c24f-4b73-96fb-e2da67a8f25e",
-      "b": "514ca868-3b4c-44a1-a3fc-782b612f79ad",
-      "answers": 2,
-      "questions": 1,
-      "surfaces": 1
-    },
-    {
-      "a": "2b042269-c24f-4b73-96fb-e2da67a8f25e",
-      "b": "5d04e84b-01ea-41e5-9f80-4b1b36fc0c79",
+      "a": "05c17fc9-ddcc-4118-9ac2-45784c845103",
+      "b": "c36d2165-c534-4679-82a0-047cea890c8a",
       "answers": 2,
       "questions": 1,
       "surfaces": 2
     },
     {
-      "a": "2cda6ebf-f013-4b71-a1fc-b71f17721f70",
-      "b": "402ab5f0-7f02-465a-ab4c-cf85fc9d6c1c",
+      "a": "11236d86-3379-4b2d-b585-13f466132fea",
+      "b": "118fddd8-cc83-44dd-a1ca-3ae42d77e2ad",
       "answers": 2,
       "questions": 1,
       "surfaces": 2
     },
     {
-      "a": "2cda6ebf-f013-4b71-a1fc-b71f17721f70",
-      "b": "aab87de9-4355-447e-a943-0e22aa7e51fb",
+      "a": "0d8d4d71-65b7-4fd6-a1cd-751e59fafd36",
+      "b": "5e90c863-232b-40cb-8816-00c0cc793bb8",
       "answers": 2,
       "questions": 1,
       "surfaces": 1
@@ -2237,144 +2042,18 @@
       "surfaces": 2
     },
     {
-      "a": "2cda6ebf-f013-4b71-a1fc-b71f17721f70",
-      "b": "f9f11807-9643-4aa5-a0bc-8ba290a26872",
+      "a": "1a6b873c-8074-4030-b3e8-7d8118e72459",
+      "b": "2a6523e9-0e89-48c8-84d5-a4b0c867bb47",
       "answers": 2,
       "questions": 1,
       "surfaces": 1
     },
     {
-      "a": "3b01974b-2d40-4a02-a5b0-99a2c862ebfb",
-      "b": "aab87de9-4355-447e-a943-0e22aa7e51fb",
+      "a": "105ace52-bd17-4232-9aec-8a9fbfd99c45",
+      "b": "b520cea0-b3ff-4737-ae61-2f42bdd22651",
       "answers": 2,
       "questions": 1,
       "surfaces": 2
-    },
-    {
-      "a": "402ab5f0-7f02-465a-ab4c-cf85fc9d6c1c",
-      "b": "4b651aec-6526-4aad-b3da-5e3b3d125af2",
-      "answers": 2,
-      "questions": 1,
-      "surfaces": 2
-    },
-    {
-      "a": "402ab5f0-7f02-465a-ab4c-cf85fc9d6c1c",
-      "b": "5e90c863-232b-40cb-8816-00c0cc793bb8",
-      "answers": 2,
-      "questions": 1,
-      "surfaces": 2
-    },
-    {
-      "a": "402ab5f0-7f02-465a-ab4c-cf85fc9d6c1c",
-      "b": "f9f11807-9643-4aa5-a0bc-8ba290a26872",
-      "answers": 2,
-      "questions": 1,
-      "surfaces": 2
-    },
-    {
-      "a": "45c14202-68f4-426d-b789-b2c75ac843c8",
-      "b": "89727cb5-48eb-4136-85f5-16ef3f45d6fd",
-      "answers": 2,
-      "questions": 1,
-      "surfaces": 1
-    },
-    {
-      "a": "45c14202-68f4-426d-b789-b2c75ac843c8",
-      "b": "d2634b1a-3bd0-43ca-9bec-066a426bd922",
-      "answers": 2,
-      "questions": 2,
-      "surfaces": 1
-    },
-    {
-      "a": "514ca868-3b4c-44a1-a3fc-782b612f79ad",
-      "b": "5e4bc658-4117-4fea-bded-7e65e0fa94b5",
-      "answers": 2,
-      "questions": 2,
-      "surfaces": 2
-    },
-    {
-      "a": "514ca868-3b4c-44a1-a3fc-782b612f79ad",
-      "b": "5e90c863-232b-40cb-8816-00c0cc793bb8",
-      "answers": 2,
-      "questions": 2,
-      "surfaces": 2
-    },
-    {
-      "a": "514ca868-3b4c-44a1-a3fc-782b612f79ad",
-      "b": "a8aa6feb-5d3a-446a-861b-b2eff28e7d22",
-      "answers": 2,
-      "questions": 1,
-      "surfaces": 2
-    },
-    {
-      "a": "514ca868-3b4c-44a1-a3fc-782b612f79ad",
-      "b": "b3b27a47-5635-482f-9a9e-35c51f534290",
-      "answers": 2,
-      "questions": 2,
-      "surfaces": 2
-    },
-    {
-      "a": "514ca868-3b4c-44a1-a3fc-782b612f79ad",
-      "b": "e85a799a-998a-421d-8f9b-99bb5e041a5d",
-      "answers": 2,
-      "questions": 1,
-      "surfaces": 1
-    },
-    {
-      "a": "5d04e84b-01ea-41e5-9f80-4b1b36fc0c79",
-      "b": "6a2a0d8f-b126-4c41-a7cb-b75957f259f4",
-      "answers": 2,
-      "questions": 1,
-      "surfaces": 2
-    },
-    {
-      "a": "5d04e84b-01ea-41e5-9f80-4b1b36fc0c79",
-      "b": "d2c955b5-136c-4dcf-8bdf-dc55f0aef77a",
-      "answers": 2,
-      "questions": 1,
-      "surfaces": 2
-    },
-    {
-      "a": "5d04e84b-01ea-41e5-9f80-4b1b36fc0c79",
-      "b": "f9f11807-9643-4aa5-a0bc-8ba290a26872",
-      "answers": 2,
-      "questions": 1,
-      "surfaces": 2
-    },
-    {
-      "a": "5e4bc658-4117-4fea-bded-7e65e0fa94b5",
-      "b": "6dd249c6-33e8-472b-875e-58545c48fcab",
-      "answers": 2,
-      "questions": 2,
-      "surfaces": 2
-    },
-    {
-      "a": "5e4bc658-4117-4fea-bded-7e65e0fa94b5",
-      "b": "baf80e29-e912-4c40-9b33-09c202440b16",
-      "answers": 2,
-      "questions": 2,
-      "surfaces": 2
-    },
-    {
-      "a": "5e4bc658-4117-4fea-bded-7e65e0fa94b5",
-      "b": "cfb1123d-29cd-4d35-92a5-002e8a93ff07",
-      "answers": 2,
-      "questions": 1,
-      "surfaces": 2
-    },
-    {
-      "a": "5e90c863-232b-40cb-8816-00c0cc793bb8",
-      "b": "6dd249c6-33e8-472b-875e-58545c48fcab",
-      "answers": 2,
-      "questions": 2,
-      "surfaces": 2
-    },
-    {
-      "a": "5e90c863-232b-40cb-8816-00c0cc793bb8",
-      "b": "85458760-6f5b-4201-b979-76d3b6e7df5e",
-      "answers": 2,
-      "questions": 1,
-      "surfaces": 1
     },
     {
       "a": "5e90c863-232b-40cb-8816-00c0cc793bb8",
@@ -2384,186 +2063,284 @@
       "surfaces": 1
     },
     {
-      "a": "6a8978a5-b3e9-450a-84bb-4aa4a4286f78",
+      "a": "105ace52-bd17-4232-9aec-8a9fbfd99c45",
+      "b": "1da31467-1336-432b-8204-7cfe8d6d38c7",
+      "answers": 2,
+      "questions": 2,
+      "surfaces": 2
+    },
+    {
+      "a": "5e90c863-232b-40cb-8816-00c0cc793bb8",
+      "b": "b9e74386-5a38-4e6c-ba3c-058b999f2320",
+      "answers": 2,
+      "questions": 2,
+      "surfaces": 2
+    },
+    {
+      "a": "5e90c863-232b-40cb-8816-00c0cc793bb8",
+      "b": "85458760-6f5b-4201-b979-76d3b6e7df5e",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "45c14202-68f4-426d-b789-b2c75ac843c8",
+      "b": "89727cb5-48eb-4136-85f5-16ef3f45d6fd",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "402ab5f0-7f02-465a-ab4c-cf85fc9d6c1c",
+      "b": "5e90c863-232b-40cb-8816-00c0cc793bb8",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "5e4bc658-4117-4fea-bded-7e65e0fa94b5",
+      "b": "cfb1123d-29cd-4d35-92a5-002e8a93ff07",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "2885fe11-d137-41b6-b942-0c5f6a0fc343",
+      "b": "af39ea96-a964-46e8-81b6-906c1016f342",
+      "answers": 2,
+      "questions": 2,
+      "surfaces": 2
+    },
+    {
+      "a": "2885fe11-d137-41b6-b942-0c5f6a0fc343",
+      "b": "b3b27a47-5635-482f-9a9e-35c51f534290",
+      "answers": 2,
+      "questions": 2,
+      "surfaces": 2
+    },
+    {
+      "a": "2885fe11-d137-41b6-b942-0c5f6a0fc343",
+      "b": "b520cea0-b3ff-4737-ae61-2f42bdd22651",
+      "answers": 2,
+      "questions": 2,
+      "surfaces": 1
+    },
+    {
+      "a": "5e4bc658-4117-4fea-bded-7e65e0fa94b5",
+      "b": "6dd249c6-33e8-472b-875e-58545c48fcab",
+      "answers": 2,
+      "questions": 2,
+      "surfaces": 2
+    },
+    {
+      "a": "b520cea0-b3ff-4737-ae61-2f42bdd22651",
+      "b": "c051e01d-ac3a-4f5a-98e7-6e523f3606d1",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "514ca868-3b4c-44a1-a3fc-782b612f79ad",
+      "b": "f9f11807-9643-4aa5-a0bc-8ba290a26872",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "1da31467-1336-432b-8204-7cfe8d6d38c7",
+      "b": "b3b27a47-5635-482f-9a9e-35c51f534290",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "2885fe11-d137-41b6-b942-0c5f6a0fc343",
+      "b": "c7271874-a92b-481d-bd31-e14f198caf18",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "05c17fc9-ddcc-4118-9ac2-45784c845103",
+      "b": "105ace52-bd17-4232-9aec-8a9fbfd99c45",
+      "answers": 2,
+      "questions": 2,
+      "surfaces": 2
+    },
+    {
+      "a": "2885fe11-d137-41b6-b942-0c5f6a0fc343",
+      "b": "cfb1123d-29cd-4d35-92a5-002e8a93ff07",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "105ace52-bd17-4232-9aec-8a9fbfd99c45",
+      "b": "c7271874-a92b-481d-bd31-e14f198caf18",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "118fddd8-cc83-44dd-a1ca-3ae42d77e2ad",
+      "b": "c051e01d-ac3a-4f5a-98e7-6e523f3606d1",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "118fddd8-cc83-44dd-a1ca-3ae42d77e2ad",
+      "b": "baf80e29-e912-4c40-9b33-09c202440b16",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "118fddd8-cc83-44dd-a1ca-3ae42d77e2ad",
+      "b": "3b01974b-2d40-4a02-a5b0-99a2c862ebfb",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "af39ea96-a964-46e8-81b6-906c1016f342",
       "b": "b520cea0-b3ff-4737-ae61-2f42bdd22651",
       "answers": 2,
       "questions": 1,
       "surfaces": 2
     },
     {
-      "a": "6a8978a5-b3e9-450a-84bb-4aa4a4286f78",
-      "b": "bee58027-1e18-457f-bf69-0a5edca21dac",
-      "answers": 2,
-      "questions": 1,
-      "surfaces": 2
-    },
-    {
-      "a": "6dd249c6-33e8-472b-875e-58545c48fcab",
-      "b": "b3b27a47-5635-482f-9a9e-35c51f534290",
-      "answers": 2,
-      "questions": 1,
-      "surfaces": 2
-    },
-    {
-      "a": "6dd249c6-33e8-472b-875e-58545c48fcab",
-      "b": "cfb1123d-29cd-4d35-92a5-002e8a93ff07",
-      "answers": 2,
-      "questions": 2,
-      "surfaces": 1
-    },
-    {
-      "a": "89727cb5-48eb-4136-85f5-16ef3f45d6fd",
-      "b": "aab87de9-4355-447e-a943-0e22aa7e51fb",
-      "answers": 2,
-      "questions": 2,
-      "surfaces": 2
-    },
-    {
-      "a": "89727cb5-48eb-4136-85f5-16ef3f45d6fd",
-      "b": "c36d2165-c534-4679-82a0-047cea890c8a",
-      "answers": 2,
-      "questions": 1,
-      "surfaces": 1
-    },
-    {
-      "a": "89727cb5-48eb-4136-85f5-16ef3f45d6fd",
-      "b": "c7271874-a92b-481d-bd31-e14f198caf18",
-      "answers": 2,
-      "questions": 1,
-      "surfaces": 1
-    },
-    {
-      "a": "99598cc8-5e96-4153-b387-c3f5f22c346f",
-      "b": "c051e01d-ac3a-4f5a-98e7-6e523f3606d1",
-      "answers": 2,
-      "questions": 1,
-      "surfaces": 1
-    },
-    {
-      "a": "99598cc8-5e96-4153-b387-c3f5f22c346f",
+      "a": "af39ea96-a964-46e8-81b6-906c1016f342",
       "b": "dfe428b5-6983-4140-8a48-69393cdae58b",
       "answers": 2,
       "questions": 2,
       "surfaces": 2
     },
     {
-      "a": "99598cc8-5e96-4153-b387-c3f5f22c346f",
+      "a": "291e36a7-59d0-4e07-94f8-38c5e8f061a4",
+      "b": "45c14202-68f4-426d-b789-b2c75ac843c8",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "aab87de9-4355-447e-a943-0e22aa7e51fb",
+      "b": "dfe428b5-6983-4140-8a48-69393cdae58b",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "291e36a7-59d0-4e07-94f8-38c5e8f061a4",
+      "b": "8a098ebf-cd73-450f-b3e0-b0b9488efe24",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "af39ea96-a964-46e8-81b6-906c1016f342",
       "b": "fdea284e-7342-423b-af35-6739509abd7b",
       "answers": 2,
       "questions": 1,
-      "surfaces": 2
+      "surfaces": 1
     },
     {
-      "a": "a6211abb-8557-41b3-8f6d-7da879477772",
-      "b": "e85a799a-998a-421d-8f9b-99bb5e041a5d",
+      "a": "2b042269-c24f-4b73-96fb-e2da67a8f25e",
+      "b": "f9f11807-9643-4aa5-a0bc-8ba290a26872",
       "answers": 2,
       "questions": 1,
       "surfaces": 1
     },
     {
-      "a": "a8aa6feb-5d3a-446a-861b-b2eff28e7d22",
-      "b": "b3b27a47-5635-482f-9a9e-35c51f534290",
-      "answers": 2,
-      "questions": 1,
-      "surfaces": 2
-    },
-    {
-      "a": "a8aa6feb-5d3a-446a-861b-b2eff28e7d22",
-      "b": "b9e74386-5a38-4e6c-ba3c-058b999f2320",
-      "answers": 2,
-      "questions": 1,
-      "surfaces": 2
-    },
-    {
-      "a": "a8aa6feb-5d3a-446a-861b-b2eff28e7d22",
-      "b": "baf80e29-e912-4c40-9b33-09c202440b16",
-      "answers": 2,
-      "questions": 2,
-      "surfaces": 2
-    },
-    {
-      "a": "aab87de9-4355-447e-a943-0e22aa7e51fb",
-      "b": "c051e01d-ac3a-4f5a-98e7-6e523f3606d1",
+      "a": "3b01974b-2d40-4a02-a5b0-99a2c862ebfb",
+      "b": "85458760-6f5b-4201-b979-76d3b6e7df5e",
       "answers": 2,
       "questions": 1,
       "surfaces": 1
     },
     {
-      "a": "aab87de9-4355-447e-a943-0e22aa7e51fb",
-      "b": "d2634b1a-3bd0-43ca-9bec-066a426bd922",
+      "a": "0d8d4d71-65b7-4fd6-a1cd-751e59fafd36",
+      "b": "89727cb5-48eb-4136-85f5-16ef3f45d6fd",
       "answers": 2,
       "questions": 2,
       "surfaces": 2
     },
     {
-      "a": "aab87de9-4355-447e-a943-0e22aa7e51fb",
+      "a": "1da31467-1336-432b-8204-7cfe8d6d38c7",
       "b": "e527ef1c-7fd0-415a-bbb8-8487e584bf85",
-      "answers": 2,
-      "questions": 1,
-      "surfaces": 1
-    },
-    {
-      "a": "aab87de9-4355-447e-a943-0e22aa7e51fb",
-      "b": "e85a799a-998a-421d-8f9b-99bb5e041a5d",
-      "answers": 2,
-      "questions": 1,
-      "surfaces": 2
-    },
-    {
-      "a": "af39ea96-a964-46e8-81b6-906c1016f342",
-      "b": "c051e01d-ac3a-4f5a-98e7-6e523f3606d1",
-      "answers": 2,
-      "questions": 1,
-      "surfaces": 1
-    },
-    {
-      "a": "af39ea96-a964-46e8-81b6-906c1016f342",
-      "b": "fdea284e-7342-423b-af35-6739509abd7b",
-      "answers": 2,
-      "questions": 1,
-      "surfaces": 2
-    },
-    {
-      "a": "b3b27a47-5635-482f-9a9e-35c51f534290",
-      "b": "d2c955b5-136c-4dcf-8bdf-dc55f0aef77a",
-      "answers": 2,
-      "questions": 1,
-      "surfaces": 1
-    },
-    {
-      "a": "b3b27a47-5635-482f-9a9e-35c51f534290",
-      "b": "dfe428b5-6983-4140-8a48-69393cdae58b",
-      "answers": 2,
-      "questions": 1,
-      "surfaces": 2
-    },
-    {
-      "a": "b520cea0-b3ff-4737-ae61-2f42bdd22651",
-      "b": "b9e74386-5a38-4e6c-ba3c-058b999f2320",
-      "answers": 2,
-      "questions": 2,
-      "surfaces": 2
-    },
-    {
-      "a": "b520cea0-b3ff-4737-ae61-2f42bdd22651",
-      "b": "dfe428b5-6983-4140-8a48-69393cdae58b",
-      "answers": 2,
-      "questions": 2,
-      "surfaces": 2
-    },
-    {
-      "a": "b9e74386-5a38-4e6c-ba3c-058b999f2320",
-      "b": "c36d2165-c534-4679-82a0-047cea890c8a",
       "answers": 2,
       "questions": 1,
       "surfaces": 1
     },
     {
       "a": "baf80e29-e912-4c40-9b33-09c202440b16",
-      "b": "cfb1123d-29cd-4d35-92a5-002e8a93ff07",
+      "b": "cc34d204-73a3-4dab-8429-41cb10db96a1",
+      "answers": 2,
+      "questions": 2,
+      "surfaces": 1
+    },
+    {
+      "a": "3b01974b-2d40-4a02-a5b0-99a2c862ebfb",
+      "b": "8a098ebf-cd73-450f-b3e0-b0b9488efe24",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "2cda6ebf-f013-4b71-a1fc-b71f17721f70",
+      "b": "402ab5f0-7f02-465a-ab4c-cf85fc9d6c1c",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "514ca868-3b4c-44a1-a3fc-782b612f79ad",
+      "b": "b3b27a47-5635-482f-9a9e-35c51f534290",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "0d8d4d71-65b7-4fd6-a1cd-751e59fafd36",
+      "b": "105ace52-bd17-4232-9aec-8a9fbfd99c45",
+      "answers": 2,
+      "questions": 2,
+      "surfaces": 2
+    },
+    {
+      "a": "a6211abb-8557-41b3-8f6d-7da879477772",
+      "b": "aab87de9-4355-447e-a943-0e22aa7e51fb",
       "answers": 2,
       "questions": 1,
       "surfaces": 1
+    },
+    {
+      "a": "118fddd8-cc83-44dd-a1ca-3ae42d77e2ad",
+      "b": "b520cea0-b3ff-4737-ae61-2f42bdd22651",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "8a098ebf-cd73-450f-b3e0-b0b9488efe24",
+      "b": "fdea284e-7342-423b-af35-6739509abd7b",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "c051e01d-ac3a-4f5a-98e7-6e523f3606d1",
+      "b": "fdea284e-7342-423b-af35-6739509abd7b",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "11236d86-3379-4b2d-b585-13f466132fea",
+      "b": "402ab5f0-7f02-465a-ab4c-cf85fc9d6c1c",
+      "answers": 2,
+      "questions": 2,
+      "surfaces": 2
     },
     {
       "a": "c36d2165-c534-4679-82a0-047cea890c8a",
@@ -2575,6 +2352,27 @@
     {
       "a": "c36d2165-c534-4679-82a0-047cea890c8a",
       "b": "fdea284e-7342-423b-af35-6739509abd7b",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "1ee99b9c-ac05-4c14-b2c2-27bfffbaf0ed",
+      "b": "2a6523e9-0e89-48c8-84d5-a4b0c867bb47",
+      "answers": 2,
+      "questions": 2,
+      "surfaces": 1
+    },
+    {
+      "a": "1da31467-1336-432b-8204-7cfe8d6d38c7",
+      "b": "2cda6ebf-f013-4b71-a1fc-b71f17721f70",
+      "answers": 2,
+      "questions": 2,
+      "surfaces": 2
+    },
+    {
+      "a": "8a098ebf-cd73-450f-b3e0-b0b9488efe24",
+      "b": "c051e01d-ac3a-4f5a-98e7-6e523f3606d1",
       "answers": 2,
       "questions": 1,
       "surfaces": 1
@@ -2587,6 +2385,13 @@
       "surfaces": 2
     },
     {
+      "a": "402ab5f0-7f02-465a-ab4c-cf85fc9d6c1c",
+      "b": "e346d891-e48a-4f05-b285-b0e662c12477",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
       "a": "dfe428b5-6983-4140-8a48-69393cdae58b",
       "b": "e527ef1c-7fd0-415a-bbb8-8487e584bf85",
       "answers": 2,
@@ -2594,11 +2399,263 @@
       "surfaces": 1
     },
     {
+      "a": "8a098ebf-cd73-450f-b3e0-b0b9488efe24",
+      "b": "b520cea0-b3ff-4737-ae61-2f42bdd22651",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
       "a": "dfe428b5-6983-4140-8a48-69393cdae58b",
       "b": "fdea284e-7342-423b-af35-6739509abd7b",
       "answers": 2,
       "questions": 1,
       "surfaces": 1
+    },
+    {
+      "a": "8a098ebf-cd73-450f-b3e0-b0b9488efe24",
+      "b": "af39ea96-a964-46e8-81b6-906c1016f342",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "2a6523e9-0e89-48c8-84d5-a4b0c867bb47",
+      "b": "3b01974b-2d40-4a02-a5b0-99a2c862ebfb",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "1ee99b9c-ac05-4c14-b2c2-27bfffbaf0ed",
+      "b": "6a2a0d8f-b126-4c41-a7cb-b75957f259f4",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "05c17fc9-ddcc-4118-9ac2-45784c845103",
+      "b": "4b651aec-6526-4aad-b3da-5e3b3d125af2",
+      "answers": 2,
+      "questions": 2,
+      "surfaces": 2
+    },
+    {
+      "a": "0d8d4d71-65b7-4fd6-a1cd-751e59fafd36",
+      "b": "fdea284e-7342-423b-af35-6739509abd7b",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "118fddd8-cc83-44dd-a1ca-3ae42d77e2ad",
+      "b": "af39ea96-a964-46e8-81b6-906c1016f342",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "2a6523e9-0e89-48c8-84d5-a4b0c867bb47",
+      "b": "4b651aec-6526-4aad-b3da-5e3b3d125af2",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "89727cb5-48eb-4136-85f5-16ef3f45d6fd",
+      "b": "c7271874-a92b-481d-bd31-e14f198caf18",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "0f86e93d-f2af-456a-af35-8de125d1a05d",
+      "b": "1da31467-1336-432b-8204-7cfe8d6d38c7",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "0f86e93d-f2af-456a-af35-8de125d1a05d",
+      "b": "239bdbc3-ff20-453b-85af-343d697f0eed",
+      "answers": 2,
+      "questions": 2,
+      "surfaces": 1
+    },
+    {
+      "a": "1ee99b9c-ac05-4c14-b2c2-27bfffbaf0ed",
+      "b": "dfe428b5-6983-4140-8a48-69393cdae58b",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "1ee99b9c-ac05-4c14-b2c2-27bfffbaf0ed",
+      "b": "e346d891-e48a-4f05-b285-b0e662c12477",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "89727cb5-48eb-4136-85f5-16ef3f45d6fd",
+      "b": "c36d2165-c534-4679-82a0-047cea890c8a",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "2a6523e9-0e89-48c8-84d5-a4b0c867bb47",
+      "b": "514ca868-3b4c-44a1-a3fc-782b612f79ad",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "239bdbc3-ff20-453b-85af-343d697f0eed",
+      "b": "2a6523e9-0e89-48c8-84d5-a4b0c867bb47",
+      "answers": 2,
+      "questions": 2,
+      "surfaces": 1
+    },
+    {
+      "a": "aab87de9-4355-447e-a943-0e22aa7e51fb",
+      "b": "e527ef1c-7fd0-415a-bbb8-8487e584bf85",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "05c17fc9-ddcc-4118-9ac2-45784c845103",
+      "b": "5e90c863-232b-40cb-8816-00c0cc793bb8",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "1a6b873c-8074-4030-b3e8-7d8118e72459",
+      "b": "fdea284e-7342-423b-af35-6739509abd7b",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "89727cb5-48eb-4136-85f5-16ef3f45d6fd",
+      "b": "aab87de9-4355-447e-a943-0e22aa7e51fb",
+      "answers": 2,
+      "questions": 2,
+      "surfaces": 2
+    },
+    {
+      "a": "0f86e93d-f2af-456a-af35-8de125d1a05d",
+      "b": "402ab5f0-7f02-465a-ab4c-cf85fc9d6c1c",
+      "answers": 2,
+      "questions": 2,
+      "surfaces": 1
+    },
+    {
+      "a": "1a6b873c-8074-4030-b3e8-7d8118e72459",
+      "b": "f9f11807-9643-4aa5-a0bc-8ba290a26872",
+      "answers": 2,
+      "questions": 2,
+      "surfaces": 2
+    },
+    {
+      "a": "aab87de9-4355-447e-a943-0e22aa7e51fb",
+      "b": "e346d891-e48a-4f05-b285-b0e662c12477",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "1a6b873c-8074-4030-b3e8-7d8118e72459",
+      "b": "c36d2165-c534-4679-82a0-047cea890c8a",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "105ace52-bd17-4232-9aec-8a9fbfd99c45",
+      "b": "e346d891-e48a-4f05-b285-b0e662c12477",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "4b651aec-6526-4aad-b3da-5e3b3d125af2",
+      "b": "e527ef1c-7fd0-415a-bbb8-8487e584bf85",
+      "answers": 2,
+      "questions": 2,
+      "surfaces": 1
+    },
+    {
+      "a": "6dd249c6-33e8-472b-875e-58545c48fcab",
+      "b": "cfb1123d-29cd-4d35-92a5-002e8a93ff07",
+      "answers": 2,
+      "questions": 2,
+      "surfaces": 1
+    },
+    {
+      "a": "2a6523e9-0e89-48c8-84d5-a4b0c867bb47",
+      "b": "aab87de9-4355-447e-a943-0e22aa7e51fb",
+      "answers": 2,
+      "questions": 2,
+      "surfaces": 2
+    },
+    {
+      "a": "0d8d4d71-65b7-4fd6-a1cd-751e59fafd36",
+      "b": "b520cea0-b3ff-4737-ae61-2f42bdd22651",
+      "answers": 2,
+      "questions": 2,
+      "surfaces": 1
+    },
+    {
+      "a": "0d8d4d71-65b7-4fd6-a1cd-751e59fafd36",
+      "b": "4b651aec-6526-4aad-b3da-5e3b3d125af2",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "239bdbc3-ff20-453b-85af-343d697f0eed",
+      "b": "af39ea96-a964-46e8-81b6-906c1016f342",
+      "answers": 2,
+      "questions": 2,
+      "surfaces": 2
+    },
+    {
+      "a": "4b651aec-6526-4aad-b3da-5e3b3d125af2",
+      "b": "85458760-6f5b-4201-b979-76d3b6e7df5e",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "05c17fc9-ddcc-4118-9ac2-45784c845103",
+      "b": "aab87de9-4355-447e-a943-0e22aa7e51fb",
+      "answers": 2,
+      "questions": 2,
+      "surfaces": 2
+    },
+    {
+      "a": "105ace52-bd17-4232-9aec-8a9fbfd99c45",
+      "b": "f9f11807-9643-4aa5-a0bc-8ba290a26872",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 2
+    },
+    {
+      "a": "6a2a0d8f-b126-4c41-a7cb-b75957f259f4",
+      "b": "e346d891-e48a-4f05-b285-b0e662c12477",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 1
+    },
+    {
+      "a": "05c17fc9-ddcc-4118-9ac2-45784c845103",
+      "b": "0f86e93d-f2af-456a-af35-8de125d1a05d",
+      "answers": 2,
+      "questions": 1,
+      "surfaces": 2
     }
   ],
   "sources": {
@@ -2606,62 +2663,57 @@
       {
         "domain": "reborncar.co.kr",
         "type": "other",
-        "answers": 451
+        "answers": 425
       },
       {
         "domain": "web.getcha.kr",
         "type": "other",
-        "answers": 334
+        "answers": 277
       },
       {
         "domain": "blog.naver.com",
         "type": "portal",
-        "answers": 253
-      },
-      {
-        "domain": "autodirection.kr",
-        "type": "other",
-        "answers": 119
-      },
-      {
-        "domain": "motoya.co.kr",
-        "type": "other",
-        "answers": 96
+        "answers": 217
       },
       {
         "domain": "youtube.com",
         "type": "social",
-        "answers": 91
+        "answers": 116
+      },
+      {
+        "domain": "motoya.co.kr",
+        "type": "other",
+        "answers": 104
       },
       {
         "domain": "mocar.kr",
         "type": "other",
-        "answers": 76
+        "answers": 91
       },
       {
         "domain": "m.kbchachacha.com",
         "type": "directory",
-        "answers": 73
-      },
-      {
-        "domain": "m.blog.naver.com",
-        "type": "portal",
-        "answers": 61
+        "answers": 85
       },
       {
         "domain": "kia.com",
         "type": "other",
-        "answers": 60
-      },
-      {
-        "domain": "autotribune.co.kr",
-        "type": "other",
-        "answers": 50
+        "answers": 67
       },
       {
         "domain": "allogue.co.kr",
         "type": "other",
-        "answers": 48
+        "answers": 63
+      },
+      {
+        "domain": "autodirection.kr",
+        "type": "other",
+        "answers": 59
+      },
+      {
+        "domain": "autotribune.co.kr",
+        "type": "other",
+        "answers": 59
       },
       {
         "domain": "ev.or.kr",
@@ -2669,14 +2721,19 @@
         "answers": 48
       },
       {
-        "domain": "tesla.com",
-        "type": "other",
-        "answers": 47
-      },
-      {
-        "domain": "car.finance-information.net",
+        "domain": "zoomansa.com",
         "type": "other",
         "answers": 45
+      },
+      {
+        "domain": "m.blog.naver.com",
+        "type": "portal",
+        "answers": 43
+      },
+      {
+        "domain": "tesla.com",
+        "type": "other",
+        "answers": 43
       }
     ],
     "entities": [
@@ -2699,15 +2756,15 @@
         "rank": 3
       },
       {
-        "id": "b9e74386-5a38-4e6c-ba3c-058b999f2320",
-        "slug": "byd-dolphin",
-        "name": "BYD Dolphin",
-        "rank": 4
-      },
-      {
         "id": "402ab5f0-7f02-465a-ab4c-cf85fc9d6c1c",
         "slug": "테슬라-model-y",
         "name": "테슬라 Model Y",
+        "rank": 4
+      },
+      {
+        "id": "b9e74386-5a38-4e6c-ba3c-058b999f2320",
+        "slug": "byd-dolphin",
+        "name": "BYD Dolphin",
         "rank": 5
       },
       {
@@ -2747,33 +2804,33 @@
         "rank": 11
       },
       {
-        "id": "105ace52-bd17-4232-9aec-8a9fbfd99c45",
-        "slug": "tesla-model-3-2",
-        "name": "Tesla Model 3",
-        "rank": 12
-      },
-      {
         "id": "b520cea0-b3ff-4737-ae61-2f42bdd22651",
         "slug": "현대-더-뉴-아이오닉6-롱레인지",
         "name": "현대 더 뉴 아이오닉6 롱레인지",
-        "rank": 13
+        "rank": 12
       },
       {
-        "id": "2a6523e9-0e89-48c8-84d5-a4b0c867bb47",
-        "slug": "현대-아이오닉-6",
-        "name": "현대 아이오닉 6",
-        "rank": 14
+        "id": "105ace52-bd17-4232-9aec-8a9fbfd99c45",
+        "slug": "tesla-model-3-2",
+        "name": "Tesla Model 3",
+        "rank": 13
       },
       {
         "id": "1a6b873c-8074-4030-b3e8-7d8118e72459",
         "slug": "현대-코나-일렉트릭",
         "name": "현대 코나 일렉트릭",
-        "rank": 15
+        "rank": 14
       },
       {
         "id": "239bdbc3-ff20-453b-85af-343d697f0eed",
         "slug": "byd-씨라이언-7",
         "name": "BYD 씨라이언 7",
+        "rank": 15
+      },
+      {
+        "id": "2a6523e9-0e89-48c8-84d5-a4b0c867bb47",
+        "slug": "현대-아이오닉-6",
+        "name": "현대 아이오닉 6",
         "rank": 16
       },
       {
@@ -2783,81 +2840,81 @@
         "rank": 17
       },
       {
-        "id": "45c14202-68f4-426d-b789-b2c75ac843c8",
-        "slug": "테슬라-모델-y-l",
-        "name": "테슬라 모델 Y L",
-        "rank": 18
-      },
-      {
-        "id": "d2c955b5-136c-4dcf-8bdf-dc55f0aef77a",
-        "slug": "폴스타-4",
-        "name": "폴스타 4",
-        "rank": 19
-      },
-      {
         "id": "89727cb5-48eb-4136-85f5-16ef3f45d6fd",
         "slug": "현대-아이오닉-9",
         "name": "현대 아이오닉 9",
-        "rank": 20
+        "rank": 18
       },
       {
         "id": "c7271874-a92b-481d-bd31-e14f198caf18",
         "slug": "캐딜락-에스컬레이드-iq",
         "name": "캐딜락 에스컬레이드 IQ",
+        "rank": 19
+      },
+      {
+        "id": "45c14202-68f4-426d-b789-b2c75ac843c8",
+        "slug": "테슬라-모델-y-l",
+        "name": "테슬라 모델 Y L",
+        "rank": 20
+      },
+      {
+        "id": "e527ef1c-7fd0-415a-bbb8-8487e584bf85",
+        "slug": "기아-니로-ev",
+        "name": "기아 니로 EV",
         "rank": 21
+      },
+      {
+        "id": "d2c955b5-136c-4dcf-8bdf-dc55f0aef77a",
+        "slug": "폴스타-4",
+        "name": "폴스타 4",
+        "rank": 22
       },
       {
         "id": "b3b27a47-5635-482f-9a9e-35c51f534290",
         "slug": "폭스바겐-id-4",
         "name": "폭스바겐 ID.4",
-        "rank": 22
-      },
-      {
-        "id": "cfb1123d-29cd-4d35-92a5-002e8a93ff07",
-        "slug": "kgm-토레스-evx",
-        "name": "KGM 토레스 EVX",
         "rank": 23
-      },
-      {
-        "id": "fdea284e-7342-423b-af35-6739509abd7b",
-        "slug": "현대-아이오닉-6-롱레인지",
-        "name": "현대 아이오닉 6 롱레인지",
-        "rank": 24
       },
       {
         "id": "5e90c863-232b-40cb-8816-00c0cc793bb8",
         "slug": "테슬라-model-3-rwd",
         "name": "테슬라 Model 3 RWD",
-        "rank": 25
-      },
-      {
-        "id": "291e36a7-59d0-4e07-94f8-38c5e8f061a4",
-        "slug": "tesla-model-3-premium-long-range-rwd",
-        "name": "Tesla Model 3 Premium Long Range RWD",
-        "rank": 26
-      },
-      {
-        "id": "bfbc4c26-9ce6-413b-a544-187b0fe15eb0",
-        "slug": "테슬라-모델-y-프리미엄-rwd",
-        "name": "테슬라 모델 Y 프리미엄 RWD",
-        "rank": 27
-      },
-      {
-        "id": "c36d2165-c534-4679-82a0-047cea890c8a",
-        "slug": "genesis-gv60-2",
-        "name": "Genesis GV60",
-        "rank": 28
-      },
-      {
-        "id": "a6211abb-8557-41b3-8f6d-7da879477772",
-        "slug": "테슬라-모델x-플레이드",
-        "name": "테슬라 모델X 플레이드",
-        "rank": 29
+        "rank": 24
       },
       {
         "id": "5e4bc658-4117-4fea-bded-7e65e0fa94b5",
         "slug": "기아-ev4",
         "name": "기아 EV4",
+        "rank": 25
+      },
+      {
+        "id": "1ee99b9c-ac05-4c14-b2c2-27bfffbaf0ed",
+        "slug": "슈퍼차저",
+        "name": "슈퍼차저",
+        "rank": 26
+      },
+      {
+        "id": "cfb1123d-29cd-4d35-92a5-002e8a93ff07",
+        "slug": "kgm-토레스-evx",
+        "name": "KGM 토레스 EVX",
+        "rank": 27
+      },
+      {
+        "id": "fdea284e-7342-423b-af35-6739509abd7b",
+        "slug": "현대-아이오닉-6-롱레인지",
+        "name": "현대 아이오닉 6 롱레인지",
+        "rank": 28
+      },
+      {
+        "id": "11236d86-3379-4b2d-b585-13f466132fea",
+        "slug": "kia-ev3-long-range",
+        "name": "Kia EV3 Long Range",
+        "rank": 29
+      },
+      {
+        "id": "a6211abb-8557-41b3-8f6d-7da879477772",
+        "slug": "테슬라-모델x-플레이드",
+        "name": "테슬라 모델X 플레이드",
         "rank": 30
       }
     ],
@@ -2865,181 +2922,156 @@
       {
         "domain": "reborncar.co.kr",
         "entity_id": "0d8d4d71-65b7-4fd6-a1cd-751e59fafd36",
-        "answers": 48
+        "answers": 43
       },
       {
         "domain": "reborncar.co.kr",
         "entity_id": "05c17fc9-ddcc-4118-9ac2-45784c845103",
-        "answers": 44
+        "answers": 41
       },
       {
         "domain": "reborncar.co.kr",
         "entity_id": "b9e74386-5a38-4e6c-ba3c-058b999f2320",
-        "answers": 36
-      },
-      {
-        "domain": "reborncar.co.kr",
-        "entity_id": "514ca868-3b4c-44a1-a3fc-782b612f79ad",
-        "answers": 36
-      },
-      {
-        "domain": "reborncar.co.kr",
-        "entity_id": "1da31467-1336-432b-8204-7cfe8d6d38c7",
         "answers": 33
       },
       {
         "domain": "reborncar.co.kr",
-        "entity_id": "85458760-6f5b-4201-b979-76d3b6e7df5e",
-        "answers": 29
+        "entity_id": "514ca868-3b4c-44a1-a3fc-782b612f79ad",
+        "answers": 31
       },
       {
         "domain": "reborncar.co.kr",
-        "entity_id": "6dd249c6-33e8-472b-875e-58545c48fcab",
-        "answers": 29
-      },
-      {
-        "domain": "web.getcha.kr",
-        "entity_id": "0d8d4d71-65b7-4fd6-a1cd-751e59fafd36",
+        "entity_id": "85458760-6f5b-4201-b979-76d3b6e7df5e",
         "answers": 28
-      },
-      {
-        "domain": "web.getcha.kr",
-        "entity_id": "05c17fc9-ddcc-4118-9ac2-45784c845103",
-        "answers": 26
-      },
-      {
-        "domain": "blog.naver.com",
-        "entity_id": "05c17fc9-ddcc-4118-9ac2-45784c845103",
-        "answers": 26
-      },
-      {
-        "domain": "blog.naver.com",
-        "entity_id": "0d8d4d71-65b7-4fd6-a1cd-751e59fafd36",
-        "answers": 26
-      },
-      {
-        "domain": "web.getcha.kr",
-        "entity_id": "514ca868-3b4c-44a1-a3fc-782b612f79ad",
-        "answers": 26
-      },
-      {
-        "domain": "web.getcha.kr",
-        "entity_id": "b9e74386-5a38-4e6c-ba3c-058b999f2320",
-        "answers": 22
       },
       {
         "domain": "reborncar.co.kr",
         "entity_id": "402ab5f0-7f02-465a-ab4c-cf85fc9d6c1c",
-        "answers": 22
+        "answers": 27
+      },
+      {
+        "domain": "blog.naver.com",
+        "entity_id": "05c17fc9-ddcc-4118-9ac2-45784c845103",
+        "answers": 26
+      },
+      {
+        "domain": "reborncar.co.kr",
+        "entity_id": "1da31467-1336-432b-8204-7cfe8d6d38c7",
+        "answers": 24
       },
       {
         "domain": "reborncar.co.kr",
         "entity_id": "baf80e29-e912-4c40-9b33-09c202440b16",
+        "answers": 23
+      },
+      {
+        "domain": "web.getcha.kr",
+        "entity_id": "0d8d4d71-65b7-4fd6-a1cd-751e59fafd36",
+        "answers": 22
+      },
+      {
+        "domain": "web.getcha.kr",
+        "entity_id": "402ab5f0-7f02-465a-ab4c-cf85fc9d6c1c",
         "answers": 22
       },
       {
         "domain": "blog.naver.com",
-        "entity_id": "b9e74386-5a38-4e6c-ba3c-058b999f2320",
+        "entity_id": "0d8d4d71-65b7-4fd6-a1cd-751e59fafd36",
+        "answers": 22
+      },
+      {
+        "domain": "reborncar.co.kr",
+        "entity_id": "2885fe11-d137-41b6-b942-0c5f6a0fc343",
         "answers": 21
       },
       {
         "domain": "web.getcha.kr",
-        "entity_id": "1da31467-1336-432b-8204-7cfe8d6d38c7",
+        "entity_id": "05c17fc9-ddcc-4118-9ac2-45784c845103",
+        "answers": 20
+      },
+      {
+        "domain": "reborncar.co.kr",
+        "entity_id": "6dd249c6-33e8-472b-875e-58545c48fcab",
         "answers": 20
       },
       {
         "domain": "web.getcha.kr",
-        "entity_id": "402ab5f0-7f02-465a-ab4c-cf85fc9d6c1c",
-        "answers": 20
+        "entity_id": "514ca868-3b4c-44a1-a3fc-782b612f79ad",
+        "answers": 19
+      },
+      {
+        "domain": "web.getcha.kr",
+        "entity_id": "b9e74386-5a38-4e6c-ba3c-058b999f2320",
+        "answers": 18
       },
       {
         "domain": "web.getcha.kr",
         "entity_id": "baf80e29-e912-4c40-9b33-09c202440b16",
-        "answers": 19
+        "answers": 17
       },
       {
-        "domain": "reborncar.co.kr",
+        "domain": "web.getcha.kr",
         "entity_id": "2885fe11-d137-41b6-b942-0c5f6a0fc343",
-        "answers": 19
+        "answers": 17
+      },
+      {
+        "domain": "blog.naver.com",
+        "entity_id": "b9e74386-5a38-4e6c-ba3c-058b999f2320",
+        "answers": 16
       },
       {
         "domain": "blog.naver.com",
         "entity_id": "402ab5f0-7f02-465a-ab4c-cf85fc9d6c1c",
-        "answers": 19
-      },
-      {
-        "domain": "blog.naver.com",
-        "entity_id": "514ca868-3b4c-44a1-a3fc-782b612f79ad",
-        "answers": 18
-      },
-      {
-        "domain": "web.getcha.kr",
-        "entity_id": "aab87de9-4355-447e-a943-0e22aa7e51fb",
-        "answers": 18
-      },
-      {
-        "domain": "web.getcha.kr",
-        "entity_id": "6dd249c6-33e8-472b-875e-58545c48fcab",
-        "answers": 18
-      },
-      {
-        "domain": "reborncar.co.kr",
-        "entity_id": "239bdbc3-ff20-453b-85af-343d697f0eed",
         "answers": 16
-      },
-      {
-        "domain": "web.getcha.kr",
-        "entity_id": "2885fe11-d137-41b6-b942-0c5f6a0fc343",
-        "answers": 16
-      },
-      {
-        "domain": "blog.naver.com",
-        "entity_id": "6dd249c6-33e8-472b-875e-58545c48fcab",
-        "answers": 15
-      },
-      {
-        "domain": "reborncar.co.kr",
-        "entity_id": "aab87de9-4355-447e-a943-0e22aa7e51fb",
-        "answers": 15
       },
       {
         "domain": "motoya.co.kr",
         "entity_id": "0d8d4d71-65b7-4fd6-a1cd-751e59fafd36",
-        "answers": 15
-      },
-      {
-        "domain": "web.getcha.kr",
-        "entity_id": "239bdbc3-ff20-453b-85af-343d697f0eed",
-        "answers": 15
-      },
-      {
-        "domain": "web.getcha.kr",
-        "entity_id": "105ace52-bd17-4232-9aec-8a9fbfd99c45",
-        "answers": 14
-      },
-      {
-        "domain": "motoya.co.kr",
-        "entity_id": "85458760-6f5b-4201-b979-76d3b6e7df5e",
-        "answers": 14
-      },
-      {
-        "domain": "web.getcha.kr",
-        "entity_id": "85458760-6f5b-4201-b979-76d3b6e7df5e",
-        "answers": 14
+        "answers": 16
       },
       {
         "domain": "motoya.co.kr",
         "entity_id": "05c17fc9-ddcc-4118-9ac2-45784c845103",
-        "answers": 14
+        "answers": 15
       },
       {
-        "domain": "reborncar.co.kr",
-        "entity_id": "dfe428b5-6983-4140-8a48-69393cdae58b",
+        "domain": "motoya.co.kr",
+        "entity_id": "85458760-6f5b-4201-b979-76d3b6e7df5e",
         "answers": 14
       },
       {
         "domain": "web.getcha.kr",
-        "entity_id": "dfe428b5-6983-4140-8a48-69393cdae58b",
+        "entity_id": "aab87de9-4355-447e-a943-0e22aa7e51fb",
+        "answers": 14
+      },
+      {
+        "domain": "reborncar.co.kr",
+        "entity_id": "239bdbc3-ff20-453b-85af-343d697f0eed",
+        "answers": 14
+      },
+      {
+        "domain": "reborncar.co.kr",
+        "entity_id": "2a6523e9-0e89-48c8-84d5-a4b0c867bb47",
+        "answers": 14
+      },
+      {
+        "domain": "kia.com",
+        "entity_id": "05c17fc9-ddcc-4118-9ac2-45784c845103",
+        "answers": 14
+      },
+      {
+        "domain": "blog.naver.com",
+        "entity_id": "85458760-6f5b-4201-b979-76d3b6e7df5e",
+        "answers": 14
+      },
+      {
+        "domain": "youtube.com",
+        "entity_id": "0d8d4d71-65b7-4fd6-a1cd-751e59fafd36",
+        "answers": 13
+      },
+      {
+        "domain": "reborncar.co.kr",
+        "entity_id": "1a6b873c-8074-4030-b3e8-7d8118e72459",
         "answers": 13
       },
       {
@@ -3049,23 +3081,53 @@
       },
       {
         "domain": "blog.naver.com",
-        "entity_id": "1da31467-1336-432b-8204-7cfe8d6d38c7",
+        "entity_id": "514ca868-3b4c-44a1-a3fc-782b612f79ad",
         "answers": 12
       },
       {
-        "domain": "kia.com",
+        "domain": "web.getcha.kr",
+        "entity_id": "105ace52-bd17-4232-9aec-8a9fbfd99c45",
+        "answers": 12
+      },
+      {
+        "domain": "mocar.kr",
+        "entity_id": "0d8d4d71-65b7-4fd6-a1cd-751e59fafd36",
+        "answers": 12
+      },
+      {
+        "domain": "web.getcha.kr",
+        "entity_id": "239bdbc3-ff20-453b-85af-343d697f0eed",
+        "answers": 12
+      },
+      {
+        "domain": "youtube.com",
         "entity_id": "05c17fc9-ddcc-4118-9ac2-45784c845103",
         "answers": 12
       },
       {
-        "domain": "reborncar.co.kr",
-        "entity_id": "1a6b873c-8074-4030-b3e8-7d8118e72459",
+        "domain": "web.getcha.kr",
+        "entity_id": "85458760-6f5b-4201-b979-76d3b6e7df5e",
         "answers": 12
       },
       {
         "domain": "blog.naver.com",
-        "entity_id": "85458760-6f5b-4201-b979-76d3b6e7df5e",
+        "entity_id": "6dd249c6-33e8-472b-875e-58545c48fcab",
         "answers": 12
+      },
+      {
+        "domain": "reborncar.co.kr",
+        "entity_id": "aab87de9-4355-447e-a943-0e22aa7e51fb",
+        "answers": 12
+      },
+      {
+        "domain": "m.kbchachacha.com",
+        "entity_id": "05c17fc9-ddcc-4118-9ac2-45784c845103",
+        "answers": 11
+      },
+      {
+        "domain": "reborncar.co.kr",
+        "entity_id": "105ace52-bd17-4232-9aec-8a9fbfd99c45",
+        "answers": 11
       },
       {
         "domain": "blog.naver.com",
@@ -3073,42 +3135,27 @@
         "answers": 11
       },
       {
-        "domain": "m.kbchachacha.com",
-        "entity_id": "05c17fc9-ddcc-4118-9ac2-45784c845103",
+        "domain": "web.getcha.kr",
+        "entity_id": "1da31467-1336-432b-8204-7cfe8d6d38c7",
+        "answers": 11
+      },
+      {
+        "domain": "reborncar.co.kr",
+        "entity_id": "dfe428b5-6983-4140-8a48-69393cdae58b",
         "answers": 11
       },
       {
         "domain": "mocar.kr",
-        "entity_id": "0d8d4d71-65b7-4fd6-a1cd-751e59fafd36",
-        "answers": 11
-      },
-      {
-        "domain": "youtube.com",
-        "entity_id": "05c17fc9-ddcc-4118-9ac2-45784c845103",
-        "answers": 11
-      },
-      {
-        "domain": "youtube.com",
-        "entity_id": "0d8d4d71-65b7-4fd6-a1cd-751e59fafd36",
+        "entity_id": "b9e74386-5a38-4e6c-ba3c-058b999f2320",
         "answers": 11
       },
       {
         "domain": "reborncar.co.kr",
-        "entity_id": "2a6523e9-0e89-48c8-84d5-a4b0c867bb47",
-        "answers": 11
-      },
-      {
-        "domain": "autodirection.kr",
-        "entity_id": "05c17fc9-ddcc-4118-9ac2-45784c845103",
-        "answers": 11
-      },
-      {
-        "domain": "reborncar.co.kr",
-        "entity_id": "105ace52-bd17-4232-9aec-8a9fbfd99c45",
+        "entity_id": "89727cb5-48eb-4136-85f5-16ef3f45d6fd",
         "answers": 10
       },
       {
-        "domain": "mocar.kr",
+        "domain": "kia.com",
         "entity_id": "85458760-6f5b-4201-b979-76d3b6e7df5e",
         "answers": 10
       },
@@ -3118,33 +3165,28 @@
         "answers": 10
       },
       {
-        "domain": "reborncar.co.kr",
-        "entity_id": "89727cb5-48eb-4136-85f5-16ef3f45d6fd",
+        "domain": "ev.or.kr",
+        "entity_id": "05c17fc9-ddcc-4118-9ac2-45784c845103",
         "answers": 10
       },
       {
         "domain": "mocar.kr",
-        "entity_id": "b9e74386-5a38-4e6c-ba3c-058b999f2320",
+        "entity_id": "85458760-6f5b-4201-b979-76d3b6e7df5e",
         "answers": 10
       },
       {
-        "domain": "autodirection.kr",
-        "entity_id": "6dd249c6-33e8-472b-875e-58545c48fcab",
-        "answers": 9
+        "domain": "blog.naver.com",
+        "entity_id": "1da31467-1336-432b-8204-7cfe8d6d38c7",
+        "answers": 10
       },
       {
-        "domain": "m.kbchachacha.com",
-        "entity_id": "0d8d4d71-65b7-4fd6-a1cd-751e59fafd36",
-        "answers": 9
+        "domain": "mocar.kr",
+        "entity_id": "1da31467-1336-432b-8204-7cfe8d6d38c7",
+        "answers": 10
       },
       {
         "domain": "mocar.kr",
         "entity_id": "05c17fc9-ddcc-4118-9ac2-45784c845103",
-        "answers": 9
-      },
-      {
-        "domain": "autodirection.kr",
-        "entity_id": "0d8d4d71-65b7-4fd6-a1cd-751e59fafd36",
         "answers": 9
       },
       {
@@ -3153,8 +3195,33 @@
         "answers": 9
       },
       {
-        "domain": "autodirection.kr",
-        "entity_id": "514ca868-3b4c-44a1-a3fc-782b612f79ad",
+        "domain": "motoya.co.kr",
+        "entity_id": "2a6523e9-0e89-48c8-84d5-a4b0c867bb47",
+        "answers": 9
+      },
+      {
+        "domain": "youtube.com",
+        "entity_id": "85458760-6f5b-4201-b979-76d3b6e7df5e",
+        "answers": 9
+      },
+      {
+        "domain": "youtube.com",
+        "entity_id": "6dd249c6-33e8-472b-875e-58545c48fcab",
+        "answers": 9
+      },
+      {
+        "domain": "web.getcha.kr",
+        "entity_id": "dfe428b5-6983-4140-8a48-69393cdae58b",
+        "answers": 9
+      },
+      {
+        "domain": "web.getcha.kr",
+        "entity_id": "6dd249c6-33e8-472b-875e-58545c48fcab",
+        "answers": 9
+      },
+      {
+        "domain": "blog.naver.com",
+        "entity_id": "b520cea0-b3ff-4737-ae61-2f42bdd22651",
         "answers": 9
       },
       {
@@ -3163,103 +3230,38 @@
         "answers": 9
       },
       {
-        "domain": "web.getcha.kr",
-        "entity_id": "1a6b873c-8074-4030-b3e8-7d8118e72459",
+        "domain": "kia.com",
+        "entity_id": "0d8d4d71-65b7-4fd6-a1cd-751e59fafd36",
         "answers": 9
       },
       {
-        "domain": "ev.or.kr",
-        "entity_id": "05c17fc9-ddcc-4118-9ac2-45784c845103",
+        "domain": "reborncar.co.kr",
+        "entity_id": "e527ef1c-7fd0-415a-bbb8-8487e584bf85",
+        "answers": 9
+      },
+      {
+        "domain": "m.kbchachacha.com",
+        "entity_id": "0d8d4d71-65b7-4fd6-a1cd-751e59fafd36",
         "answers": 9
       },
       {
         "domain": "youtube.com",
-        "entity_id": "6dd249c6-33e8-472b-875e-58545c48fcab",
+        "entity_id": "b9e74386-5a38-4e6c-ba3c-058b999f2320",
         "answers": 9
-      },
-      {
-        "domain": "blog.naver.com",
-        "entity_id": "aab87de9-4355-447e-a943-0e22aa7e51fb",
-        "answers": 9
-      },
-      {
-        "domain": "blog.naver.com",
-        "entity_id": "b520cea0-b3ff-4737-ae61-2f42bdd22651",
-        "answers": 9
-      },
-      {
-        "domain": "blog.naver.com",
-        "entity_id": "239bdbc3-ff20-453b-85af-343d697f0eed",
-        "answers": 8
       },
       {
         "domain": "kia.com",
-        "entity_id": "0d8d4d71-65b7-4fd6-a1cd-751e59fafd36",
-        "answers": 8
-      },
-      {
-        "domain": "kia.com",
-        "entity_id": "2885fe11-d137-41b6-b942-0c5f6a0fc343",
-        "answers": 8
-      },
-      {
-        "domain": "autodirection.kr",
         "entity_id": "b9e74386-5a38-4e6c-ba3c-058b999f2320",
         "answers": 8
       },
       {
-        "domain": "kia.com",
-        "entity_id": "85458760-6f5b-4201-b979-76d3b6e7df5e",
-        "answers": 8
-      },
-      {
-        "domain": "autodirection.kr",
+        "domain": "tesla.com",
         "entity_id": "402ab5f0-7f02-465a-ab4c-cf85fc9d6c1c",
         "answers": 8
       },
       {
-        "domain": "m.blog.naver.com",
-        "entity_id": "05c17fc9-ddcc-4118-9ac2-45784c845103",
-        "answers": 8
-      },
-      {
-        "domain": "reborncar.co.kr",
-        "entity_id": "cfb1123d-29cd-4d35-92a5-002e8a93ff07",
-        "answers": 8
-      },
-      {
-        "domain": "m.blog.naver.com",
-        "entity_id": "1da31467-1336-432b-8204-7cfe8d6d38c7",
-        "answers": 8
-      },
-      {
-        "domain": "m.blog.naver.com",
-        "entity_id": "6dd249c6-33e8-472b-875e-58545c48fcab",
-        "answers": 8
-      },
-      {
         "domain": "web.getcha.kr",
-        "entity_id": "d2c955b5-136c-4dcf-8bdf-dc55f0aef77a",
-        "answers": 8
-      },
-      {
-        "domain": "mocar.kr",
-        "entity_id": "1da31467-1336-432b-8204-7cfe8d6d38c7",
-        "answers": 8
-      },
-      {
-        "domain": "tesla.com",
-        "entity_id": "2885fe11-d137-41b6-b942-0c5f6a0fc343",
-        "answers": 8
-      },
-      {
-        "domain": "car.finance-information.net",
-        "entity_id": "05c17fc9-ddcc-4118-9ac2-45784c845103",
-        "answers": 8
-      },
-      {
-        "domain": "youtube.com",
-        "entity_id": "85458760-6f5b-4201-b979-76d3b6e7df5e",
+        "entity_id": "1a6b873c-8074-4030-b3e8-7d8118e72459",
         "answers": 8
       },
       {
@@ -3268,9 +3270,44 @@
         "answers": 8
       },
       {
-        "domain": "youtube.com",
-        "entity_id": "b9e74386-5a38-4e6c-ba3c-058b999f2320",
+        "domain": "kia.com",
+        "entity_id": "2885fe11-d137-41b6-b942-0c5f6a0fc343",
         "answers": 8
+      },
+      {
+        "domain": "youtube.com",
+        "entity_id": "514ca868-3b4c-44a1-a3fc-782b612f79ad",
+        "answers": 8
+      },
+      {
+        "domain": "tesla.com",
+        "entity_id": "2885fe11-d137-41b6-b942-0c5f6a0fc343",
+        "answers": 8
+      },
+      {
+        "domain": "reborncar.co.kr",
+        "entity_id": "d2c955b5-136c-4dcf-8bdf-dc55f0aef77a",
+        "answers": 7
+      },
+      {
+        "domain": "m.blog.naver.com",
+        "entity_id": "05c17fc9-ddcc-4118-9ac2-45784c845103",
+        "answers": 7
+      },
+      {
+        "domain": "allogue.co.kr",
+        "entity_id": "0d8d4d71-65b7-4fd6-a1cd-751e59fafd36",
+        "answers": 7
+      },
+      {
+        "domain": "tesla.com",
+        "entity_id": "05c17fc9-ddcc-4118-9ac2-45784c845103",
+        "answers": 7
+      },
+      {
+        "domain": "motoya.co.kr",
+        "entity_id": "6dd249c6-33e8-472b-875e-58545c48fcab",
+        "answers": 7
       },
       {
         "domain": "m.kbchachacha.com",
@@ -3278,248 +3315,193 @@
         "answers": 7
       },
       {
-        "domain": "web.getcha.kr",
-        "entity_id": "b520cea0-b3ff-4737-ae61-2f42bdd22651",
+        "domain": "autotribune.co.kr",
+        "entity_id": "05c17fc9-ddcc-4118-9ac2-45784c845103",
+        "answers": 7
+      },
+      {
+        "domain": "allogue.co.kr",
+        "entity_id": "1a6b873c-8074-4030-b3e8-7d8118e72459",
         "answers": 7
       },
       {
         "domain": "web.getcha.kr",
         "entity_id": "89727cb5-48eb-4136-85f5-16ef3f45d6fd",
         "answers": 7
-      },
-      {
-        "domain": "blog.naver.com",
-        "entity_id": "45c14202-68f4-426d-b789-b2c75ac843c8",
-        "answers": 7
-      },
-      {
-        "domain": "tesla.com",
-        "entity_id": "402ab5f0-7f02-465a-ab4c-cf85fc9d6c1c",
-        "answers": 7
-      },
-      {
-        "domain": "tesla.com",
-        "entity_id": "05c17fc9-ddcc-4118-9ac2-45784c845103",
-        "answers": 7
-      },
-      {
-        "domain": "reborncar.co.kr",
-        "entity_id": "d2c955b5-136c-4dcf-8bdf-dc55f0aef77a",
-        "answers": 7
-      },
-      {
-        "domain": "ev.or.kr",
-        "entity_id": "0d8d4d71-65b7-4fd6-a1cd-751e59fafd36",
-        "answers": 7
-      },
-      {
-        "domain": "kia.com",
-        "entity_id": "b9e74386-5a38-4e6c-ba3c-058b999f2320",
-        "answers": 7
-      },
-      {
-        "domain": "m.blog.naver.com",
-        "entity_id": "0d8d4d71-65b7-4fd6-a1cd-751e59fafd36",
-        "answers": 7
-      },
-      {
-        "domain": "motoya.co.kr",
-        "entity_id": "cfb1123d-29cd-4d35-92a5-002e8a93ff07",
-        "answers": 7
-      },
-      {
-        "domain": "motoya.co.kr",
-        "entity_id": "6dd249c6-33e8-472b-875e-58545c48fcab",
-        "answers": 7
-      },
-      {
-        "domain": "autodirection.kr",
-        "entity_id": "1da31467-1336-432b-8204-7cfe8d6d38c7",
-        "answers": 6
-      },
-      {
-        "domain": "car.finance-information.net",
-        "entity_id": "0d8d4d71-65b7-4fd6-a1cd-751e59fafd36",
-        "answers": 6
-      },
-      {
-        "domain": "ev.or.kr",
-        "entity_id": "85458760-6f5b-4201-b979-76d3b6e7df5e",
-        "answers": 6
-      },
-      {
-        "domain": "autodirection.kr",
-        "entity_id": "239bdbc3-ff20-453b-85af-343d697f0eed",
-        "answers": 6
-      },
-      {
-        "domain": "blog.naver.com",
-        "entity_id": "105ace52-bd17-4232-9aec-8a9fbfd99c45",
-        "answers": 6
-      },
-      {
-        "domain": "ev.or.kr",
-        "entity_id": "b9e74386-5a38-4e6c-ba3c-058b999f2320",
-        "answers": 6
-      },
-      {
-        "domain": "autodirection.kr",
-        "entity_id": "aab87de9-4355-447e-a943-0e22aa7e51fb",
-        "answers": 6
-      },
-      {
-        "domain": "blog.naver.com",
-        "entity_id": "dfe428b5-6983-4140-8a48-69393cdae58b",
-        "answers": 6
-      },
-      {
-        "domain": "autotribune.co.kr",
-        "entity_id": "05c17fc9-ddcc-4118-9ac2-45784c845103",
-        "answers": 6
-      },
-      {
-        "domain": "autodirection.kr",
-        "entity_id": "dfe428b5-6983-4140-8a48-69393cdae58b",
-        "answers": 6
-      },
-      {
-        "domain": "kia.com",
-        "entity_id": "402ab5f0-7f02-465a-ab4c-cf85fc9d6c1c",
-        "answers": 6
-      },
-      {
-        "domain": "m.blog.naver.com",
-        "entity_id": "b9e74386-5a38-4e6c-ba3c-058b999f2320",
-        "answers": 6
-      },
-      {
-        "domain": "autodirection.kr",
-        "entity_id": "105ace52-bd17-4232-9aec-8a9fbfd99c45",
-        "answers": 6
-      },
-      {
-        "domain": "car.finance-information.net",
-        "entity_id": "b9e74386-5a38-4e6c-ba3c-058b999f2320",
-        "answers": 6
-      },
-      {
-        "domain": "blog.naver.com",
-        "entity_id": "c7271874-a92b-481d-bd31-e14f198caf18",
-        "answers": 6
-      },
-      {
-        "domain": "motoya.co.kr",
-        "entity_id": "2a6523e9-0e89-48c8-84d5-a4b0c867bb47",
-        "answers": 6
-      },
-      {
-        "domain": "reborncar.co.kr",
-        "entity_id": "c36d2165-c534-4679-82a0-047cea890c8a",
-        "answers": 5
-      },
-      {
-        "domain": "car.finance-information.net",
-        "entity_id": "514ca868-3b4c-44a1-a3fc-782b612f79ad",
-        "answers": 5
-      },
-      {
-        "domain": "car.finance-information.net",
-        "entity_id": "85458760-6f5b-4201-b979-76d3b6e7df5e",
-        "answers": 5
-      },
-      {
-        "domain": "blog.naver.com",
-        "entity_id": "2a6523e9-0e89-48c8-84d5-a4b0c867bb47",
-        "answers": 5
-      },
-      {
-        "domain": "blog.naver.com",
-        "entity_id": "1a6b873c-8074-4030-b3e8-7d8118e72459",
-        "answers": 5
-      },
-      {
-        "domain": "autotribune.co.kr",
-        "entity_id": "b9e74386-5a38-4e6c-ba3c-058b999f2320",
-        "answers": 5
-      },
-      {
-        "domain": "ev.or.kr",
-        "entity_id": "2885fe11-d137-41b6-b942-0c5f6a0fc343",
-        "answers": 5
       },
       {
         "domain": "reborncar.co.kr",
         "entity_id": "5e4bc658-4117-4fea-bded-7e65e0fa94b5",
-        "answers": 5
+        "answers": 7
       },
       {
-        "domain": "reborncar.co.kr",
-        "entity_id": "45c14202-68f4-426d-b789-b2c75ac843c8",
-        "answers": 5
-      },
-      {
-        "domain": "allogue.co.kr",
-        "entity_id": "1a6b873c-8074-4030-b3e8-7d8118e72459",
-        "answers": 5
-      },
-      {
-        "domain": "autotribune.co.kr",
+        "domain": "ev.or.kr",
         "entity_id": "0d8d4d71-65b7-4fd6-a1cd-751e59fafd36",
-        "answers": 5
+        "answers": 7
       },
       {
         "domain": "autodirection.kr",
-        "entity_id": "baf80e29-e912-4c40-9b33-09c202440b16",
-        "answers": 5
-      },
-      {
-        "domain": "allogue.co.kr",
-        "entity_id": "514ca868-3b4c-44a1-a3fc-782b612f79ad",
-        "answers": 5
-      },
-      {
-        "domain": "autodirection.kr",
-        "entity_id": "2885fe11-d137-41b6-b942-0c5f6a0fc343",
-        "answers": 5
-      },
-      {
-        "domain": "m.kbchachacha.com",
-        "entity_id": "baf80e29-e912-4c40-9b33-09c202440b16",
-        "answers": 5
-      },
-      {
-        "domain": "web.getcha.kr",
-        "entity_id": "b3b27a47-5635-482f-9a9e-35c51f534290",
-        "answers": 5
-      },
-      {
-        "domain": "m.kbchachacha.com",
-        "entity_id": "2885fe11-d137-41b6-b942-0c5f6a0fc343",
-        "answers": 5
-      },
-      {
-        "domain": "web.getcha.kr",
-        "entity_id": "c36d2165-c534-4679-82a0-047cea890c8a",
-        "answers": 5
-      },
-      {
-        "domain": "m.blog.naver.com",
-        "entity_id": "85458760-6f5b-4201-b979-76d3b6e7df5e",
-        "answers": 5
+        "entity_id": "402ab5f0-7f02-465a-ab4c-cf85fc9d6c1c",
+        "answers": 7
       },
       {
         "domain": "allogue.co.kr",
         "entity_id": "b9e74386-5a38-4e6c-ba3c-058b999f2320",
-        "answers": 5
+        "answers": 7
+      },
+      {
+        "domain": "ev.or.kr",
+        "entity_id": "85458760-6f5b-4201-b979-76d3b6e7df5e",
+        "answers": 7
+      },
+      {
+        "domain": "reborncar.co.kr",
+        "entity_id": "cfb1123d-29cd-4d35-92a5-002e8a93ff07",
+        "answers": 7
+      },
+      {
+        "domain": "web.getcha.kr",
+        "entity_id": "d2c955b5-136c-4dcf-8bdf-dc55f0aef77a",
+        "answers": 6
+      },
+      {
+        "domain": "blog.naver.com",
+        "entity_id": "2a6523e9-0e89-48c8-84d5-a4b0c867bb47",
+        "answers": 6
+      },
+      {
+        "domain": "zoomansa.com",
+        "entity_id": "0d8d4d71-65b7-4fd6-a1cd-751e59fafd36",
+        "answers": 6
+      },
+      {
+        "domain": "zoomansa.com",
+        "entity_id": "85458760-6f5b-4201-b979-76d3b6e7df5e",
+        "answers": 6
+      },
+      {
+        "domain": "ev.or.kr",
+        "entity_id": "b9e74386-5a38-4e6c-ba3c-058b999f2320",
+        "answers": 6
+      },
+      {
+        "domain": "mocar.kr",
+        "entity_id": "514ca868-3b4c-44a1-a3fc-782b612f79ad",
+        "answers": 6
+      },
+      {
+        "domain": "motoya.co.kr",
+        "entity_id": "cfb1123d-29cd-4d35-92a5-002e8a93ff07",
+        "answers": 6
+      },
+      {
+        "domain": "autotribune.co.kr",
+        "entity_id": "b9e74386-5a38-4e6c-ba3c-058b999f2320",
+        "answers": 6
       },
       {
         "domain": "allogue.co.kr",
+        "entity_id": "514ca868-3b4c-44a1-a3fc-782b612f79ad",
+        "answers": 6
+      },
+      {
+        "domain": "m.kbchachacha.com",
+        "entity_id": "2a6523e9-0e89-48c8-84d5-a4b0c867bb47",
+        "answers": 6
+      },
+      {
+        "domain": "m.kbchachacha.com",
+        "entity_id": "2885fe11-d137-41b6-b942-0c5f6a0fc343",
+        "answers": 6
+      },
+      {
+        "domain": "blog.naver.com",
+        "entity_id": "aab87de9-4355-447e-a943-0e22aa7e51fb",
+        "answers": 6
+      },
+      {
+        "domain": "autotribune.co.kr",
+        "entity_id": "0d8d4d71-65b7-4fd6-a1cd-751e59fafd36",
+        "answers": 6
+      },
+      {
+        "domain": "kia.com",
+        "entity_id": "402ab5f0-7f02-465a-ab4c-cf85fc9d6c1c",
+        "answers": 6
+      },
+      {
+        "domain": "m.blog.naver.com",
+        "entity_id": "6dd249c6-33e8-472b-875e-58545c48fcab",
+        "answers": 6
+      },
+      {
+        "domain": "youtube.com",
+        "entity_id": "402ab5f0-7f02-465a-ab4c-cf85fc9d6c1c",
+        "answers": 6
+      },
+      {
+        "domain": "m.kbchachacha.com",
+        "entity_id": "baf80e29-e912-4c40-9b33-09c202440b16",
+        "answers": 6
+      },
+      {
+        "domain": "zoomansa.com",
+        "entity_id": "05c17fc9-ddcc-4118-9ac2-45784c845103",
+        "answers": 6
+      },
+      {
+        "domain": "autodirection.kr",
+        "entity_id": "05c17fc9-ddcc-4118-9ac2-45784c845103",
+        "answers": 5
+      },
+      {
+        "domain": "blog.naver.com",
+        "entity_id": "1a6b873c-8074-4030-b3e8-7d8118e72459",
+        "answers": 5
+      },
+      {
+        "domain": "web.getcha.kr",
+        "entity_id": "b520cea0-b3ff-4737-ae61-2f42bdd22651",
+        "answers": 5
+      },
+      {
+        "domain": "web.getcha.kr",
+        "entity_id": "e527ef1c-7fd0-415a-bbb8-8487e584bf85",
+        "answers": 5
+      },
+      {
+        "domain": "blog.naver.com",
+        "entity_id": "c7271874-a92b-481d-bd31-e14f198caf18",
+        "answers": 5
+      },
+      {
+        "domain": "web.getcha.kr",
+        "entity_id": "1ee99b9c-ac05-4c14-b2c2-27bfffbaf0ed",
+        "answers": 5
+      },
+      {
+        "domain": "blog.naver.com",
+        "entity_id": "dfe428b5-6983-4140-8a48-69393cdae58b",
+        "answers": 5
+      },
+      {
+        "domain": "ev.or.kr",
+        "entity_id": "2885fe11-d137-41b6-b942-0c5f6a0fc343",
+        "answers": 5
+      },
+      {
+        "domain": "youtube.com",
+        "entity_id": "2a6523e9-0e89-48c8-84d5-a4b0c867bb47",
+        "answers": 5
+      },
+      {
+        "domain": "m.blog.naver.com",
         "entity_id": "0d8d4d71-65b7-4fd6-a1cd-751e59fafd36",
         "answers": 5
       },
       {
-        "domain": "m.kbchachacha.com",
-        "entity_id": "6dd249c6-33e8-472b-875e-58545c48fcab",
+        "domain": "m.blog.naver.com",
+        "entity_id": "1da31467-1336-432b-8204-7cfe8d6d38c7",
         "answers": 5
       },
       {
@@ -3528,23 +3510,98 @@
         "answers": 5
       },
       {
-        "domain": "autotribune.co.kr",
+        "domain": "m.kbchachacha.com",
+        "entity_id": "402ab5f0-7f02-465a-ab4c-cf85fc9d6c1c",
+        "answers": 5
+      },
+      {
+        "domain": "m.kbchachacha.com",
+        "entity_id": "514ca868-3b4c-44a1-a3fc-782b612f79ad",
+        "answers": 5
+      },
+      {
+        "domain": "m.kbchachacha.com",
         "entity_id": "85458760-6f5b-4201-b979-76d3b6e7df5e",
+        "answers": 5
+      },
+      {
+        "domain": "tesla.com",
+        "entity_id": "6dd249c6-33e8-472b-875e-58545c48fcab",
         "answers": 4
       },
       {
-        "domain": "autotribune.co.kr",
+        "domain": "autodirection.kr",
         "entity_id": "aab87de9-4355-447e-a943-0e22aa7e51fb",
         "answers": 4
       },
       {
-        "domain": "youtube.com",
-        "entity_id": "514ca868-3b4c-44a1-a3fc-782b612f79ad",
+        "domain": "zoomansa.com",
+        "entity_id": "baf80e29-e912-4c40-9b33-09c202440b16",
         "answers": 4
       },
       {
-        "domain": "m.blog.naver.com",
-        "entity_id": "2a6523e9-0e89-48c8-84d5-a4b0c867bb47",
+        "domain": "youtube.com",
+        "entity_id": "e527ef1c-7fd0-415a-bbb8-8487e584bf85",
+        "answers": 4
+      },
+      {
+        "domain": "ev.or.kr",
+        "entity_id": "402ab5f0-7f02-465a-ab4c-cf85fc9d6c1c",
+        "answers": 4
+      },
+      {
+        "domain": "youtube.com",
+        "entity_id": "baf80e29-e912-4c40-9b33-09c202440b16",
+        "answers": 4
+      },
+      {
+        "domain": "autodirection.kr",
+        "entity_id": "b9e74386-5a38-4e6c-ba3c-058b999f2320",
+        "answers": 4
+      },
+      {
+        "domain": "zoomansa.com",
+        "entity_id": "b9e74386-5a38-4e6c-ba3c-058b999f2320",
+        "answers": 4
+      },
+      {
+        "domain": "autodirection.kr",
+        "entity_id": "2885fe11-d137-41b6-b942-0c5f6a0fc343",
+        "answers": 4
+      },
+      {
+        "domain": "autodirection.kr",
+        "entity_id": "239bdbc3-ff20-453b-85af-343d697f0eed",
+        "answers": 4
+      },
+      {
+        "domain": "autodirection.kr",
+        "entity_id": "105ace52-bd17-4232-9aec-8a9fbfd99c45",
+        "answers": 4
+      },
+      {
+        "domain": "autotribune.co.kr",
+        "entity_id": "6dd249c6-33e8-472b-875e-58545c48fcab",
+        "answers": 4
+      },
+      {
+        "domain": "motoya.co.kr",
+        "entity_id": "5e4bc658-4117-4fea-bded-7e65e0fa94b5",
+        "answers": 4
+      },
+      {
+        "domain": "youtube.com",
+        "entity_id": "105ace52-bd17-4232-9aec-8a9fbfd99c45",
+        "answers": 4
+      },
+      {
+        "domain": "youtube.com",
+        "entity_id": "b520cea0-b3ff-4737-ae61-2f42bdd22651",
+        "answers": 4
+      },
+      {
+        "domain": "web.getcha.kr",
+        "entity_id": "5e4bc658-4117-4fea-bded-7e65e0fa94b5",
         "answers": 4
       },
       {
@@ -3553,23 +3610,68 @@
         "answers": 4
       },
       {
-        "domain": "ev.or.kr",
-        "entity_id": "402ab5f0-7f02-465a-ab4c-cf85fc9d6c1c",
+        "domain": "blog.naver.com",
+        "entity_id": "89727cb5-48eb-4136-85f5-16ef3f45d6fd",
+        "answers": 4
+      },
+      {
+        "domain": "allogue.co.kr",
+        "entity_id": "85458760-6f5b-4201-b979-76d3b6e7df5e",
         "answers": 4
       },
       {
         "domain": "reborncar.co.kr",
-        "entity_id": "5e90c863-232b-40cb-8816-00c0cc793bb8",
+        "entity_id": "45c14202-68f4-426d-b789-b2c75ac843c8",
         "answers": 4
       },
       {
-        "domain": "tesla.com",
+        "domain": "autotribune.co.kr",
+        "entity_id": "85458760-6f5b-4201-b979-76d3b6e7df5e",
+        "answers": 4
+      },
+      {
+        "domain": "web.getcha.kr",
+        "entity_id": "fdea284e-7342-423b-af35-6739509abd7b",
+        "answers": 4
+      },
+      {
+        "domain": "blog.naver.com",
+        "entity_id": "45c14202-68f4-426d-b789-b2c75ac843c8",
+        "answers": 4
+      },
+      {
+        "domain": "m.kbchachacha.com",
         "entity_id": "6dd249c6-33e8-472b-875e-58545c48fcab",
         "answers": 4
       },
       {
-        "domain": "reborncar.co.kr",
-        "entity_id": "b3b27a47-5635-482f-9a9e-35c51f534290",
+        "domain": "zoomansa.com",
+        "entity_id": "1da31467-1336-432b-8204-7cfe8d6d38c7",
+        "answers": 4
+      },
+      {
+        "domain": "zoomansa.com",
+        "entity_id": "2a6523e9-0e89-48c8-84d5-a4b0c867bb47",
+        "answers": 4
+      },
+      {
+        "domain": "kia.com",
+        "entity_id": "6dd249c6-33e8-472b-875e-58545c48fcab",
+        "answers": 4
+      },
+      {
+        "domain": "blog.naver.com",
+        "entity_id": "239bdbc3-ff20-453b-85af-343d697f0eed",
+        "answers": 4
+      },
+      {
+        "domain": "autotribune.co.kr",
+        "entity_id": "402ab5f0-7f02-465a-ab4c-cf85fc9d6c1c",
+        "answers": 4
+      },
+      {
+        "domain": "mocar.kr",
+        "entity_id": "2a6523e9-0e89-48c8-84d5-a4b0c867bb47",
         "answers": 4
       },
       {
@@ -3578,113 +3680,123 @@
         "answers": 4
       },
       {
-        "domain": "blog.naver.com",
-        "entity_id": "89727cb5-48eb-4136-85f5-16ef3f45d6fd",
-        "answers": 4
-      },
-      {
         "domain": "autodirection.kr",
-        "entity_id": "d2c955b5-136c-4dcf-8bdf-dc55f0aef77a",
-        "answers": 4
-      },
-      {
-        "domain": "autodirection.kr",
-        "entity_id": "b3b27a47-5635-482f-9a9e-35c51f534290",
-        "answers": 4
-      },
-      {
-        "domain": "kia.com",
-        "entity_id": "6dd249c6-33e8-472b-875e-58545c48fcab",
-        "answers": 4
-      },
-      {
-        "domain": "web.getcha.kr",
-        "entity_id": "45c14202-68f4-426d-b789-b2c75ac843c8",
-        "answers": 4
-      },
-      {
-        "domain": "autodirection.kr",
-        "entity_id": "85458760-6f5b-4201-b979-76d3b6e7df5e",
-        "answers": 4
-      },
-      {
-        "domain": "mocar.kr",
         "entity_id": "514ca868-3b4c-44a1-a3fc-782b612f79ad",
         "answers": 4
       },
       {
+        "domain": "tesla.com",
+        "entity_id": "5e90c863-232b-40cb-8816-00c0cc793bb8",
+        "answers": 3
+      },
+      {
+        "domain": "allogue.co.kr",
+        "entity_id": "239bdbc3-ff20-453b-85af-343d697f0eed",
+        "answers": 3
+      },
+      {
+        "domain": "allogue.co.kr",
+        "entity_id": "2885fe11-d137-41b6-b942-0c5f6a0fc343",
+        "answers": 3
+      },
+      {
+        "domain": "allogue.co.kr",
+        "entity_id": "402ab5f0-7f02-465a-ab4c-cf85fc9d6c1c",
+        "answers": 3
+      },
+      {
+        "domain": "allogue.co.kr",
+        "entity_id": "fdea284e-7342-423b-af35-6739509abd7b",
+        "answers": 3
+      },
+      {
         "domain": "autodirection.kr",
         "entity_id": "2a6523e9-0e89-48c8-84d5-a4b0c867bb47",
-        "answers": 4
+        "answers": 3
+      },
+      {
+        "domain": "autodirection.kr",
+        "entity_id": "6dd249c6-33e8-472b-875e-58545c48fcab",
+        "answers": 3
+      },
+      {
+        "domain": "autodirection.kr",
+        "entity_id": "b3b27a47-5635-482f-9a9e-35c51f534290",
+        "answers": 3
+      },
+      {
+        "domain": "autodirection.kr",
+        "entity_id": "d2c955b5-136c-4dcf-8bdf-dc55f0aef77a",
+        "answers": 3
+      },
+      {
+        "domain": "autotribune.co.kr",
+        "entity_id": "105ace52-bd17-4232-9aec-8a9fbfd99c45",
+        "answers": 3
+      },
+      {
+        "domain": "autotribune.co.kr",
+        "entity_id": "239bdbc3-ff20-453b-85af-343d697f0eed",
+        "answers": 3
+      },
+      {
+        "domain": "autotribune.co.kr",
+        "entity_id": "aab87de9-4355-447e-a943-0e22aa7e51fb",
+        "answers": 3
+      },
+      {
+        "domain": "blog.naver.com",
+        "entity_id": "105ace52-bd17-4232-9aec-8a9fbfd99c45",
+        "answers": 3
+      },
+      {
+        "domain": "blog.naver.com",
+        "entity_id": "e527ef1c-7fd0-415a-bbb8-8487e584bf85",
+        "answers": 3
+      },
+      {
+        "domain": "ev.or.kr",
+        "entity_id": "6dd249c6-33e8-472b-875e-58545c48fcab",
+        "answers": 3
+      },
+      {
+        "domain": "m.blog.naver.com",
+        "entity_id": "2a6523e9-0e89-48c8-84d5-a4b0c867bb47",
+        "answers": 3
+      },
+      {
+        "domain": "m.blog.naver.com",
+        "entity_id": "85458760-6f5b-4201-b979-76d3b6e7df5e",
+        "answers": 3
+      },
+      {
+        "domain": "m.blog.naver.com",
+        "entity_id": "b9e74386-5a38-4e6c-ba3c-058b999f2320",
+        "answers": 3
       },
       {
         "domain": "m.kbchachacha.com",
-        "entity_id": "85458760-6f5b-4201-b979-76d3b6e7df5e",
-        "answers": 4
+        "entity_id": "89727cb5-48eb-4136-85f5-16ef3f45d6fd",
+        "answers": 3
       },
       {
         "domain": "m.kbchachacha.com",
         "entity_id": "b9e74386-5a38-4e6c-ba3c-058b999f2320",
-        "answers": 4
-      },
-      {
-        "domain": "m.kbchachacha.com",
-        "entity_id": "2a6523e9-0e89-48c8-84d5-a4b0c867bb47",
-        "answers": 4
-      },
-      {
-        "domain": "web.getcha.kr",
-        "entity_id": "5e90c863-232b-40cb-8816-00c0cc793bb8",
-        "answers": 3
-      },
-      {
-        "domain": "allogue.co.kr",
-        "entity_id": "85458760-6f5b-4201-b979-76d3b6e7df5e",
-        "answers": 3
-      },
-      {
-        "domain": "autotribune.co.kr",
-        "entity_id": "105ace52-bd17-4232-9aec-8a9fbfd99c45",
-        "answers": 3
-      },
-      {
-        "domain": "autotribune.co.kr",
-        "entity_id": "402ab5f0-7f02-465a-ab4c-cf85fc9d6c1c",
-        "answers": 3
-      },
-      {
-        "domain": "autotribune.co.kr",
-        "entity_id": "6dd249c6-33e8-472b-875e-58545c48fcab",
-        "answers": 3
-      },
-      {
-        "domain": "blog.naver.com",
-        "entity_id": "5e4bc658-4117-4fea-bded-7e65e0fa94b5",
-        "answers": 3
-      },
-      {
-        "domain": "blog.naver.com",
-        "entity_id": "b3b27a47-5635-482f-9a9e-35c51f534290",
         "answers": 3
       },
       {
         "domain": "m.kbchachacha.com",
-        "entity_id": "402ab5f0-7f02-465a-ab4c-cf85fc9d6c1c",
-        "answers": 3
-      },
-      {
-        "domain": "m.kbchachacha.com",
-        "entity_id": "514ca868-3b4c-44a1-a3fc-782b612f79ad",
+        "entity_id": "dfe428b5-6983-4140-8a48-69393cdae58b",
         "answers": 3
       },
       {
         "domain": "mocar.kr",
-        "entity_id": "1a6b873c-8074-4030-b3e8-7d8118e72459",
+        "entity_id": "402ab5f0-7f02-465a-ab4c-cf85fc9d6c1c",
         "answers": 3
       },
       {
-        "domain": "motoya.co.kr",
-        "entity_id": "5e4bc658-4117-4fea-bded-7e65e0fa94b5",
+        "domain": "mocar.kr",
+        "entity_id": "e527ef1c-7fd0-415a-bbb8-8487e584bf85",
         "answers": 3
       },
       {
@@ -3694,57 +3806,42 @@
       },
       {
         "domain": "reborncar.co.kr",
-        "entity_id": "b520cea0-b3ff-4737-ae61-2f42bdd22651",
+        "entity_id": "1ee99b9c-ac05-4c14-b2c2-27bfffbaf0ed",
         "answers": 3
       },
       {
         "domain": "reborncar.co.kr",
-        "entity_id": "fdea284e-7342-423b-af35-6739509abd7b",
-        "answers": 3
-      },
-      {
-        "domain": "tesla.com",
-        "entity_id": "291e36a7-59d0-4e07-94f8-38c5e8f061a4",
-        "answers": 3
-      },
-      {
-        "domain": "tesla.com",
         "entity_id": "5e90c863-232b-40cb-8816-00c0cc793bb8",
         "answers": 3
       },
       {
-        "domain": "tesla.com",
-        "entity_id": "bfbc4c26-9ce6-413b-a544-187b0fe15eb0",
+        "domain": "reborncar.co.kr",
+        "entity_id": "b3b27a47-5635-482f-9a9e-35c51f534290",
         "answers": 3
       },
       {
-        "domain": "web.getcha.kr",
-        "entity_id": "5e4bc658-4117-4fea-bded-7e65e0fa94b5",
-        "answers": 3
-      },
-      {
-        "domain": "web.getcha.kr",
-        "entity_id": "fdea284e-7342-423b-af35-6739509abd7b",
-        "answers": 3
-      },
-      {
-        "domain": "youtube.com",
-        "entity_id": "2a6523e9-0e89-48c8-84d5-a4b0c867bb47",
-        "answers": 3
-      },
-      {
-        "domain": "youtube.com",
-        "entity_id": "402ab5f0-7f02-465a-ab4c-cf85fc9d6c1c",
-        "answers": 3
-      },
-      {
-        "domain": "youtube.com",
+        "domain": "reborncar.co.kr",
         "entity_id": "b520cea0-b3ff-4737-ae61-2f42bdd22651",
         "answers": 3
       },
       {
+        "domain": "web.getcha.kr",
+        "entity_id": "45c14202-68f4-426d-b789-b2c75ac843c8",
+        "answers": 3
+      },
+      {
+        "domain": "web.getcha.kr",
+        "entity_id": "b3b27a47-5635-482f-9a9e-35c51f534290",
+        "answers": 3
+      },
+      {
         "domain": "youtube.com",
-        "entity_id": "baf80e29-e912-4c40-9b33-09c202440b16",
+        "entity_id": "2885fe11-d137-41b6-b942-0c5f6a0fc343",
+        "answers": 3
+      },
+      {
+        "domain": "youtube.com",
+        "entity_id": "5e4bc658-4117-4fea-bded-7e65e0fa94b5",
         "answers": 3
       },
       {
@@ -3753,18 +3850,28 @@
         "answers": 3
       },
       {
-        "domain": "mocar.kr",
-        "entity_id": "402ab5f0-7f02-465a-ab4c-cf85fc9d6c1c",
-        "answers": 2
+        "domain": "zoomansa.com",
+        "entity_id": "5e4bc658-4117-4fea-bded-7e65e0fa94b5",
+        "answers": 3
       },
       {
-        "domain": "mocar.kr",
-        "entity_id": "baf80e29-e912-4c40-9b33-09c202440b16",
-        "answers": 2
-      },
-      {
-        "domain": "mocar.kr",
+        "domain": "zoomansa.com",
         "entity_id": "cfb1123d-29cd-4d35-92a5-002e8a93ff07",
+        "answers": 3
+      },
+      {
+        "domain": "motoya.co.kr",
+        "entity_id": "e527ef1c-7fd0-415a-bbb8-8487e584bf85",
+        "answers": 2
+      },
+      {
+        "domain": "autotribune.co.kr",
+        "entity_id": "1da31467-1336-432b-8204-7cfe8d6d38c7",
+        "answers": 2
+      },
+      {
+        "domain": "autotribune.co.kr",
+        "entity_id": "1a6b873c-8074-4030-b3e8-7d8118e72459",
         "answers": 2
       },
       {
@@ -3773,38 +3880,18 @@
         "answers": 2
       },
       {
-        "domain": "allogue.co.kr",
-        "entity_id": "2885fe11-d137-41b6-b942-0c5f6a0fc343",
-        "answers": 2
-      },
-      {
-        "domain": "motoya.co.kr",
-        "entity_id": "5e90c863-232b-40cb-8816-00c0cc793bb8",
-        "answers": 2
-      },
-      {
-        "domain": "youtube.com",
+        "domain": "m.kbchachacha.com",
         "entity_id": "5e4bc658-4117-4fea-bded-7e65e0fa94b5",
         "answers": 2
       },
       {
-        "domain": "kia.com",
-        "entity_id": "291e36a7-59d0-4e07-94f8-38c5e8f061a4",
+        "domain": "m.blog.naver.com",
+        "entity_id": "2885fe11-d137-41b6-b942-0c5f6a0fc343",
         "answers": 2
       },
       {
-        "domain": "kia.com",
-        "entity_id": "1da31467-1336-432b-8204-7cfe8d6d38c7",
-        "answers": 2
-      },
-      {
-        "domain": "ev.or.kr",
-        "entity_id": "bfbc4c26-9ce6-413b-a544-187b0fe15eb0",
-        "answers": 2
-      },
-      {
-        "domain": "ev.or.kr",
-        "entity_id": "6dd249c6-33e8-472b-875e-58545c48fcab",
+        "domain": "reborncar.co.kr",
+        "entity_id": "fdea284e-7342-423b-af35-6739509abd7b",
         "answers": 2
       },
       {
@@ -3813,43 +3900,23 @@
         "answers": 2
       },
       {
-        "domain": "car.finance-information.net",
-        "entity_id": "89727cb5-48eb-4136-85f5-16ef3f45d6fd",
-        "answers": 2
-      },
-      {
-        "domain": "car.finance-information.net",
-        "entity_id": "6dd249c6-33e8-472b-875e-58545c48fcab",
-        "answers": 2
-      },
-      {
         "domain": "allogue.co.kr",
-        "entity_id": "239bdbc3-ff20-453b-85af-343d697f0eed",
+        "entity_id": "aab87de9-4355-447e-a943-0e22aa7e51fb",
         "answers": 2
       },
       {
-        "domain": "car.finance-information.net",
-        "entity_id": "402ab5f0-7f02-465a-ab4c-cf85fc9d6c1c",
-        "answers": 2
-      },
-      {
-        "domain": "car.finance-information.net",
-        "entity_id": "2885fe11-d137-41b6-b942-0c5f6a0fc343",
-        "answers": 2
-      },
-      {
-        "domain": "car.finance-information.net",
-        "entity_id": "1a6b873c-8074-4030-b3e8-7d8118e72459",
-        "answers": 2
-      },
-      {
-        "domain": "blog.naver.com",
-        "entity_id": "d2c955b5-136c-4dcf-8bdf-dc55f0aef77a",
+        "domain": "tesla.com",
+        "entity_id": "11236d86-3379-4b2d-b585-13f466132fea",
         "answers": 2
       },
       {
         "domain": "tesla.com",
         "entity_id": "1da31467-1336-432b-8204-7cfe8d6d38c7",
+        "answers": 2
+      },
+      {
+        "domain": "blog.naver.com",
+        "entity_id": "d2c955b5-136c-4dcf-8bdf-dc55f0aef77a",
         "answers": 2
       },
       {
@@ -3858,28 +3925,73 @@
         "answers": 2
       },
       {
-        "domain": "youtube.com",
-        "entity_id": "aab87de9-4355-447e-a943-0e22aa7e51fb",
-        "answers": 2
-      },
-      {
-        "domain": "tesla.com",
-        "entity_id": "b520cea0-b3ff-4737-ae61-2f42bdd22651",
-        "answers": 2
-      },
-      {
-        "domain": "tesla.com",
-        "entity_id": "d2c955b5-136c-4dcf-8bdf-dc55f0aef77a",
+        "domain": "blog.naver.com",
+        "entity_id": "b3b27a47-5635-482f-9a9e-35c51f534290",
         "answers": 2
       },
       {
         "domain": "blog.naver.com",
-        "entity_id": "291e36a7-59d0-4e07-94f8-38c5e8f061a4",
+        "entity_id": "5e4bc658-4117-4fea-bded-7e65e0fa94b5",
         "answers": 2
       },
       {
-        "domain": "autotribune.co.kr",
+        "domain": "blog.naver.com",
+        "entity_id": "1ee99b9c-ac05-4c14-b2c2-27bfffbaf0ed",
+        "answers": 2
+      },
+      {
+        "domain": "allogue.co.kr",
+        "entity_id": "6dd249c6-33e8-472b-875e-58545c48fcab",
+        "answers": 2
+      },
+      {
+        "domain": "kia.com",
+        "entity_id": "b520cea0-b3ff-4737-ae61-2f42bdd22651",
+        "answers": 2
+      },
+      {
+        "domain": "m.kbchachacha.com",
+        "entity_id": "1ee99b9c-ac05-4c14-b2c2-27bfffbaf0ed",
+        "answers": 2
+      },
+      {
+        "domain": "web.getcha.kr",
+        "entity_id": "5e90c863-232b-40cb-8816-00c0cc793bb8",
+        "answers": 2
+      },
+      {
+        "domain": "autodirection.kr",
+        "entity_id": "0d8d4d71-65b7-4fd6-a1cd-751e59fafd36",
+        "answers": 2
+      },
+      {
+        "domain": "allogue.co.kr",
+        "entity_id": "e527ef1c-7fd0-415a-bbb8-8487e584bf85",
+        "answers": 2
+      },
+      {
+        "domain": "allogue.co.kr",
+        "entity_id": "dfe428b5-6983-4140-8a48-69393cdae58b",
+        "answers": 2
+      },
+      {
+        "domain": "mocar.kr",
+        "entity_id": "239bdbc3-ff20-453b-85af-343d697f0eed",
+        "answers": 2
+      },
+      {
+        "domain": "allogue.co.kr",
+        "entity_id": "105ace52-bd17-4232-9aec-8a9fbfd99c45",
+        "answers": 2
+      },
+      {
+        "domain": "youtube.com",
         "entity_id": "d2c955b5-136c-4dcf-8bdf-dc55f0aef77a",
+        "answers": 2
+      },
+      {
+        "domain": "mocar.kr",
+        "entity_id": "105ace52-bd17-4232-9aec-8a9fbfd99c45",
         "answers": 2
       },
       {
@@ -3888,258 +4000,173 @@
         "answers": 2
       },
       {
-        "domain": "autotribune.co.kr",
-        "entity_id": "5e4bc658-4117-4fea-bded-7e65e0fa94b5",
-        "answers": 2
-      },
-      {
-        "domain": "autotribune.co.kr",
-        "entity_id": "514ca868-3b4c-44a1-a3fc-782b612f79ad",
-        "answers": 2
-      },
-      {
-        "domain": "autotribune.co.kr",
-        "entity_id": "2a6523e9-0e89-48c8-84d5-a4b0c867bb47",
-        "answers": 2
-      },
-      {
-        "domain": "autotribune.co.kr",
-        "entity_id": "239bdbc3-ff20-453b-85af-343d697f0eed",
-        "answers": 2
-      },
-      {
-        "domain": "autotribune.co.kr",
-        "entity_id": "1da31467-1336-432b-8204-7cfe8d6d38c7",
-        "answers": 2
-      },
-      {
-        "domain": "autodirection.kr",
-        "entity_id": "89727cb5-48eb-4136-85f5-16ef3f45d6fd",
-        "answers": 2
-      },
-      {
-        "domain": "autodirection.kr",
-        "entity_id": "5e90c863-232b-40cb-8816-00c0cc793bb8",
-        "answers": 2
-      },
-      {
-        "domain": "autodirection.kr",
-        "entity_id": "45c14202-68f4-426d-b789-b2c75ac843c8",
-        "answers": 2
-      },
-      {
-        "domain": "allogue.co.kr",
-        "entity_id": "fdea284e-7342-423b-af35-6739509abd7b",
-        "answers": 2
-      },
-      {
-        "domain": "allogue.co.kr",
-        "entity_id": "dfe428b5-6983-4140-8a48-69393cdae58b",
-        "answers": 2
-      },
-      {
-        "domain": "allogue.co.kr",
-        "entity_id": "c36d2165-c534-4679-82a0-047cea890c8a",
-        "answers": 2
-      },
-      {
         "domain": "allogue.co.kr",
         "entity_id": "baf80e29-e912-4c40-9b33-09c202440b16",
         "answers": 2
       },
       {
-        "domain": "allogue.co.kr",
-        "entity_id": "6dd249c6-33e8-472b-875e-58545c48fcab",
+        "domain": "kia.com",
+        "entity_id": "1da31467-1336-432b-8204-7cfe8d6d38c7",
         "answers": 2
       },
       {
-        "domain": "youtube.com",
-        "entity_id": "105ace52-bd17-4232-9aec-8a9fbfd99c45",
+        "domain": "kia.com",
+        "entity_id": "11236d86-3379-4b2d-b585-13f466132fea",
         "answers": 2
       },
       {
-        "domain": "allogue.co.kr",
-        "entity_id": "402ab5f0-7f02-465a-ab4c-cf85fc9d6c1c",
-        "answers": 2
-      },
-      {
-        "domain": "youtube.com",
-        "entity_id": "2885fe11-d137-41b6-b942-0c5f6a0fc343",
-        "answers": 2
-      },
-      {
-        "domain": "m.kbchachacha.com",
-        "entity_id": "89727cb5-48eb-4136-85f5-16ef3f45d6fd",
-        "answers": 2
-      },
-      {
-        "domain": "m.kbchachacha.com",
-        "entity_id": "aab87de9-4355-447e-a943-0e22aa7e51fb",
-        "answers": 2
-      },
-      {
-        "domain": "m.kbchachacha.com",
-        "entity_id": "dfe428b5-6983-4140-8a48-69393cdae58b",
-        "answers": 2
-      },
-      {
-        "domain": "m.kbchachacha.com",
-        "entity_id": "1a6b873c-8074-4030-b3e8-7d8118e72459",
-        "answers": 2
-      },
-      {
-        "domain": "m.blog.naver.com",
-        "entity_id": "dfe428b5-6983-4140-8a48-69393cdae58b",
+        "domain": "autotribune.co.kr",
+        "entity_id": "5e4bc658-4117-4fea-bded-7e65e0fa94b5",
         "answers": 2
       },
       {
         "domain": "mocar.kr",
-        "entity_id": "239bdbc3-ff20-453b-85af-343d697f0eed",
+        "entity_id": "cfb1123d-29cd-4d35-92a5-002e8a93ff07",
         "answers": 2
       },
       {
-        "domain": "mocar.kr",
+        "domain": "autotribune.co.kr",
+        "entity_id": "514ca868-3b4c-44a1-a3fc-782b612f79ad",
+        "answers": 2
+      },
+      {
+        "domain": "autotribune.co.kr",
         "entity_id": "2a6523e9-0e89-48c8-84d5-a4b0c867bb47",
         "answers": 2
       },
       {
-        "domain": "blog.naver.com",
-        "entity_id": "fdea284e-7342-423b-af35-6739509abd7b",
-        "answers": 1
-      },
-      {
-        "domain": "allogue.co.kr",
-        "entity_id": "1da31467-1336-432b-8204-7cfe8d6d38c7",
-        "answers": 1
-      },
-      {
-        "domain": "m.kbchachacha.com",
-        "entity_id": "105ace52-bd17-4232-9aec-8a9fbfd99c45",
-        "answers": 1
-      },
-      {
         "domain": "mocar.kr",
-        "entity_id": "105ace52-bd17-4232-9aec-8a9fbfd99c45",
-        "answers": 1
-      },
-      {
-        "domain": "allogue.co.kr",
-        "entity_id": "d2c955b5-136c-4dcf-8bdf-dc55f0aef77a",
-        "answers": 1
-      },
-      {
-        "domain": "youtube.com",
-        "entity_id": "89727cb5-48eb-4136-85f5-16ef3f45d6fd",
-        "answers": 1
-      },
-      {
-        "domain": "blog.naver.com",
-        "entity_id": "c36d2165-c534-4679-82a0-047cea890c8a",
-        "answers": 1
-      },
-      {
-        "domain": "tesla.com",
-        "entity_id": "45c14202-68f4-426d-b789-b2c75ac843c8",
-        "answers": 1
-      },
-      {
-        "domain": "tesla.com",
-        "entity_id": "514ca868-3b4c-44a1-a3fc-782b612f79ad",
-        "answers": 1
-      },
-      {
-        "domain": "m.kbchachacha.com",
-        "entity_id": "5e4bc658-4117-4fea-bded-7e65e0fa94b5",
-        "answers": 1
-      },
-      {
-        "domain": "blog.naver.com",
-        "entity_id": "5e90c863-232b-40cb-8816-00c0cc793bb8",
-        "answers": 1
+        "entity_id": "baf80e29-e912-4c40-9b33-09c202440b16",
+        "answers": 2
       },
       {
         "domain": "tesla.com",
         "entity_id": "85458760-6f5b-4201-b979-76d3b6e7df5e",
-        "answers": 1
+        "answers": 2
       },
       {
-        "domain": "tesla.com",
-        "entity_id": "b3b27a47-5635-482f-9a9e-35c51f534290",
-        "answers": 1
+        "domain": "m.kbchachacha.com",
+        "entity_id": "105ace52-bd17-4232-9aec-8a9fbfd99c45",
+        "answers": 2
+      },
+      {
+        "domain": "motoya.co.kr",
+        "entity_id": "5e90c863-232b-40cb-8816-00c0cc793bb8",
+        "answers": 2
+      },
+      {
+        "domain": "mocar.kr",
+        "entity_id": "5e90c863-232b-40cb-8816-00c0cc793bb8",
+        "answers": 2
+      },
+      {
+        "domain": "mocar.kr",
+        "entity_id": "5e4bc658-4117-4fea-bded-7e65e0fa94b5",
+        "answers": 2
+      },
+      {
+        "domain": "autotribune.co.kr",
+        "entity_id": "2885fe11-d137-41b6-b942-0c5f6a0fc343",
+        "answers": 2
       },
       {
         "domain": "web.getcha.kr",
-        "entity_id": "c7271874-a92b-481d-bd31-e14f198caf18",
+        "entity_id": "cfb1123d-29cd-4d35-92a5-002e8a93ff07",
         "answers": 1
       },
       {
-        "domain": "tesla.com",
-        "entity_id": "b9e74386-5a38-4e6c-ba3c-058b999f2320",
+        "domain": "autotribune.co.kr",
+        "entity_id": "1ee99b9c-ac05-4c14-b2c2-27bfffbaf0ed",
         "answers": 1
       },
       {
-        "domain": "tesla.com",
+        "domain": "autodirection.kr",
+        "entity_id": "fdea284e-7342-423b-af35-6739509abd7b",
+        "answers": 1
+      },
+      {
+        "domain": "autodirection.kr",
+        "entity_id": "e527ef1c-7fd0-415a-bbb8-8487e584bf85",
+        "answers": 1
+      },
+      {
+        "domain": "autodirection.kr",
+        "entity_id": "dfe428b5-6983-4140-8a48-69393cdae58b",
+        "answers": 1
+      },
+      {
+        "domain": "youtube.com",
+        "entity_id": "1a6b873c-8074-4030-b3e8-7d8118e72459",
+        "answers": 1
+      },
+      {
+        "domain": "autodirection.kr",
         "entity_id": "baf80e29-e912-4c40-9b33-09c202440b16",
         "answers": 1
       },
       {
         "domain": "youtube.com",
-        "entity_id": "d2c955b5-136c-4dcf-8bdf-dc55f0aef77a",
+        "entity_id": "1ee99b9c-ac05-4c14-b2c2-27bfffbaf0ed",
         "answers": 1
       },
       {
-        "domain": "web.getcha.kr",
-        "entity_id": "cfb1123d-29cd-4d35-92a5-002e8a93ff07",
+        "domain": "allogue.co.kr",
+        "entity_id": "1da31467-1336-432b-8204-7cfe8d6d38c7",
         "answers": 1
       },
       {
-        "domain": "m.kbchachacha.com",
+        "domain": "autodirection.kr",
+        "entity_id": "89727cb5-48eb-4136-85f5-16ef3f45d6fd",
+        "answers": 1
+      },
+      {
+        "domain": "autodirection.kr",
+        "entity_id": "85458760-6f5b-4201-b979-76d3b6e7df5e",
+        "answers": 1
+      },
+      {
+        "domain": "youtube.com",
+        "entity_id": "45c14202-68f4-426d-b789-b2c75ac843c8",
+        "answers": 1
+      },
+      {
+        "domain": "autodirection.kr",
         "entity_id": "45c14202-68f4-426d-b789-b2c75ac843c8",
         "answers": 1
       },
       {
         "domain": "allogue.co.kr",
-        "entity_id": "b3b27a47-5635-482f-9a9e-35c51f534290",
+        "entity_id": "11236d86-3379-4b2d-b585-13f466132fea",
         "answers": 1
       },
       {
-        "domain": "m.blog.naver.com",
-        "entity_id": "cfb1123d-29cd-4d35-92a5-002e8a93ff07",
+        "domain": "autodirection.kr",
+        "entity_id": "1da31467-1336-432b-8204-7cfe8d6d38c7",
         "answers": 1
       },
       {
-        "domain": "mocar.kr",
-        "entity_id": "5e4bc658-4117-4fea-bded-7e65e0fa94b5",
+        "domain": "autodirection.kr",
+        "entity_id": "11236d86-3379-4b2d-b585-13f466132fea",
         "answers": 1
       },
       {
-        "domain": "mocar.kr",
-        "entity_id": "5e90c863-232b-40cb-8816-00c0cc793bb8",
+        "domain": "youtube.com",
+        "entity_id": "89727cb5-48eb-4136-85f5-16ef3f45d6fd",
         "answers": 1
       },
       {
-        "domain": "m.blog.naver.com",
-        "entity_id": "c7271874-a92b-481d-bd31-e14f198caf18",
-        "answers": 1
-      },
-      {
-        "domain": "m.blog.naver.com",
-        "entity_id": "baf80e29-e912-4c40-9b33-09c202440b16",
-        "answers": 1
-      },
-      {
-        "domain": "mocar.kr",
+        "domain": "youtube.com",
         "entity_id": "aab87de9-4355-447e-a943-0e22aa7e51fb",
         "answers": 1
       },
       {
-        "domain": "m.blog.naver.com",
-        "entity_id": "b520cea0-b3ff-4737-ae61-2f42bdd22651",
+        "domain": "youtube.com",
+        "entity_id": "b3b27a47-5635-482f-9a9e-35c51f534290",
         "answers": 1
       },
       {
-        "domain": "autotribune.co.kr",
-        "entity_id": "b520cea0-b3ff-4737-ae61-2f42bdd22651",
+        "domain": "youtube.com",
+        "entity_id": "c7271874-a92b-481d-bd31-e14f198caf18",
         "answers": 1
       },
       {
@@ -4148,18 +4175,18 @@
         "answers": 1
       },
       {
-        "domain": "mocar.kr",
+        "domain": "allogue.co.kr",
         "entity_id": "d2c955b5-136c-4dcf-8bdf-dc55f0aef77a",
         "answers": 1
       },
       {
-        "domain": "m.blog.naver.com",
-        "entity_id": "aab87de9-4355-447e-a943-0e22aa7e51fb",
+        "domain": "allogue.co.kr",
+        "entity_id": "b3b27a47-5635-482f-9a9e-35c51f534290",
         "answers": 1
       },
       {
-        "domain": "m.blog.naver.com",
-        "entity_id": "89727cb5-48eb-4136-85f5-16ef3f45d6fd",
+        "domain": "mocar.kr",
+        "entity_id": "d2c955b5-136c-4dcf-8bdf-dc55f0aef77a",
         "answers": 1
       },
       {
@@ -4168,8 +4195,8 @@
         "answers": 1
       },
       {
-        "domain": "m.blog.naver.com",
-        "entity_id": "5e4bc658-4117-4fea-bded-7e65e0fa94b5",
+        "domain": "motoya.co.kr",
+        "entity_id": "239bdbc3-ff20-453b-85af-343d697f0eed",
         "answers": 1
       },
       {
@@ -4178,13 +4205,43 @@
         "answers": 1
       },
       {
-        "domain": "allogue.co.kr",
+        "domain": "motoya.co.kr",
+        "entity_id": "402ab5f0-7f02-465a-ab4c-cf85fc9d6c1c",
+        "answers": 1
+      },
+      {
+        "domain": "mocar.kr",
         "entity_id": "aab87de9-4355-447e-a943-0e22aa7e51fb",
         "answers": 1
       },
       {
-        "domain": "motoya.co.kr",
-        "entity_id": "514ca868-3b4c-44a1-a3fc-782b612f79ad",
+        "domain": "zoomansa.com",
+        "entity_id": "1a6b873c-8074-4030-b3e8-7d8118e72459",
+        "answers": 1
+      },
+      {
+        "domain": "mocar.kr",
+        "entity_id": "45c14202-68f4-426d-b789-b2c75ac843c8",
+        "answers": 1
+      },
+      {
+        "domain": "mocar.kr",
+        "entity_id": "2885fe11-d137-41b6-b942-0c5f6a0fc343",
+        "answers": 1
+      },
+      {
+        "domain": "mocar.kr",
+        "entity_id": "1ee99b9c-ac05-4c14-b2c2-27bfffbaf0ed",
+        "answers": 1
+      },
+      {
+        "domain": "mocar.kr",
+        "entity_id": "1a6b873c-8074-4030-b3e8-7d8118e72459",
+        "answers": 1
+      },
+      {
+        "domain": "m.kbchachacha.com",
+        "entity_id": "e527ef1c-7fd0-415a-bbb8-8487e584bf85",
         "answers": 1
       },
       {
@@ -4193,143 +4250,58 @@
         "answers": 1
       },
       {
-        "domain": "youtube.com",
+        "domain": "m.kbchachacha.com",
+        "entity_id": "aab87de9-4355-447e-a943-0e22aa7e51fb",
+        "answers": 1
+      },
+      {
+        "domain": "m.kbchachacha.com",
+        "entity_id": "5e90c863-232b-40cb-8816-00c0cc793bb8",
+        "answers": 1
+      },
+      {
+        "domain": "m.kbchachacha.com",
         "entity_id": "45c14202-68f4-426d-b789-b2c75ac843c8",
         "answers": 1
       },
       {
+        "domain": "m.kbchachacha.com",
+        "entity_id": "1a6b873c-8074-4030-b3e8-7d8118e72459",
+        "answers": 1
+      },
+      {
+        "domain": "zoomansa.com",
+        "entity_id": "239bdbc3-ff20-453b-85af-343d697f0eed",
+        "answers": 1
+      },
+      {
         "domain": "m.blog.naver.com",
+        "entity_id": "e527ef1c-7fd0-415a-bbb8-8487e584bf85",
+        "answers": 1
+      },
+      {
+        "domain": "m.blog.naver.com",
+        "entity_id": "dfe428b5-6983-4140-8a48-69393cdae58b",
+        "answers": 1
+      },
+      {
+        "domain": "m.blog.naver.com",
+        "entity_id": "cfb1123d-29cd-4d35-92a5-002e8a93ff07",
+        "answers": 1
+      },
+      {
+        "domain": "zoomansa.com",
         "entity_id": "402ab5f0-7f02-465a-ab4c-cf85fc9d6c1c",
         "answers": 1
       },
       {
         "domain": "m.blog.naver.com",
-        "entity_id": "2885fe11-d137-41b6-b942-0c5f6a0fc343",
-        "answers": 1
-      },
-      {
-        "domain": "m.blog.naver.com",
-        "entity_id": "239bdbc3-ff20-453b-85af-343d697f0eed",
-        "answers": 1
-      },
-      {
-        "domain": "web.getcha.kr",
-        "entity_id": "291e36a7-59d0-4e07-94f8-38c5e8f061a4",
-        "answers": 1
-      },
-      {
-        "domain": "m.blog.naver.com",
-        "entity_id": "105ace52-bd17-4232-9aec-8a9fbfd99c45",
-        "answers": 1
-      },
-      {
-        "domain": "kia.com",
-        "entity_id": "baf80e29-e912-4c40-9b33-09c202440b16",
-        "answers": 1
-      },
-      {
-        "domain": "kia.com",
-        "entity_id": "b520cea0-b3ff-4737-ae61-2f42bdd22651",
-        "answers": 1
-      },
-      {
-        "domain": "kia.com",
-        "entity_id": "45c14202-68f4-426d-b789-b2c75ac843c8",
-        "answers": 1
-      },
-      {
-        "domain": "autotribune.co.kr",
-        "entity_id": "2885fe11-d137-41b6-b942-0c5f6a0fc343",
-        "answers": 1
-      },
-      {
-        "domain": "youtube.com",
-        "entity_id": "1a6b873c-8074-4030-b3e8-7d8118e72459",
-        "answers": 1
-      },
-      {
-        "domain": "m.kbchachacha.com",
-        "entity_id": "fdea284e-7342-423b-af35-6739509abd7b",
-        "answers": 1
-      },
-      {
-        "domain": "ev.or.kr",
-        "entity_id": "baf80e29-e912-4c40-9b33-09c202440b16",
-        "answers": 1
-      },
-      {
-        "domain": "ev.or.kr",
-        "entity_id": "b520cea0-b3ff-4737-ae61-2f42bdd22651",
-        "answers": 1
-      },
-      {
-        "domain": "ev.or.kr",
-        "entity_id": "b3b27a47-5635-482f-9a9e-35c51f534290",
-        "answers": 1
-      },
-      {
-        "domain": "autotribune.co.kr",
-        "entity_id": "1a6b873c-8074-4030-b3e8-7d8118e72459",
-        "answers": 1
-      },
-      {
-        "domain": "allogue.co.kr",
-        "entity_id": "105ace52-bd17-4232-9aec-8a9fbfd99c45",
-        "answers": 1
-      },
-      {
-        "domain": "ev.or.kr",
-        "entity_id": "291e36a7-59d0-4e07-94f8-38c5e8f061a4",
-        "answers": 1
-      },
-      {
-        "domain": "ev.or.kr",
-        "entity_id": "1da31467-1336-432b-8204-7cfe8d6d38c7",
-        "answers": 1
-      },
-      {
-        "domain": "car.finance-information.net",
-        "entity_id": "dfe428b5-6983-4140-8a48-69393cdae58b",
-        "answers": 1
-      },
-      {
-        "domain": "car.finance-information.net",
-        "entity_id": "cfb1123d-29cd-4d35-92a5-002e8a93ff07",
-        "answers": 1
-      },
-      {
-        "domain": "car.finance-information.net",
-        "entity_id": "baf80e29-e912-4c40-9b33-09c202440b16",
-        "answers": 1
-      },
-      {
-        "domain": "autodirection.kr",
-        "entity_id": "c36d2165-c534-4679-82a0-047cea890c8a",
-        "answers": 1
-      },
-      {
-        "domain": "autodirection.kr",
-        "entity_id": "b520cea0-b3ff-4737-ae61-2f42bdd22651",
-        "answers": 1
-      },
-      {
-        "domain": "mocar.kr",
-        "entity_id": "45c14202-68f4-426d-b789-b2c75ac843c8",
-        "answers": 1
-      },
-      {
-        "domain": "youtube.com",
         "entity_id": "c7271874-a92b-481d-bd31-e14f198caf18",
         "answers": 1
       },
       {
-        "domain": "youtube.com",
-        "entity_id": "fdea284e-7342-423b-af35-6739509abd7b",
-        "answers": 1
-      },
-      {
-        "domain": "car.finance-information.net",
-        "entity_id": "239bdbc3-ff20-453b-85af-343d697f0eed",
+        "domain": "m.blog.naver.com",
+        "entity_id": "b520cea0-b3ff-4737-ae61-2f42bdd22651",
         "answers": 1
       },
       {
@@ -4338,13 +4310,123 @@
         "answers": 1
       },
       {
-        "domain": "car.finance-information.net",
+        "domain": "m.blog.naver.com",
+        "entity_id": "5e4bc658-4117-4fea-bded-7e65e0fa94b5",
+        "answers": 1
+      },
+      {
+        "domain": "m.blog.naver.com",
+        "entity_id": "402ab5f0-7f02-465a-ab4c-cf85fc9d6c1c",
+        "answers": 1
+      },
+      {
+        "domain": "kia.com",
+        "entity_id": "baf80e29-e912-4c40-9b33-09c202440b16",
+        "answers": 1
+      },
+      {
+        "domain": "tesla.com",
+        "entity_id": "239bdbc3-ff20-453b-85af-343d697f0eed",
+        "answers": 1
+      },
+      {
+        "domain": "kia.com",
+        "entity_id": "45c14202-68f4-426d-b789-b2c75ac843c8",
+        "answers": 1
+      },
+      {
+        "domain": "tesla.com",
+        "entity_id": "45c14202-68f4-426d-b789-b2c75ac843c8",
+        "answers": 1
+      },
+      {
+        "domain": "tesla.com",
+        "entity_id": "514ca868-3b4c-44a1-a3fc-782b612f79ad",
+        "answers": 1
+      },
+      {
+        "domain": "tesla.com",
+        "entity_id": "b3b27a47-5635-482f-9a9e-35c51f534290",
+        "answers": 1
+      },
+      {
+        "domain": "tesla.com",
+        "entity_id": "b520cea0-b3ff-4737-ae61-2f42bdd22651",
+        "answers": 1
+      },
+      {
+        "domain": "tesla.com",
+        "entity_id": "baf80e29-e912-4c40-9b33-09c202440b16",
+        "answers": 1
+      },
+      {
+        "domain": "tesla.com",
+        "entity_id": "d2c955b5-136c-4dcf-8bdf-dc55f0aef77a",
+        "answers": 1
+      },
+      {
+        "domain": "ev.or.kr",
+        "entity_id": "baf80e29-e912-4c40-9b33-09c202440b16",
+        "answers": 1
+      },
+      {
+        "domain": "ev.or.kr",
+        "entity_id": "b3b27a47-5635-482f-9a9e-35c51f534290",
+        "answers": 1
+      },
+      {
+        "domain": "web.getcha.kr",
+        "entity_id": "11236d86-3379-4b2d-b585-13f466132fea",
+        "answers": 1
+      },
+      {
+        "domain": "ev.or.kr",
         "entity_id": "1da31467-1336-432b-8204-7cfe8d6d38c7",
         "answers": 1
       },
       {
-        "domain": "autodirection.kr",
-        "entity_id": "1a6b873c-8074-4030-b3e8-7d8118e72459",
+        "domain": "ev.or.kr",
+        "entity_id": "11236d86-3379-4b2d-b585-13f466132fea",
+        "answers": 1
+      },
+      {
+        "domain": "zoomansa.com",
+        "entity_id": "514ca868-3b4c-44a1-a3fc-782b612f79ad",
+        "answers": 1
+      },
+      {
+        "domain": "blog.naver.com",
+        "entity_id": "11236d86-3379-4b2d-b585-13f466132fea",
+        "answers": 1
+      },
+      {
+        "domain": "autotribune.co.kr",
+        "entity_id": "dfe428b5-6983-4140-8a48-69393cdae58b",
+        "answers": 1
+      },
+      {
+        "domain": "autotribune.co.kr",
+        "entity_id": "d2c955b5-136c-4dcf-8bdf-dc55f0aef77a",
+        "answers": 1
+      },
+      {
+        "domain": "autotribune.co.kr",
+        "entity_id": "baf80e29-e912-4c40-9b33-09c202440b16",
+        "answers": 1
+      },
+      {
+        "domain": "autotribune.co.kr",
+        "entity_id": "89727cb5-48eb-4136-85f5-16ef3f45d6fd",
+        "answers": 1
+      },
+      {
+        "domain": "zoomansa.com",
+        "entity_id": "e527ef1c-7fd0-415a-bbb8-8487e584bf85",
+        "answers": 1
+      },
+      {
+        "domain": "web.getcha.kr",
+        "entity_id": "c7271874-a92b-481d-bd31-e14f198caf18",
         "answers": 1
       }
     ]

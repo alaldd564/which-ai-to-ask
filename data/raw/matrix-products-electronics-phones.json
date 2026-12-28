@@ -4,21 +4,22 @@
     "language": "ko",
     "scope": "national",
     "region_id": null,
-    "methodology_version": "7.2",
-    "week_start": "2026-12-20",
+    "methodology_version": "7.3",
+    "week_start": "2026-12-27",
     "measured_at": null,
-    "generated_at": "2026-12-21T17:01:07.663Z"
+    "generated_at": "2026-12-28T23:38:53.976Z"
   },
   "category": {
     "key": "products-electronics-phones",
     "name_ko": "스마트폰 및 태블릿",
     "name_en": "Smartphones & Tablets",
+    "name_ja": "スマートフォン・タブレット",
     "level": 3,
     "geo_mode": null
   },
   "window": {
-    "from_week": "2026-11-29",
-    "to_week": "2026-12-20"
+    "from_week": "2026-12-06",
+    "to_week": "2026-12-27"
   },
   "surfaces": [
     {
@@ -94,73 +95,30 @@
         {
           "model_id": "serpapi/naver-ai-mode",
           "trials": 28,
-          "mentions": 7
-        }
-      ],
-      "total": {
-        "trials": 168,
-        "mentions": 47
-      }
-    },
-    {
-      "id": "98cfb8cc-b804-4a85-9057-b45eba297461",
-      "slug": "애플-아이폰-18-프로-맥스",
-      "name": "애플 아이폰 18 프로 맥스",
-      "rank": 2,
-      "pinned": true,
-      "cells": [
-        {
-          "model_id": "openai/gpt-6-luna",
-          "trials": 28,
           "mentions": 6
-        },
-        {
-          "model_id": "serpapi/naver-ai-overview",
-          "trials": 28,
-          "mentions": 7
-        },
-        {
-          "model_id": "anthropic/claude-haiku-5.5",
-          "trials": 28,
-          "mentions": 7
-        },
-        {
-          "model_id": "google/gemini-3.5-flash-lite",
-          "trials": 28,
-          "mentions": 3
-        },
-        {
-          "model_id": "serpapi/google-ai-overview",
-          "trials": 28,
-          "mentions": 2
-        },
-        {
-          "model_id": "serpapi/naver-ai-mode",
-          "trials": 28,
-          "mentions": 4
         }
       ],
       "total": {
         "trials": 168,
-        "mentions": 29
+        "mentions": 46
       }
     },
     {
       "id": "552a203b-21e1-46c6-a7ee-027a08982d2c",
       "slug": "갤럭시탭-s10-fe",
       "name": "갤럭시탭 S10 FE",
-      "rank": 3,
+      "rank": 2,
       "pinned": false,
       "cells": [
         {
           "model_id": "openai/gpt-6-luna",
           "trials": 28,
-          "mentions": 4
+          "mentions": 5
         },
         {
           "model_id": "serpapi/naver-ai-overview",
           "trials": 28,
-          "mentions": 5
+          "mentions": 6
         },
         {
           "model_id": "anthropic/claude-haiku-5.5",
@@ -175,24 +133,24 @@
         {
           "model_id": "serpapi/google-ai-overview",
           "trials": 28,
-          "mentions": 6
+          "mentions": 7
         },
         {
           "model_id": "serpapi/naver-ai-mode",
           "trials": 28,
-          "mentions": 5
+          "mentions": 6
         }
       ],
       "total": {
         "trials": 168,
-        "mentions": 32
+        "mentions": 36
       }
     },
     {
       "id": "ab311139-6791-45bf-a5c6-0e87f4404aa6",
       "slug": "삼성-갤럭시-a37",
       "name": "삼성 갤럭시 A37",
-      "rank": 4,
+      "rank": 3,
       "pinned": false,
       "cells": [
         {
@@ -203,82 +161,82 @@
         {
           "model_id": "serpapi/naver-ai-overview",
           "trials": 28,
-          "mentions": 3
+          "mentions": 4
         },
         {
           "model_id": "anthropic/claude-haiku-5.5",
           "trials": 28,
-          "mentions": 1
+          "mentions": 2
         },
         {
           "model_id": "google/gemini-3.5-flash-lite",
           "trials": 28,
-          "mentions": 6
+          "mentions": 7
         },
         {
           "model_id": "serpapi/google-ai-overview",
           "trials": 28,
-          "mentions": 5
+          "mentions": 6
         },
         {
           "model_id": "serpapi/naver-ai-mode",
           "trials": 28,
-          "mentions": 7
+          "mentions": 6
         }
       ],
       "total": {
         "trials": 168,
-        "mentions": 30
+        "mentions": 33
       }
     },
     {
-      "id": "2495855f-9347-455c-a419-eba078c9107c",
-      "slug": "삼성-갤럭시-a17",
-      "name": "삼성 갤럭시 A17",
-      "rank": 5,
-      "pinned": false,
+      "id": "98cfb8cc-b804-4a85-9057-b45eba297461",
+      "slug": "애플-아이폰-18-프로-맥스",
+      "name": "애플 아이폰 18 프로 맥스",
+      "rank": 4,
+      "pinned": true,
       "cells": [
         {
           "model_id": "openai/gpt-6-luna",
           "trials": 28,
-          "mentions": 0
+          "mentions": 4
         },
         {
           "model_id": "serpapi/naver-ai-overview",
           "trials": 28,
-          "mentions": 6
+          "mentions": 7
         },
         {
           "model_id": "anthropic/claude-haiku-5.5",
           "trials": 28,
-          "mentions": 3
+          "mentions": 7
         },
         {
           "model_id": "google/gemini-3.5-flash-lite",
           "trials": 28,
-          "mentions": 6
+          "mentions": 2
         },
         {
           "model_id": "serpapi/google-ai-overview",
           "trials": 28,
-          "mentions": 3
+          "mentions": 2
         },
         {
           "model_id": "serpapi/naver-ai-mode",
           "trials": 28,
-          "mentions": 5
+          "mentions": 4
         }
       ],
       "total": {
         "trials": 168,
-        "mentions": 23
+        "mentions": 26
       }
     },
     {
-      "id": "588bb7a5-ecf5-4aae-b656-926ba1165704",
-      "slug": "iphone-18-pro",
-      "name": "iPhone 18 Pro",
-      "rank": 6,
+      "id": "14c464f4-d87a-4c37-aa95-d4a1986a1dc6",
+      "slug": "z-폴드8",
+      "name": "Z 폴드8",
+      "rank": 5,
       "pinned": false,
       "cells": [
         {
@@ -289,55 +247,12 @@
         {
           "model_id": "serpapi/naver-ai-overview",
           "trials": 28,
-          "mentions": 2
-        },
-        {
-          "model_id": "anthropic/claude-haiku-5.5",
-          "trials": 28,
-          "mentions": 5
-        },
-        {
-          "model_id": "google/gemini-3.5-flash-lite",
-          "trials": 28,
-          "mentions": 2
-        },
-        {
-          "model_id": "serpapi/google-ai-overview",
-          "trials": 28,
-          "mentions": 1
-        },
-        {
-          "model_id": "serpapi/naver-ai-mode",
-          "trials": 28,
-          "mentions": 6
-        }
-      ],
-      "total": {
-        "trials": 168,
-        "mentions": 20
-      }
-    },
-    {
-      "id": "14c464f4-d87a-4c37-aa95-d4a1986a1dc6",
-      "slug": "z-폴드8",
-      "name": "Z 폴드8",
-      "rank": 7,
-      "pinned": false,
-      "cells": [
-        {
-          "model_id": "openai/gpt-6-luna",
-          "trials": 28,
           "mentions": 3
         },
         {
-          "model_id": "serpapi/naver-ai-overview",
-          "trials": 28,
-          "mentions": 2
-        },
-        {
           "model_id": "anthropic/claude-haiku-5.5",
           "trials": 28,
-          "mentions": 5
+          "mentions": 6
         },
         {
           "model_id": "google/gemini-3.5-flash-lite",
@@ -357,7 +272,93 @@
       ],
       "total": {
         "trials": 168,
-        "mentions": 19
+        "mentions": 22
+      }
+    },
+    {
+      "id": "2495855f-9347-455c-a419-eba078c9107c",
+      "slug": "삼성-갤럭시-a17",
+      "name": "삼성 갤럭시 A17",
+      "rank": 6,
+      "pinned": false,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 28,
+          "mentions": 0
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 28,
+          "mentions": 7
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 28,
+          "mentions": 4
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 28,
+          "mentions": 7
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 28,
+          "mentions": 3
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 28,
+          "mentions": 5
+        }
+      ],
+      "total": {
+        "trials": 168,
+        "mentions": 26
+      }
+    },
+    {
+      "id": "588bb7a5-ecf5-4aae-b656-926ba1165704",
+      "slug": "iphone-18-pro",
+      "name": "iPhone 18 Pro",
+      "rank": 7,
+      "pinned": false,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 28,
+          "mentions": 5
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 28,
+          "mentions": 2
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 28,
+          "mentions": 7
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 28,
+          "mentions": 2
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 28,
+          "mentions": 1
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 28,
+          "mentions": 7
+        }
+      ],
+      "total": {
+        "trials": 168,
+        "mentions": 24
       }
     },
     {
@@ -375,7 +376,7 @@
         {
           "model_id": "serpapi/naver-ai-overview",
           "trials": 28,
-          "mentions": 0
+          "mentions": 1
         },
         {
           "model_id": "anthropic/claude-haiku-5.5",
@@ -390,73 +391,30 @@
         {
           "model_id": "serpapi/google-ai-overview",
           "trials": 28,
-          "mentions": 4
-        },
-        {
-          "model_id": "serpapi/naver-ai-mode",
-          "trials": 28,
-          "mentions": 4
-        }
-      ],
-      "total": {
-        "trials": 168,
-        "mentions": 17
-      }
-    },
-    {
-      "id": "979d6b7e-c31d-4bf8-8fb7-e6e1304198fc",
-      "slug": "삼성-갤럭시-z-폴드-8-울트라",
-      "name": "삼성 갤럭시 Z 폴드 8 울트라",
-      "rank": 9,
-      "pinned": false,
-      "cells": [
-        {
-          "model_id": "openai/gpt-6-luna",
-          "trials": 28,
-          "mentions": 3
-        },
-        {
-          "model_id": "serpapi/naver-ai-overview",
-          "trials": 28,
-          "mentions": 3
-        },
-        {
-          "model_id": "anthropic/claude-haiku-5.5",
-          "trials": 28,
-          "mentions": 3
-        },
-        {
-          "model_id": "google/gemini-3.5-flash-lite",
-          "trials": 28,
-          "mentions": 1
-        },
-        {
-          "model_id": "serpapi/google-ai-overview",
-          "trials": 28,
           "mentions": 3
         },
         {
           "model_id": "serpapi/naver-ai-mode",
           "trials": 28,
-          "mentions": 4
+          "mentions": 3
         }
       ],
       "total": {
         "trials": 168,
-        "mentions": 17
+        "mentions": 16
       }
     },
     {
       "id": "8aee4f7b-9a8c-4760-8def-f47992d815f9",
       "slug": "갤럭시-탭-s10-라이트",
       "name": "갤럭시 탭 S10 라이트",
-      "rank": 10,
+      "rank": 9,
       "pinned": false,
       "cells": [
         {
           "model_id": "openai/gpt-6-luna",
           "trials": 28,
-          "mentions": 5
+          "mentions": 4
         },
         {
           "model_id": "serpapi/naver-ai-overview",
@@ -471,6 +429,49 @@
         {
           "model_id": "google/gemini-3.5-flash-lite",
           "trials": 28,
+          "mentions": 1
+        },
+        {
+          "model_id": "serpapi/google-ai-overview",
+          "trials": 28,
+          "mentions": 2
+        },
+        {
+          "model_id": "serpapi/naver-ai-mode",
+          "trials": 28,
+          "mentions": 1
+        }
+      ],
+      "total": {
+        "trials": 168,
+        "mentions": 15
+      }
+    },
+    {
+      "id": "979d6b7e-c31d-4bf8-8fb7-e6e1304198fc",
+      "slug": "삼성-갤럭시-z-폴드-8-울트라",
+      "name": "삼성 갤럭시 Z 폴드 8 울트라",
+      "rank": 10,
+      "pinned": false,
+      "cells": [
+        {
+          "model_id": "openai/gpt-6-luna",
+          "trials": 28,
+          "mentions": 3
+        },
+        {
+          "model_id": "serpapi/naver-ai-overview",
+          "trials": 28,
+          "mentions": 3
+        },
+        {
+          "model_id": "anthropic/claude-haiku-5.5",
+          "trials": 28,
+          "mentions": 2
+        },
+        {
+          "model_id": "google/gemini-3.5-flash-lite",
+          "trials": 28,
           "mentions": 0
         },
         {
@@ -481,19 +482,19 @@
         {
           "model_id": "serpapi/naver-ai-mode",
           "trials": 28,
-          "mentions": 1
+          "mentions": 4
         }
       ],
       "total": {
         "trials": 168,
-        "mentions": 16
+        "mentions": 15
       }
     },
     {
       "id": "5cd0333a-7b60-4bb3-9dd3-302ab262959d",
       "slug": "google-pixel-10a-2",
       "name": "Google Pixel 10a",
-      "rank": 12,
+      "rank": 13,
       "pinned": true,
       "cells": [
         {

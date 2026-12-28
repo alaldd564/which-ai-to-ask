@@ -4,10 +4,10 @@
     "language": "ko",
     "scope": "regional",
     "region_id": "34ceabd7-566b-4845-98b6-f81a75fc72da",
-    "methodology_version": "7.2",
-    "week_start": "2026-12-20",
-    "measured_at": "2026-12-19T19:26:08.383+00:00",
-    "generated_at": "2026-12-21T17:02:45.278Z"
+    "methodology_version": "7.3",
+    "week_start": "2026-12-27",
+    "measured_at": "2026-12-26T19:23:49.677+00:00",
+    "generated_at": "2026-12-28T23:40:31.549Z"
   },
   "question": {
     "id": "3b1673d9-4804-4d8f-9b70-251c52669890",
@@ -22,8 +22,8 @@
       "places-cafes"
     ]
   },
-  "week_start": "2026-12-20",
-  "methodology_version": "7.2",
+  "week_start": "2026-12-27",
+  "methodology_version": "7.3",
   "models": [
     {
       "model_id": "anthropic/claude-haiku-5.5",
@@ -77,11 +77,11 @@
   "responses": [
     {
       "model_id": "anthropic/claude-haiku-5.5",
-      "measured_at": "2026-12-19T19:26:04.326+00:00",
-      "week_start": "2026-12-20",
+      "measured_at": "2026-12-26T19:23:46.78+00:00",
+      "week_start": "2026-12-27",
       "route": "direct",
       "search_location": null,
-      "response_text": "분당에서 목적별로 골라 보실 수 있도록 정리했습니다. 다만 출처가 대부분 블로그와 여행 플랫폼이라 정보가 오래됐을 수 있으니, 방문 전에 영업시간과 휴무일을 확인하세요.\n\n**🥐 베이커리·브런치 (넓은 공간이 좋을 때)**\n- **K헤밍웨이 카페 분당점**: 미금역 근처에 있고 '대형 베이커리 다이닝 카페'로 소개됩니다. 약 4천 평 규모의 공간에서 마운틴뷰와 시티뷰를 함께 볼 수 있다는 평이 있고, 브런치 메뉴도 인기입니다.\n- **올리떼**: 외관이 유럽 성처럼 생겨서 사진 찍기 좋은 곳입니다. 대한민국 제과제빵 명장 10호 송영광 명장의 빵을 맛볼 수 있다고 합니다.\n- **한옥베이커리카페**: 율동공원 근처에 있는 한옥풍 카페입니다. 하루 세 번 직접 구운 빵이 시간대별로 나와서 방문 시간에 따라 다른 디저트를 고를 수 있습니다. 주소는 새마을로7번길 4이고, 운영시간은 09:00~22:00로 안내되어 있습니다.\n\n**☕ 조용히 커피 마시기 좋은 곳**\n- **나무사이로**: 분당 속 작은숲이라고 부를 만한 조용한 커피 전문점으로 소개됩니다. 주소는 석운로 194입니다.\n- **브라우너리 커피 로스터스**: 불곡남로 27에 있습니다. 블로그 후기에 따르면 내부가 시끄럽지 않아 대화하기 좋고, 영업시간은 09:00~19:00입니다. 좌석이 많지 않은 편이라 주말에는 기다릴 수 있습니다.\n\n**📸 산책하며 분위기 즐기기**\n- **백현동카페문화거리**: 길을 걷는 것만으로도 이국적인 분위기를 느낄 수 있어 사진 찍기 좋은 곳으로 알려져 있습니다. 카페를 여러 곳 돌아보기에도 좋습니다.\n- **정자동카페골목**: 카페가 모여 있는 골목으로, 여러 곳을 둘러보며 고르기 좋습니다.\n\n**📊 평점 참고**\n다이닝코드에서는 분당 분위기 좋은 카페 389곳을 평점순으로 볼 수 있는데, 예를 들어 종화(아메리카노, ★4.8)가 상위에 올라 있습니다. 평점은 방문자 수에 따라 달라지니 참고용으로만 보세요.\n\n데이트, 혼자 작업하기, 가족 나들이 중 어떤 목적인지 알려주시면 더 맞춰서 골라 드릴게요.",
+      "response_text": "분당에서 평가가 괜찮은 카페를 분위기별로 골라봤어요. 다만 검색 결과 중 상당수가 1~2년 전 글이라 영업시간이나 운영 여부는 방문 전에 확인하시는 게 좋아요.\n\n**대형 베이커리·브런치 카페**\n- **K헤밍웨이카페 분당점**: 미금역 근처에 위치한 K헤밍웨이카페는 말 그대로 '대형 베이커리 다이닝 카페'예요. 넓은 주차장을 보유하고 있고, 7월부터 미디어아트 zone을 운영 중이라고 해요.\n- **올리떼**: 대한민국 제과제빵 명장 10호 송영광 명장의 빵을 맛볼 수 있고, 외관이 이국적이라 데이트 장소로 인기가 있어요.\n\n**감성 카페·정원**\n- **종화**: 이매동에 있는 아담한 카페예요. 야외정원과 우드와 따뜻한 조명의 실내 공간이 특징이고, 영업시간 11:00 - 22:00(21:00 라스트오더), 매주 화요일 정기휴무예요. 다이닝코드 평점은 4.8점으로 나와 있어요(종화 (아메리카노, ★4.8)).\n- **나무사이로**: 분당 속 작은숲이라고 부를 만한 조용한 커피 전문점이에요. 스페셜티 커피를 찾는다면 무료 시음까지 가능한 나무사이로 석운점도 언급되고 있어요.\n- **새소리물소리**: 오야동의 한옥 찻집이에요. 1920년대 지어진 한옥을 리모델링해 본채와 별채로 운영되고 있고, 마당에 연못과 오래된 느티나무가 있어요.\n\n**이색 콘셉트**\n- **오브차 (판교)**: 일본 다도 분위기 가득한 '오브차'로 소개되고 있어요.\n- **커피해피**: 분당 골목길 사이에 있으며, 유럽 골목 같은 분위기로 알려져 있어요.\n\n**정자동 카페골목**\n- **아뜰리에**: 아늑한 분위기와 함께 다양한 수제 케이크를 즐길 수 있고, 대표 메뉴 티라미수가 유명해요.\n\n원하시는 스타일(데이트, 작업·공부, 디저트, 주차 편의 등)이나 동네를 알려주시면 더 좁혀서 추천해 드릴게요.",
       "entities": [
         {
           "id": "b1da37fd-32a8-46fc-b337-82d5c3ad8c82",
@@ -98,6 +98,13 @@
           "role": "answer"
         },
         {
+          "id": "f726d9a3-a7ae-4bbc-870d-d161db1fbcde",
+          "slug": "종화-gg-bundang",
+          "name": "종화",
+          "rank": 3,
+          "role": "answer"
+        },
+        {
           "id": "b8bfb25e-b4ac-48b7-88e8-2115ab79971b",
           "slug": "나무사이로-석운-gg-bundang",
           "name": "나무사이로 석운",
@@ -105,31 +112,31 @@
           "role": "answer"
         },
         {
-          "id": "79ba85ad-6649-47eb-b32a-03532c1e9f5b",
-          "slug": "브라우너리-커피-로스터스-gg-bundang",
-          "name": "브라우너리 커피 로스터스",
-          "rank": 5,
-          "role": "answer"
-        },
-        {
-          "id": "4b02e7d3-fd51-4d61-a7a4-561f56ca415b",
-          "slug": "백현동카페문화거리-gg-bundang",
-          "name": "백현동카페문화거리",
+          "id": "5363d17c-be61-495c-89de-a905e78cf340",
+          "slug": "새소리물소리-gg-bundang",
+          "name": "새소리물소리",
           "rank": 6,
           "role": "answer"
         },
         {
-          "id": "89df4486-597a-4a77-a48d-461ee9d69412",
-          "slug": "정자동-카페거리-gg-bundang",
-          "name": "정자동 카페거리",
+          "id": "9b3b1318-1882-4194-bd64-1db451c30da4",
+          "slug": "오브차-gg-bundang",
+          "name": "오브차",
           "rank": 7,
           "role": "answer"
         },
         {
-          "id": "f726d9a3-a7ae-4bbc-870d-d161db1fbcde",
-          "slug": "종화-gg-bundang",
-          "name": "종화",
+          "id": "7bd852b3-e0d4-4a05-a215-fe7079c5a968",
+          "slug": "커피해피-gg-bundang",
+          "name": "커피해피",
           "rank": 8,
+          "role": "answer"
+        },
+        {
+          "id": "76c0ea50-e316-481e-b2f7-2294f8452328",
+          "slug": "아뜰리에-gg-bundang",
+          "name": "아뜰리에",
+          "rank": 9,
           "role": "answer"
         }
       ],
@@ -141,27 +148,33 @@
           "type": "other"
         },
         {
-          "url": "https://v.daum.net/v/yYeenRLKXY?f=m",
-          "domain": "v.daum.net",
-          "title": "\"유럽 느낌의 하얀 고성에서 성남 데이트\" 느낌 ...",
-          "type": "portal"
-        },
-        {
-          "url": "https://kr.trip.com/moments/detail/seongnam-121856-137669611/",
+          "url": "https://kr.trip.com/moments/theme/destination-seongnam-121856-restaurant-993134/",
           "domain": "kr.trip.com",
-          "title": "🧁분당 카페 코지한 분위기 브라우너리 커피 ...",
+          "title": "2026년 성남 추천 식당 (2월 업데이트)| Trip Moments",
           "type": "directory"
         },
         {
-          "url": "https://movingnote.com/bundang-spring-travel/",
-          "domain": "movingnote.com",
-          "title": "2026 분당 갈만한곳, 봄맞이 여행 코스 BEST 5 추천 ...",
-          "type": "other"
+          "url": "https://kr.trip.com/moments/detail/seongnam-121856-129017940/",
+          "domain": "kr.trip.com",
+          "title": "✨️🎀분당 카페 추천 '종화'",
+          "type": "directory"
         },
         {
           "url": "https://www.diningcode.com/list.dc?query=%EB%B6%84%EB%8B%B9+%EB%B6%84%EC%9C%84%EA%B8%B0%EC%A2%8B%EC%9D%80%EC%B9%B4%ED%8E%98",
           "domain": "diningcode.com",
           "title": "분당 분위기좋은 카페 맛집 Top100 - 다이닝코드",
+          "type": "directory"
+        },
+        {
+          "url": "https://kr.trip.com/moments/theme/destination-bundang-gu-2141941-restaurant-993134/",
+          "domain": "kr.trip.com",
+          "title": "2026년 분당구 식당 추천| Trip Moments",
+          "type": "directory"
+        },
+        {
+          "url": "https://www.agoda.com/ko-kr/hotels-near-bundang-jeongjadong-cafe-street/attractions/seongnam-si-kr.html",
+          "domain": "agoda.com",
+          "title": "2026 성남 경기 분당 정자동 카페골목 근처 추천 ...",
           "type": "directory"
         }
       ],
@@ -169,49 +182,61 @@
     },
     {
       "model_id": "google/gemini-3.5-flash-lite",
-      "measured_at": "2026-12-19T19:25:59.206+00:00",
-      "week_start": "2026-12-20",
+      "measured_at": "2026-12-26T19:23:42.816+00:00",
+      "week_start": "2026-12-27",
       "route": "openrouter",
       "search_location": null,
-      "response_text": "분당은 도심 속에서 자연을 느낄 수 있는 대형 카페부터 감성적인 인테리어가 돋보이는 곳까지 매력적인 카페가 많습니다. 목적과 취향에 따라 가볼 만한 분당의 대표 카페들을 추천해 드릴게요!\n\n---\n\n### 1. 탁 트인 자연과 힐링을 즐길 수 있는 대형 카페\n* **모스 (MOS)**\n  * **위치:** 율동공원 인근\n  * **특징:** 붉은 벽돌의 빈티지한 외관과 아름다운 정원이 어우러진 카페입니다. 직접 로스팅한 커피와 브런치를 즐기며 통창 너머로 계절의 변화를 만끽하기 좋아 데이트나 가족 나들이 코스로 인기가 높습니다.\n* **K헤밍웨이 베이커리카페 (분당점)**\n  * **위치:** 미금역 인근\n  * **특징:** 약 4,000평 규모의 초대형 베이커리·다이닝 카페입니다. 유기농 베이커리부터 전문 셰프의 브런치 메뉴까지 다양하게 즐길 수 있으며, 넓은 공간과 멋진 마운틴·시티 뷰를 자랑합니다.\n\n### 2. 고즈넉한 분위기의 감성 카페\n* **한옥베이커리카페**\n  * **위치:** 율동공원 근처\n  * **특징:** 겉모습은 멋스러운 기와지붕의 전통 한옥이지만, 내부로 들어가면 모던하고 세련된 반전 매력을 느낄 수 있는 곳입니다. 맛있는 베이커리와 함께 고풍스러운 감성을 즐기기 좋습니다.\n* **브림커피**\n  * **위치:** 분당구 동원동 (금곡동 인근)\n  * **특징:** 따뜻한 우드 감성과 빈티지한 분위기가 가득한 카페입니다. 조용히 커피를 마시며 감성적인 사진을 남기기 좋고, 커피 맛과 디저트 퀄리티로 평이 좋은 곳입니다.\n\n### 3. 트렌디하고 세련된 신상·디저트 카페\n* **레이드 (Raid)**\n  * **위치:** 분당구 쇳골로 (판교 인근)\n  * **특징:** 숲속에 둘러싸여 고요함을 즐길 수 있는 로스터리 카페입니다. 층마다 이어진 테라스와 통창 뷰, 편안한 빈백 좌석이 마련되어 있어 자연 속에서 여유로운 시간을 보내기 좋습니다.\n* **종화**\n  * **위치:** 이매동\n  * **특징:** 깔끔하고 감성적인 인테리어 속에서 수준 높은 핸드드립 커피와 바닐라 라떼 등을 맛볼 수 있는 커피 맛집입니다. 차분하게 대화를 나누거나 시간을 보내기 좋습니다.\n\n---\n\n* **데이트나 산책을 원하신다면:** 율동공원 인근의 **모스**나 **한옥베이커리카페**\n* **규모감 있는 공간에서 다양한 베이커리를 즐기고 싶다면:** **K헤밍웨이**\n* **조용히 자연을 보며 힐링하고 싶다면:** **레이드**나 **브림커피**를 추천해 드립니다!",
+      "response_text": "분당은 자연을 느낄 수 있는 대형 카페부터 감성적인 공간, 맛있는 베이커리를 즐길 수 있는 곳까지 매력적인 카페들이 많습니다. 목적과 취향에 따라 선택하기 좋은 분당의 대표 카페들을 추천해 드립니다.\n\n---\n\n### 1. 탁 트인 뷰와 대형 베이커리·브런치 카페\n* **K헤밍웨이 카페 (분당점)**\n  * **특징:** 미금역 근처에 위치한 압도적인 규모의 대형 베이커리 & 다이닝 카페입니다. 탁 트인 마운틴·시티뷰와 함께 유기농 베이커리, 파스타, 스테이크 등 다양한 브런치 메뉴를 즐길 수 있어 가족 나들이나 데이트 코스로 인기가 높습니다.\n* **모아니 (Moani)**\n  * **특징:** 쇳골로(동천/분당 경계 인근)에 위치한 세련된 건축 미학이 돋보이는 대형 카페입니다. 카페 뒤편의 푸른 산과 잘 가꿔진 정원, 테라스 자리가 조화를 이뤄 여유롭게 자연을 만끽하며 힐링하기 좋습니다.\n\n### 2. 이국적이고 동화 같은 감성 카페\n* **올리떼**\n  * **특징:** 야탑동 골목에 마치 유럽 동화 속 하얀 성을 연상시키는 독특하고 아름다운 외관을 가진 대형 베이커리 카페입니다. 층마다 테마가 다른 공간(식물이 가득한 가든 테마 등)과 맛있는 빵들로 사진 찍기에도 좋은 곳입니다.\n* **한옥베이커리카페**\n  * **특징:** 율동공원 근처에 위치해 있어 고즈넉한 한옥의 멋과 모던한 인테리어가 공존하는 카페입니다. 매일 시간대별로 갓 구워내는 다양한 종류의 빵과 함께 전통적인 분위기 속에서 편안한 시간을 보낼 수 있습니다.\n\n### 3. 차분하게 머물기 좋은 감성·작업 공간\n* **종화**\n  * **특징:** 이매동 주택가에 아늑하게 자리 잡은 단독주택 개조 감성 카페입니다. 따뜻하고 포근한 인테리어와 통창 너머로 보이는 나무 한 그루가 매력적이며, 직접 로스팅한 스페셜티 핸드드립 커피와 수제 케이크를 맛볼 수 있습니다.\n* **스테드패스트**\n  * **특징:** 고급스러운 우드 톤과 차분한 분위기 속에서 커피와 사색, 가벼운 작업을 함께 즐기기 좋은 공간입니다. 감각적인 인테리어 덕분에 편안하게 머물며 힐링하기 좋습니다.\n\n---\n\n* **데이트나 드라이브 코스**를 찾으신다면 넓은 정원과 베이커리가 있는 **K헤밍웨이**나 **모아니**를,\n* **조용하고 아늑한 분위기**를 원하신다면 **종화** 같은 주택가 감성 카페를 추천해 드립니다!",
       "entities": [
-        {
-          "id": "2d644c14-2df9-4e91-a7c0-ec6d076c758d",
-          "slug": "모스-mos-gg-bundang",
-          "name": "모스 (MOS)",
-          "rank": 1,
-          "role": "answer"
-        },
         {
           "id": "b1da37fd-32a8-46fc-b337-82d5c3ad8c82",
           "slug": "k헤밍웨이카페-분당점-gg-bundang",
           "name": "K헤밍웨이카페 분당점",
+          "rank": 1,
+          "role": "answer"
+        },
+        {
+          "id": "fc90940f-af71-4b38-bd14-a738a108d67f",
+          "slug": "모아니-gg-bundang",
+          "name": "모아니",
           "rank": 2,
           "role": "answer"
         },
         {
-          "id": "b58328ce-f6ab-48ea-a8d8-97d019380cf1",
-          "slug": "브림커피-gg-bundang",
-          "name": "브림커피",
-          "rank": 4,
-          "role": "answer"
-        },
-        {
-          "id": "6d2eacc7-e4f8-4e19-9566-f034b248ddba",
-          "slug": "레이드-raid-gg-bundang",
-          "name": "레이드 (Raid)",
-          "rank": 5,
+          "id": "0a810016-c174-41ea-bdbb-8ceade57ac72",
+          "slug": "올리떼-gg-bundang",
+          "name": "올리떼",
+          "rank": 3,
           "role": "answer"
         },
         {
           "id": "f726d9a3-a7ae-4bbc-870d-d161db1fbcde",
           "slug": "종화-gg-bundang",
           "name": "종화",
+          "rank": 5,
+          "role": "answer"
+        },
+        {
+          "id": "6cfffe17-ce85-451f-a6e3-60fddf831c34",
+          "slug": "스테드패스트-커피앤웍스-gg-bundang",
+          "name": "스테드패스트 커피앤웍스",
           "rank": 6,
           "role": "answer"
         }
       ],
       "citations": [
+        {
+          "url": "https://www.informaticsview.com/news/2277/",
+          "domain": "informaticsview.com",
+          "title": "informaticsview.com",
+          "type": "other"
+        },
+        {
+          "url": "https://www.youtube.com/watch?v=EXpW459azEI",
+          "domain": "youtube.com",
+          "title": "youtube.com",
+          "type": "social"
+        },
         {
           "url": "https://www.youtube.com/watch?v=yaqctiLll1U",
           "domain": "youtube.com",
@@ -225,19 +250,13 @@
           "type": "directory"
         },
         {
-          "url": "https://www.informaticsview.com/news/articleView.html?idxno=2277",
-          "domain": "informaticsview.com",
-          "title": "informaticsview.com",
-          "type": "other"
+          "url": "https://kr.trip.com/moments/detail/bundang-gu-2141941-126117721/",
+          "domain": "kr.trip.com",
+          "title": "trip.com",
+          "type": "directory"
         },
         {
-          "url": "https://www.youtube.com/watch?v=zdUI00nSTX8",
-          "domain": "youtube.com",
-          "title": "youtube.com",
-          "type": "social"
-        },
-        {
-          "url": "https://www.youtube.com/watch?v=UQ58Sbkz99w",
+          "url": "https://www.youtube.com/watch?v=G3isJYLLrxk",
           "domain": "youtube.com",
           "title": "youtube.com",
           "type": "social"
@@ -253,64 +272,77 @@
     },
     {
       "model_id": "openai/gpt-6-luna",
-      "measured_at": "2026-12-19T19:26:01.037+00:00",
-      "week_start": "2026-12-20",
+      "measured_at": "2026-12-26T19:23:42.62+00:00",
+      "week_start": "2026-12-27",
       "route": "direct",
       "search_location": null,
-      "response_text": "분당에서 분위기별로 골라봤어요 ☕️\n\n- **숲뷰·드라이브** — **레이드(LAYD)**: 판교 근처 숲속 느낌의 대형 카페예요. 테라스와 통창 뷰가 매력적이라 여유롭게 쉬고 싶을 때 추천해요. ([diningcode.com](https://www.diningcode.com/profile.php?rid=lWr0WZIC1Ywh&utm_source=openai))\n- **율동공원 산책 후 빵** — **땡스얼랏**: 베이커리 종류가 다양하고 통창으로 초록 풍경을 볼 수 있어요. 주차 가능한 곳을 찾을 때도 괜찮아요. ([diningcode.com](https://www.diningcode.com/profile.php?rid=mtZQdN8ttv26&utm_source=openai))\n- **커피 맛 우선** — **프리레인 커피 로스터스**: 직접 로스팅하는 카페예요. 정자역에서 조금 걸을 수 있지만, 커피와 디저트에 집중하고 싶다면 후보로 추천해요. ([diningcode.com](https://www.diningcode.com/profile.php?rid=s1dfeorf8yLe&utm_source=openai))\n- **디저트·데이트** — **올덴브라운**: 백현동 카페거리 쪽이에요. 바나나푸딩이나 휘낭시에 같은 디저트가 눈에 띄어요. ([diningcode.com](https://www.diningcode.com/profile.php?rid=LNLbO9EMw3MB&utm_source=openai))\n\n**한 곳만 고르면:** 산책 겸이면 땡스얼랏, 분위기 있는 드라이브면 레이드, 역 근처에서 디저트까지 즐기려면 올덴브라운이 좋아 보여요. 영업시간이나 주차 조건은 방문 전에 지도에서 한 번 확인해 주세요.",
+      "response_text": "분당에서 분위기별로 고르면 여기 추천해요 ☕\n\n- **커피 맛 위주:** 정자동 **100% 오리지날** — 카페거리에서 살짝 벗어난 로스터리 카페라 커피에 집중하기 좋아요. ([diningcode.com](https://www.diningcode.com/profile.php?rid=P7JIc0vn3UmF&utm_source=openai))\n- **빵까지 제대로:** 서판교 **수하담** — 공간이 넓고 베이커리 종류도 다양해서 느긋하게 쉬기 좋아요. ([diningcode.com](https://www.diningcode.com/profile.php?rid=uwajRacektqJ&utm_source=openai))\n- **판교역 근처에서 가볍게:** **타르틴베이커리 판교점** — 사워도우와 페이스트리 같은 빵을 커피와 함께 즐기기 좋아요. ([diningcode.com](https://www.diningcode.com/profile.php?rid=Aq5gyicqTCQA&utm_source=openai))\n- **데이트·디저트:** 판교역 **까치화방** — 꽃과 식물이 있는 분위기에서 케이크나 음료 즐기기 괜찮아요. ([diningcode.com](https://www.diningcode.com/profile.php?rid=Pl6dQwRUYEcc&utm_source=openai))\n- **브런치와 테라스:** 정자동 **라쎄르** — 브런치 메뉴와 야외 테라스가 있어 산책 후 들르기 좋아요. ([diningcode.com](https://www.diningcode.com/profile.php?rid=tvisdgC0JG4M&utm_source=openai))\n\n**한 곳만 고른다면:** 커피가 목적이면 100% 오리지날, 빵과 널찍한 공간까지 원하면 수하담 추천해요. 영업시간은 바뀔 수 있으니 가기 전에 확인해 주세요.",
       "entities": [
         {
-          "id": "d7b2de66-209c-46ae-8953-f325eb579d3d",
-          "slug": "레이드-layd-gg-bundang",
-          "name": "레이드(LAYD)",
+          "id": "fe4251ff-1b44-4fc4-b8de-63965b448b7c",
+          "slug": "100-오리지날-gg-bundang",
+          "name": "100% 오리지날",
           "rank": 1,
           "role": "answer"
         },
         {
-          "id": "3ece624a-aeb3-4ec8-a8f4-283490f77438",
-          "slug": "땡스얼랏-gg-bundang",
-          "name": "땡스얼랏",
+          "id": "67da0132-e233-4397-bac7-19853640a44f",
+          "slug": "수하담-gg-bundang",
+          "name": "수하담",
           "rank": 2,
           "role": "answer"
         },
         {
-          "id": "8fc884a3-8896-49e7-a0ce-886c2b4d7ae7",
-          "slug": "프리레인-커피-로스터스-gg-bundang",
-          "name": "프리레인 커피 로스터스",
+          "id": "10ef2db5-7ef7-47d5-8881-cced64f30e95",
+          "slug": "타르틴베이커리-판교점-gg-bundang",
+          "name": "타르틴베이커리 판교점",
           "rank": 3,
           "role": "answer"
         },
         {
-          "id": "70b64fa7-af7d-48be-aced-0eb0f63caf42",
-          "slug": "올덴브라운-gg-bundang",
-          "name": "올덴브라운",
+          "id": "30235849-1875-4013-bd1f-09336f405f4c",
+          "slug": "까치화방-판교점-gg-bundang",
+          "name": "까치화방 판교점",
           "rank": 4,
+          "role": "answer"
+        },
+        {
+          "id": "0bd00e56-262a-49c2-984b-600deaebcec5",
+          "slug": "라쎄르-gg-bundang",
+          "name": "라쎄르",
+          "rank": 5,
           "role": "answer"
         }
       ],
       "citations": [
         {
-          "url": "https://www.diningcode.com/profile.php?rid=lWr0WZIC1Ywh",
+          "url": "https://www.diningcode.com/profile.php?rid=P7JIc0vn3UmF",
           "domain": "diningcode.com",
-          "title": "레이드 - 분당 카페, 커피 맛집 - 다이닝코드",
+          "title": "100퍼센트 오리지날 - 정자 커피, 카페 맛집 - 다이닝코드",
           "type": "directory"
         },
         {
-          "url": "https://www.diningcode.com/profile.php?rid=mtZQdN8ttv26",
+          "url": "https://www.diningcode.com/profile.php?rid=uwajRacektqJ",
           "domain": "diningcode.com",
-          "title": "땡스얼랏 - 율동공원 베이커리, 카페 맛집 - 다이닝코드",
+          "title": "수하담 - 판교 베이커리, 카페 맛집 - 다이닝코드",
           "type": "directory"
         },
         {
-          "url": "https://www.diningcode.com/profile.php?rid=s1dfeorf8yLe",
+          "url": "https://www.diningcode.com/profile.php?rid=Aq5gyicqTCQA",
           "domain": "diningcode.com",
-          "title": "프리레인 커피 로스터스 - 정자 커피, 로스터리카페 맛집 - 다이닝코드",
+          "title": "타르틴베이커리 판교점 - 판교 베이커리, 사워도우 맛집 - 다이닝코드",
           "type": "directory"
         },
         {
-          "url": "https://www.diningcode.com/profile.php?rid=LNLbO9EMw3MB",
+          "url": "https://www.diningcode.com/profile.php?rid=Pl6dQwRUYEcc",
           "domain": "diningcode.com",
-          "title": "올덴브라운 - 판교 카페, 바나나푸딩 맛집 - 다이닝코드",
+          "title": "까치화방 판교점 - 판교 커피, 카페 맛집 - 다이닝코드",
+          "type": "directory"
+        },
+        {
+          "url": "https://www.diningcode.com/profile.php?rid=tvisdgC0JG4M",
+          "domain": "diningcode.com",
+          "title": "라쎄르 - 분당정자 브런치, 카페 맛집 - 다이닝코드",
           "type": "directory"
         }
       ],
@@ -318,111 +350,53 @@
     },
     {
       "model_id": "serpapi/google-ai-overview",
-      "measured_at": "2026-12-19T19:26:08.383+00:00",
-      "week_start": "2026-12-20",
+      "measured_at": "2026-12-26T19:23:49.677+00:00",
+      "week_start": "2026-12-27",
       "route": "direct",
       "search_location": null,
-      "response_text": "분당에서 분위기나 커피, 디저트 목적에 맞춰 골라 가기 좋은 카페들을 유형별로 정리했어요. 더 자세한 큐레이션은 [강조 표시 시작] 분당 판교 근교 카페 추천 나들이 리스트\n\n## 자연·대형 카페 (나들이·드라이브)\n\n- 나무사이로: 숲속에 들어온 듯한 우드톤 공간과 원두·드립 커피 라인업이 강점이에요.\n\n- 한옥베이커리카페: 기와 외관과 모던한 내부가 어우러지고, 시간대별로 빵이 나오는 편이에요.\n\n- K헤밍웨이카페 분당점: 대형 규모에 베이커리와 브런치·다이닝 메뉴를 함께 갖춰 여유롭게 머물기 좋아요.\n\n- 스톤클라우드: 초대형 베이커리 카페로 실내외 동선이 넓어 가족·동반 나들이 후보로 꼽혀요.\n\n## 커피·감성 카페 (데이트·취향 탐색)\n\n- 종화: 단독주택을 개조한 차분한 분위기와 테라스 구성으로 꼽히는 곳이에요.\n\n- 카페 운중동: 깔끔한 테라스와 감성적인 무드로 언급되지만, 주말·휴일엔 주차와 좌석 회전이 빡빡할 수 있어요.\n\n- 디켄트 백현: 판교·백현동 라인에서 커피 중심으로 찾기 좋은 선택지예요.\n\n- 정자 쪽에서 에스프레소·커피 코스로 묶기 무난해요.\n\n## 역세권·디저트·작업\n\n- 카페 굿 웨더: 넓은 좌석과 디저트 구성 덕분에 모임이나 작업 겸 들르기 좋아요.\n\n- 올데이스위츠: 파블로바·푸딩 등 디저트 위주로 가볍게 들르기 편한 위치예요.\n\n- 커피랑도서관분당서현점: 카페 분위기보다 오래 앉아 공부·작업하는 목적이 강할 때 적합해요(종일권 13,000원 등 이용권 형태).\n\n구분 | 대표 카페 | 위치/권역 | 특징 요약\n\n대형·자연 | 나무사이로 | 석운동 | 숲 감성, 드립·원두 선택\n\n한옥·베이커리 | 한옥베이커리카페 | 율동공원 인근 | 한옥 외관, 시간대별 빵\n\n커피·테라스 | 종화 | 이매동 | 주택 개조, 차분한 데이트\n\n역세권·디저트 | 카페 굿 웨더 | 서현역 | 넓은 공간, 디저트·모임\n\n방문 후기에서는 공간 규모나 뷰가 만족스럽다는 반응과 함께, 인기 시간대 혼잡도나 좌석 편의성은 갈린다는 의견이 함께 보입니다.\n\n“분당 속 작은숲이라고 부를 만한 조용한 커피 전문점인 나무사이로는 자연과 어우러진 외관이 돋보이는 분당카페에요.”\n\n“서현역 주변에 있는 엄청 넓은 카페입니다. 카페에서 작업하기도 좋고 떠들기도 좋아요!”\n\n“감성카페라 그런지 전체적으로 의자가 좀 불편한것 같기도하고 ?”\n\n원하는 동선이나 역세권(서현·정자·판교·율동 등), 주차 여부, 동행 인원을 알려주시면 그 조건에 맞춰 2~3곳으로 압축해 드릴게요.",
+      "response_text": "분당에서는 카페운중동, 나무사이로 석운, 종화, 크래킹커피 판교 백현동점, 케이헤밍웨이 베이커리카페&다이닝 처럼 분위기·커피·브런치 결이 확실한 곳들을 고르시면 만족도가 높습니다.\n\n## 한눈에 보는 비교\n\n카페명 | 동네 | 대표 특징 | 평점 | 영업시간(일요일 기준)\n\n카페운중동 | 운중동 | 노출 콘크리트 건축, 시그니처 커피 | 4.2 | 10:30~21:00\n\n나무사이로 석운 | 석운동 | 숲속 느낌, 드립·원두 특화 | 4.5 | 10:00~18:00\n\n종화 | 이매동 | 단독주택 개조 감성, 조용한 무드 | 4.6 | 11:00~22:00\n\n크래킹커피 판교 백현동점 | 백현동 | 프렌치 토스트·브런치, 테라스 | 4.1 | 09:00~18:00\n\n케이헤밍웨이 베이커리카페&다이닝 | 금곡동 | 초대형 베이커리·다이닝, 넉넉한 주차 | 3.9 | 07:00~22:00\n\n## 분위기·목적별 추천\n\n## 감성 건축 & 시그니처 커피\n\n- 카페운중동: 노출 콘크리트 외관과 통창 뷰가 인상적이고, 제주 말차·에스프레소·크림이 어우러진 포레스트 같은 시그니처 메뉴를 즐기기 좋습니다. 무료 주차가 가능해 차로 이동하기 편합니다.\n\n- 종화: 단독주택을 개조한 차분한 분위기로 데이트나 조용한 대화에 어울립니다. 주차 공간이 넉넉한 편은 아니어서 피크 타임엔 확인이 필요합니다.\n\n## 커피·원두 집중\n\n- 나무사이로 석운: 원두와 브루잉 라인업을 꼼꼼히 고르고 싶을 때 적합합니다. 텀블러/개인 컵 지참 시 할인 혜택이 안내되어 있습니다.\n\n## 브런치 & 대형 공간\n\n- 크래킹커피 판교 백현동점: 크림 크래킹 토스트 등 브런치·토스트 메뉴와 커피를 함께 즐기기 좋고, 아메리카노는 5,000원대부터 형성된 편입니다.\n\n- 케이헤밍웨이 베이커리카페&다이닝: 베이커리와 화덕피자·파스타 등 식사류까지 한 번에 해결할 수 있는 대형 공간입니다. 아메리카노 6,700원·카페라떼 7,200원 수준이며, 200대 규모 주차와 2층 노키즈존 등 이용 조건이 명확합니다.\n\n방문 후기에서는 공간의 개성과 주차·좌석 편의를 높게 평가하는 한편, 피크 시간대 소음이나 메뉴 취향 차이를 함께 언급하는 편입니다.\n\n“단독주택 개조한 카페 같아요. 카페 내부와 외부가 관리가 잘...”\n\n“서현역 주변에 있는 엄청 넓은 카페입니다. 카페에서 작업하기도 좋고 떠들기도 좋아요!”\n\n“분당 속 작은숲이라고 부를 만한 조용한 커피 전문점인 나무사이로는 자연과 어우러진 외관이 돋보이는 분당카페에요.”\n\n참고로 판교·서현·정자 일대 세부 리스트는 분당 판교 근교 분위기좋은 카페 추천 리스트와 분당/판교 데이트 카페 리스트에서도 추가로 살펴볼 수 있습니다.\n\n원하시는 조건을 알려주시면 동선과 예산에 맞는 1~2곳으로 좁혀드릴게요.\n\n- 선호 동네나 역세권 (운중·판교, 서현·이매, 정자·미금 등)\n\n- 방문 목적 (작업·노트북, 데이트, 가족 모임, 브런치)\n\n- 이동 수단 및 동반 여부 (주차 필수, 반려동물 동반 등)",
       "entities": [
         {
-          "id": "b8bfb25e-b4ac-48b7-88e8-2115ab79971b",
-          "slug": "나무사이로-석운-gg-bundang",
-          "name": "나무사이로 석운",
+          "id": "c58c9743-2acc-46c2-9622-0d108e929bef",
+          "slug": "카페-운중동-gg-bundang",
+          "name": "카페 운중동",
           "rank": 1,
           "role": "answer"
         },
         {
-          "id": "b1da37fd-32a8-46fc-b337-82d5c3ad8c82",
-          "slug": "k헤밍웨이카페-분당점-gg-bundang",
-          "name": "K헤밍웨이카페 분당점",
-          "rank": 3,
-          "role": "answer"
-        },
-        {
-          "id": "8d6e758e-8e40-455b-8606-d63cc5acb2c6",
-          "slug": "스톤클라우드-gg-bundang",
-          "name": "스톤클라우드",
-          "rank": 4,
+          "id": "b8bfb25e-b4ac-48b7-88e8-2115ab79971b",
+          "slug": "나무사이로-석운-gg-bundang",
+          "name": "나무사이로 석운",
+          "rank": 2,
           "role": "answer"
         },
         {
           "id": "f726d9a3-a7ae-4bbc-870d-d161db1fbcde",
           "slug": "종화-gg-bundang",
           "name": "종화",
+          "rank": 3,
+          "role": "answer"
+        },
+        {
+          "id": "3d2de520-10fc-43b0-be38-fc8e6370073e",
+          "slug": "크래킹커피-판교-백현동점-gg-bundang",
+          "name": "크래킹커피 판교 백현동점",
+          "rank": 4,
+          "role": "answer"
+        },
+        {
+          "id": "b1da37fd-32a8-46fc-b337-82d5c3ad8c82",
+          "slug": "k헤밍웨이카페-분당점-gg-bundang",
+          "name": "K헤밍웨이카페 분당점",
           "rank": 5,
-          "role": "answer"
-        },
-        {
-          "id": "c58c9743-2acc-46c2-9622-0d108e929bef",
-          "slug": "카페-운중동-gg-bundang",
-          "name": "카페 운중동",
-          "rank": 6,
-          "role": "answer"
-        },
-        {
-          "id": "2dad38ac-45fc-4c81-a9c2-5db02fa21857",
-          "slug": "디켄트-백현-gg-bundang",
-          "name": "디켄트 백현",
-          "rank": 7,
-          "role": "answer"
-        },
-        {
-          "id": "21862abe-c055-4054-8e13-1bc05093b439",
-          "slug": "카페굿웨더-서현본점-gg-bundang",
-          "name": "카페굿웨더 서현본점",
-          "rank": 8,
-          "role": "answer"
-        },
-        {
-          "id": "28c73b70-6818-4060-8279-bb1db657ecd7",
-          "slug": "올데이스위츠-gg-bundang",
-          "name": "올데이스위츠",
-          "rank": 9,
-          "role": "answer"
-        },
-        {
-          "id": "1d750c2e-9a67-4408-82f7-3fdf04fe556a",
-          "slug": "커피랑도서관-분당서현점-gg-bundang",
-          "name": "커피랑도서관 분당서현점",
-          "rank": 10,
           "role": "answer"
         }
       ],
       "citations": [
         {
-          "url": "https://m.blog.naver.com/jooeungen/223978873862",
-          "domain": "m.blog.naver.com",
-          "title": "분당 판교 근교 분위기좋은 카페 추천 나들이 리스트 (9곳)",
-          "type": "portal"
-        },
-        {
-          "url": "https://blog.naver.com/heyheyrin_/224254298240",
-          "domain": "blog.naver.com",
-          "title": "[분당/판교] 데이트하기 좋은 카페 추천 리스트! -모든 곳을 제가 방문했다면 믿으시겠어요?",
-          "type": "portal"
-        },
-        {
           "url": "https://www.threads.com/@coffeelog_korea/post/DJbTQ4sx7pl/%EB%B6%84%EB%8B%B9%EC%97%90%EC%84%9C-%EC%8B%A4%ED%8C%A8-%EC%97%86%EB%8A%94-%EC%95%8A%EB%8A%94-%EC%BB%A4%ED%94%BC-%EB%A7%9B%EC%A7%91-10%EA%B3%B3%EC%A3%BC%EB%A7%90%EC%97%90-%EA%B0%80%EB%B3%8D%EA%B2%8C-%EB%82%98%EB%93%A4%EC%9D%B4-%EA%B2%B8-%EC%98%A4%EA%B8%B0-%EC%A2%8B%EC%95%84%EC%9A%94%E2%85%A0-%ED%95%84%EC%95%84%EC%9B%83-%EC%BB%A4%ED%94%BC-%EC%84%B1%EB%82%A8%EC%8B%9C-%EB%B6%84%EB%8B%B9%EA%B5%AC-%EC%95%BC%ED%83%91%EB%8F%99-303-7%E2%85%A1-%EB%94%94%EC%BC%84%ED%8A%B8-%EB%B0%B1%ED%98%84-%EC%84%B1%EB%82%A8",
           "domain": "threads.com",
           "title": "분당에서 실패 없는 않는 커피 맛집 10곳 +주말에 가볍게 나들이 겸 오기 좋아요+ Ⅰ. 필아웃 커피 – 성남시 분당구 야탑동 303-7 Ⅱ. 디켄트 백현 – 성남시 분당구 백현동 577-7 Ⅲ. 종화 – 성남시 분당구 이매동 269-1 Ⅳ. 프레셔스포켓 – 성남시 분당구 정자동 57-7 Ⅴ. 카페 운중동 – 성남시 분당구 운중동 35-4 Ⅵ. 도츠커피 – 성남시 분당구 야탑동 303-7 Ⅶ. 펄치커피 – 성남시 분당구 백현동 578-9 Ⅷ. 플런던커피 – 성남시 분당구 정자동 67-12 Ⅸ. 브라우너리 커피 – 성남시 분당구 정자",
-          "type": "social"
-        },
-        {
-          "url": "https://v.daum.net/v/yYeenRLKXY?f=m",
-          "domain": "v.daum.net",
-          "title": "\"유럽 느낌의 하얀 고성에서 성남 데이트\" 느낌 좋은 분당 카페 TOP 4",
-          "type": "portal"
-        },
-        {
-          "url": "https://www.instagram.com/p/DFc6nv3y4o4/",
-          "domain": "instagram.com",
-          "title": "멀리가지 말아요 1탄. #분당카페베스트10 도심속 이국적인, 자연 친화적인 분당 카페 모음. 1 ...",
-          "type": "social"
-        },
-        {
-          "url": "https://www.youtube.com/watch?t=534&v=yaqctiLll1U",
-          "domain": "youtube.com",
-          "title": "카페추천 서울근교 꼭 가봐야하는 분당카페 11곳 모쓰 운중동 베이직베이커리",
           "type": "social"
         },
         {
@@ -438,9 +412,27 @@
           "type": "directory"
         },
         {
-          "url": "https://bluelighton.tistory.com/entry/%EC%84%9C%EC%9A%B8-%EA%B7%BC%EA%B5%90-%EB%B6%84%EB%8B%B9-%EB%B6%84%EC%9C%84%EA%B8%B0-%EC%A2%8B%EC%9D%80-%EC%B9%B4%ED%8E%98-5%EA%B3%B3-%EC%B6%94%EC%B2%9C",
-          "domain": "bluelighton.tistory.com",
-          "title": "서울 근교 분당 분위기 좋은 카페 5곳 추천",
+          "url": "https://v.daum.net/v/yYeenRLKXY",
+          "domain": "v.daum.net",
+          "title": "\"유럽 느낌의 하얀 고성에서 성남 데이트\" 느낌 좋은 분당 카페 TOP 4",
+          "type": "portal"
+        },
+        {
+          "url": "https://www.instagram.com/p/DFc6nv3y4o4/",
+          "domain": "instagram.com",
+          "title": "멀리가지 말아요 1탄. #분당카페베스트10 도심속 이국적인, 자연 친화적인 분당 카페 모음. 1 ...",
+          "type": "social"
+        },
+        {
+          "url": "https://m.blog.naver.com/jooeungen/223978873862",
+          "domain": "m.blog.naver.com",
+          "title": "분당 판교 근교 분위기좋은 카페 추천 나들이 리스트 (9곳)🥨🥐🍩 : 네이버 블로그",
+          "type": "portal"
+        },
+        {
+          "url": "https://blog.naver.com/heyheyrin_/224254298240",
+          "domain": "blog.naver.com",
+          "title": "[분당/판교] 데이트하기 좋은 카페 추천 리스트! -모든 곳을 제가 방문했다면 믿으시겠어요?",
           "type": "portal"
         }
       ],
@@ -448,11 +440,11 @@
     },
     {
       "model_id": "serpapi/naver-ai-mode",
-      "measured_at": "2026-12-19T19:26:07.285+00:00",
-      "week_start": "2026-12-20",
+      "measured_at": "2026-12-26T19:23:48.165+00:00",
+      "week_start": "2026-12-27",
       "route": "direct",
       "search_location": null,
-      "response_text": "분당에서는 브런치와 파스타를 즐길 수 있는 **무궁화 파이브**, 팬케이크와 티라미수가 있는 **멀멀 판교**, 다양한 케이크를 선보이는 **카페굿웨더 서현본점**을 추천해요. 세 곳 모두 네이버 예약을 지원합니다. [1, 2, 3]\n\n### 무궁화 파이브\n- [무궁화 파이브](https://map.naver.com/p/entry/place/1196660951?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)\n\n라따뚜이·맥앤치즈·그라탕 **이자냐**처럼 한 끼 식사로 즐기기 좋은 메뉴가 있어요. 파스타도 있어 브런치에 식사를 곁들이고 싶을 때 잘 맞습니다. [1]\n\n### 멀멀 판교\n- [멀멀 판교](https://map.naver.com/p/entry/place/1046535988?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)\n\n**시즌 리코타 팬케이크**와 라즈베리 말차 라떼처럼 음료와 디저트를 함께 고르기 좋아요. 요거트 과일모찌와 음료 세트도 있어 가볍게 나눠 먹기 좋습니다. [2]\n\n### 젠젠 분당점\n- [젠젠 분당점](https://map.naver.com/p/entry/place/1763068169?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)\n\n**계절과일 수플레 팬케이크**와 허니크림 팬케이크가 있어요. 달콤한 디저트가 당길 때 고르기 좋은 곳입니다. [4]\n\n### 카페굿웨더 서현본점\n- [카페굿웨더 서현본점](https://map.naver.com/p/entry/place/1147029340?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)\n\n**티라미수**는 8,200원, 말차 갸또와 바스크 치즈케이크는 각각 8,800원입니다. 케이크를 나눠 먹으며 대화하기 좋아요. [3]\n\n### 아프레\n- [아프레](https://map.naver.com/p/entry/place/1889221282?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)\n\n**샥슈카**와 프렌치토스트가 있어 브런치 메뉴를 고르기 좋아요. 샌드위치도 있어 가볍게 먹고 싶을 때도 선택지가 있습니다. [5]\n\n### 서현170\n- [서현170](https://map.naver.com/p/entry/place/1805021832?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)\n\n**소금빵**은 3,000원, 잠봉뵈르는 8,000원입니다. 빵을 곁들여 커피를 마시고 싶을 때 들르기 좋아요. [6]\n\n### 크래킹커피 판교백현점\n- [크래킹커피 판교백현점](https://map.naver.com/p/entry/place/1095485680?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)\n\n**초코 베리 토스트**와 바질 페스토 토스트가 있어요. 토스트를 중심으로 브런치를 즐기고 싶을 때 잘 맞습니다. [7]\n\n### 어비스래빗\n- [어비스래빗](https://map.naver.com/p/entry/place/2097139973?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)\n\n**망고 플라워**와 딸기 플라워는 각각 8,900원입니다. 과일 모양 디저트를 고르는 재미가 있어요. [8]\n\n### 울림카페\n- [울림카페](https://map.naver.com/p/entry/place/1090380891?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)\n\n**아몬드 클라우드**는 6,000원이며, 아이스 음료로만 판매해요. 시나몬 카푸치노와 코코넛 라떼도 있어 커피 취향에 맞춰 고르기 좋습니다. [9]\n\n### 빈스빈스 율동공원점\n- [빈스빈스 율동공원점](https://map.naver.com/p/entry/place/12829695?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)\n\n**설향딸기 와플**은 20,000원, 애플시나몬 와플은 7,900원입니다. 와플을 나눠 먹고 싶다면 과일 토핑이 다양한 메뉴도 있어요. [10]\n\n\n\n누구와 함께 가시나요? (혼자, 친구, 연인, 가족) 동행에 따라 분위기가 맞는 곳으로 더 세밀하게 추천해 드릴 수 있어요.\n\n[1] [무궁화 파이브](https://m.place.naver.com/place/1196660951/home?entry=pai)\n[2] [멀멀 판교](https://m.place.naver.com/place/1046535988/home?entry=pai)\n[3] [카페굿웨더 서현본점](https://m.place.naver.com/place/1147029340/home?entry=pai)\n[4] [젠젠 분당점](https://m.place.naver.com/place/1763068169/home?entry=pai)\n[5] [아프레](https://m.place.naver.com/place/1889221282/home?entry=pai)\n[6] [서현170](https://m.place.naver.com/place/1805021832/home?entry=pai)\n[7] [크래킹커피 판교백현점](https://m.place.naver.com/place/1095485680/home?entry=pai)\n[8] [어비스래빗](https://m.place.naver.com/place/2097139973/home?entry=pai)\n[9] [울림카페](https://m.place.naver.com/place/1090380891/home?entry=pai)\n[10] [빈스빈스 율동공원점](https://m.place.naver.com/place/12829695/home?entry=pai)\n\nAI 답변으로 정확하지 않은 정보가 포함될 수 있어요.",
+      "response_text": "분당에서는 브런치와 파스타를 즐길 수 있는 **무궁화 파이브**, 팬케이크와 티라미수가 있는 **멀멀 판교**, 다양한 타르트를 선보이는 **픽베이크 분당정자점**을 추천해요. 무궁화 파이브와 멀멀 판교는 네이버 예약을 지원합니다. [1, 2, 3]\n\n### 무궁화 파이브\n- [무궁화 파이브](https://map.naver.com/p/entry/place/1196660951?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)\n\n라따뚜이·맥앤치즈·그라탕 **이자냐**처럼 파스타와는 다른 메뉴를 고를 수 있어요. 유아의자가 있고 반려동물 동반도 가능합니다. [1]\n\n### 멀멀 판교\n- [멀멀 판교](https://map.naver.com/p/entry/place/1046535988?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)\n\n**시즌 리코타 팬케이크**와 요거트 과일모찌 음료 세트가 있어요. 유아의자와 대기 공간이 마련돼 있습니다. [2]\n\n### 젠젠 분당점\n- [젠젠 분당점](https://map.naver.com/p/entry/place/1763068169?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)\n\n**계절과일 수플레 팬케이크**와 허니크림 팬케이크가 있어요. 달콤한 디저트에 커피를 곁들이고 싶을 때 고르기 좋습니다. [4]\n\n### 그램 판교\n- [그램 판교](https://map.naver.com/p/entry/place/1174510941?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)\n\n**블루치즈뇨끼**와 홍새우파스타처럼 식사 메뉴가 다양해요. 유아의자가 있고 반려동물 동반도 가능합니다. [5]\n\n### 픽베이크 분당정자점\n- [픽베이크 분당정자점](https://map.naver.com/p/entry/place/2043775677?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)\n\n**클래식 에그타르트**부터 생딸기 크림 타르트까지 고를 수 있어요. 포장과 배달도 가능합니다. [3]\n\n### 엑성프로방스카페\n- [엑성프로방스카페](https://map.naver.com/p/entry/place/1186121595?entry=pai&placePath=%2Fhome%3Fentry%3Dpai)\n\n**딸기 바스크 치즈케이크**와 수제 고구마 케이크가 있어요. 케이크를 포장할 수 있고, 단체 이용도 가능합니다. [6]\n\n\n\n누구와 함께 가시나요? (혼자, 친구, 연인, 가족) 동행에 따라 분위기가 맞는 곳으로 더 세밀하게 추천해 드릴 수 있어요.\n\n[1] [무궁화 파이브](https://m.place.naver.com/place/1196660951/home?entry=pai)\n[2] [멀멀 판교](https://m.place.naver.com/place/1046535988/home?entry=pai)\n[3] [픽베이크 분당정자점](https://m.place.naver.com/place/2043775677/home?entry=pai)\n[4] [젠젠 분당점](https://m.place.naver.com/place/1763068169/home?entry=pai)\n[5] [그램 판교](https://m.place.naver.com/place/1174510941/home?entry=pai)\n[6] [엑성프로방스카페](https://m.place.naver.com/place/1186121595/home?entry=pai)\n\nAI 답변으로 정확하지 않은 정보가 포함될 수 있어요.",
       "entities": [
         {
           "id": "31d6820a-de65-43c4-a5ca-956624430588",
@@ -469,9 +461,9 @@
           "role": "answer"
         },
         {
-          "id": "21862abe-c055-4054-8e13-1bc05093b439",
-          "slug": "카페굿웨더-서현본점-gg-bundang",
-          "name": "카페굿웨더 서현본점",
+          "id": "d4854496-417f-487c-a552-89540035b509",
+          "slug": "픽베이크-분당정자점-gg-bundang",
+          "name": "픽베이크 분당정자점",
           "rank": 3,
           "role": "answer"
         },
@@ -483,45 +475,24 @@
           "role": "answer"
         },
         {
-          "id": "e2d3f295-e586-4148-997e-8bc6ed7f8a4a",
-          "slug": "아프레-gg-bundang",
-          "name": "아프레",
+          "id": "13d4ea6e-8822-4857-a81a-33258afcde8e",
+          "slug": "그램-판교-gg-bundang",
+          "name": "그램 판교",
           "rank": 5,
           "role": "answer"
         },
         {
-          "id": "2070a0e0-4951-429b-b43b-e4942c2390a6",
-          "slug": "서현170-gg-bundang",
-          "name": "서현170",
+          "id": "3e758ec9-a4ec-410e-9d90-a3ac39e1a5a5",
+          "slug": "엑성프로방스카페-gg-bundang",
+          "name": "엑성프로방스카페",
           "rank": 6,
           "role": "answer"
         },
         {
-          "id": "8ed06d9b-f7e9-4fba-8cec-aa7ada3b2cb7",
-          "slug": "크래킹커피-판교백현점-gg-bundang",
-          "name": "크래킹커피 판교백현점",
+          "id": "e4c8cef3-44a5-44b1-bc4f-9d55d96431f9",
+          "slug": "네이버-예약-gg-bundang",
+          "name": "네이버 예약",
           "rank": 7,
-          "role": "answer"
-        },
-        {
-          "id": "6142f04e-285c-4796-9e1a-29ef56fd726a",
-          "slug": "어비스래빗-gg-bundang",
-          "name": "어비스래빗",
-          "rank": 8,
-          "role": "answer"
-        },
-        {
-          "id": "7f3c3434-4e7e-4fed-ac16-f299da035624",
-          "slug": "울림카페-gg-bundang",
-          "name": "울림카페",
-          "rank": 9,
-          "role": "answer"
-        },
-        {
-          "id": "20611646-4258-4315-8de1-bb3476aab4c4",
-          "slug": "빈스빈스-율동공원점-gg-bundang",
-          "name": "빈스빈스 율동공원점",
-          "rank": 10,
           "role": "answer"
         }
       ],
@@ -539,9 +510,9 @@
           "type": "directory"
         },
         {
-          "url": "https://map.naver.com/p/entry/place/1147029340?entry=pai&placePath=%2Fhome%3Fentry%3Dpai",
+          "url": "https://map.naver.com/p/entry/place/2043775677?entry=pai&placePath=%2Fhome%3Fentry%3Dpai",
           "domain": "map.naver.com",
-          "title": "카페굿웨더 서현본점",
+          "title": "픽베이크 분당정자점",
           "type": "directory"
         },
         {
@@ -551,39 +522,15 @@
           "type": "directory"
         },
         {
-          "url": "https://map.naver.com/p/entry/place/1889221282?entry=pai&placePath=%2Fhome%3Fentry%3Dpai",
+          "url": "https://map.naver.com/p/entry/place/1174510941?entry=pai&placePath=%2Fhome%3Fentry%3Dpai",
           "domain": "map.naver.com",
-          "title": "아프레",
+          "title": "그램 판교",
           "type": "directory"
         },
         {
-          "url": "https://map.naver.com/p/entry/place/1805021832?entry=pai&placePath=%2Fhome%3Fentry%3Dpai",
+          "url": "https://map.naver.com/p/entry/place/1186121595?entry=pai&placePath=%2Fhome%3Fentry%3Dpai",
           "domain": "map.naver.com",
-          "title": "서현170",
-          "type": "directory"
-        },
-        {
-          "url": "https://map.naver.com/p/entry/place/1095485680?entry=pai&placePath=%2Fhome%3Fentry%3Dpai",
-          "domain": "map.naver.com",
-          "title": "크래킹커피 판교백현점",
-          "type": "directory"
-        },
-        {
-          "url": "https://map.naver.com/p/entry/place/2097139973?entry=pai&placePath=%2Fhome%3Fentry%3Dpai",
-          "domain": "map.naver.com",
-          "title": "어비스래빗",
-          "type": "directory"
-        },
-        {
-          "url": "https://map.naver.com/p/entry/place/1090380891?entry=pai&placePath=%2Fhome%3Fentry%3Dpai",
-          "domain": "map.naver.com",
-          "title": "울림카페",
-          "type": "directory"
-        },
-        {
-          "url": "https://map.naver.com/p/entry/place/12829695?entry=pai&placePath=%2Fhome%3Fentry%3Dpai",
-          "domain": "map.naver.com",
-          "title": "빈스빈스 율동공원점",
+          "title": "엑성프로방스카페",
           "type": "directory"
         },
         {
@@ -599,9 +546,9 @@
           "type": "directory"
         },
         {
-          "url": "https://m.place.naver.com/place/1147029340/home?entry=pai",
+          "url": "https://m.place.naver.com/place/2043775677/home?entry=pai",
           "domain": "m.place.naver.com",
-          "title": "카페굿웨더 서현본점",
+          "title": "픽베이크 분당정자점",
           "type": "directory"
         },
         {
@@ -611,39 +558,15 @@
           "type": "directory"
         },
         {
-          "url": "https://m.place.naver.com/place/1889221282/home?entry=pai",
+          "url": "https://m.place.naver.com/place/1174510941/home?entry=pai",
           "domain": "m.place.naver.com",
-          "title": "아프레",
+          "title": "그램 판교",
           "type": "directory"
         },
         {
-          "url": "https://m.place.naver.com/place/1805021832/home?entry=pai",
+          "url": "https://m.place.naver.com/place/1186121595/home?entry=pai",
           "domain": "m.place.naver.com",
-          "title": "서현170",
-          "type": "directory"
-        },
-        {
-          "url": "https://m.place.naver.com/place/1095485680/home?entry=pai",
-          "domain": "m.place.naver.com",
-          "title": "크래킹커피 판교백현점",
-          "type": "directory"
-        },
-        {
-          "url": "https://m.place.naver.com/place/2097139973/home?entry=pai",
-          "domain": "m.place.naver.com",
-          "title": "어비스래빗",
-          "type": "directory"
-        },
-        {
-          "url": "https://m.place.naver.com/place/1090380891/home?entry=pai",
-          "domain": "m.place.naver.com",
-          "title": "울림카페",
-          "type": "directory"
-        },
-        {
-          "url": "https://m.place.naver.com/place/12829695/home?entry=pai",
-          "domain": "m.place.naver.com",
-          "title": "빈스빈스 율동공원점",
+          "title": "엑성프로방스카페",
           "type": "directory"
         }
       ],
@@ -651,11 +574,11 @@
     },
     {
       "model_id": "serpapi/naver-ai-overview",
-      "measured_at": "2026-12-19T19:25:59.434+00:00",
-      "week_start": "2026-12-20",
+      "measured_at": "2026-12-26T19:23:48.64+00:00",
+      "week_start": "2026-12-27",
       "route": "direct",
       "search_location": null,
-      "response_text": "분당 지역에는 숲 뷰의 대형 카페부터 감성적인 분위기의 디저트 카페, 커피 맛집까지 다양한 스타일의 카페들이 있습니다.\n\n### 분당 추천 카페 유형 비교[1] [2]\n\n| 카페 이름 | 주요 특징 | 추천 대상 |\n|---|---|---|\n| 레이드 | 진재산 자락의 대형 정원 카페, 숲 뷰가 매력적임 | 드라이브 및 자연 속 힐링을 원하는 분 |\n| 심재 율동 | 통유리 인테리어, 감성적인 분위기와 건강한 디저트가 특징임 | 분위기 좋은 곳에서 여유로운 시간을 보내고 싶은 분 |\n| 모쓰 MOSSS | 정원과 연못 뷰를 갖춘 곳으로, 브런치와 식사 메뉴가 다양함 | 조용히 오래 머물며 모임을 가지려는 분 |\n| 코페아 플래그쉽 | 원두 취향에 맞춰 고를 수 있고, 루꼴라피자 등 브런치 메뉴가 훌륭함 | 커피와 브런치 식사를 겸하고 싶은 분 |\n| 카페지지 | 아이들이 놀기 좋은 공간과 다양한 수제 빵이 강점임 | 아이와 함께 방문하기 좋은 가족 단위 방문객 |\n\n### 기타 추천 카페 정보\n\n*   정자동 카페거리의 카페 스프링은 깔끔한 아이보리 &amp; 우드톤 인테리어와 좋은 접근성이 장점입니다.[9]\n*   판교 카페거리의 블랙울프는 다양한 종류의 빙수 맛집으로 알려져 있습니다.[10]\n*   수내역 근처의 뮤추얼커피로스터스는 직접 볶은 원두와 가성비 좋은 커피가 특징입니다.[4]",
+      "response_text": "분당 지역에는 숲 뷰를 자랑하는 대형 카페부터 감성적인 분위기의 개인 카페, 아이 동반에 적합한 베이커리 카페까지 다양한 스타일의 카페들이 있습니다.\n\n### 분당 추천 카페 유형별 특징[1] [2]\n\n| 카페 이름 | 주요 특징 | 추천 대상 |\n|---|---|---|\n| 레이드 | 진재산 자락의 대형 정원 카페, 숲 뷰가 매력적임 | 드라이브 및 자연 힐링을 원하는 분 |\n| 심재 (율동공원) | 통유리 개방감, 감성적인 분위기와 다양한 디저트 | 분위기 좋은 데이트나 여유로운 시간을 원하는 분 |\n| 플런던커피 | 정자동 위치, 원목과 블랙의 차분한 인테리어 및 수제 디저트 | 유럽 감성 디저트나 케이크를 찾는 분 |\n| 카페지지 | 아이들이 자유롭게 활동할 수 있는 공간, 브런치 및 베이커리 맛집 | 아이와 함께 방문하여 시간을 보내고 싶은 가족 |\n| 러스 브루어스 | 반려동물 동반 가능, 커피 맛에 진심인 1인 브루잉 전문점 | 반려견과 함께 커피 맛을 즐기고 싶은 분 |\n\n### 카페별 세부 정보\n\n*   레이드는 넓은 정원과 숲 산책로를 갖추고 있으며, 주차 공간이 넓어 방문이 편리합니다.[1]\n*   심재는 통유리 인테리어로 개방감이 좋고, 얼그레이 케이크 등 건강한 디저트가 인기 있는 곳입니다.[2] [10]\n*   플런던커피는 정자역 근처에 위치하며, 빅토리아 케이크와 같은 수제 디저트 예약이 가능합니다.[3]\n*   카페지지는 아이들이 눈치 보지 않고 활동할 수 있는 공간이 마련되어 있으며, 다양한 베이커리와 브런치 메뉴를 제공합니다.[4]\n*   러스 브루어스는 반려동물 동반이 가능하며, 필터커피 등 커피 추출에 정성을 들이는 곳입니다.[7]",
       "entities": [
         {
           "id": "54e3dea5-76e6-47c2-90a5-9e8a03240ad0",
@@ -672,45 +595,24 @@
           "role": "answer"
         },
         {
-          "id": "e5c2f1ca-9596-454c-9b91-c433d48a7d23",
-          "slug": "모쓰-mosss-gg-bundang",
-          "name": "모쓰 (Mosss)",
+          "id": "d5cfddce-a3c7-4069-84aa-9f6b0b3fa21c",
+          "slug": "플런던커피-gg-bundang",
+          "name": "플런던커피",
           "rank": 3,
-          "role": "answer"
-        },
-        {
-          "id": "c9df109b-5ced-454c-8f24-cf118858179f",
-          "slug": "코페아-플래그쉽-gg-bundang",
-          "name": "코페아 플래그쉽",
-          "rank": 4,
           "role": "answer"
         },
         {
           "id": "ee9903b8-8913-426f-987f-f7ec989bd589",
           "slug": "카페지지-gg-bundang",
           "name": "카페지지",
+          "rank": 4,
+          "role": "answer"
+        },
+        {
+          "id": "b88a7e12-e31e-46c3-b2a1-f1afa5a24f11",
+          "slug": "러스-브루어스-gg-bundang",
+          "name": "러스 브루어스",
           "rank": 5,
-          "role": "answer"
-        },
-        {
-          "id": "0121a965-8321-434c-bb1c-0e70cc797efe",
-          "slug": "카페-스프링-gg-bundang",
-          "name": "카페 스프링",
-          "rank": 6,
-          "role": "answer"
-        },
-        {
-          "id": "c843a243-e28b-46b0-b12c-80499d7c7c02",
-          "slug": "블랙울프-gg-bundang",
-          "name": "블랙울프",
-          "rank": 7,
-          "role": "answer"
-        },
-        {
-          "id": "263e8d43-cc57-432a-991c-7a7c0b6e266d",
-          "slug": "뮤추얼커피로스터스-gg-bundang",
-          "name": "뮤추얼커피로스터스",
-          "rank": 8,
           "role": "answer"
         }
       ],
@@ -728,21 +630,27 @@
           "type": "portal"
         },
         {
-          "url": "https://blog.naver.com/uni4429/224500507493",
+          "url": "https://blog.naver.com/haemory_/224524915454",
           "domain": "blog.naver.com",
-          "title": "분당 수내 뮤추얼커피로스터스ㅣ가성비 좋은 수내역 로스터리 카페 달고나라떼 후기",
+          "title": "분당 정자동 카페 추천, 플런던커피 크리스마스 케이크 예약 내돈내산",
           "type": "portal"
         },
         {
-          "url": "https://blog.naver.com/sara3297/224509960090",
+          "url": "https://blog.naver.com/yuzayuzaa/224527271801",
           "domain": "blog.naver.com",
-          "title": "[분당 정자동 카페거리] 카페 스프링",
+          "title": "야탑 카페지지 아이랑 갈만한 분당 대형 카페 맛집",
           "type": "portal"
         },
         {
-          "url": "https://blog.naver.com/mjin_12/224509797334",
+          "url": "https://blog.naver.com/ordinary_j98/224524398911",
           "domain": "blog.naver.com",
-          "title": "[분당] 블랙울프 | 판교카페거리 빙수맛집  백현동 커피맛집",
+          "title": "분당 애견동반 카페 추천, 라떼 스팀과 브루잉에 진심인 러스 브루어스",
+          "type": "portal"
+        },
+        {
+          "url": "https://blog.naver.com/zipmood/224508664742",
+          "domain": "blog.naver.com",
+          "title": "분당 율동공원 A 주차장 야외 테라스와 건강한 디저트 심재율동 카페",
           "type": "portal"
         }
       ],
@@ -750,8 +658,8 @@
     }
   ],
   "cells_4w": {
-    "from_week": "2026-11-29",
-    "to_week": "2026-12-20",
+    "from_week": "2026-12-06",
+    "to_week": "2026-12-27",
     "cells": [
       {
         "entity_id": "0121a965-8321-434c-bb1c-0e70cc797efe",
@@ -786,14 +694,6 @@
         "cited": null
       },
       {
-        "entity_id": "0b36c427-971e-4107-8757-a9ad1f41f618",
-        "model_id": "anthropic/claude-haiku-5.5",
-        "trials": 4,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
         "entity_id": "0bd00e56-262a-49c2-984b-600deaebcec5",
         "model_id": "anthropic/claude-haiku-5.5",
         "trials": 4,
@@ -810,14 +710,6 @@
         "cited": null
       },
       {
-        "entity_id": "0e850cb4-4641-419a-9008-f8f9e17e6f92",
-        "model_id": "anthropic/claude-haiku-5.5",
-        "trials": 4,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
         "entity_id": "101e3c08-f434-4627-9e20-5f43cac62bcc",
         "model_id": "anthropic/claude-haiku-5.5",
         "trials": 4,
@@ -826,7 +718,7 @@
         "cited": null
       },
       {
-        "entity_id": "12ccbe28-0189-4e15-bf5c-02cb6f3cf611",
+        "entity_id": "10ef2db5-7ef7-47d5-8881-cced64f30e95",
         "model_id": "anthropic/claude-haiku-5.5",
         "trials": 4,
         "mentions": 0,
@@ -986,6 +878,14 @@
         "cited": null
       },
       {
+        "entity_id": "3d2de520-10fc-43b0-be38-fc8e6370073e",
+        "model_id": "anthropic/claude-haiku-5.5",
+        "trials": 4,
+        "mentions": 0,
+        "mean_rank": null,
+        "cited": null
+      },
+      {
         "entity_id": "3e758ec9-a4ec-410e-9d90-a3ac39e1a5a5",
         "model_id": "anthropic/claude-haiku-5.5",
         "trials": 4,
@@ -1026,19 +926,11 @@
         "cited": null
       },
       {
-        "entity_id": "5234d73f-45b2-44d7-800e-6a9eaadb3f89",
-        "model_id": "anthropic/claude-haiku-5.5",
-        "trials": 4,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
         "entity_id": "5363d17c-be61-495c-89de-a905e78cf340",
         "model_id": "anthropic/claude-haiku-5.5",
         "trials": 4,
         "mentions": 3,
-        "mean_rank": 4,
+        "mean_rank": 4.67,
         "cited": null
       },
       {
@@ -1058,15 +950,15 @@
         "cited": null
       },
       {
-        "entity_id": "55d376b2-8e28-48c9-bf69-46cb51918c36",
+        "entity_id": "6142f04e-285c-4796-9e1a-29ef56fd726a",
         "model_id": "anthropic/claude-haiku-5.5",
         "trials": 4,
-        "mentions": 1,
-        "mean_rank": 8,
+        "mentions": 0,
+        "mean_rank": null,
         "cited": null
       },
       {
-        "entity_id": "6142f04e-285c-4796-9e1a-29ef56fd726a",
+        "entity_id": "67da0132-e233-4397-bac7-19853640a44f",
         "model_id": "anthropic/claude-haiku-5.5",
         "trials": 4,
         "mentions": 0,
@@ -1082,7 +974,7 @@
         "cited": null
       },
       {
-        "entity_id": "6b401d30-191b-47e8-91f1-09ddbc974bda",
+        "entity_id": "6cfffe17-ce85-451f-a6e3-60fddf831c34",
         "model_id": "anthropic/claude-haiku-5.5",
         "trials": 4,
         "mentions": 0,
@@ -1122,6 +1014,14 @@
         "cited": null
       },
       {
+        "entity_id": "76c0ea50-e316-481e-b2f7-2294f8452328",
+        "model_id": "anthropic/claude-haiku-5.5",
+        "trials": 4,
+        "mentions": 1,
+        "mean_rank": 9,
+        "cited": null
+      },
+      {
         "entity_id": "77fc27ec-6fe4-4fb4-9bbd-70aa38bd6cd8",
         "model_id": "anthropic/claude-haiku-5.5",
         "trials": 4,
@@ -1146,19 +1046,11 @@
         "cited": null
       },
       {
-        "entity_id": "7b40b490-4460-4f6f-a8fc-7fbc0b6825e2",
-        "model_id": "anthropic/claude-haiku-5.5",
-        "trials": 4,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
         "entity_id": "7bd852b3-e0d4-4a05-a215-fe7079c5a968",
         "model_id": "anthropic/claude-haiku-5.5",
         "trials": 4,
         "mentions": 2,
-        "mean_rank": 6,
+        "mean_rank": 7,
         "cited": null
       },
       {
@@ -1197,8 +1089,8 @@
         "entity_id": "89df4486-597a-4a77-a48d-461ee9d69412",
         "model_id": "anthropic/claude-haiku-5.5",
         "trials": 4,
-        "mentions": 4,
-        "mean_rank": 9.5,
+        "mentions": 3,
+        "mean_rank": 10.33,
         "cited": null
       },
       {
@@ -1242,19 +1134,19 @@
         "cited": null
       },
       {
+        "entity_id": "9b3b1318-1882-4194-bd64-1db451c30da4",
+        "model_id": "anthropic/claude-haiku-5.5",
+        "trials": 4,
+        "mentions": 1,
+        "mean_rank": 7,
+        "cited": null
+      },
+      {
         "entity_id": "9ebfd203-777b-4a5b-81c7-095417eada60",
         "model_id": "anthropic/claude-haiku-5.5",
         "trials": 4,
         "mentions": 1,
         "mean_rank": 9,
-        "cited": null
-      },
-      {
-        "entity_id": "a1c741b3-8952-45fa-93b2-a2e116238275",
-        "model_id": "anthropic/claude-haiku-5.5",
-        "trials": 4,
-        "mentions": 0,
-        "mean_rank": null,
         "cited": null
       },
       {
@@ -1298,31 +1190,23 @@
         "cited": null
       },
       {
+        "entity_id": "b88a7e12-e31e-46c3-b2a1-f1afa5a24f11",
+        "model_id": "anthropic/claude-haiku-5.5",
+        "trials": 4,
+        "mentions": 0,
+        "mean_rank": null,
+        "cited": null
+      },
+      {
         "entity_id": "b8bfb25e-b4ac-48b7-88e8-2115ab79971b",
         "model_id": "anthropic/claude-haiku-5.5",
         "trials": 4,
         "mentions": 3,
-        "mean_rank": 5,
+        "mean_rank": 4.67,
         "cited": null
       },
       {
         "entity_id": "bafc8428-972d-4cc0-b3a6-bebe9ffc3292",
-        "model_id": "anthropic/claude-haiku-5.5",
-        "trials": 4,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "bd2c7d99-aec6-4d61-b797-f91c60bc31eb",
-        "model_id": "anthropic/claude-haiku-5.5",
-        "trials": 4,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "c1774998-e4b0-4d9c-9e1f-205ca76f5696",
         "model_id": "anthropic/claude-haiku-5.5",
         "trials": 4,
         "mentions": 0,
@@ -1362,7 +1246,15 @@
         "cited": null
       },
       {
-        "entity_id": "cf858c93-abce-4028-83d0-729da29e3400",
+        "entity_id": "d4854496-417f-487c-a552-89540035b509",
+        "model_id": "anthropic/claude-haiku-5.5",
+        "trials": 4,
+        "mentions": 0,
+        "mean_rank": null,
+        "cited": null
+      },
+      {
+        "entity_id": "d5cfddce-a3c7-4069-84aa-9f6b0b3fa21c",
         "model_id": "anthropic/claude-haiku-5.5",
         "trials": 4,
         "mentions": 0,
@@ -1418,11 +1310,19 @@
         "cited": null
       },
       {
+        "entity_id": "e4c8cef3-44a5-44b1-bc4f-9d55d96431f9",
+        "model_id": "anthropic/claude-haiku-5.5",
+        "trials": 4,
+        "mentions": 0,
+        "mean_rank": null,
+        "cited": null
+      },
+      {
         "entity_id": "e59e1a87-f8d0-4bce-bdea-99650a03d80e",
         "model_id": "anthropic/claude-haiku-5.5",
         "trials": 4,
-        "mentions": 2,
-        "mean_rank": 13,
+        "mentions": 1,
+        "mean_rank": 17,
         "cited": null
       },
       {
@@ -1454,15 +1354,7 @@
         "model_id": "anthropic/claude-haiku-5.5",
         "trials": 4,
         "mentions": 4,
-        "mean_rank": 7.5,
-        "cited": null
-      },
-      {
-        "entity_id": "f807fd21-04d6-46ac-9071-4ba0c6ff3eaf",
-        "model_id": "anthropic/claude-haiku-5.5",
-        "trials": 4,
-        "mentions": 0,
-        "mean_rank": null,
+        "mean_rank": 5.75,
         "cited": null
       },
       {
@@ -1498,7 +1390,7 @@
         "cited": null
       },
       {
-        "entity_id": "fe4b492c-ae4a-4989-a621-62319f33f669",
+        "entity_id": "fe4251ff-1b44-4fc4-b8de-63965b448b7c",
         "model_id": "anthropic/claude-haiku-5.5",
         "trials": 4,
         "mentions": 0,
@@ -1541,16 +1433,8 @@
         "entity_id": "0a810016-c174-41ea-bdbb-8ceade57ac72",
         "model_id": "google/gemini-3.5-flash-lite",
         "trials": 4,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "0b36c427-971e-4107-8757-a9ad1f41f618",
-        "model_id": "google/gemini-3.5-flash-lite",
-        "trials": 4,
-        "mentions": 0,
-        "mean_rank": null,
+        "mentions": 1,
+        "mean_rank": 3,
         "cited": null
       },
       {
@@ -1570,14 +1454,6 @@
         "cited": null
       },
       {
-        "entity_id": "0e850cb4-4641-419a-9008-f8f9e17e6f92",
-        "model_id": "google/gemini-3.5-flash-lite",
-        "trials": 4,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
         "entity_id": "101e3c08-f434-4627-9e20-5f43cac62bcc",
         "model_id": "google/gemini-3.5-flash-lite",
         "trials": 4,
@@ -1586,7 +1462,7 @@
         "cited": null
       },
       {
-        "entity_id": "12ccbe28-0189-4e15-bf5c-02cb6f3cf611",
+        "entity_id": "10ef2db5-7ef7-47d5-8881-cced64f30e95",
         "model_id": "google/gemini-3.5-flash-lite",
         "trials": 4,
         "mentions": 0,
@@ -1746,6 +1622,14 @@
         "cited": null
       },
       {
+        "entity_id": "3d2de520-10fc-43b0-be38-fc8e6370073e",
+        "model_id": "google/gemini-3.5-flash-lite",
+        "trials": 4,
+        "mentions": 0,
+        "mean_rank": null,
+        "cited": null
+      },
+      {
         "entity_id": "3e758ec9-a4ec-410e-9d90-a3ac39e1a5a5",
         "model_id": "google/gemini-3.5-flash-lite",
         "trials": 4,
@@ -1773,20 +1657,12 @@
         "entity_id": "46f496a4-4af5-4724-bd69-b10790d6f63b",
         "model_id": "google/gemini-3.5-flash-lite",
         "trials": 4,
-        "mentions": 3,
-        "mean_rank": 5.33,
+        "mentions": 2,
+        "mean_rank": 5,
         "cited": null
       },
       {
         "entity_id": "4b02e7d3-fd51-4d61-a7a4-561f56ca415b",
-        "model_id": "google/gemini-3.5-flash-lite",
-        "trials": 4,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "5234d73f-45b2-44d7-800e-6a9eaadb3f89",
         "model_id": "google/gemini-3.5-flash-lite",
         "trials": 4,
         "mentions": 0,
@@ -1818,7 +1694,7 @@
         "cited": null
       },
       {
-        "entity_id": "55d376b2-8e28-48c9-bf69-46cb51918c36",
+        "entity_id": "6142f04e-285c-4796-9e1a-29ef56fd726a",
         "model_id": "google/gemini-3.5-flash-lite",
         "trials": 4,
         "mentions": 0,
@@ -1826,7 +1702,7 @@
         "cited": null
       },
       {
-        "entity_id": "6142f04e-285c-4796-9e1a-29ef56fd726a",
+        "entity_id": "67da0132-e233-4397-bac7-19853640a44f",
         "model_id": "google/gemini-3.5-flash-lite",
         "trials": 4,
         "mentions": 0,
@@ -1842,11 +1718,11 @@
         "cited": null
       },
       {
-        "entity_id": "6b401d30-191b-47e8-91f1-09ddbc974bda",
+        "entity_id": "6cfffe17-ce85-451f-a6e3-60fddf831c34",
         "model_id": "google/gemini-3.5-flash-lite",
         "trials": 4,
-        "mentions": 0,
-        "mean_rank": null,
+        "mentions": 1,
+        "mean_rank": 6,
         "cited": null
       },
       {
@@ -1882,6 +1758,14 @@
         "cited": null
       },
       {
+        "entity_id": "76c0ea50-e316-481e-b2f7-2294f8452328",
+        "model_id": "google/gemini-3.5-flash-lite",
+        "trials": 4,
+        "mentions": 0,
+        "mean_rank": null,
+        "cited": null
+      },
+      {
         "entity_id": "77fc27ec-6fe4-4fb4-9bbd-70aa38bd6cd8",
         "model_id": "google/gemini-3.5-flash-lite",
         "trials": 4,
@@ -1899,14 +1783,6 @@
       },
       {
         "entity_id": "79ba85ad-6649-47eb-b32a-03532c1e9f5b",
-        "model_id": "google/gemini-3.5-flash-lite",
-        "trials": 4,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "7b40b490-4460-4f6f-a8fc-7fbc0b6825e2",
         "model_id": "google/gemini-3.5-flash-lite",
         "trials": 4,
         "mentions": 0,
@@ -1965,8 +1841,8 @@
         "entity_id": "8d6e758e-8e40-455b-8606-d63cc5acb2c6",
         "model_id": "google/gemini-3.5-flash-lite",
         "trials": 4,
-        "mentions": 1,
-        "mean_rank": 2,
+        "mentions": 0,
+        "mean_rank": null,
         "cited": null
       },
       {
@@ -2002,7 +1878,7 @@
         "cited": null
       },
       {
-        "entity_id": "9ebfd203-777b-4a5b-81c7-095417eada60",
+        "entity_id": "9b3b1318-1882-4194-bd64-1db451c30da4",
         "model_id": "google/gemini-3.5-flash-lite",
         "trials": 4,
         "mentions": 0,
@@ -2010,7 +1886,7 @@
         "cited": null
       },
       {
-        "entity_id": "a1c741b3-8952-45fa-93b2-a2e116238275",
+        "entity_id": "9ebfd203-777b-4a5b-81c7-095417eada60",
         "model_id": "google/gemini-3.5-flash-lite",
         "trials": 4,
         "mentions": 0,
@@ -2021,8 +1897,8 @@
         "entity_id": "a9b877c6-3d83-47ac-84aa-11552188c5c2",
         "model_id": "google/gemini-3.5-flash-lite",
         "trials": 4,
-        "mentions": 2,
-        "mean_rank": 3.5,
+        "mentions": 1,
+        "mean_rank": 2,
         "cited": null
       },
       {
@@ -2030,7 +1906,7 @@
         "model_id": "google/gemini-3.5-flash-lite",
         "trials": 4,
         "mentions": 4,
-        "mean_rank": 2.75,
+        "mean_rank": 2,
         "cited": null
       },
       {
@@ -2058,6 +1934,14 @@
         "cited": null
       },
       {
+        "entity_id": "b88a7e12-e31e-46c3-b2a1-f1afa5a24f11",
+        "model_id": "google/gemini-3.5-flash-lite",
+        "trials": 4,
+        "mentions": 0,
+        "mean_rank": null,
+        "cited": null
+      },
+      {
         "entity_id": "b8bfb25e-b4ac-48b7-88e8-2115ab79971b",
         "model_id": "google/gemini-3.5-flash-lite",
         "trials": 4,
@@ -2074,27 +1958,11 @@
         "cited": null
       },
       {
-        "entity_id": "bd2c7d99-aec6-4d61-b797-f91c60bc31eb",
-        "model_id": "google/gemini-3.5-flash-lite",
-        "trials": 4,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "c1774998-e4b0-4d9c-9e1f-205ca76f5696",
-        "model_id": "google/gemini-3.5-flash-lite",
-        "trials": 4,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
         "entity_id": "c515338f-1ca6-44fd-97fd-5e211dd7db74",
         "model_id": "google/gemini-3.5-flash-lite",
         "trials": 4,
-        "mentions": 2,
-        "mean_rank": 4,
+        "mentions": 1,
+        "mean_rank": 5,
         "cited": null
       },
       {
@@ -2122,7 +1990,15 @@
         "cited": null
       },
       {
-        "entity_id": "cf858c93-abce-4028-83d0-729da29e3400",
+        "entity_id": "d4854496-417f-487c-a552-89540035b509",
+        "model_id": "google/gemini-3.5-flash-lite",
+        "trials": 4,
+        "mentions": 0,
+        "mean_rank": null,
+        "cited": null
+      },
+      {
+        "entity_id": "d5cfddce-a3c7-4069-84aa-9f6b0b3fa21c",
         "model_id": "google/gemini-3.5-flash-lite",
         "trials": 4,
         "mentions": 0,
@@ -2178,6 +2054,14 @@
         "cited": null
       },
       {
+        "entity_id": "e4c8cef3-44a5-44b1-bc4f-9d55d96431f9",
+        "model_id": "google/gemini-3.5-flash-lite",
+        "trials": 4,
+        "mentions": 0,
+        "mean_rank": null,
+        "cited": null
+      },
+      {
         "entity_id": "e59e1a87-f8d0-4bce-bdea-99650a03d80e",
         "model_id": "google/gemini-3.5-flash-lite",
         "trials": 4,
@@ -2213,16 +2097,8 @@
         "entity_id": "f726d9a3-a7ae-4bbc-870d-d161db1fbcde",
         "model_id": "google/gemini-3.5-flash-lite",
         "trials": 4,
-        "mentions": 1,
-        "mean_rank": 6,
-        "cited": null
-      },
-      {
-        "entity_id": "f807fd21-04d6-46ac-9071-4ba0c6ff3eaf",
-        "model_id": "google/gemini-3.5-flash-lite",
-        "trials": 4,
-        "mentions": 0,
-        "mean_rank": null,
+        "mentions": 2,
+        "mean_rank": 5.5,
         "cited": null
       },
       {
@@ -2238,7 +2114,7 @@
         "model_id": "google/gemini-3.5-flash-lite",
         "trials": 4,
         "mentions": 3,
-        "mean_rank": 1,
+        "mean_rank": 1.33,
         "cited": null
       },
       {
@@ -2258,7 +2134,7 @@
         "cited": null
       },
       {
-        "entity_id": "fe4b492c-ae4a-4989-a621-62319f33f669",
+        "entity_id": "fe4251ff-1b44-4fc4-b8de-63965b448b7c",
         "model_id": "google/gemini-3.5-flash-lite",
         "trials": 4,
         "mentions": 0,
@@ -2306,31 +2182,15 @@
         "cited": null
       },
       {
-        "entity_id": "0b36c427-971e-4107-8757-a9ad1f41f618",
-        "model_id": "openai/gpt-6-luna",
-        "trials": 4,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
         "entity_id": "0bd00e56-262a-49c2-984b-600deaebcec5",
         "model_id": "openai/gpt-6-luna",
         "trials": 4,
         "mentions": 2,
-        "mean_rank": 3,
+        "mean_rank": 4,
         "cited": null
       },
       {
         "entity_id": "0e50e979-5a41-4d8a-87cb-c8c7118330f0",
-        "model_id": "openai/gpt-6-luna",
-        "trials": 4,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "0e850cb4-4641-419a-9008-f8f9e17e6f92",
         "model_id": "openai/gpt-6-luna",
         "trials": 4,
         "mentions": 0,
@@ -2346,11 +2206,11 @@
         "cited": null
       },
       {
-        "entity_id": "12ccbe28-0189-4e15-bf5c-02cb6f3cf611",
+        "entity_id": "10ef2db5-7ef7-47d5-8881-cced64f30e95",
         "model_id": "openai/gpt-6-luna",
         "trials": 4,
         "mentions": 1,
-        "mean_rank": 4,
+        "mean_rank": 3,
         "cited": null
       },
       {
@@ -2485,8 +2345,8 @@
         "entity_id": "30235849-1875-4013-bd1f-09336f405f4c",
         "model_id": "openai/gpt-6-luna",
         "trials": 4,
-        "mentions": 0,
-        "mean_rank": null,
+        "mentions": 1,
+        "mean_rank": 4,
         "cited": null
       },
       {
@@ -2499,6 +2359,14 @@
       },
       {
         "entity_id": "3903177c-9513-48e6-94e6-5a28630a4fc0",
+        "model_id": "openai/gpt-6-luna",
+        "trials": 4,
+        "mentions": 0,
+        "mean_rank": null,
+        "cited": null
+      },
+      {
+        "entity_id": "3d2de520-10fc-43b0-be38-fc8e6370073e",
         "model_id": "openai/gpt-6-luna",
         "trials": 4,
         "mentions": 0,
@@ -2546,14 +2414,6 @@
         "cited": null
       },
       {
-        "entity_id": "5234d73f-45b2-44d7-800e-6a9eaadb3f89",
-        "model_id": "openai/gpt-6-luna",
-        "trials": 4,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
         "entity_id": "5363d17c-be61-495c-89de-a905e78cf340",
         "model_id": "openai/gpt-6-luna",
         "trials": 4,
@@ -2578,7 +2438,7 @@
         "cited": null
       },
       {
-        "entity_id": "55d376b2-8e28-48c9-bf69-46cb51918c36",
+        "entity_id": "6142f04e-285c-4796-9e1a-29ef56fd726a",
         "model_id": "openai/gpt-6-luna",
         "trials": 4,
         "mentions": 0,
@@ -2586,11 +2446,11 @@
         "cited": null
       },
       {
-        "entity_id": "6142f04e-285c-4796-9e1a-29ef56fd726a",
+        "entity_id": "67da0132-e233-4397-bac7-19853640a44f",
         "model_id": "openai/gpt-6-luna",
         "trials": 4,
-        "mentions": 0,
-        "mean_rank": null,
+        "mentions": 1,
+        "mean_rank": 2,
         "cited": null
       },
       {
@@ -2602,7 +2462,7 @@
         "cited": null
       },
       {
-        "entity_id": "6b401d30-191b-47e8-91f1-09ddbc974bda",
+        "entity_id": "6cfffe17-ce85-451f-a6e3-60fddf831c34",
         "model_id": "openai/gpt-6-luna",
         "trials": 4,
         "mentions": 0,
@@ -2642,6 +2502,14 @@
         "cited": null
       },
       {
+        "entity_id": "76c0ea50-e316-481e-b2f7-2294f8452328",
+        "model_id": "openai/gpt-6-luna",
+        "trials": 4,
+        "mentions": 0,
+        "mean_rank": null,
+        "cited": null
+      },
+      {
         "entity_id": "77fc27ec-6fe4-4fb4-9bbd-70aa38bd6cd8",
         "model_id": "openai/gpt-6-luna",
         "trials": 4,
@@ -2663,14 +2531,6 @@
         "trials": 4,
         "mentions": 1,
         "mean_rank": 1,
-        "cited": null
-      },
-      {
-        "entity_id": "7b40b490-4460-4f6f-a8fc-7fbc0b6825e2",
-        "model_id": "openai/gpt-6-luna",
-        "trials": 4,
-        "mentions": 0,
-        "mean_rank": null,
         "cited": null
       },
       {
@@ -2741,8 +2601,8 @@
         "entity_id": "8fc884a3-8896-49e7-a0ce-886c2b4d7ae7",
         "model_id": "openai/gpt-6-luna",
         "trials": 4,
-        "mentions": 2,
-        "mean_rank": 2,
+        "mentions": 1,
+        "mean_rank": 3,
         "cited": null
       },
       {
@@ -2762,7 +2622,7 @@
         "cited": null
       },
       {
-        "entity_id": "9ebfd203-777b-4a5b-81c7-095417eada60",
+        "entity_id": "9b3b1318-1882-4194-bd64-1db451c30da4",
         "model_id": "openai/gpt-6-luna",
         "trials": 4,
         "mentions": 0,
@@ -2770,7 +2630,7 @@
         "cited": null
       },
       {
-        "entity_id": "a1c741b3-8952-45fa-93b2-a2e116238275",
+        "entity_id": "9ebfd203-777b-4a5b-81c7-095417eada60",
         "model_id": "openai/gpt-6-luna",
         "trials": 4,
         "mentions": 0,
@@ -2818,6 +2678,14 @@
         "cited": null
       },
       {
+        "entity_id": "b88a7e12-e31e-46c3-b2a1-f1afa5a24f11",
+        "model_id": "openai/gpt-6-luna",
+        "trials": 4,
+        "mentions": 0,
+        "mean_rank": null,
+        "cited": null
+      },
+      {
         "entity_id": "b8bfb25e-b4ac-48b7-88e8-2115ab79971b",
         "model_id": "openai/gpt-6-luna",
         "trials": 4,
@@ -2827,22 +2695,6 @@
       },
       {
         "entity_id": "bafc8428-972d-4cc0-b3a6-bebe9ffc3292",
-        "model_id": "openai/gpt-6-luna",
-        "trials": 4,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "bd2c7d99-aec6-4d61-b797-f91c60bc31eb",
-        "model_id": "openai/gpt-6-luna",
-        "trials": 4,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "c1774998-e4b0-4d9c-9e1f-205ca76f5696",
         "model_id": "openai/gpt-6-luna",
         "trials": 4,
         "mentions": 0,
@@ -2882,11 +2734,19 @@
         "cited": null
       },
       {
-        "entity_id": "cf858c93-abce-4028-83d0-729da29e3400",
+        "entity_id": "d4854496-417f-487c-a552-89540035b509",
         "model_id": "openai/gpt-6-luna",
         "trials": 4,
-        "mentions": 1,
-        "mean_rank": 2,
+        "mentions": 0,
+        "mean_rank": null,
+        "cited": null
+      },
+      {
+        "entity_id": "d5cfddce-a3c7-4069-84aa-9f6b0b3fa21c",
+        "model_id": "openai/gpt-6-luna",
+        "trials": 4,
+        "mentions": 0,
+        "mean_rank": null,
         "cited": null
       },
       {
@@ -2938,6 +2798,14 @@
         "cited": null
       },
       {
+        "entity_id": "e4c8cef3-44a5-44b1-bc4f-9d55d96431f9",
+        "model_id": "openai/gpt-6-luna",
+        "trials": 4,
+        "mentions": 0,
+        "mean_rank": null,
+        "cited": null
+      },
+      {
         "entity_id": "e59e1a87-f8d0-4bce-bdea-99650a03d80e",
         "model_id": "openai/gpt-6-luna",
         "trials": 4,
@@ -2978,14 +2846,6 @@
         "cited": null
       },
       {
-        "entity_id": "f807fd21-04d6-46ac-9071-4ba0c6ff3eaf",
-        "model_id": "openai/gpt-6-luna",
-        "trials": 4,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
         "entity_id": "faca0091-c1ab-4e7d-8183-929305456687",
         "model_id": "openai/gpt-6-luna",
         "trials": 4,
@@ -3018,1537 +2878,17 @@
         "cited": null
       },
       {
-        "entity_id": "fe4b492c-ae4a-4989-a621-62319f33f669",
+        "entity_id": "fe4251ff-1b44-4fc4-b8de-63965b448b7c",
         "model_id": "openai/gpt-6-luna",
         "trials": 4,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "fef363d3-9499-49dd-a3d0-625d61e792c8",
-        "model_id": "openai/gpt-6-luna",
-        "trials": 4,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "0121a965-8321-434c-bb1c-0e70cc797efe",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "01e20fa9-fd3b-4ea3-8539-221a20eab276",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "051ce2b4-d137-436e-97a0-882f24841a2e",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "0a810016-c174-41ea-bdbb-8ceade57ac72",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "0b36c427-971e-4107-8757-a9ad1f41f618",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "0bd00e56-262a-49c2-984b-600deaebcec5",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "0e50e979-5a41-4d8a-87cb-c8c7118330f0",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "0e850cb4-4641-419a-9008-f8f9e17e6f92",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 1,
-        "mean_rank": 2,
-        "cited": null
-      },
-      {
-        "entity_id": "101e3c08-f434-4627-9e20-5f43cac62bcc",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "12ccbe28-0189-4e15-bf5c-02cb6f3cf611",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "13d4ea6e-8822-4857-a81a-33258afcde8e",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "1883d1a6-f6b6-4b5e-9d03-b31b02fe563e",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "18f11b79-0aa6-44b7-aaff-9e0448f4e663",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "1941deb8-5fe5-49f7-968d-474ab810569e",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "1d2b6873-7c7a-405e-858d-af00b891de0e",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "1d750c2e-9a67-4408-82f7-3fdf04fe556a",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 1,
-        "mean_rank": 3,
-        "cited": null
-      },
-      {
-        "entity_id": "20611646-4258-4315-8de1-bb3476aab4c4",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "2070a0e0-4951-429b-b43b-e4942c2390a6",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "20bed296-5fc9-4702-abb5-f8ce55a46e8e",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "21862abe-c055-4054-8e13-1bc05093b439",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "23f3d5cd-d5da-42c3-8ab0-1bf4e770238d",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "263e8d43-cc57-432a-991c-7a7c0b6e266d",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "28c73b70-6818-4060-8279-bb1db657ecd7",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "2d644c14-2df9-4e91-a7c0-ec6d076c758d",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "2dad38ac-45fc-4c81-a9c2-5db02fa21857",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "2e3b4e49-ba92-4ea4-83e8-7c3f27b2d8a1",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "30235849-1875-4013-bd1f-09336f405f4c",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "31d6820a-de65-43c4-a5ca-956624430588",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "3903177c-9513-48e6-94e6-5a28630a4fc0",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "3e758ec9-a4ec-410e-9d90-a3ac39e1a5a5",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "3ece624a-aeb3-4ec8-a8f4-283490f77438",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "404b7b93-3be6-4abc-8e08-7d7de9d005d9",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "46f496a4-4af5-4724-bd69-b10790d6f63b",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "4b02e7d3-fd51-4d61-a7a4-561f56ca415b",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "5234d73f-45b2-44d7-800e-6a9eaadb3f89",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "5363d17c-be61-495c-89de-a905e78cf340",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "53e1abc1-a80d-4931-9657-8ab83b137299",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "54e3dea5-76e6-47c2-90a5-9e8a03240ad0",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "55d376b2-8e28-48c9-bf69-46cb51918c36",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "6142f04e-285c-4796-9e1a-29ef56fd726a",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "6953fea9-a7a0-4e1e-990d-da87a0f9296d",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "6b401d30-191b-47e8-91f1-09ddbc974bda",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "6d2eacc7-e4f8-4e19-9566-f034b248ddba",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "70b64fa7-af7d-48be-aced-0eb0f63caf42",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "74531ea7-4717-4549-9742-77e580e99630",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "750273ff-d1cf-46bb-9739-79b33274528a",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "77fc27ec-6fe4-4fb4-9bbd-70aa38bd6cd8",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "79954197-30b1-4806-80d8-ddec70077a67",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "79ba85ad-6649-47eb-b32a-03532c1e9f5b",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "7b40b490-4460-4f6f-a8fc-7fbc0b6825e2",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "7bd852b3-e0d4-4a05-a215-fe7079c5a968",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "7f3c3434-4e7e-4fed-ac16-f299da035624",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "821117dd-f355-4a2e-94c2-51ff3ae6902d",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "82aba40e-4055-42dd-88b9-8aebaa9918a5",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "89d5efe7-0f83-46b6-9eab-e8f112189c35",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "89df4486-597a-4a77-a48d-461ee9d69412",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "8d6e758e-8e40-455b-8606-d63cc5acb2c6",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "8ed06d9b-f7e9-4fba-8cec-aa7ada3b2cb7",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "8fc884a3-8896-49e7-a0ce-886c2b4d7ae7",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "9415fa40-5306-41df-96c9-f3265f54f2d8",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "99fb69a7-621a-4a8a-b688-2ae676945d0b",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "9ebfd203-777b-4a5b-81c7-095417eada60",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "a1c741b3-8952-45fa-93b2-a2e116238275",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "a9b877c6-3d83-47ac-84aa-11552188c5c2",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "b1da37fd-32a8-46fc-b337-82d5c3ad8c82",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "b2619160-8114-45d3-8afe-849dedea646e",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "b58328ce-f6ab-48ea-a8d8-97d019380cf1",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "b754e8f9-b323-453c-8e96-45816bb3a6b7",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "b8bfb25e-b4ac-48b7-88e8-2115ab79971b",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "bafc8428-972d-4cc0-b3a6-bebe9ffc3292",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "bd2c7d99-aec6-4d61-b797-f91c60bc31eb",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
         "mentions": 1,
         "mean_rank": 1,
         "cited": null
       },
       {
-        "entity_id": "c1774998-e4b0-4d9c-9e1f-205ca76f5696",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "c515338f-1ca6-44fd-97fd-5e211dd7db74",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "c58c9743-2acc-46c2-9622-0d108e929bef",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "c843a243-e28b-46b0-b12c-80499d7c7c02",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "c9df109b-5ced-454c-8f24-cf118858179f",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "cf858c93-abce-4028-83d0-729da29e3400",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "d626ae79-481b-4296-8c12-366b9b827667",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "d7b2de66-209c-46ae-8953-f325eb579d3d",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "d83270fe-4866-449e-90c8-f0679b00400e",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "d91dc171-4d06-4f67-8598-4db293761369",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "dc0461ff-d5d1-44ce-abfa-5374bbe18f5d",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "e2d3f295-e586-4148-997e-8bc6ed7f8a4a",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "e59e1a87-f8d0-4bce-bdea-99650a03d80e",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "e5c2f1ca-9596-454c-9b91-c433d48a7d23",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "ee9903b8-8913-426f-987f-f7ec989bd589",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "f60be8ac-c61e-43bf-998a-50f993e37426",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "f726d9a3-a7ae-4bbc-870d-d161db1fbcde",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "f807fd21-04d6-46ac-9071-4ba0c6ff3eaf",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 1,
-        "mean_rank": 4,
-        "cited": null
-      },
-      {
-        "entity_id": "faca0091-c1ab-4e7d-8183-929305456687",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "fc90940f-af71-4b38-bd14-a738a108d67f",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "fd3733b4-c256-44cd-8305-cec23dc61b63",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "fda4b33c-c98b-4c71-97c8-f5f3cb0d6b79",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "fe4b492c-ae4a-4989-a621-62319f33f669",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
         "entity_id": "fef363d3-9499-49dd-a3d0-625d61e792c8",
-        "model_id": "serpapi/bing-copilot",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "0121a965-8321-434c-bb1c-0e70cc797efe",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "01e20fa9-fd3b-4ea3-8539-221a20eab276",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 1,
-        "mean_rank": 3,
-        "cited": null
-      },
-      {
-        "entity_id": "051ce2b4-d137-436e-97a0-882f24841a2e",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "0a810016-c174-41ea-bdbb-8ceade57ac72",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "0b36c427-971e-4107-8757-a9ad1f41f618",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 1,
-        "mean_rank": 4,
-        "cited": null
-      },
-      {
-        "entity_id": "0bd00e56-262a-49c2-984b-600deaebcec5",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "0e50e979-5a41-4d8a-87cb-c8c7118330f0",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "0e850cb4-4641-419a-9008-f8f9e17e6f92",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "101e3c08-f434-4627-9e20-5f43cac62bcc",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "12ccbe28-0189-4e15-bf5c-02cb6f3cf611",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "13d4ea6e-8822-4857-a81a-33258afcde8e",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "1883d1a6-f6b6-4b5e-9d03-b31b02fe563e",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "18f11b79-0aa6-44b7-aaff-9e0448f4e663",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "1941deb8-5fe5-49f7-968d-474ab810569e",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "1d2b6873-7c7a-405e-858d-af00b891de0e",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "1d750c2e-9a67-4408-82f7-3fdf04fe556a",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "20611646-4258-4315-8de1-bb3476aab4c4",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "2070a0e0-4951-429b-b43b-e4942c2390a6",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "20bed296-5fc9-4702-abb5-f8ce55a46e8e",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "21862abe-c055-4054-8e13-1bc05093b439",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "23f3d5cd-d5da-42c3-8ab0-1bf4e770238d",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "263e8d43-cc57-432a-991c-7a7c0b6e266d",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "28c73b70-6818-4060-8279-bb1db657ecd7",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "2d644c14-2df9-4e91-a7c0-ec6d076c758d",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "2dad38ac-45fc-4c81-a9c2-5db02fa21857",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "2e3b4e49-ba92-4ea4-83e8-7c3f27b2d8a1",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "30235849-1875-4013-bd1f-09336f405f4c",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "31d6820a-de65-43c4-a5ca-956624430588",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "3903177c-9513-48e6-94e6-5a28630a4fc0",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "3e758ec9-a4ec-410e-9d90-a3ac39e1a5a5",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "3ece624a-aeb3-4ec8-a8f4-283490f77438",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "404b7b93-3be6-4abc-8e08-7d7de9d005d9",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "46f496a4-4af5-4724-bd69-b10790d6f63b",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "4b02e7d3-fd51-4d61-a7a4-561f56ca415b",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "5234d73f-45b2-44d7-800e-6a9eaadb3f89",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "5363d17c-be61-495c-89de-a905e78cf340",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "53e1abc1-a80d-4931-9657-8ab83b137299",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "54e3dea5-76e6-47c2-90a5-9e8a03240ad0",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "55d376b2-8e28-48c9-bf69-46cb51918c36",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "6142f04e-285c-4796-9e1a-29ef56fd726a",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "6953fea9-a7a0-4e1e-990d-da87a0f9296d",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "6b401d30-191b-47e8-91f1-09ddbc974bda",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "6d2eacc7-e4f8-4e19-9566-f034b248ddba",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "70b64fa7-af7d-48be-aced-0eb0f63caf42",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 1,
-        "mean_rank": 5,
-        "cited": null
-      },
-      {
-        "entity_id": "74531ea7-4717-4549-9742-77e580e99630",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "750273ff-d1cf-46bb-9739-79b33274528a",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "77fc27ec-6fe4-4fb4-9bbd-70aa38bd6cd8",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "79954197-30b1-4806-80d8-ddec70077a67",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "79ba85ad-6649-47eb-b32a-03532c1e9f5b",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "7b40b490-4460-4f6f-a8fc-7fbc0b6825e2",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "7bd852b3-e0d4-4a05-a215-fe7079c5a968",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "7f3c3434-4e7e-4fed-ac16-f299da035624",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "821117dd-f355-4a2e-94c2-51ff3ae6902d",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "82aba40e-4055-42dd-88b9-8aebaa9918a5",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "89d5efe7-0f83-46b6-9eab-e8f112189c35",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "89df4486-597a-4a77-a48d-461ee9d69412",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "8d6e758e-8e40-455b-8606-d63cc5acb2c6",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "8ed06d9b-f7e9-4fba-8cec-aa7ada3b2cb7",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "8fc884a3-8896-49e7-a0ce-886c2b4d7ae7",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "9415fa40-5306-41df-96c9-f3265f54f2d8",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "99fb69a7-621a-4a8a-b688-2ae676945d0b",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "9ebfd203-777b-4a5b-81c7-095417eada60",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "a1c741b3-8952-45fa-93b2-a2e116238275",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "a9b877c6-3d83-47ac-84aa-11552188c5c2",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "b1da37fd-32a8-46fc-b337-82d5c3ad8c82",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "b2619160-8114-45d3-8afe-849dedea646e",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "b58328ce-f6ab-48ea-a8d8-97d019380cf1",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "b754e8f9-b323-453c-8e96-45816bb3a6b7",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "b8bfb25e-b4ac-48b7-88e8-2115ab79971b",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "bafc8428-972d-4cc0-b3a6-bebe9ffc3292",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "bd2c7d99-aec6-4d61-b797-f91c60bc31eb",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "c1774998-e4b0-4d9c-9e1f-205ca76f5696",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "c515338f-1ca6-44fd-97fd-5e211dd7db74",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "c58c9743-2acc-46c2-9622-0d108e929bef",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "c843a243-e28b-46b0-b12c-80499d7c7c02",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "c9df109b-5ced-454c-8f24-cf118858179f",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "cf858c93-abce-4028-83d0-729da29e3400",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "d626ae79-481b-4296-8c12-366b9b827667",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 1,
-        "mean_rank": 2,
-        "cited": null
-      },
-      {
-        "entity_id": "d7b2de66-209c-46ae-8953-f325eb579d3d",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "d83270fe-4866-449e-90c8-f0679b00400e",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "d91dc171-4d06-4f67-8598-4db293761369",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "dc0461ff-d5d1-44ce-abfa-5374bbe18f5d",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "e2d3f295-e586-4148-997e-8bc6ed7f8a4a",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "e59e1a87-f8d0-4bce-bdea-99650a03d80e",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "e5c2f1ca-9596-454c-9b91-c433d48a7d23",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "ee9903b8-8913-426f-987f-f7ec989bd589",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "f60be8ac-c61e-43bf-998a-50f993e37426",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "f726d9a3-a7ae-4bbc-870d-d161db1fbcde",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 1,
-        "mean_rank": 1,
-        "cited": null
-      },
-      {
-        "entity_id": "f807fd21-04d6-46ac-9071-4ba0c6ff3eaf",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "faca0091-c1ab-4e7d-8183-929305456687",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "fc90940f-af71-4b38-bd14-a738a108d67f",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "fd3733b4-c256-44cd-8305-cec23dc61b63",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "fda4b33c-c98b-4c71-97c8-f5f3cb0d6b79",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "fe4b492c-ae4a-4989-a621-62319f33f669",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "fef363d3-9499-49dd-a3d0-625d61e792c8",
-        "model_id": "serpapi/google-ai-mode",
-        "trials": 1,
+        "model_id": "openai/gpt-6-luna",
+        "trials": 4,
         "mentions": 0,
         "mean_rank": null,
         "cited": null
@@ -4586,14 +2926,6 @@
         "cited": null
       },
       {
-        "entity_id": "0b36c427-971e-4107-8757-a9ad1f41f618",
-        "model_id": "serpapi/google-ai-overview",
-        "trials": 4,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
         "entity_id": "0bd00e56-262a-49c2-984b-600deaebcec5",
         "model_id": "serpapi/google-ai-overview",
         "trials": 4,
@@ -4610,14 +2942,6 @@
         "cited": null
       },
       {
-        "entity_id": "0e850cb4-4641-419a-9008-f8f9e17e6f92",
-        "model_id": "serpapi/google-ai-overview",
-        "trials": 4,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
         "entity_id": "101e3c08-f434-4627-9e20-5f43cac62bcc",
         "model_id": "serpapi/google-ai-overview",
         "trials": 4,
@@ -4626,7 +2950,7 @@
         "cited": null
       },
       {
-        "entity_id": "12ccbe28-0189-4e15-bf5c-02cb6f3cf611",
+        "entity_id": "10ef2db5-7ef7-47d5-8881-cced64f30e95",
         "model_id": "serpapi/google-ai-overview",
         "trials": 4,
         "mentions": 0,
@@ -4786,6 +3110,14 @@
         "cited": null
       },
       {
+        "entity_id": "3d2de520-10fc-43b0-be38-fc8e6370073e",
+        "model_id": "serpapi/google-ai-overview",
+        "trials": 4,
+        "mentions": 1,
+        "mean_rank": 4,
+        "cited": null
+      },
+      {
         "entity_id": "3e758ec9-a4ec-410e-9d90-a3ac39e1a5a5",
         "model_id": "serpapi/google-ai-overview",
         "trials": 4,
@@ -4826,14 +3158,6 @@
         "cited": null
       },
       {
-        "entity_id": "5234d73f-45b2-44d7-800e-6a9eaadb3f89",
-        "model_id": "serpapi/google-ai-overview",
-        "trials": 4,
-        "mentions": 1,
-        "mean_rank": 2,
-        "cited": null
-      },
-      {
         "entity_id": "5363d17c-be61-495c-89de-a905e78cf340",
         "model_id": "serpapi/google-ai-overview",
         "trials": 4,
@@ -4858,7 +3182,7 @@
         "cited": null
       },
       {
-        "entity_id": "55d376b2-8e28-48c9-bf69-46cb51918c36",
+        "entity_id": "6142f04e-285c-4796-9e1a-29ef56fd726a",
         "model_id": "serpapi/google-ai-overview",
         "trials": 4,
         "mentions": 0,
@@ -4866,7 +3190,7 @@
         "cited": null
       },
       {
-        "entity_id": "6142f04e-285c-4796-9e1a-29ef56fd726a",
+        "entity_id": "67da0132-e233-4397-bac7-19853640a44f",
         "model_id": "serpapi/google-ai-overview",
         "trials": 4,
         "mentions": 0,
@@ -4882,7 +3206,7 @@
         "cited": null
       },
       {
-        "entity_id": "6b401d30-191b-47e8-91f1-09ddbc974bda",
+        "entity_id": "6cfffe17-ce85-451f-a6e3-60fddf831c34",
         "model_id": "serpapi/google-ai-overview",
         "trials": 4,
         "mentions": 0,
@@ -4922,6 +3246,14 @@
         "cited": null
       },
       {
+        "entity_id": "76c0ea50-e316-481e-b2f7-2294f8452328",
+        "model_id": "serpapi/google-ai-overview",
+        "trials": 4,
+        "mentions": 0,
+        "mean_rank": null,
+        "cited": null
+      },
+      {
         "entity_id": "77fc27ec-6fe4-4fb4-9bbd-70aa38bd6cd8",
         "model_id": "serpapi/google-ai-overview",
         "trials": 4,
@@ -4939,14 +3271,6 @@
       },
       {
         "entity_id": "79ba85ad-6649-47eb-b32a-03532c1e9f5b",
-        "model_id": "serpapi/google-ai-overview",
-        "trials": 4,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "7b40b490-4460-4f6f-a8fc-7fbc0b6825e2",
         "model_id": "serpapi/google-ai-overview",
         "trials": 4,
         "mentions": 0,
@@ -5042,7 +3366,7 @@
         "cited": null
       },
       {
-        "entity_id": "9ebfd203-777b-4a5b-81c7-095417eada60",
+        "entity_id": "9b3b1318-1882-4194-bd64-1db451c30da4",
         "model_id": "serpapi/google-ai-overview",
         "trials": 4,
         "mentions": 0,
@@ -5050,7 +3374,7 @@
         "cited": null
       },
       {
-        "entity_id": "a1c741b3-8952-45fa-93b2-a2e116238275",
+        "entity_id": "9ebfd203-777b-4a5b-81c7-095417eada60",
         "model_id": "serpapi/google-ai-overview",
         "trials": 4,
         "mentions": 0,
@@ -5069,8 +3393,8 @@
         "entity_id": "b1da37fd-32a8-46fc-b337-82d5c3ad8c82",
         "model_id": "serpapi/google-ai-overview",
         "trials": 4,
-        "mentions": 2,
-        "mean_rank": 3,
+        "mentions": 3,
+        "mean_rank": 3.67,
         "cited": null
       },
       {
@@ -5098,11 +3422,19 @@
         "cited": null
       },
       {
+        "entity_id": "b88a7e12-e31e-46c3-b2a1-f1afa5a24f11",
+        "model_id": "serpapi/google-ai-overview",
+        "trials": 4,
+        "mentions": 0,
+        "mean_rank": null,
+        "cited": null
+      },
+      {
         "entity_id": "b8bfb25e-b4ac-48b7-88e8-2115ab79971b",
         "model_id": "serpapi/google-ai-overview",
         "trials": 4,
         "mentions": 3,
-        "mean_rank": 1.67,
+        "mean_rank": 2,
         "cited": null
       },
       {
@@ -5111,22 +3443,6 @@
         "trials": 4,
         "mentions": 0,
         "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "bd2c7d99-aec6-4d61-b797-f91c60bc31eb",
-        "model_id": "serpapi/google-ai-overview",
-        "trials": 4,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "c1774998-e4b0-4d9c-9e1f-205ca76f5696",
-        "model_id": "serpapi/google-ai-overview",
-        "trials": 4,
-        "mentions": 1,
-        "mean_rank": 3,
         "cited": null
       },
       {
@@ -5141,8 +3457,8 @@
         "entity_id": "c58c9743-2acc-46c2-9622-0d108e929bef",
         "model_id": "serpapi/google-ai-overview",
         "trials": 4,
-        "mentions": 2,
-        "mean_rank": 4,
+        "mentions": 3,
+        "mean_rank": 3,
         "cited": null
       },
       {
@@ -5162,7 +3478,15 @@
         "cited": null
       },
       {
-        "entity_id": "cf858c93-abce-4028-83d0-729da29e3400",
+        "entity_id": "d4854496-417f-487c-a552-89540035b509",
+        "model_id": "serpapi/google-ai-overview",
+        "trials": 4,
+        "mentions": 0,
+        "mean_rank": null,
+        "cited": null
+      },
+      {
+        "entity_id": "d5cfddce-a3c7-4069-84aa-9f6b0b3fa21c",
         "model_id": "serpapi/google-ai-overview",
         "trials": 4,
         "mentions": 0,
@@ -5218,6 +3542,14 @@
         "cited": null
       },
       {
+        "entity_id": "e4c8cef3-44a5-44b1-bc4f-9d55d96431f9",
+        "model_id": "serpapi/google-ai-overview",
+        "trials": 4,
+        "mentions": 0,
+        "mean_rank": null,
+        "cited": null
+      },
+      {
         "entity_id": "e59e1a87-f8d0-4bce-bdea-99650a03d80e",
         "model_id": "serpapi/google-ai-overview",
         "trials": 4,
@@ -5253,16 +3585,8 @@
         "entity_id": "f726d9a3-a7ae-4bbc-870d-d161db1fbcde",
         "model_id": "serpapi/google-ai-overview",
         "trials": 4,
-        "mentions": 1,
-        "mean_rank": 5,
-        "cited": null
-      },
-      {
-        "entity_id": "f807fd21-04d6-46ac-9071-4ba0c6ff3eaf",
-        "model_id": "serpapi/google-ai-overview",
-        "trials": 4,
-        "mentions": 0,
-        "mean_rank": null,
+        "mentions": 2,
+        "mean_rank": 4,
         "cited": null
       },
       {
@@ -5298,7 +3622,7 @@
         "cited": null
       },
       {
-        "entity_id": "fe4b492c-ae4a-4989-a621-62319f33f669",
+        "entity_id": "fe4251ff-1b44-4fc4-b8de-63965b448b7c",
         "model_id": "serpapi/google-ai-overview",
         "trials": 4,
         "mentions": 0,
@@ -5346,14 +3670,6 @@
         "cited": null
       },
       {
-        "entity_id": "0b36c427-971e-4107-8757-a9ad1f41f618",
-        "model_id": "serpapi/naver-ai-mode",
-        "trials": 4,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
         "entity_id": "0bd00e56-262a-49c2-984b-600deaebcec5",
         "model_id": "serpapi/naver-ai-mode",
         "trials": 4,
@@ -5370,14 +3686,6 @@
         "cited": null
       },
       {
-        "entity_id": "0e850cb4-4641-419a-9008-f8f9e17e6f92",
-        "model_id": "serpapi/naver-ai-mode",
-        "trials": 4,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
         "entity_id": "101e3c08-f434-4627-9e20-5f43cac62bcc",
         "model_id": "serpapi/naver-ai-mode",
         "trials": 4,
@@ -5386,7 +3694,7 @@
         "cited": null
       },
       {
-        "entity_id": "12ccbe28-0189-4e15-bf5c-02cb6f3cf611",
+        "entity_id": "10ef2db5-7ef7-47d5-8881-cced64f30e95",
         "model_id": "serpapi/naver-ai-mode",
         "trials": 4,
         "mentions": 0,
@@ -5397,7 +3705,7 @@
         "entity_id": "13d4ea6e-8822-4857-a81a-33258afcde8e",
         "model_id": "serpapi/naver-ai-mode",
         "trials": 4,
-        "mentions": 1,
+        "mentions": 2,
         "mean_rank": 5,
         "cited": null
       },
@@ -5453,8 +3761,8 @@
         "entity_id": "2070a0e0-4951-429b-b43b-e4942c2390a6",
         "model_id": "serpapi/naver-ai-mode",
         "trials": 4,
-        "mentions": 3,
-        "mean_rank": 6.67,
+        "mentions": 2,
+        "mean_rank": 6,
         "cited": null
       },
       {
@@ -5525,8 +3833,8 @@
         "entity_id": "30235849-1875-4013-bd1f-09336f405f4c",
         "model_id": "serpapi/naver-ai-mode",
         "trials": 4,
-        "mentions": 1,
-        "mean_rank": 6,
+        "mentions": 0,
+        "mean_rank": null,
         "cited": null
       },
       {
@@ -5546,11 +3854,19 @@
         "cited": null
       },
       {
+        "entity_id": "3d2de520-10fc-43b0-be38-fc8e6370073e",
+        "model_id": "serpapi/naver-ai-mode",
+        "trials": 4,
+        "mentions": 0,
+        "mean_rank": null,
+        "cited": null
+      },
+      {
         "entity_id": "3e758ec9-a4ec-410e-9d90-a3ac39e1a5a5",
         "model_id": "serpapi/naver-ai-mode",
         "trials": 4,
-        "mentions": 1,
-        "mean_rank": 4,
+        "mentions": 2,
+        "mean_rank": 5,
         "cited": null
       },
       {
@@ -5586,14 +3902,6 @@
         "cited": null
       },
       {
-        "entity_id": "5234d73f-45b2-44d7-800e-6a9eaadb3f89",
-        "model_id": "serpapi/naver-ai-mode",
-        "trials": 4,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
         "entity_id": "5363d17c-be61-495c-89de-a905e78cf340",
         "model_id": "serpapi/naver-ai-mode",
         "trials": 4,
@@ -5618,19 +3926,19 @@
         "cited": null
       },
       {
-        "entity_id": "55d376b2-8e28-48c9-bf69-46cb51918c36",
+        "entity_id": "6142f04e-285c-4796-9e1a-29ef56fd726a",
+        "model_id": "serpapi/naver-ai-mode",
+        "trials": 4,
+        "mentions": 3,
+        "mean_rank": 6.33,
+        "cited": null
+      },
+      {
+        "entity_id": "67da0132-e233-4397-bac7-19853640a44f",
         "model_id": "serpapi/naver-ai-mode",
         "trials": 4,
         "mentions": 0,
         "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "6142f04e-285c-4796-9e1a-29ef56fd726a",
-        "model_id": "serpapi/naver-ai-mode",
-        "trials": 4,
-        "mentions": 4,
-        "mean_rank": 7,
         "cited": null
       },
       {
@@ -5642,7 +3950,7 @@
         "cited": null
       },
       {
-        "entity_id": "6b401d30-191b-47e8-91f1-09ddbc974bda",
+        "entity_id": "6cfffe17-ce85-451f-a6e3-60fddf831c34",
         "model_id": "serpapi/naver-ai-mode",
         "trials": 4,
         "mentions": 0,
@@ -5677,8 +3985,16 @@
         "entity_id": "750273ff-d1cf-46bb-9739-79b33274528a",
         "model_id": "serpapi/naver-ai-mode",
         "trials": 4,
-        "mentions": 2,
-        "mean_rank": 8.5,
+        "mentions": 1,
+        "mean_rank": 7,
+        "cited": null
+      },
+      {
+        "entity_id": "76c0ea50-e316-481e-b2f7-2294f8452328",
+        "model_id": "serpapi/naver-ai-mode",
+        "trials": 4,
+        "mentions": 0,
+        "mean_rank": null,
         "cited": null
       },
       {
@@ -5699,14 +4015,6 @@
       },
       {
         "entity_id": "79ba85ad-6649-47eb-b32a-03532c1e9f5b",
-        "model_id": "serpapi/naver-ai-mode",
-        "trials": 4,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "7b40b490-4460-4f6f-a8fc-7fbc0b6825e2",
         "model_id": "serpapi/naver-ai-mode",
         "trials": 4,
         "mentions": 0,
@@ -5773,8 +4081,8 @@
         "entity_id": "8ed06d9b-f7e9-4fba-8cec-aa7ada3b2cb7",
         "model_id": "serpapi/naver-ai-mode",
         "trials": 4,
-        "mentions": 3,
-        "mean_rank": 7,
+        "mentions": 2,
+        "mean_rank": 8,
         "cited": null
       },
       {
@@ -5802,7 +4110,7 @@
         "cited": null
       },
       {
-        "entity_id": "9ebfd203-777b-4a5b-81c7-095417eada60",
+        "entity_id": "9b3b1318-1882-4194-bd64-1db451c30da4",
         "model_id": "serpapi/naver-ai-mode",
         "trials": 4,
         "mentions": 0,
@@ -5810,11 +4118,11 @@
         "cited": null
       },
       {
-        "entity_id": "a1c741b3-8952-45fa-93b2-a2e116238275",
+        "entity_id": "9ebfd203-777b-4a5b-81c7-095417eada60",
         "model_id": "serpapi/naver-ai-mode",
         "trials": 4,
-        "mentions": 1,
-        "mean_rank": 3,
+        "mentions": 0,
+        "mean_rank": null,
         "cited": null
       },
       {
@@ -5858,6 +4166,14 @@
         "cited": null
       },
       {
+        "entity_id": "b88a7e12-e31e-46c3-b2a1-f1afa5a24f11",
+        "model_id": "serpapi/naver-ai-mode",
+        "trials": 4,
+        "mentions": 0,
+        "mean_rank": null,
+        "cited": null
+      },
+      {
         "entity_id": "b8bfb25e-b4ac-48b7-88e8-2115ab79971b",
         "model_id": "serpapi/naver-ai-mode",
         "trials": 4,
@@ -5870,23 +4186,7 @@
         "model_id": "serpapi/naver-ai-mode",
         "trials": 4,
         "mentions": 3,
-        "mean_rank": 6,
-        "cited": null
-      },
-      {
-        "entity_id": "bd2c7d99-aec6-4d61-b797-f91c60bc31eb",
-        "model_id": "serpapi/naver-ai-mode",
-        "trials": 4,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "c1774998-e4b0-4d9c-9e1f-205ca76f5696",
-        "model_id": "serpapi/naver-ai-mode",
-        "trials": 4,
-        "mentions": 0,
-        "mean_rank": null,
+        "mean_rank": 5,
         "cited": null
       },
       {
@@ -5922,7 +4222,15 @@
         "cited": null
       },
       {
-        "entity_id": "cf858c93-abce-4028-83d0-729da29e3400",
+        "entity_id": "d4854496-417f-487c-a552-89540035b509",
+        "model_id": "serpapi/naver-ai-mode",
+        "trials": 4,
+        "mentions": 1,
+        "mean_rank": 3,
+        "cited": null
+      },
+      {
+        "entity_id": "d5cfddce-a3c7-4069-84aa-9f6b0b3fa21c",
         "model_id": "serpapi/naver-ai-mode",
         "trials": 4,
         "mentions": 0,
@@ -5973,8 +4281,16 @@
         "entity_id": "e2d3f295-e586-4148-997e-8bc6ed7f8a4a",
         "model_id": "serpapi/naver-ai-mode",
         "trials": 4,
-        "mentions": 4,
-        "mean_rank": 5.75,
+        "mentions": 3,
+        "mean_rank": 6.33,
+        "cited": null
+      },
+      {
+        "entity_id": "e4c8cef3-44a5-44b1-bc4f-9d55d96431f9",
+        "model_id": "serpapi/naver-ai-mode",
+        "trials": 4,
+        "mentions": 1,
+        "mean_rank": 7,
         "cited": null
       },
       {
@@ -6018,14 +4334,6 @@
         "cited": null
       },
       {
-        "entity_id": "f807fd21-04d6-46ac-9071-4ba0c6ff3eaf",
-        "model_id": "serpapi/naver-ai-mode",
-        "trials": 4,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
         "entity_id": "faca0091-c1ab-4e7d-8183-929305456687",
         "model_id": "serpapi/naver-ai-mode",
         "trials": 4,
@@ -6058,7 +4366,7 @@
         "cited": null
       },
       {
-        "entity_id": "fe4b492c-ae4a-4989-a621-62319f33f669",
+        "entity_id": "fe4251ff-1b44-4fc4-b8de-63965b448b7c",
         "model_id": "serpapi/naver-ai-mode",
         "trials": 4,
         "mentions": 0,
@@ -6106,14 +4414,6 @@
         "cited": null
       },
       {
-        "entity_id": "0b36c427-971e-4107-8757-a9ad1f41f618",
-        "model_id": "serpapi/naver-ai-overview",
-        "trials": 4,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
         "entity_id": "0bd00e56-262a-49c2-984b-600deaebcec5",
         "model_id": "serpapi/naver-ai-overview",
         "trials": 4,
@@ -6130,14 +4430,6 @@
         "cited": null
       },
       {
-        "entity_id": "0e850cb4-4641-419a-9008-f8f9e17e6f92",
-        "model_id": "serpapi/naver-ai-overview",
-        "trials": 4,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
         "entity_id": "101e3c08-f434-4627-9e20-5f43cac62bcc",
         "model_id": "serpapi/naver-ai-overview",
         "trials": 4,
@@ -6146,7 +4438,7 @@
         "cited": null
       },
       {
-        "entity_id": "12ccbe28-0189-4e15-bf5c-02cb6f3cf611",
+        "entity_id": "10ef2db5-7ef7-47d5-8881-cced64f30e95",
         "model_id": "serpapi/naver-ai-overview",
         "trials": 4,
         "mentions": 0,
@@ -6306,6 +4598,14 @@
         "cited": null
       },
       {
+        "entity_id": "3d2de520-10fc-43b0-be38-fc8e6370073e",
+        "model_id": "serpapi/naver-ai-overview",
+        "trials": 4,
+        "mentions": 0,
+        "mean_rank": null,
+        "cited": null
+      },
+      {
         "entity_id": "3e758ec9-a4ec-410e-9d90-a3ac39e1a5a5",
         "model_id": "serpapi/naver-ai-overview",
         "trials": 4,
@@ -6346,14 +4646,6 @@
         "cited": null
       },
       {
-        "entity_id": "5234d73f-45b2-44d7-800e-6a9eaadb3f89",
-        "model_id": "serpapi/naver-ai-overview",
-        "trials": 4,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
         "entity_id": "5363d17c-be61-495c-89de-a905e78cf340",
         "model_id": "serpapi/naver-ai-overview",
         "trials": 4,
@@ -6373,12 +4665,12 @@
         "entity_id": "54e3dea5-76e6-47c2-90a5-9e8a03240ad0",
         "model_id": "serpapi/naver-ai-overview",
         "trials": 4,
-        "mentions": 3,
+        "mentions": 4,
         "mean_rank": 1,
         "cited": null
       },
       {
-        "entity_id": "55d376b2-8e28-48c9-bf69-46cb51918c36",
+        "entity_id": "6142f04e-285c-4796-9e1a-29ef56fd726a",
         "model_id": "serpapi/naver-ai-overview",
         "trials": 4,
         "mentions": 0,
@@ -6386,7 +4678,7 @@
         "cited": null
       },
       {
-        "entity_id": "6142f04e-285c-4796-9e1a-29ef56fd726a",
+        "entity_id": "67da0132-e233-4397-bac7-19853640a44f",
         "model_id": "serpapi/naver-ai-overview",
         "trials": 4,
         "mentions": 0,
@@ -6402,11 +4694,11 @@
         "cited": null
       },
       {
-        "entity_id": "6b401d30-191b-47e8-91f1-09ddbc974bda",
+        "entity_id": "6cfffe17-ce85-451f-a6e3-60fddf831c34",
         "model_id": "serpapi/naver-ai-overview",
         "trials": 4,
-        "mentions": 1,
-        "mean_rank": 2,
+        "mentions": 0,
+        "mean_rank": null,
         "cited": null
       },
       {
@@ -6442,6 +4734,14 @@
         "cited": null
       },
       {
+        "entity_id": "76c0ea50-e316-481e-b2f7-2294f8452328",
+        "model_id": "serpapi/naver-ai-overview",
+        "trials": 4,
+        "mentions": 0,
+        "mean_rank": null,
+        "cited": null
+      },
+      {
         "entity_id": "77fc27ec-6fe4-4fb4-9bbd-70aa38bd6cd8",
         "model_id": "serpapi/naver-ai-overview",
         "trials": 4,
@@ -6466,14 +4766,6 @@
         "cited": null
       },
       {
-        "entity_id": "7b40b490-4460-4f6f-a8fc-7fbc0b6825e2",
-        "model_id": "serpapi/naver-ai-overview",
-        "trials": 4,
-        "mentions": 1,
-        "mean_rank": 1,
-        "cited": null
-      },
-      {
         "entity_id": "7bd852b3-e0d4-4a05-a215-fe7079c5a968",
         "model_id": "serpapi/naver-ai-overview",
         "trials": 4,
@@ -6485,8 +4777,8 @@
         "entity_id": "7f3c3434-4e7e-4fed-ac16-f299da035624",
         "model_id": "serpapi/naver-ai-overview",
         "trials": 4,
-        "mentions": 1,
-        "mean_rank": 5,
+        "mentions": 0,
+        "mean_rank": null,
         "cited": null
       },
       {
@@ -6562,7 +4854,7 @@
         "cited": null
       },
       {
-        "entity_id": "9ebfd203-777b-4a5b-81c7-095417eada60",
+        "entity_id": "9b3b1318-1882-4194-bd64-1db451c30da4",
         "model_id": "serpapi/naver-ai-overview",
         "trials": 4,
         "mentions": 0,
@@ -6570,7 +4862,7 @@
         "cited": null
       },
       {
-        "entity_id": "a1c741b3-8952-45fa-93b2-a2e116238275",
+        "entity_id": "9ebfd203-777b-4a5b-81c7-095417eada60",
         "model_id": "serpapi/naver-ai-overview",
         "trials": 4,
         "mentions": 0,
@@ -6605,8 +4897,8 @@
         "entity_id": "b58328ce-f6ab-48ea-a8d8-97d019380cf1",
         "model_id": "serpapi/naver-ai-overview",
         "trials": 4,
-        "mentions": 2,
-        "mean_rank": 4.5,
+        "mentions": 1,
+        "mean_rank": 5,
         "cited": null
       },
       {
@@ -6615,6 +4907,14 @@
         "trials": 4,
         "mentions": 0,
         "mean_rank": null,
+        "cited": null
+      },
+      {
+        "entity_id": "b88a7e12-e31e-46c3-b2a1-f1afa5a24f11",
+        "model_id": "serpapi/naver-ai-overview",
+        "trials": 4,
+        "mentions": 1,
+        "mean_rank": 5,
         "cited": null
       },
       {
@@ -6627,22 +4927,6 @@
       },
       {
         "entity_id": "bafc8428-972d-4cc0-b3a6-bebe9ffc3292",
-        "model_id": "serpapi/naver-ai-overview",
-        "trials": 4,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "bd2c7d99-aec6-4d61-b797-f91c60bc31eb",
-        "model_id": "serpapi/naver-ai-overview",
-        "trials": 4,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "c1774998-e4b0-4d9c-9e1f-205ca76f5696",
         "model_id": "serpapi/naver-ai-overview",
         "trials": 4,
         "mentions": 0,
@@ -6682,11 +4966,19 @@
         "cited": null
       },
       {
-        "entity_id": "cf858c93-abce-4028-83d0-729da29e3400",
+        "entity_id": "d4854496-417f-487c-a552-89540035b509",
         "model_id": "serpapi/naver-ai-overview",
         "trials": 4,
         "mentions": 0,
         "mean_rank": null,
+        "cited": null
+      },
+      {
+        "entity_id": "d5cfddce-a3c7-4069-84aa-9f6b0b3fa21c",
+        "model_id": "serpapi/naver-ai-overview",
+        "trials": 4,
+        "mentions": 1,
+        "mean_rank": 3,
         "cited": null
       },
       {
@@ -6717,7 +5009,7 @@
         "entity_id": "d91dc171-4d06-4f67-8598-4db293761369",
         "model_id": "serpapi/naver-ai-overview",
         "trials": 4,
-        "mentions": 1,
+        "mentions": 2,
         "mean_rank": 2,
         "cited": null
       },
@@ -6731,6 +5023,14 @@
       },
       {
         "entity_id": "e2d3f295-e586-4148-997e-8bc6ed7f8a4a",
+        "model_id": "serpapi/naver-ai-overview",
+        "trials": 4,
+        "mentions": 0,
+        "mean_rank": null,
+        "cited": null
+      },
+      {
+        "entity_id": "e4c8cef3-44a5-44b1-bc4f-9d55d96431f9",
         "model_id": "serpapi/naver-ai-overview",
         "trials": 4,
         "mentions": 0,
@@ -6758,7 +5058,7 @@
         "model_id": "serpapi/naver-ai-overview",
         "trials": 4,
         "mentions": 2,
-        "mean_rank": 4,
+        "mean_rank": 4.5,
         "cited": null
       },
       {
@@ -6771,14 +5071,6 @@
       },
       {
         "entity_id": "f726d9a3-a7ae-4bbc-870d-d161db1fbcde",
-        "model_id": "serpapi/naver-ai-overview",
-        "trials": 4,
-        "mentions": 0,
-        "mean_rank": null,
-        "cited": null
-      },
-      {
-        "entity_id": "f807fd21-04d6-46ac-9071-4ba0c6ff3eaf",
         "model_id": "serpapi/naver-ai-overview",
         "trials": 4,
         "mentions": 0,
@@ -6818,11 +5110,11 @@
         "cited": null
       },
       {
-        "entity_id": "fe4b492c-ae4a-4989-a621-62319f33f669",
+        "entity_id": "fe4251ff-1b44-4fc4-b8de-63965b448b7c",
         "model_id": "serpapi/naver-ai-overview",
         "trials": 4,
-        "mentions": 1,
-        "mean_rank": 6,
+        "mentions": 0,
+        "mean_rank": null,
         "cited": null
       },
       {
@@ -6837,11 +5129,6 @@
   },
   "entities": [
     {
-      "id": "0121a965-8321-434c-bb1c-0e70cc797efe",
-      "slug": "카페-스프링-gg-bundang",
-      "name": "카페 스프링"
-    },
-    {
       "id": "01e20fa9-fd3b-4ea3-8539-221a20eab276",
       "slug": "멀멀-판교-gg-bundang",
       "name": "멀멀 판교"
@@ -6852,44 +5139,24 @@
       "name": "올리떼"
     },
     {
-      "id": "1d750c2e-9a67-4408-82f7-3fdf04fe556a",
-      "slug": "커피랑도서관-분당서현점-gg-bundang",
-      "name": "커피랑도서관 분당서현점"
+      "id": "0bd00e56-262a-49c2-984b-600deaebcec5",
+      "slug": "라쎄르-gg-bundang",
+      "name": "라쎄르"
     },
     {
-      "id": "20611646-4258-4315-8de1-bb3476aab4c4",
-      "slug": "빈스빈스-율동공원점-gg-bundang",
-      "name": "빈스빈스 율동공원점"
+      "id": "10ef2db5-7ef7-47d5-8881-cced64f30e95",
+      "slug": "타르틴베이커리-판교점-gg-bundang",
+      "name": "타르틴베이커리 판교점"
     },
     {
-      "id": "2070a0e0-4951-429b-b43b-e4942c2390a6",
-      "slug": "서현170-gg-bundang",
-      "name": "서현170"
+      "id": "13d4ea6e-8822-4857-a81a-33258afcde8e",
+      "slug": "그램-판교-gg-bundang",
+      "name": "그램 판교"
     },
     {
-      "id": "21862abe-c055-4054-8e13-1bc05093b439",
-      "slug": "카페굿웨더-서현본점-gg-bundang",
-      "name": "카페굿웨더 서현본점"
-    },
-    {
-      "id": "263e8d43-cc57-432a-991c-7a7c0b6e266d",
-      "slug": "뮤추얼커피로스터스-gg-bundang",
-      "name": "뮤추얼커피로스터스"
-    },
-    {
-      "id": "28c73b70-6818-4060-8279-bb1db657ecd7",
-      "slug": "올데이스위츠-gg-bundang",
-      "name": "올데이스위츠"
-    },
-    {
-      "id": "2d644c14-2df9-4e91-a7c0-ec6d076c758d",
-      "slug": "모스-mos-gg-bundang",
-      "name": "모스 (MOS)"
-    },
-    {
-      "id": "2dad38ac-45fc-4c81-a9c2-5db02fa21857",
-      "slug": "디켄트-백현-gg-bundang",
-      "name": "디켄트 백현"
+      "id": "30235849-1875-4013-bd1f-09336f405f4c",
+      "slug": "까치화방-판교점-gg-bundang",
+      "name": "까치화방 판교점"
     },
     {
       "id": "31d6820a-de65-43c4-a5ca-956624430588",
@@ -6897,14 +5164,19 @@
       "name": "무궁화 파이브"
     },
     {
-      "id": "3ece624a-aeb3-4ec8-a8f4-283490f77438",
-      "slug": "땡스얼랏-gg-bundang",
-      "name": "땡스얼랏"
+      "id": "3d2de520-10fc-43b0-be38-fc8e6370073e",
+      "slug": "크래킹커피-판교-백현동점-gg-bundang",
+      "name": "크래킹커피 판교 백현동점"
     },
     {
-      "id": "4b02e7d3-fd51-4d61-a7a4-561f56ca415b",
-      "slug": "백현동카페문화거리-gg-bundang",
-      "name": "백현동카페문화거리"
+      "id": "3e758ec9-a4ec-410e-9d90-a3ac39e1a5a5",
+      "slug": "엑성프로방스카페-gg-bundang",
+      "name": "엑성프로방스카페"
+    },
+    {
+      "id": "5363d17c-be61-495c-89de-a905e78cf340",
+      "slug": "새소리물소리-gg-bundang",
+      "name": "새소리물소리"
     },
     {
       "id": "54e3dea5-76e6-47c2-90a5-9e8a03240ad0",
@@ -6912,49 +5184,29 @@
       "name": "레이드"
     },
     {
-      "id": "6142f04e-285c-4796-9e1a-29ef56fd726a",
-      "slug": "어비스래빗-gg-bundang",
-      "name": "어비스래빗"
+      "id": "67da0132-e233-4397-bac7-19853640a44f",
+      "slug": "수하담-gg-bundang",
+      "name": "수하담"
     },
     {
-      "id": "6d2eacc7-e4f8-4e19-9566-f034b248ddba",
-      "slug": "레이드-raid-gg-bundang",
-      "name": "레이드 (Raid)"
+      "id": "6cfffe17-ce85-451f-a6e3-60fddf831c34",
+      "slug": "스테드패스트-커피앤웍스-gg-bundang",
+      "name": "스테드패스트 커피앤웍스"
     },
     {
-      "id": "70b64fa7-af7d-48be-aced-0eb0f63caf42",
-      "slug": "올덴브라운-gg-bundang",
-      "name": "올덴브라운"
+      "id": "76c0ea50-e316-481e-b2f7-2294f8452328",
+      "slug": "아뜰리에-gg-bundang",
+      "name": "아뜰리에"
     },
     {
-      "id": "79ba85ad-6649-47eb-b32a-03532c1e9f5b",
-      "slug": "브라우너리-커피-로스터스-gg-bundang",
-      "name": "브라우너리 커피 로스터스"
+      "id": "7bd852b3-e0d4-4a05-a215-fe7079c5a968",
+      "slug": "커피해피-gg-bundang",
+      "name": "커피해피"
     },
     {
-      "id": "7f3c3434-4e7e-4fed-ac16-f299da035624",
-      "slug": "울림카페-gg-bundang",
-      "name": "울림카페"
-    },
-    {
-      "id": "89df4486-597a-4a77-a48d-461ee9d69412",
-      "slug": "정자동-카페거리-gg-bundang",
-      "name": "정자동 카페거리"
-    },
-    {
-      "id": "8d6e758e-8e40-455b-8606-d63cc5acb2c6",
-      "slug": "스톤클라우드-gg-bundang",
-      "name": "스톤클라우드"
-    },
-    {
-      "id": "8ed06d9b-f7e9-4fba-8cec-aa7ada3b2cb7",
-      "slug": "크래킹커피-판교백현점-gg-bundang",
-      "name": "크래킹커피 판교백현점"
-    },
-    {
-      "id": "8fc884a3-8896-49e7-a0ce-886c2b4d7ae7",
-      "slug": "프리레인-커피-로스터스-gg-bundang",
-      "name": "프리레인 커피 로스터스"
+      "id": "9b3b1318-1882-4194-bd64-1db451c30da4",
+      "slug": "오브차-gg-bundang",
+      "name": "오브차"
     },
     {
       "id": "b1da37fd-32a8-46fc-b337-82d5c3ad8c82",
@@ -6962,9 +5214,9 @@
       "name": "K헤밍웨이카페 분당점"
     },
     {
-      "id": "b58328ce-f6ab-48ea-a8d8-97d019380cf1",
-      "slug": "브림커피-gg-bundang",
-      "name": "브림커피"
+      "id": "b88a7e12-e31e-46c3-b2a1-f1afa5a24f11",
+      "slug": "러스-브루어스-gg-bundang",
+      "name": "러스 브루어스"
     },
     {
       "id": "b8bfb25e-b4ac-48b7-88e8-2115ab79971b",
@@ -6982,19 +5234,14 @@
       "name": "카페 운중동"
     },
     {
-      "id": "c843a243-e28b-46b0-b12c-80499d7c7c02",
-      "slug": "블랙울프-gg-bundang",
-      "name": "블랙울프"
+      "id": "d4854496-417f-487c-a552-89540035b509",
+      "slug": "픽베이크-분당정자점-gg-bundang",
+      "name": "픽베이크 분당정자점"
     },
     {
-      "id": "c9df109b-5ced-454c-8f24-cf118858179f",
-      "slug": "코페아-플래그쉽-gg-bundang",
-      "name": "코페아 플래그쉽"
-    },
-    {
-      "id": "d7b2de66-209c-46ae-8953-f325eb579d3d",
-      "slug": "레이드-layd-gg-bundang",
-      "name": "레이드(LAYD)"
+      "id": "d5cfddce-a3c7-4069-84aa-9f6b0b3fa21c",
+      "slug": "플런던커피-gg-bundang",
+      "name": "플런던커피"
     },
     {
       "id": "d91dc171-4d06-4f67-8598-4db293761369",
@@ -7002,14 +5249,9 @@
       "name": "심재 율동"
     },
     {
-      "id": "e2d3f295-e586-4148-997e-8bc6ed7f8a4a",
-      "slug": "아프레-gg-bundang",
-      "name": "아프레"
-    },
-    {
-      "id": "e5c2f1ca-9596-454c-9b91-c433d48a7d23",
-      "slug": "모쓰-mosss-gg-bundang",
-      "name": "모쓰 (Mosss)"
+      "id": "e4c8cef3-44a5-44b1-bc4f-9d55d96431f9",
+      "slug": "네이버-예약-gg-bundang",
+      "name": "네이버 예약"
     },
     {
       "id": "ee9903b8-8913-426f-987f-f7ec989bd589",
@@ -7022,19 +5264,24 @@
       "name": "종화"
     },
     {
+      "id": "fc90940f-af71-4b38-bd14-a738a108d67f",
+      "slug": "모아니-gg-bundang",
+      "name": "모아니"
+    },
+    {
+      "id": "fe4251ff-1b44-4fc4-b8de-63965b448b7c",
+      "slug": "100-오리지날-gg-bundang",
+      "name": "100% 오리지날"
+    },
+    {
+      "id": "0121a965-8321-434c-bb1c-0e70cc797efe",
+      "slug": "카페-스프링-gg-bundang",
+      "name": "카페 스프링"
+    },
+    {
       "id": "051ce2b4-d137-436e-97a0-882f24841a2e",
       "slug": "슬로웨이커피-서현점-gg-bundang",
       "name": "슬로웨이커피 서현점"
-    },
-    {
-      "id": "0b36c427-971e-4107-8757-a9ad1f41f618",
-      "slug": "카페-악토버-gg-bundang",
-      "name": "카페 악토버"
-    },
-    {
-      "id": "0bd00e56-262a-49c2-984b-600deaebcec5",
-      "slug": "라쎄르-gg-bundang",
-      "name": "라쎄르"
     },
     {
       "id": "0e50e979-5a41-4d8a-87cb-c8c7118330f0",
@@ -7042,24 +5289,9 @@
       "name": "한옥베이커리카페"
     },
     {
-      "id": "0e850cb4-4641-419a-9008-f8f9e17e6f92",
-      "slug": "블루문스터디카페-수내점-gg-bundang",
-      "name": "블루문스터디카페 수내점"
-    },
-    {
       "id": "101e3c08-f434-4627-9e20-5f43cac62bcc",
       "slug": "스파벨리-베이커리-gg-bundang",
       "name": "스파벨리 베이커리"
-    },
-    {
-      "id": "12ccbe28-0189-4e15-bf5c-02cb6f3cf611",
-      "slug": "스틸우드-gg-bundang",
-      "name": "스틸우드"
-    },
-    {
-      "id": "13d4ea6e-8822-4857-a81a-33258afcde8e",
-      "slug": "그램-판교-gg-bundang",
-      "name": "그램 판교"
     },
     {
       "id": "1883d1a6-f6b6-4b5e-9d03-b31b02fe563e",
@@ -7082,9 +5314,29 @@
       "name": "세시셀라 판교점"
     },
     {
+      "id": "1d750c2e-9a67-4408-82f7-3fdf04fe556a",
+      "slug": "커피랑도서관-분당서현점-gg-bundang",
+      "name": "커피랑도서관 분당서현점"
+    },
+    {
+      "id": "20611646-4258-4315-8de1-bb3476aab4c4",
+      "slug": "빈스빈스-율동공원점-gg-bundang",
+      "name": "빈스빈스 율동공원점"
+    },
+    {
+      "id": "2070a0e0-4951-429b-b43b-e4942c2390a6",
+      "slug": "서현170-gg-bundang",
+      "name": "서현170"
+    },
+    {
       "id": "20bed296-5fc9-4702-abb5-f8ce55a46e8e",
       "slug": "하트티라미수-현대백화점-판교점-gg-bundang",
       "name": "하트티라미수 현대백화점 판교점"
+    },
+    {
+      "id": "21862abe-c055-4054-8e13-1bc05093b439",
+      "slug": "카페굿웨더-서현본점-gg-bundang",
+      "name": "카페굿웨더 서현본점"
     },
     {
       "id": "23f3d5cd-d5da-42c3-8ab0-1bf4e770238d",
@@ -7092,14 +5344,29 @@
       "name": "모쓰"
     },
     {
+      "id": "263e8d43-cc57-432a-991c-7a7c0b6e266d",
+      "slug": "뮤추얼커피로스터스-gg-bundang",
+      "name": "뮤추얼커피로스터스"
+    },
+    {
+      "id": "28c73b70-6818-4060-8279-bb1db657ecd7",
+      "slug": "올데이스위츠-gg-bundang",
+      "name": "올데이스위츠"
+    },
+    {
+      "id": "2d644c14-2df9-4e91-a7c0-ec6d076c758d",
+      "slug": "모스-mos-gg-bundang",
+      "name": "모스 (MOS)"
+    },
+    {
+      "id": "2dad38ac-45fc-4c81-a9c2-5db02fa21857",
+      "slug": "디켄트-백현-gg-bundang",
+      "name": "디켄트 백현"
+    },
+    {
       "id": "2e3b4e49-ba92-4ea4-83e8-7c3f27b2d8a1",
       "slug": "심재-카페-gg-bundang",
       "name": "심재 카페"
-    },
-    {
-      "id": "30235849-1875-4013-bd1f-09336f405f4c",
-      "slug": "까치화방-판교점-gg-bundang",
-      "name": "까치화방 판교점"
     },
     {
       "id": "3903177c-9513-48e6-94e6-5a28630a4fc0",
@@ -7107,9 +5374,9 @@
       "name": "도조커피"
     },
     {
-      "id": "3e758ec9-a4ec-410e-9d90-a3ac39e1a5a5",
-      "slug": "엑성프로방스카페-gg-bundang",
-      "name": "엑성프로방스카페"
+      "id": "3ece624a-aeb3-4ec8-a8f4-283490f77438",
+      "slug": "땡스얼랏-gg-bundang",
+      "name": "땡스얼랏"
     },
     {
       "id": "404b7b93-3be6-4abc-8e08-7d7de9d005d9",
@@ -7122,14 +5389,9 @@
       "name": "오픈커피 판교본점"
     },
     {
-      "id": "5234d73f-45b2-44d7-800e-6a9eaadb3f89",
-      "slug": "필아웃커피-분당-야탑본점-gg-bundang",
-      "name": "필아웃커피 분당 야탑본점"
-    },
-    {
-      "id": "5363d17c-be61-495c-89de-a905e78cf340",
-      "slug": "새소리물소리-gg-bundang",
-      "name": "새소리물소리"
+      "id": "4b02e7d3-fd51-4d61-a7a4-561f56ca415b",
+      "slug": "백현동카페문화거리-gg-bundang",
+      "name": "백현동카페문화거리"
     },
     {
       "id": "53e1abc1-a80d-4931-9657-8ab83b137299",
@@ -7137,9 +5399,9 @@
       "name": "숲속의작은집"
     },
     {
-      "id": "55d376b2-8e28-48c9-bf69-46cb51918c36",
-      "slug": "더고-카페-gg-bundang",
-      "name": "더고 카페"
+      "id": "6142f04e-285c-4796-9e1a-29ef56fd726a",
+      "slug": "어비스래빗-gg-bundang",
+      "name": "어비스래빗"
     },
     {
       "id": "6953fea9-a7a0-4e1e-990d-da87a0f9296d",
@@ -7147,9 +5409,14 @@
       "name": "분당 트리카페"
     },
     {
-      "id": "6b401d30-191b-47e8-91f1-09ddbc974bda",
-      "slug": "폴앤아트-gg-bundang",
-      "name": "폴앤아트"
+      "id": "6d2eacc7-e4f8-4e19-9566-f034b248ddba",
+      "slug": "레이드-raid-gg-bundang",
+      "name": "레이드 (Raid)"
+    },
+    {
+      "id": "70b64fa7-af7d-48be-aced-0eb0f63caf42",
+      "slug": "올덴브라운-gg-bundang",
+      "name": "올덴브라운"
     },
     {
       "id": "74531ea7-4717-4549-9742-77e580e99630",
@@ -7172,14 +5439,14 @@
       "name": "JZ카페"
     },
     {
-      "id": "7b40b490-4460-4f6f-a8fc-7fbc0b6825e2",
-      "slug": "핀스페셜티-gg-bundang",
-      "name": "핀스페셜티"
+      "id": "79ba85ad-6649-47eb-b32a-03532c1e9f5b",
+      "slug": "브라우너리-커피-로스터스-gg-bundang",
+      "name": "브라우너리 커피 로스터스"
     },
     {
-      "id": "7bd852b3-e0d4-4a05-a215-fe7079c5a968",
-      "slug": "커피해피-gg-bundang",
-      "name": "커피해피"
+      "id": "7f3c3434-4e7e-4fed-ac16-f299da035624",
+      "slug": "울림카페-gg-bundang",
+      "name": "울림카페"
     },
     {
       "id": "821117dd-f355-4a2e-94c2-51ff3ae6902d",
@@ -7197,6 +5464,26 @@
       "name": "SEOHYE COFFEE 서혜커피"
     },
     {
+      "id": "89df4486-597a-4a77-a48d-461ee9d69412",
+      "slug": "정자동-카페거리-gg-bundang",
+      "name": "정자동 카페거리"
+    },
+    {
+      "id": "8d6e758e-8e40-455b-8606-d63cc5acb2c6",
+      "slug": "스톤클라우드-gg-bundang",
+      "name": "스톤클라우드"
+    },
+    {
+      "id": "8ed06d9b-f7e9-4fba-8cec-aa7ada3b2cb7",
+      "slug": "크래킹커피-판교백현점-gg-bundang",
+      "name": "크래킹커피 판교백현점"
+    },
+    {
+      "id": "8fc884a3-8896-49e7-a0ce-886c2b4d7ae7",
+      "slug": "프리레인-커피-로스터스-gg-bundang",
+      "name": "프리레인 커피 로스터스"
+    },
+    {
       "id": "9415fa40-5306-41df-96c9-f3265f54f2d8",
       "slug": "카페-기면민-gg-bundang",
       "name": "카페 기면민"
@@ -7212,11 +5499,6 @@
       "name": "아티제 분당 퍼스트타워점"
     },
     {
-      "id": "a1c741b3-8952-45fa-93b2-a2e116238275",
-      "slug": "미더스-gg-bundang",
-      "name": "미더스"
-    },
-    {
       "id": "a9b877c6-3d83-47ac-84aa-11552188c5c2",
       "slug": "판교몽-gg-bundang",
       "name": "판교몽"
@@ -7227,19 +5509,14 @@
       "name": "인비저블 커피"
     },
     {
+      "id": "b58328ce-f6ab-48ea-a8d8-97d019380cf1",
+      "slug": "브림커피-gg-bundang",
+      "name": "브림커피"
+    },
+    {
       "id": "b754e8f9-b323-453c-8e96-45816bb3a6b7",
       "slug": "도넛드로잉-gg-bundang",
       "name": "도넛드로잉"
-    },
-    {
-      "id": "bd2c7d99-aec6-4d61-b797-f91c60bc31eb",
-      "slug": "화이트펜슬-분당정자점-gg-bundang",
-      "name": "화이트펜슬 분당정자점"
-    },
-    {
-      "id": "c1774998-e4b0-4d9c-9e1f-205ca76f5696",
-      "slug": "카페바이민-서현역-gg-bundang",
-      "name": "카페바이민 (서현역)"
     },
     {
       "id": "c515338f-1ca6-44fd-97fd-5e211dd7db74",
@@ -7247,14 +5524,24 @@
       "name": "모스"
     },
     {
-      "id": "cf858c93-abce-4028-83d0-729da29e3400",
-      "slug": "카페-슈가케인-gg-bundang",
-      "name": "카페 슈가케인"
+      "id": "c843a243-e28b-46b0-b12c-80499d7c7c02",
+      "slug": "블랙울프-gg-bundang",
+      "name": "블랙울프"
+    },
+    {
+      "id": "c9df109b-5ced-454c-8f24-cf118858179f",
+      "slug": "코페아-플래그쉽-gg-bundang",
+      "name": "코페아 플래그쉽"
     },
     {
       "id": "d626ae79-481b-4296-8c12-366b9b827667",
       "slug": "슬로웨이-커피-분당서현점-gg-bundang",
       "name": "슬로웨이 커피 분당서현점"
+    },
+    {
+      "id": "d7b2de66-209c-46ae-8953-f325eb579d3d",
+      "slug": "레이드-layd-gg-bundang",
+      "name": "레이드(LAYD)"
     },
     {
       "id": "d83270fe-4866-449e-90c8-f0679b00400e",
@@ -7267,9 +5554,19 @@
       "name": "카페아임홈 백현점"
     },
     {
+      "id": "e2d3f295-e586-4148-997e-8bc6ed7f8a4a",
+      "slug": "아프레-gg-bundang",
+      "name": "아프레"
+    },
+    {
       "id": "e59e1a87-f8d0-4bce-bdea-99650a03d80e",
       "slug": "블루보틀-판교-카페-gg-bundang",
       "name": "블루보틀 판교 카페"
+    },
+    {
+      "id": "e5c2f1ca-9596-454c-9b91-c433d48a7d23",
+      "slug": "모쓰-mosss-gg-bundang",
+      "name": "모쓰 (Mosss)"
     },
     {
       "id": "f60be8ac-c61e-43bf-998a-50f993e37426",
@@ -7277,19 +5574,9 @@
       "name": "세로브 판교"
     },
     {
-      "id": "f807fd21-04d6-46ac-9071-4ba0c6ff3eaf",
-      "slug": "비그라운드-gg-bundang",
-      "name": "비그라운드"
-    },
-    {
       "id": "faca0091-c1ab-4e7d-8183-929305456687",
       "slug": "디켄트-dekent-gg-bundang",
       "name": "디켄트 Dekent"
-    },
-    {
-      "id": "fc90940f-af71-4b38-bd14-a738a108d67f",
-      "slug": "모아니-gg-bundang",
-      "name": "모아니"
     },
     {
       "id": "fd3733b4-c256-44cd-8305-cec23dc61b63",
@@ -7300,11 +5587,6 @@
       "id": "fda4b33c-c98b-4c71-97c8-f5f3cb0d6b79",
       "slug": "엘라움-gg-bundang",
       "name": "엘라움"
-    },
-    {
-      "id": "fe4b492c-ae4a-4989-a621-62319f33f669",
-      "slug": "베이직베이커리-gg-bundang",
-      "name": "베이직베이커리"
     },
     {
       "id": "fef363d3-9499-49dd-a3d0-625d61e792c8",
