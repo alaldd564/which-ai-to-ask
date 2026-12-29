@@ -798,7 +798,9 @@ button { font: inherit; color: inherit; }
 /* 약속이 있는 동안 예시 카페 이름 감추기 */
 .meet-wait { display: none; }
 [data-meeting] .meet-spoil { display: none; }
+/* 약속 중일 때만 나오는 문장. HTML에 두면 늘 가려진 것처럼 읽혀서 여기 둔다 */
 [data-meeting] .meet-wait { display: block; }
+[data-meeting] .meet-wait::after { content: "약속이 끝날 때까지 예시 카페 이름은 가려 둘게요."; }
 
 /* 반쪽 이름: 두 휴대폰을 나란히 대면 한 이름이 된다. 글자를 화면 끝까지 붙인다 */
 .hf { overflow: hidden; }

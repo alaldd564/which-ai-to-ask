@@ -67,7 +67,7 @@ export default function Home() {
         <div className="landing-more">
         <p className="landing-find">
           <strong className="display find-n">{pct1(same.mean)}</strong>
-          <strong>친구와 서로 다른 AI에게 물어 카페를 하나씩 고르면, 같은 곳일 확률이에요.</strong> {sameJongno && <><a href={sameJongno.url} target="_blank" rel="noopener">{sameJongno.region}</a>는 {pct1(sameJongno.p)}. </>}AI가 부른 카페 {facts.total.toLocaleString()}곳 중 {rsum.solo.toLocaleString()}곳({Math.round((rsum.solo / facts.total) * 100)}%)은 한 AI만 불렀거든요. 그래서 하나를 정해 둘에게 똑같이 숨겨요. <a href="#home-facts-title">근거 보기</a>
+          <strong>친구와 서로 다른 AI에게 물어 카페를 하나씩 고르면, 같은 곳일 확률이에요.</strong> {sameJongno && <><a href={sameJongno.url} target="_blank" rel="noopener">{sameJongno.region}</a>는 {pct1(sameJongno.p)}. </>}AI가 부른 <a href="https://www.genrank.com/ko-kr/c/places-cafes" target="_blank" rel="noopener">카페 {facts.total.toLocaleString()}곳</a> 중 {rsum.solo.toLocaleString()}곳({Math.round((rsum.solo / facts.total) * 100)}%)은 한 AI만 불렀거든요. 그래서 하나를 정해 둘에게 똑같이 숨겨요. <a href="#home-facts-title">근거 보기</a>
         </p>
         <p className="small muted">
           {sameJongno && <>{sameJongno.region} {pct1(sameJongno.p)}의 원본 답변: <a href={sameJongno.url} target="_blank" rel="noopener">{decodeURI(sameJongno.url).replace('https://www.', '')}</a>. </>}카페 {walkCafeList.length}곳, {formatWeek(data.week)} 측정. 데이터는 GenRank.com 질문 {meetPlaces.slice(0, 3).map((s, i) => <span key={s.key}>{i ? ', ' : ''}<a href={s.url} target="_blank" rel="noopener">&ldquo;{s.question}&rdquo;</a></span>)} 등 동네 {Object.keys(data.regional).length}곳. {nextDrawDate(data.week)} 월요일에 새 측정으로 바뀌어요.
@@ -78,7 +78,7 @@ export default function Home() {
       <section className="landing-block" aria-labelledby="home-sample-title">
         <h2 id="home-sample-title" className="display section-title">도착하면 이런 곳이 열려요</h2>
         <div className="meet-spoil"><MeetSamples samples={samples} week={data.week} /></div>
-        <p className="meet-wait">약속이 끝날 때까지 예시 카페 이름은 가려 둘게요.</p>
+        <p className="meet-wait" />
         <p className="home-cats"><strong>동네마다 약속 숨기기</strong> {meetPlaces.map((s) => <Link key={s.key} href={`/meet/${s.key}/`}>{s.region} {s.n}곳</Link>)}</p>
       </section>
 

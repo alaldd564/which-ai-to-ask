@@ -18,7 +18,7 @@ npm test                      # 단위 테스트 121개
 
 ## 쓴 GenRank.com API와 매주 갱신
 
-`https://www.genrank.com/api/v2`, 모두 `GET`. 데이터 옆마다 측정 주와 누를 수 있는 원본 링크(`<a href>`)를 답니다. 첫 화면의 첫 HTML에만 53개, 색인하는 341쪽 모두를 합쳐 1,953개(카테고리·브랜드·질문)입니다.
+`https://www.genrank.com/api/v2`, 모두 `GET`. 데이터 옆마다 측정 주와 누를 수 있는 원본 링크(`<a href>`)를 답니다. 첫 화면의 첫 HTML에만 58개, 색인하는 341쪽 모두를 합쳐 1,968개(카테고리·브랜드·질문)입니다.
 
 | 경로 | 쓰임 | 화면의 원본 링크 |
 |---|---|---|
@@ -35,6 +35,8 @@ on:
 ```
 
 ```jsx
+// components/MeetSamples.jsx: 열린 카페 이름은 브랜드 쪽, 횟수는 질문 쪽으로
+<a href={c.url}>{c.name}</a> … <a href={c.qurl}>“{c.question}”</a>에 {c.trials}번 중 {c.times}번
 // components/MeetBook.jsx: 숨은 카페 목록 바로 아래
 <p>카페 출처 <a href={spot.url}>GenRank.com “{spot.question}”</a> {formatWeek(week)} 측정</p>
 ```
@@ -159,7 +161,7 @@ GenRank.com API 갱신이 실패하면 모든 페이지 위에 "주간 갱신에
 
 ## GenRank.com 링크와 측정 주
 
-데이터마다 바로 옆에 그 데이터가 나온 GenRank.com 페이지를 답니다. 배포 HTML 345쪽에 첫 화면 링크까지 2,296개(서로 다른 주소 550개), 홈 첫 HTML에만 53개입니다.
+데이터마다 바로 옆에 그 데이터가 나온 GenRank.com 페이지를 답니다. 배포 HTML 345쪽에 첫 화면 링크까지 2,311개(서로 다른 주소 550개), 홈 첫 HTML에만 58개입니다.
 
 | 화면의 데이터 | 옆에 붙는 링크 | 코드 |
 |---|---|---|
