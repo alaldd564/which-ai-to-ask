@@ -32,7 +32,7 @@ export default function TourFacts({ same = null, facts, questions, week, soloTot
       )}
       <li>
         <strong>AI 6곳이 모두 부른 카페는 {facts.total.toLocaleString()}곳 중 {facts.all.length}곳뿐이에요.</strong>{' '}
-        {facts.all.map((x, i) => <span key={x.url}>{i ? ', ' : ''}<a href={x.url} target="_blank" rel="noopener">{x.name}</a></span>)}. {soloTotal.toLocaleString()}곳({Math.round((soloTotal / facts.total) * 100)}%)은 한 AI만 불렀어요.
+        {facts.all.map((x, i) => <span key={x.url}>{i ? ', ' : ''}<a href={x.url} target="_blank" rel="noopener">{x.name}</a></span>)}. {soloTotal.toLocaleString()}곳({Math.round((soloTotal / facts.total) * 100)}%)은 한 AI만 불렀어요. {cafe}
       </li>
       {naver && (
         <li>

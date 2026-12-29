@@ -14,7 +14,7 @@ export default function MeetSamples({ samples, week }) {
           <li key={c.id}>
             <p className="small sm-way">{c.station.name}에서 {dirName(bearing(c.station, c))}쪽으로 {Math.round(d / 10) * 10}m, 걸어서 약 {walkMinutes(d)}분</p>
             <p className="display sm-name"><a href={c.url} target="_blank" rel="noopener">{c.name}</a></p>
-            <p><span className="mark" data-ai={c.ais[0]}>{ai}</span>만 불렀어요. &ldquo;{c.question}&rdquo;에 {c.trials ? `${c.trials}번 중 ` : ''}{c.times}번, 나머지 AI 5곳은 0번. {formatWeek(week)} 측정</p>
+            <p><span className="mark" data-ai={c.ais[0]}>{ai}</span>만 불렀어요. <a href={c.qurl} target="_blank" rel="noopener">&ldquo;{c.question}&rdquo;</a>에 {c.trials ? `${c.trials}번 중 ` : ''}{c.times}번, 나머지 AI 5곳은 0번. {formatWeek(week)} 측정</p>
             <p className="small sm-src"><a href={c.qurl} target="_blank" rel="noopener">{shown(c.qurl)}</a> <a href={`https://map.kakao.com/link/to/${encodeURIComponent(c.name)},${c.lat},${c.lon}`} target="_blank" rel="noopener">카카오맵 길찾기</a></p>
           </li>
         );
