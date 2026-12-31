@@ -7,7 +7,7 @@ import { TYPES, SITE, formatWeek, josa } from '@/lib/site';
 import { distance } from '@/lib/near';
 import { TOUR_SCALE, readTourLog, writeTourLog } from '@/lib/tour';
 import { halves, onTime, tooFar } from '@/lib/meet';
-import { WALK_MINUTES, arrived, bearing, dirName, nearestCafe, openedWalks, pickWalk, unopenedFirst, visitDay, walkable, walkMinutes } from '@/lib/walk';
+import { WALK_MINUTES, arrived, bearing, blurred, dirName, nearestCafe, openedWalks, pickWalk, unopenedFirst, visitDay, walkable, walkMinutes } from '@/lib/walk';
 
 const SAVE = 'walk-now';
 const KEEP_MS = 3 * 3600 * 1000;
@@ -78,11 +78,33 @@ export default function WalkClient({ cafes, starts, week, fixed = null, idle = n
     return () => window.removeEventListener(type, on);
   }, [phase, demo]);
 
+  // 화살표를 보며 걷는 동안 휴대폰 화면이 꺼지지 않게 한다. 다른 앱에 다녀오면 다시 켠다
+  useEffect(() => {
+    if (phase !== 'walking' || demo || !navigator.wakeLock) return undefined;
+    let lock = null; let off = false;
+    const keep = async () => {
+      if (document.visibilityState !== 'visible') return;
+      try { const l = await navigator.wakeLock.request('screen'); if (off) l.release(); else lock = l; } catch { /* 배터리 절약 중이면 휴대폰 설정을 따른다 */ }
+    };
+    keep();
+    document.addEventListener('visibilitychange', keep);
+    return () => { off = true; document.removeEventListener('visibilitychange', keep); lock?.release().catch(() => {}); };
+  }, [phase, demo]);
+
+  // 아이폰은 화면을 새로 열면 나침반을 다시 허락받아야 한다. 허락은 버튼을 눌러야만 물을 수 있다
+  const [askCompass, setAskCompass] = useState(false);
+  useEffect(() => { setAskCompass(typeof window.DeviceOrientationEvent?.requestPermission === 'function'); }, []);
+  async function compassOn() {
+    try { if (await window.DeviceOrientationEvent.requestPermission() === 'granted') return; } catch { /* 아래에서 알린다 */ }
+    setAskCompass(false); setMsg('나침반을 켜지 못했어요. 화살표는 위쪽이 북쪽이에요.');
+  }
+
   function arrive() { stop(); try { navigator.vibrate?.([80, 60, 160]); } catch { /* 진동이 없는 휴대폰 */ } store.set(null); setMsg(''); setPhase('arrived'); requestAnimationFrame(() => box.current?.focus()); }
 
   function follow(t) {
     watch.current = navigator.geolocation.watchPosition((p) => {
       const at = { lat: p.coords.latitude, lon: p.coords.longitude };
+      if (blurred(p.coords.accuracy)) { setMsg(`위치가 ${round(p.coords.accuracy)}까지 어긋날 수 있어 화살표를 잠시 멈췄어요. 하늘이 보이는 곳에서 기다리거나, 휴대폰 설정에서 정확한 위치를 켜 주세요.`); return; }
       setHere(at); setMsg('');
       if (arrived(distance(at, t), p.coords.accuracy)) arrive();
     }, (e) => setMsg(e.code === 1 ? '위치 권한이 꺼져서 화살표가 멈췄어요. 주소창의 자물쇠에서 위치를 허용해 주세요.' : '위치 신호가 약해요. 잠시 뒤 다시 잡아요.'), { enableHighAccuracy: true, maximumAge: 5000, timeout: 30000 });
@@ -174,6 +196,7 @@ export default function WalkClient({ cafes, starts, week, fixed = null, idle = n
         {msg && <p className="small" role="alert">{msg}</p>}
         <p className="small wk-tip">직선 방향이에요. 길과 신호를 먼저 보고, 막히면 돌아가세요.{heading === null && !demo ? ' 화살표는 위쪽이 북쪽이에요.' : ''}</p>
         <div className="wk-acts">
+          {askCompass && heading === null && !demo && <button type="button" className="btn btn-ghost btn-sm" onClick={compassOn}>나침반 켜기</button>}
           <a className="btn btn-ghost btn-sm" href={`https://map.kakao.com/link/to/${encodeURIComponent('가려진 카페')},${target.lat},${target.lon}`} target="_blank" rel="noopener">카카오맵 길찾기</a>
           <button type="button" className="btn btn-ghost btn-sm" onClick={() => { setWhole(true); arrive(); }}>그만 걷고 이름 보기</button>
           <button type="button" className="btn btn-ghost btn-sm" onClick={quit}>처음으로</button>

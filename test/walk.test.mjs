@@ -19,6 +19,7 @@ test('도착: 40m, GPS 오차만큼 넓히되 80m까지', () => {
   assert.equal(arrived(41), false);
   assert.equal(arrived(70, 75), true);
   assert.equal(arrived(90, 500), false);
+  assert.equal(arrived(60, 500), false); // 멀리 있는데 흐린 위치가 카페 근처로 튄 경우
 });
 
 test('시간 안에 걸어갈 카페만, 코앞은 빼고 가까운 순', () => {
