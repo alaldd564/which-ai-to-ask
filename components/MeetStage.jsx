@@ -7,8 +7,14 @@ import { bearing } from '@/lib/walk';
 import { halves, otherSide } from '@/lib/meet';
 
 const PLAY_MS = 6000;
-const CX = 180; const CY = 106; const RX = 136; const RY = 60;
+const CX = 180; const CY = 106; const RX = 136; const RY = 50;
 const round = (m) => (m >= 1000 ? `${(m / 1000).toFixed(1)}km` : `${Math.max(10, Math.round(m / 10) * 10)}m`);
+
+/** 이름표: 화살표가 위아래에 가까우면 바깥 옆에 붙여 그림 높이를 줄인다. 첫 화면에 '숨기기' 버튼까지 들어가야 한다 */
+function label({ x, y }) {
+  if (Math.abs(x - CX) < Math.abs(y - CY) * 2.04) return x < CX ? { x: -25, y: 5, textAnchor: 'end' } : { x: 25, y: 5, textAnchor: 'start' };
+  return { y: y < CY ? -29 : 38, textAnchor: 'middle' };
+}
 
 /** 출발한 방향(카페에서 본 방위각)을 무대 위 자리로. near 1이면 처음 자리, 0이면 카페 앞 */
 function place(from, near) {
@@ -49,13 +55,13 @@ export default function MeetStage({ sample = null, week, onSeen }) {
           <p className="small"><span className="mark mark-sweep" data-ai={sample.ais[0]}>{ai}</span>만 {sample.trials ? `${sample.trials}번 중 ` : ''}{sample.times}번 불렀어요. <a href={sample.qurl} target="_blank" rel="noopener">GenRank.com &ldquo;{sample.question}&rdquo;</a> {formatWeek(week)} 측정</p>
         </div>
       ) : (
-        <svg viewBox={sample ? '0 0 360 212' : '0 30 360 132'} role="img" aria-label={sample ? `${sample.region}의 가려진 카페 하나를 나와 친구의 화살표가 함께 가리켜요. 나는 ${round(people[0].d)}, 친구는 ${round(people[1].d)} 남았어요.` : '가려진 카페 하나를 나와 친구의 화살표가 함께 가리켜요.'}>
+        <svg viewBox={sample ? '0 22 360 168' : '0 30 360 132'} role="img" aria-label={sample ? `${sample.region}의 가려진 카페 하나를 나와 친구의 화살표가 함께 가리켜요. 나는 ${round(people[0].d)}, 친구는 ${round(people[1].d)} 남았어요.` : '가려진 카페 하나를 나와 친구의 화살표가 함께 가리켜요.'}>
           {people.map((p) => <line key={p.who} className="st-line" x1={p.x} y1={p.y} x2={CX} y2={CY} />)}
           <path key={sample?.id ?? 'hidden'} className="st-pen" pathLength="1" d="M104 98 C140 91 176 102 257 94 M107 114 C160 106 200 118 254 110" />
           {people.map((p) => (
             <g key={p.who} className="st-who" style={{ transform: `translate(${p.x.toFixed(1)}px, ${p.y.toFixed(1)}px)` }}>
               <path className="st-arrow" d="M0 -21 L17 16 L0 7 L-17 16 Z" style={{ transform: `rotate(${p.turn.toFixed(1)}deg)` }} />
-              <text y={p.y < CY ? -29 : 38} textAnchor="middle">{p.who}{p.d === null ? '' : ` ${round(p.d)}`}</text>
+              <text {...label(p)}>{p.who}{p.d === null ? '' : ` ${round(p.d)}`}</text>
             </g>
           ))}
         </svg>

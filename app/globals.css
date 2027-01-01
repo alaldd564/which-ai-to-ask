@@ -775,7 +775,7 @@ button { font: inherit; color: inherit; }
 .st-play:hover:not([disabled]) { background: #2c3347; }
 .st-play:focus-visible { outline-offset: -4px; outline-color: var(--white); }
 .st-play[disabled] { opacity: .75; }
-.st-open { display: grid; align-content: center; gap: .35rem; aspect-ratio: 360 / 212; padding: 0 1.1rem; }
+.st-open { display: grid; align-content: center; gap: .35rem; aspect-ratio: 360 / 168; padding: 0 1.1rem; }
 .st-open p { margin: 0; }
 .st-open .mark { color: var(--ink); background: var(--hl); padding: 0 .25em; font-weight: 700; animation: none; }
 .mt-when-in { display: grid; gap: .2rem; margin: 0 0 .8rem; }
@@ -785,7 +785,18 @@ button { font: inherit; color: inherit; }
 .wk-pace { margin: .3rem 0 0 !important; }
 .wk-pace button { min-height: 2.75rem; padding: 0 .3rem; border: 0; background: none; color: inherit; font-weight: 700; text-decoration: underline; text-underline-offset: .25em; cursor: pointer; }
 .site-name { white-space: nowrap; }
-@media (max-width: 59.99rem) { .landing-title { margin-top: .5rem; } }
+/* 휴대폰: 제목부터 '만날 카페 숨기기'까지 첫 화면(844px)에 들어오게 한다. check-phone.mjs가 잰다 */
+@media (max-width: 59.99rem) {
+  .landing { padding-top: 0; }
+  .landing-title { margin: 0 0 .55rem; }
+  .landing-intro { margin-bottom: .6rem; line-height: 1.55; }
+  .landing .mt-tabs { margin-bottom: .5rem; }
+  .landing .st { margin-bottom: .7rem; }
+  .landing .ht-q { margin-bottom: .45rem; }
+  .landing .mt-when { margin-top: .7rem; }
+  .landing .wk-min { margin-bottom: .6rem; }
+  .landing .wk-min .mt-in { min-height: 2.75rem; }
+}
 @media (min-width: 60rem) { .landing-hero { grid-template-rows: auto 1fr; } .landing-hero .mt { grid-area: quick; } }
 @media (max-width: 40rem) { .site-nav .nav-wide { display: none; } }
 @media (prefers-reduced-motion: reduce) { .st-pen, .st-ph { animation: none; } .st-who, .st-arrow { transition: none; } }
@@ -811,7 +822,7 @@ button { font: inherit; color: inherit; }
 .mt-clue { margin: .7rem 0 .5rem; }
 .st-pair { font-size: min(2.3rem, calc(17.5rem / var(--n))); line-height: 1.15; }
 .st-pair a { display: flex; justify-content: center; text-decoration: none; }
-.st-ph { display: flex; align-items: center; min-height: 5.2rem; flex: 1 1 0; border: 2px solid var(--white); white-space: pre; }
+.st-ph { display: flex; align-items: center; min-height: 4.4rem; flex: 1 1 0; border: 2px solid var(--white); white-space: pre; }
 .st-l { justify-content: flex-end; border-right-width: 1px; border-radius: 14px 0 0 14px; animation: pair-l .9s .1s cubic-bezier(.3,.7,.3,1) both; }
 .st-r { justify-content: flex-start; border-left-width: 1px; border-radius: 0 14px 14px 0; animation: pair-r .9s .1s cubic-bezier(.3,.7,.3,1) both; }
 @keyframes pair-l { from { transform: translateX(-2.2rem) rotate(-5deg); } to { transform: none; } }
