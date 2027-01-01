@@ -1,5 +1,5 @@
 // 빌드한 사이트(out/)를 실제 Chrome으로 열어 휴대폰·태블릿·데스크톱 배치를 잰다: node scripts/check-phone.mjs
-// 가로 넘침, 버튼 높이, 글자 크기, 글자 대비, 콘솔 오류를 보고 하나라도 어긋나면 실패로 끝난다 (CI에서 매번 실행).
+// 가로 넘침, 버튼 높이, 글자 크기, 글자 대비, 콘솔 오류, 휴대폰 첫 화면에 핵심 버튼이 다 들어오는지 보고 하나라도 어긋나면 실패로 끝난다 (CI에서 매번 실행).
 import http from 'node:http';
 import { spawn } from 'node:child_process';
 import { existsSync, mkdtempSync, rmSync } from 'node:fs';
@@ -38,7 +38,7 @@ function measure() {
     low('contrast', (Math.max(a, b) + 0.05) / (Math.min(a, b) + 0.05), e);
   }
   const out = [...document.querySelectorAll('svg text')].filter((t) => { const r = t.getBoundingClientRect(); const k = t.ownerSVGElement.getBoundingClientRect(); return r.width && (r.bottom > k.bottom + 0.5 || r.top < k.top - 0.5 || r.left < k.left - 0.5 || r.right > k.right + 0.5); }).map((t) => t.textContent);
-  return { over: document.documentElement.scrollWidth - innerWidth, height: document.documentElement.scrollHeight, out, ...min };
+  return { over: document.documentElement.scrollWidth - innerWidth, height: document.documentElement.scrollHeight, out, go: Math.round(document.querySelector('.ht-go')?.getBoundingClientRect().bottom + scrollY), ...min };
 }
 
 const server = http.createServer(async (req, res) => {
@@ -102,6 +102,7 @@ let code = 0;
 try {
   await Promise.all([tab(), tab(), tab(), tab()]);
   const bad = rows.flatMap((r) => [
+    r.path === '/' && r.width < 768 && !(r.go <= 844) && `첫 화면(844px) 밖으로 나간 '만날 카페 숨기기' 버튼: 아래 끝 ${r.go}px`,
     r.over > 0 && `가로로 ${r.over}px 넘침`,
     r.out.length && `그림 밖으로 나간 글자 ${r.out.join(', ')}`,
     ...Object.entries(LIMIT).map(([k, v]) => r[k][0] !== null && r[k][0] < v && `${k} ${r[k][0]} < ${v}: ${r[k][1]}`),
