@@ -7,9 +7,10 @@ import { openedWalks, visitDay, visits, wallRows } from '@/lib/walk';
 
 /**
  * 가려진 카페 벽: 동네마다 카페 수만큼 검은 펜 자국을 긋고, 걸어가 점수를 매긴 곳만 이름과 AI 색으로 연다.
+ * show는 접지 않고 보여 줄 동네 수(연 카페가 있는 동네는 항상 보인다).
  * 첫 HTML에는 전부 가려진 상태가 들어 있고, 기록은 이 기기에서만 읽는다.
  */
-export default function CafeWall({ cafes }) {
+export default function CafeWall({ cafes, show = 3 }) {
   const [opened, setOpened] = useState([]);
   const [log, setLog] = useState([]);
   useEffect(() => {
@@ -19,7 +20,7 @@ export default function CafeWall({ cafes }) {
     return () => window.removeEventListener('walk-rated', read);
   }, [cafes]);
   const rows = wallRows(cafes, opened);
-  const top = rows.filter((r, i) => i < 3 || r.open); const rest = rows.filter((r) => !top.includes(r));
+  const top = rows.filter((r, i) => i < show || r.open); const rest = rows.filter((r) => !top.includes(r));
   const n = rows.reduce((s, r) => s + r.open, 0);
   return (
     <div className="wall">

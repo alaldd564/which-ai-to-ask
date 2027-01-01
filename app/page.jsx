@@ -37,6 +37,10 @@ const samples = sampleMeets(meetPlaces, walkCafeList);
 
 export const metadata = { alternates: { canonical: '/' }, openGraph: { type: 'website', locale: 'ko_KR', siteName: SITE.name, title: SITE.title, description: SITE.description, url: '/', images: [{ url: '/og/home.png', width: 1200, height: 630, alt: '둘 다 모르는 카페에서 만나요' }] } };
 
+const group = (g) => (
+  <p key={g.key} className="home-cats"><strong>{g.label}</strong> {slim.categories.filter((c) => c.group === g.key).map((c) => <Link key={c.key} href={`/c/${c.key}/`}>{c.label}</Link>)}</p>
+);
+
 export default function Home() {
   // 검색엔진용 구조화 데이터: 사이트 소개와 카테고리 목록
   const jsonLd = {
@@ -64,7 +68,7 @@ export default function Home() {
 
         <HomeMeet cafes={walkCafeList} spots={meetPlaces} starts={starts} week={data.week} />
 
-        <div className="landing-more">
+        <div className="landing-more meet-aside">
         <p className="landing-find">
           <strong className="display find-n">{pct1(same.mean)}</strong>
           <strong>친구와 서로 다른 AI에게 물어 카페를 하나씩 고르면, 같은 곳일 확률이에요.</strong> {sameJongno && <><a href={sameJongno.url} target="_blank" rel="noopener">{sameJongno.region}</a>는 {pct1(sameJongno.p)}. </>}AI가 부른 <a href="https://www.genrank.com/ko-kr/c/places-cafes" target="_blank" rel="noopener">카페 {facts.total.toLocaleString()}곳</a> 중 {rsum.solo.toLocaleString()}곳({Math.round((rsum.solo / facts.total) * 100)}%)은 한 AI만 불렀거든요. 그래서 하나를 정해 둘에게 똑같이 숨겨요. <a href="#home-facts-title">근거 보기</a>
@@ -75,16 +79,15 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="landing-block" aria-labelledby="home-sample-title">
+      <section className="landing-block meet-aside" aria-labelledby="home-sample-title">
         <h2 id="home-sample-title" className="display section-title">도착하면 이런 곳이 열려요</h2>
-        <div className="meet-spoil"><MeetSamples samples={samples} week={data.week} /></div>
-        <p className="meet-wait" />
+        <MeetSamples samples={samples} week={data.week} />
         <p className="home-cats"><strong>동네마다 약속 숨기기</strong> {meetPlaces.map((s) => <Link key={s.key} href={`/meet/${s.key}/`}>{s.region} {s.n}곳</Link>)}</p>
       </section>
 
       <section className="landing-block" aria-labelledby="home-wall-title">
         <h2 id="home-wall-title" className="display section-title">우리가 연 카페, 가려진 {walkCafeList.length}곳</h2>
-        <CafeWall cafes={walkCafeList} />
+        <CafeWall cafes={walkCafeList} show={1} />
         <p>매주 월요일 낮 12시에 새 측정이 들어오면 숨은 카페도 새로 정해져요.</p>
         <WeeklyReminder title="이번 주 새로 숨은 카페" path="/" label="월요일마다 새 카페 알림 받기" />
       </section>
@@ -103,12 +106,12 @@ export default function Home() {
         </div>
       </section>
 
-      <section className="landing-block" aria-labelledby="home-facts-title">
+      <section className="landing-block meet-aside" aria-labelledby="home-facts-title">
         <h2 id="home-facts-title" className="display section-title">AI끼리 이렇게 안 겹쳐요</h2>
-        <TourFacts same={same} facts={facts} questions={rsum.questions} soloTotal={rsum.solo} week={data.week} />
+        <TourFacts show={2} same={same} facts={facts} questions={rsum.questions} soloTotal={rsum.solo} week={data.week} />
       </section>
 
-      <section className="landing-block" aria-labelledby="home-more-title">
+      <section className="landing-block meet-aside" aria-labelledby="home-more-title">
         <h2 id="home-more-title" className="display section-title">혼자서도</h2>
         <ul className="home-more">
           <li><Link href="/tour/">블라인드 카페 투어</Link> <span>카페 이름은 보여 주고 어느 AI가 골랐는지만 가렸어요. 같은 카페를 친구에게 보내 점수를 견줄 수 있어요.</span></li>
@@ -118,11 +121,10 @@ export default function Home() {
         </ul>
       </section>
 
-      <section id="categories" className="landing-block" aria-labelledby="cat-title">
+      <section id="categories" className="landing-block meet-aside" aria-labelledby="cat-title">
         <h2 id="cat-title" className="display section-title">카페 말고 다른 것도 물어볼 거라면</h2>
-        {slim.groups.map((g) => (
-          <p key={g.key} className="home-cats"><strong>{g.label}</strong> {slim.categories.filter((c) => c.group === g.key).map((c) => <Link key={c.key} href={`/c/${c.key}/`}>{c.label}</Link>)}</p>
-        ))}
+        {slim.groups.slice(0, 1).map(group)}
+        <details className="fold"><summary>{slim.groups.slice(1).map((g) => g.label).join(', ')} 더 보기</summary>{slim.groups.slice(1).map(group)}</details>
         <p className="small muted"><Link href="/start/">10문항으로 내 길잡이 만들기</Link>, <Link href="/play/">이번 주 퀴즈</Link></p>
       </section>
 
