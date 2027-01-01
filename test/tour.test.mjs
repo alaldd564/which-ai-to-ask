@@ -133,3 +133,13 @@ test('samePick: 서로 다른 AI에게 물어 하나씩 골랐을 때 같은 카
   assert.equal(samePick({ a: r([]) }, S).rows.length, 0);
   assert.equal(pct1(0.0157), '1.6%');
 });
+
+test('내 카페 기록: 세 곳이 안 되거나 평균이 같으면 잘 맞는 AI를 말하지 않는다', async () => {
+  const { tallyTourLog } = await import('../lib/tour.js');
+  const log = (...xs) => ({ a: { region: '종로', cafes: xs.map(([ai, r]) => ({ ais: [ai], r })) } });
+  assert.equal(tallyTourLog(log(['claude', 3])).best, null);
+  assert.equal(tallyTourLog(log(['claude', 3], ['gemini', 1])).best, null);
+  assert.equal(tallyTourLog(log(['claude', 3], ['claude', 3], ['gemini', 3])).best, null);
+  assert.equal(tallyTourLog(log(['claude', 1], ['claude', 1], ['gemini', 1])).best, null);
+  assert.equal(tallyTourLog(log(['claude', 3], ['claude', 3], ['gemini', 1])).best, 'claude');
+});

@@ -1,6 +1,6 @@
 'use client';
 
-import { useEffect, useRef, useState } from 'react';
+import { useEffect, useState } from 'react';
 import Link from 'next/link';
 import { distance } from '@/lib/near';
 import { formatWeek } from '@/lib/site';
@@ -17,14 +17,6 @@ export default function HomeTour({ tours, week, initial }) {
   const [scores, setScores] = useState({}); // 동네별 점수. 투어 화면과 같은 저장소를 쓴다
   const [drawn, setDrawn] = useState(-1);
   const [msg, setMsg] = useState('');
-  const row = useRef(null);
-
-  // 고른 동네 버튼이 가로 줄 밖에 있으면 보이는 자리로 (세로 화면은 움직이지 않음)
-  useEffect(() => {
-    const el = row.current;
-    const on = el?.querySelector('[aria-pressed="true"]');
-    if (on) el.scrollLeft = on.offsetLeft - el.offsetLeft - (el.clientWidth - on.offsetWidth) / 2;
-  }, [key]);
 
   useEffect(() => {
     const seen = {};
@@ -64,7 +56,7 @@ export default function HomeTour({ tours, week, initial }) {
   return (
     <section className="ht" aria-labelledby="ht-q">
       <h2 id="ht-q" className="ht-q">어느 동네에서 카페를 찾아요?</h2>
-      <div ref={row} className="ht-spots" role="group" aria-label="동네">
+      <div className="ht-spots" role="group" aria-label="동네">
         <button type="button" className="ht-spot ht-near" onClick={nearest}>내 위치로</button>
         {tours.map((x) => (
           <button key={x.key} type="button" className="ht-spot" aria-pressed={x.key === t.key} onClick={() => { setKey(x.key); setMsg(''); setDrawn(-1); }}>{x.region}</button>
