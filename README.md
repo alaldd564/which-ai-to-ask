@@ -4,7 +4,7 @@
 
 - 배포: **https://which-ai-to-ask.vercel.app** · 시연 영상: **https://www.youtube.com/watch?v=Guwxwi-el04**
 - **결과 예**: 광화문역에서 동쪽 850m, 걸어서 16분. 내 휴대폰 `카페` + 친구 휴대폰 `수달` → [카페 수달](https://www.genrank.com/ko-kr/e/%EC%B9%B4%ED%8E%98-%EC%88%98%EB%8B%AC-seoul-jongno). [종로 카페 추천해 줘](https://www.genrank.com/ko-kr/q/places-cafes--seoul-jongno)에 네이버 AI탭만 4번 중 4번, 다른 AI 5곳은 0번 (2026년 12월 27일 주 측정)
-- **만날 곳을 추천하는 서비스와 다른 점**: 추천 목록에서 고르지 않습니다. 같은 동네를 골라도 약속을 만들 때마다 안 가 본 카페 가운데 하나를 새로 뽑아 이름을 숨기고, 도착하면 두 사람이 서로 다른 반쪽을 봅니다
+- **만날 곳을 정해 주는 서비스와 결과가 다릅니다**: 그런 서비스의 결과는 장소 이름입니다. 여기서는 **약속을 만든 사람도 어느 카페인지 모릅니다**. 받는 것은 "종로 어딘가, 오전 9:35"와 화살표뿐이고, 도착하면 두 사람이 서로 다른 반쪽을 봅니다. 같은 동네를 다시 골라도 안 가 본 카페가 새로 숨습니다
 - **데이터에서 찾은 사실**: 친구와 서로 다른 AI에게 물어 카페를 하나씩 고르면, **같은 곳일 확률은 1.6%**입니다(종로 0.4%, 가장 높은 둔산도 4.9%). AI가 부른 카페 1,107곳 중 886곳(80%)은 한 AI만 불렀기 때문입니다. 그래서 하나를 정해 둘에게 똑같이 숨깁니다
 - **다시 열 이유**: 첫 화면에 그 동네의 숨은 카페가 펜 자국으로 모두 깔립니다(종로 9곳). 만날 때마다 **이름과 날짜가 이 휴대폰에 저장**되고, 다시 열면 "다음 약속은 안 가 본 8곳 가운데 하나예요"라고 이어집니다. 숨은 카페는 매주 월요일 12시 GitHub Actions가 새 측정으로 **자동으로** 바꿉니다
 
@@ -18,7 +18,7 @@
 
 ```bash
 npm install && npm run dev    # http://localhost:3000 (키 없이 바로)
-npm test                      # 단위 테스트 122개
+npm test                      # 단위 테스트 123개
 ```
 
 ## 쓴 GenRank.com API와 매주 갱신
@@ -69,6 +69,15 @@ body  { background: var(--paper); color: var(--ink); line-height: 1.65; word-bre
 @media (min-width: 60rem) { .landing-hero { grid-template-rows: auto 1fr; } .landing-hero .mt { grid-area: quick; } } /* PC: 두 단 */
 ```
 
+같은 첫 화면을 배포 사이트에서 폭마다 잰 값입니다(2027년 1월 2일, px).
+
+| 화면 폭 | 제목 크기/줄 높이 | 본문 | 좌우 여백 | 동네 버튼(높이 44) | 큰 버튼 | 배치 |
+|---|---|---|---|---|---|---|
+| 360 | 40 / 47 | 16 / 25 | 16 | 폭 53, 5칸 | 289×54, 아래 끝 797 | 한 단 |
+| 390 | 43 / 51 | 16 / 25 | 16 | 폭 59, 5칸 | 319×54, 아래 끝 818 | 한 단 |
+| 768 | 56 / 66 | 16 / 25 | 168 | 폭 73, 5칸 | 393×54 | 가운데 한 단(432) |
+| 1440 | 58 / 68 | 16 / 26 | 232 | 폭 79, 5칸 | 421×54 | 두 단(460 + 460) |
+
 보라·파랑 그라데이션, 이모지, 색 띠 카드, 그림자, 유리 상자를 쓰지 않습니다. **CI가 PR마다 실제 Chrome으로 60화면(15개 주소 × 360·390·768·1440px)을 재서** 가로로 넘치거나, 버튼이 44px보다 낮거나, 글자 대비가 형광펜 위까지 4.5:1보다 낮거나, 버튼이 줄 끝에서 잘리면 실패합니다([check-phone.mjs](scripts/check-phone.mjs)).
 
 ## 페이지마다 다른 제목·설명·공유 그림
@@ -83,12 +92,42 @@ return { title, description, openGraph: { title, description, images: [{ url: `/
 
 ## 느린 응답·오류·빈 결과
 
-```jsx
-{slow && <p role="status">위치 신호를 찾는 데 평소보다 오래 걸려요.</p>} // 느린 응답 components/WalkClient.jsx
-`여기서 20분 안에 걸어갈 카페를 찾지 못했어요. 가장 가까운 곳은 …` // 빈 결과
-'주간 갱신에 실패했어요' // API 오류: 지난 측정 유지, lib/freshness.js
-'약속 링크가 잘려서 읽지 못했어요.' / '이미 지난 약속이에요.' // components/MeetClient.jsx
+```js
+// components/WalkClient.jsx 발췌 (문구 일부 줄임)
+useEffect(() => {                                  // 느린 응답: 4초가 넘으면 알린다
+  if (phase !== 'locating') return undefined;
+  const t = setTimeout(() => setSlow(true), 4000); // → "위치 신호를 찾는 데 평소보다 오래 걸려요"
+  return () => clearTimeout(t);
+}, [phase]);
+
+const t = pickWalk(unopenedFirst(walkable(cafes, at, minutes), …), lastId);
+if (!t) {                                          // 빈 결과: 가장 가까운 곳을 대신 알려 준다
+  setPhase('idle');
+  setMsg(`여기서 ${minutes}분 안에 걸어갈 카페를 찾지 못했어요. 가장 가까운 곳은 ${n.region}에 있고 …`);
+  return null;
+}
+
+navigator.geolocation.getCurrentPosition(found, (e) => { // 실패: 12초 안에 못 잡거나 거부하면
+  setPhase('idle');
+  setMsg(e.code === 1 ? '위치 권한이 꺼져 있어요. …' : '위치를 확인하지 못했어요. 잠시 뒤 다시 누르세요.');
+}, { enableHighAccuracy: true, timeout: 12000, maximumAge: 30000 });
 ```
+
+```js
+// scripts/fetch-genrank.mjs get() 발췌: GenRank.com API가 늦거나 실패할 때
+try {
+  res = await fetch(url, { headers, signal: AbortSignal.timeout(30000) });
+  text = await res.text();
+} catch (err) { lastCode = err.name === 'TimeoutError' ? 'TIMEOUT' : 'NETWORK'; await sleep(5000 * attempt); continue; }
+if (res.status === 429 || res.status >= 500) { await sleep(retryAfter); continue; } // 네 번까지 시도
+// 끝내 실패: data/genrank.json은 그대로 두고 data/status.json에 { ok: false, code }를 남긴다
+
+// components/DataNotice.jsx: 그 기록을 읽어 모든 페이지 맨 위에 띄운다
+const notice = dataNotice({ week, status, now: Date.now() }); // "주간 갱신에 실패했어요" + 이유
+if (notice) return <div className="data-notice" role="alert">{notice.title} {notice.detail}</div>;
+```
+
+잘린 약속 링크와 지난 약속도 그 자리에서 알리고 새로 숨길 수 있습니다([MeetClient.jsx](components/MeetClient.jsx)). 안내 문구는 [/status](https://which-ai-to-ask.vercel.app/status/)에서 미리 볼 수 있습니다.
 
 > AI 답변에 자주 등장하는 정도이며, 품질이나 판매 순위가 아닙니다. 점수와 비중은 이 서비스가 계산한 값입니다. GenRank.com 개발·영상 공모전 2027 개발 트랙 (1인)
 
@@ -177,7 +216,7 @@ GenRank.com API 갱신이 실패하면 모든 페이지 위에 "주간 갱신에
 
 ## 호출하는 GenRank.com API
 
-모두 `GET https://www.genrank.com/api/v2…`, 헤더 `Authorization: Bearer $GENRANK_API_KEY`, 쿼리에 항상 `language=ko`. 호출 코드는 [`scripts/fetch-genrank.mjs` 45행 `get`](scripts/fetch-genrank.mjs#L45)입니다.
+모두 `GET https://www.genrank.com/api/v2…`, 헤더 `Authorization: Bearer $GENRANK_API_KEY`, 쿼리에 항상 `language=ko`. 호출 코드는 [`scripts/fetch-genrank.mjs` 46행 `get`](scripts/fetch-genrank.mjs#L46)입니다.
 
 | 호출 (실제 경로와 파라미터) | 무엇에 쓰나 | 저장 위치 |
 |---|---|---|
@@ -214,7 +253,7 @@ GenRank.com API v2 ──(GitHub Actions, 매주)──▶ scripts/fetch-genrank
 - 브라우저는 GenRank.com API를 부르지 않습니다. 키는 `.env.local`(gitignore)과 GitHub Secrets에만 있고, CI가 매번 빌드 결과에서 `grk_`를 검사합니다
 - 이름만 다르게 적은 같은 상호("블랙번즈" = "카페 블랙번즈 신촌점")는 한 곳으로 합쳐 셉니다 ([`lib/genrank-transform.mjs` 181행](lib/genrank-transform.mjs#L181) `mergeShops`)
 - 걷기·투어 점수는 이 기기(localStorage)와 직접 보낸 주소에만 남습니다. 위치는 가까운 동네를 고르거나 지도 서버에 반경을 물을 때만 쓰고(소수 넷째 자리), 걷는 동안에는 이어 걷기용 출발 위치만 이 기기에 두었다가 도착하면 지웁니다
-- 테스트 122개: 약속 코드·시각·숨기기, 걷기 방향·도착·지도 맞추기·카페 벽·방문 기록, 투어 뽑기·점수·친구 비교·뽑기·기록, 상호 합치기, 지도 겹치기, 답 점검, 갱신 실패 ([`test/`](test))
+- 테스트 123개: 약속 코드·시각·숨기기, 걷기 방향·도착·지도 맞추기·카페 벽·방문 기록, 투어 뽑기·점수·친구 비교·뽑기·기록, 상호 합치기, 지도 겹치기, 답 점검, 갱신 실패 ([`test/`](test))
 
 ## 사용한 AI 도구와 범위
 

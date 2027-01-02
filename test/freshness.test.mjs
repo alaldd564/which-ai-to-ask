@@ -52,3 +52,10 @@ test('noticeExamples: 어느 주차가 들어와도 예시 세 개가 모두 나
   assert.match(noticeExamples('2026-12-27').failed.title, /1월 4일 주간 갱신에 실패/);
   assert.equal(noticeExamples(null).stale.level, 'error');
 });
+
+test('API가 제때 답하지 않은 실패도 이유를 알린다', async () => {
+  const { dataNotice: notice } = await import('../lib/freshness.js');
+  const n = notice({ week: '2026-12-27', status: { ok: false, code: 'TIMEOUT', checkedAt: '2027-01-04T03:05:00Z' } });
+  assert.equal(n.level, 'error');
+  assert.match(n.detail, /제때 답하지 않았어요/);
+});
