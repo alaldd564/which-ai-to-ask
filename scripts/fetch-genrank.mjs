@@ -26,6 +26,7 @@ const OUT_PATH = path.join('data', 'genrank.json');
 const STATUS_PATH = path.join('data', 'status.json');
 const EXPLORE_DIR = path.join(RAW_DIR, '_explore'); // gitignore: 전체 목록은 공개 저장소에 올리지 않음
 const GAP_MS = Number(process.env.GENRANK_GAP_MS ?? 2500);
+const TIMEOUT_MS = Number(process.env.GENRANK_TIMEOUT_MS ?? 30000); // 응답이 없으면 끊고 다시 시도
 const MAX_RETRY = 4;
 const PIN_MAX = 5;
 const TOP_N = 10; // 카테고리 페이지 비교용 상위 브랜드 수
@@ -55,16 +56,16 @@ async function get(route, params = []) {
     lastCall = Date.now();
     calls++;
 
-    let res;
+    let res; let text;
     try {
-      res = await fetch(url, { headers: { Authorization: `Bearer ${KEY}` } });
+      res = await fetch(url, { headers: { Authorization: `Bearer ${KEY}` }, signal: AbortSignal.timeout(TIMEOUT_MS) });
+      text = await res.text();
     } catch (err) {
-      console.warn(`  네트워크 오류 ${label}: ${err.message} (${attempt}/${MAX_RETRY})`);
-      lastCode = 'NETWORK';
+      lastCode = err.name === 'TimeoutError' ? 'TIMEOUT' : 'NETWORK';
+      console.warn(`  ${lastCode} ${label}: ${err.message} (${attempt}/${MAX_RETRY})`);
       await sleep(5000 * attempt);
       continue;
     }
-    const text = await res.text();
     let body = null;
     try { body = JSON.parse(text); } catch {}
     const stale = res.headers.get('x-genrank-stale');
